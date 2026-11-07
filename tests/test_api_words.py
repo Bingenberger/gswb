@@ -86,3 +86,12 @@ class ApiWordsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MediaTypeTest(unittest.TestCase):
+    def test_webp_and_mp3_have_correct_content_types(self):
+        import mimetypes
+        import grundschul_woerterbuch  # noqa: F401  (registers the types)
+        self.assertEqual(mimetypes.guess_type("Lama.webp")[0], "image/webp")
+        self.assertEqual(mimetypes.guess_type("Lama.mp3")[0], "audio/mpeg")
+

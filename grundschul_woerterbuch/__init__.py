@@ -1,5 +1,11 @@
+import mimetypes
 import os
 from pathlib import Path
+
+# The slim Python image has no /etc/mime.types; without this, .webp pictures are served as
+# application/octet-stream and clients that check the type (e.g. the Grundschultafel) reject them.
+mimetypes.add_type("image/webp", ".webp")
+mimetypes.add_type("audio/mpeg", ".mp3")
 
 
 def secret(name):
