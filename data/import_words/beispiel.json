@@ -1,0 +1,74 @@
+{
+  "lemma": "Beispiel",
+  "wortart": "Nomen",
+  "silben": "Bei-spiel",
+  "begriffserklaerung": "Ein Beispiel zeigt, wie etwas gemeint ist. Es hilft dir, eine Sache besser zu verstehen.",
+  "beispielsatz": "Die Lehrerin rechnet erst ein Beispiel an der Tafel vor.",
+  "rechtschreibstrategie": "Sprich in Silben: Bei-spiel. Du hörst „schp“, schreibst aber „sp“. Das lange i schreibst du mit ie – genau wie bei „Spiel“.",
+  "rechtschreibkategorien": [
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "beispiel"
+  ],
+  "bild_datei": "Beispiel.webp",
+  "audio_datei": "Beispiel.mp3",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Beispiel",
+    "plural": "die Beispiele",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Beispiel",
+        "genitiv": "des Beispiels",
+        "dativ": "dem Beispiel",
+        "akkusativ": "das Beispiel"
+      },
+      "plural": {
+        "nominativ": "die Beispiele",
+        "genitiv": "der Beispiele",
+        "dativ": "den Beispielen",
+        "akkusativ": "die Beispiele"
+      }
+    }
+  },
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "example"
+    },
+    {
+      "language_code": "fr",
+      "translation": "exemple"
+    },
+    {
+      "language_code": "tr",
+      "translation": "örnek"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مثال"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "beispielsweise"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "beispielhaft"
+    }
+  ],
+  "fehlschreibungen": [
+    "Beischpiel",
+    "Beispil",
+    "Baispiel",
+    "Beispiehl",
+    "Beischpil"
+  ],
+  "klassenstufe": "1/2",
+  "grundwortschatz_nrw": [
+    "Beispiel"
+  ]
+}

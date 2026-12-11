@@ -1,0 +1,75 @@
+{
+  "lemma": "Vorname",
+  "wortart": "Nomen",
+  "silben": "Vor-na-me",
+  "begriffserklaerung": "Dein Vorname ist der Name, mit dem dich deine Familie und deine Freunde rufen, zum Beispiel Lena oder Ali. Er steht vor dem Familiennamen.",
+  "beispielsatz": "Auf mein neues Heft schreibe ich meinen Vornamen.",
+  "rechtschreibstrategie": "„Vorname“ ist aus vor und Name zusammengesetzt. Vor schreibst du mit V – das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "vor",
+    "name"
+  ],
+  "bild_datei": "Vorname.webp",
+  "audio_datei": "Vorname.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "first name"
+    },
+    {
+      "language_code": "fr",
+      "translation": "prénom"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ad / ön ad"
+    },
+    {
+      "language_code": "ar",
+      "translation": "الاسم الأول"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Name"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Nachname"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "Vorname",
+    "plural": "Vornamen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Vorname",
+        "genitiv": "des Vornamens",
+        "dativ": "dem Vornamen",
+        "akkusativ": "den Vornamen"
+      },
+      "plural": {
+        "nominativ": "die Vornamen",
+        "genitiv": "der Vornamen",
+        "dativ": "den Vornamen",
+        "akkusativ": "die Vornamen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Forname",
+    "Vorrname",
+    "Fohrname",
+    "Vornane",
+    "Vorhname"
+  ],
+  "klassenstufe": "1/2",
+  "grundwortschatz_nrw": [
+    "Vorname"
+  ]
+}

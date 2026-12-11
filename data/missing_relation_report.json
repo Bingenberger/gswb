@@ -72,6 +72,25 @@
     "score": 28
   },
   {
+    "target_lemma": "bewachen",
+    "count": 9,
+    "relation_types": {
+      "word_field": 4,
+      "synonym": 3,
+      "word_family": 2
+    },
+    "source_lemmas": [
+      "Wache",
+      "absichern",
+      "behüten",
+      "beschützen",
+      "hüten",
+      "schützen",
+      "wachen"
+    ],
+    "score": 27
+  },
+  {
     "target_lemma": "abschließen",
     "count": 7,
     "relation_types": {
@@ -160,24 +179,6 @@
       "wickeln"
     ],
     "score": 24
-  },
-  {
-    "target_lemma": "bewachen",
-    "count": 8,
-    "relation_types": {
-      "word_field": 4,
-      "synonym": 3,
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "Wache",
-      "absichern",
-      "behüten",
-      "beschützen",
-      "hüten",
-      "schützen"
-    ],
-    "score": 22
   },
   {
     "target_lemma": "erschöpft",
@@ -441,6 +442,23 @@
       "frei",
       "lösen",
       "retten"
+    ],
+    "score": 18
+  },
+  {
+    "target_lemma": "furchtbar",
+    "count": 5,
+    "relation_types": {
+      "word_family": 2,
+      "word_field": 1,
+      "synonym": 2
+    },
+    "source_lemmas": [
+      "Furcht",
+      "fürchten",
+      "schlimm",
+      "schrecklich",
+      "ungeheuerlich"
     ],
     "score": 18
   },
@@ -755,21 +773,6 @@
     "score": 16
   },
   {
-    "target_lemma": "furchtbar",
-    "count": 4,
-    "relation_types": {
-      "word_family": 2,
-      "synonym": 2
-    },
-    "source_lemmas": [
-      "Furcht",
-      "fürchten",
-      "schrecklich",
-      "ungeheuerlich"
-    ],
-    "score": 16
-  },
-  {
     "target_lemma": "Hüter",
     "count": 4,
     "relation_types": {
@@ -918,6 +921,22 @@
       "Höflichkeit",
       "höflich",
       "unfreundlich"
+    ],
+    "score": 15
+  },
+  {
+    "target_lemma": "vorher",
+    "count": 4,
+    "relation_types": {
+      "word_family": 2,
+      "synonym": 1,
+      "word_field": 1
+    },
+    "source_lemmas": [
+      "bevor",
+      "davor",
+      "früher",
+      "vor"
     ],
     "score": 15
   },
@@ -1782,21 +1801,6 @@
     "score": 13
   },
   {
-    "target_lemma": "danach",
-    "count": 5,
-    "relation_types": {
-      "word_field": 3,
-      "synonym": 2
-    },
-    "source_lemmas": [
-      "dann",
-      "erst",
-      "nun",
-      "später"
-    ],
-    "score": 12
-  },
-  {
     "target_lemma": "Fürsorge",
     "count": 5,
     "relation_types": {
@@ -1856,6 +1860,21 @@
     "score": 12
   },
   {
+    "target_lemma": "nachher",
+    "count": 4,
+    "relation_types": {
+      "word_field": 2,
+      "synonym": 1,
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "danach",
+      "nach",
+      "später"
+    ],
+    "score": 12
+  },
+  {
     "target_lemma": "schießen",
     "count": 4,
     "relation_types": {
@@ -1898,6 +1917,21 @@
       "Trug",
       "Unwahrheit",
       "täuschen"
+    ],
+    "score": 12
+  },
+  {
+    "target_lemma": "vorbeigehen",
+    "count": 4,
+    "relation_types": {
+      "word_field": 2,
+      "synonym": 1,
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "umgehen",
+      "vergehen",
+      "vorbei"
     ],
     "score": 12
   },
@@ -2691,6 +2725,20 @@
     "score": 10
   },
   {
+    "target_lemma": "keiner",
+    "count": 3,
+    "relation_types": {
+      "word_family": 1,
+      "word_field": 1,
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "kein",
+      "niemand"
+    ],
+    "score": 10
+  },
+  {
     "target_lemma": "Laune",
     "count": 3,
     "relation_types": {
@@ -3282,6 +3330,18 @@
     "score": 10
   },
   {
+    "target_lemma": "außer",
+    "count": 2,
+    "relation_types": {
+      "word_family": 2
+    },
+    "source_lemmas": [
+      "außen",
+      "außerdem"
+    ],
+    "score": 10
+  },
+  {
     "target_lemma": "Baggersee",
     "count": 2,
     "relation_types": {
@@ -3654,6 +3714,18 @@
     "score": 10
   },
   {
+    "target_lemma": "Doppel",
+    "count": 2,
+    "relation_types": {
+      "word_family": 2
+    },
+    "source_lemmas": [
+      "doppelt",
+      "verdoppeln"
+    ],
+    "score": 10
+  },
+  {
     "target_lemma": "duftig",
     "count": 2,
     "relation_types": {
@@ -3770,18 +3842,6 @@
     "source_lemmas": [
       "Empfehlung",
       "empfehlen"
-    ],
-    "score": 10
-  },
-  {
-    "target_lemma": "endlich",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Ende",
-      "beenden"
     ],
     "score": 10
   },
@@ -4034,6 +4094,18 @@
     "source_lemmas": [
       "gelingen",
       "gelungener"
+    ],
+    "score": 10
+  },
+  {
+    "target_lemma": "genügen",
+    "count": 2,
+    "relation_types": {
+      "word_family": 2
+    },
+    "source_lemmas": [
+      "genug",
+      "genügsam"
     ],
     "score": 10
   },
@@ -4658,6 +4730,18 @@
     "source_lemmas": [
       "Nachbar",
       "Nachbarschaft"
+    ],
+    "score": 10
+  },
+  {
+    "target_lemma": "Nachname",
+    "count": 2,
+    "relation_types": {
+      "word_family": 2
+    },
+    "source_lemmas": [
+      "Name",
+      "Vorname"
     ],
     "score": 10
   },
@@ -5694,18 +5778,6 @@
     "score": 10
   },
   {
-    "target_lemma": "wachen",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Wächter",
-      "aufwachen"
-    ],
-    "score": 10
-  },
-  {
     "target_lemma": "Wackelzahn",
     "count": 2,
     "relation_types": {
@@ -5886,18 +5958,6 @@
     "score": 10
   },
   {
-    "target_lemma": "zuerst",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "erst",
-      "erster"
-    ],
-    "score": 10
-  },
-  {
     "target_lemma": "zugänglich",
     "count": 2,
     "relation_types": {
@@ -6046,21 +6106,6 @@
       "beißen",
       "fressen",
       "nagen"
-    ],
-    "score": 9
-  },
-  {
-    "target_lemma": "schlimm",
-    "count": 4,
-    "relation_types": {
-      "word_field": 3,
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "mies",
-      "schlecht",
-      "schrecklich",
-      "unangenehm"
     ],
     "score": 9
   },
@@ -6692,19 +6737,6 @@
     "score": 8
   },
   {
-    "target_lemma": "belohnen",
-    "count": 2,
-    "relation_types": {
-      "synonym": 1,
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "Lohn",
-      "auszeichnen"
-    ],
-    "score": 8
-  },
-  {
     "target_lemma": "benoten",
     "count": 2,
     "relation_types": {
@@ -6779,6 +6811,32 @@
     "source_lemmas": [
       "Darstellung",
       "Schauspieler"
+    ],
+    "score": 8
+  },
+  {
+    "target_lemma": "darum",
+    "count": 2,
+    "relation_types": {
+      "synonym": 1,
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "also",
+      "um"
+    ],
+    "score": 8
+  },
+  {
+    "target_lemma": "darunter",
+    "count": 2,
+    "relation_types": {
+      "synonym": 1,
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "unten",
+      "unter"
     ],
     "score": 8
   },
@@ -7195,6 +7253,19 @@
     "source_lemmas": [
       "Interview",
       "befragen"
+    ],
+    "score": 8
+  },
+  {
+    "target_lemma": "jeder",
+    "count": 2,
+    "relation_types": {
+      "synonym": 1,
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "alle",
+      "jede"
     ],
     "score": 8
   },
@@ -7732,6 +7803,19 @@
     "score": 8
   },
   {
+    "target_lemma": "vorbeikommen",
+    "count": 2,
+    "relation_types": {
+      "synonym": 1,
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "besuchen",
+      "vorbei"
+    ],
+    "score": 8
+  },
+  {
     "target_lemma": "Werkstoff",
     "count": 2,
     "relation_types": {
@@ -8061,6 +8145,19 @@
     "score": 7
   },
   {
+    "target_lemma": "meckern",
+    "count": 3,
+    "relation_types": {
+      "word_field": 2,
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "jammern",
+      "schimpfen"
+    ],
+    "score": 7
+  },
+  {
     "target_lemma": "Mitgefühl",
     "count": 3,
     "relation_types": {
@@ -8162,19 +8259,6 @@
     "source_lemmas": [
       "sachlich",
       "sinnvoll"
-    ],
-    "score": 7
-  },
-  {
-    "target_lemma": "vorbeigehen",
-    "count": 3,
-    "relation_types": {
-      "word_field": 2,
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "umgehen",
-      "vergehen"
     ],
     "score": 7
   },
@@ -8292,6 +8376,19 @@
     "source_lemmas": [
       "Butter",
       "Käsebrot"
+    ],
+    "score": 7
+  },
+  {
+    "target_lemma": "deine",
+    "count": 2,
+    "relation_types": {
+      "word_family": 1,
+      "word_field": 1
+    },
+    "source_lemmas": [
+      "dein",
+      "meine"
     ],
     "score": 7
   },
@@ -8556,19 +8653,6 @@
     "score": 7
   },
   {
-    "target_lemma": "mein",
-    "count": 2,
-    "relation_types": {
-      "word_family": 1,
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "meine",
-      "mich"
-    ],
-    "score": 7
-  },
-  {
     "target_lemma": "melodisch",
     "count": 2,
     "relation_types": {
@@ -8786,19 +8870,6 @@
     "source_lemmas": [
       "Schlichtung",
       "vermitteln"
-    ],
-    "score": 7
-  },
-  {
-    "target_lemma": "vorher",
-    "count": 2,
-    "relation_types": {
-      "word_field": 1,
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "früher",
-      "vor"
     ],
     "score": 7
   },
@@ -9282,18 +9353,6 @@
     "score": 6
   },
   {
-    "target_lemma": "kriegen",
-    "count": 2,
-    "relation_types": {
-      "synonym": 2
-    },
-    "source_lemmas": [
-      "bekommen",
-      "erhalten"
-    ],
-    "score": 6
-  },
-  {
     "target_lemma": "lediglich",
     "count": 2,
     "relation_types": {
@@ -9606,6 +9665,18 @@
     "score": 6
   },
   {
+    "target_lemma": "zunächst",
+    "count": 2,
+    "relation_types": {
+      "synonym": 2
+    },
+    "source_lemmas": [
+      "erst",
+      "zuerst"
+    ],
+    "score": 6
+  },
+  {
     "target_lemma": "zurechtkommen",
     "count": 2,
     "relation_types": {
@@ -9614,6 +9685,18 @@
     "source_lemmas": [
       "auskommen",
       "behelfen"
+    ],
+    "score": 6
+  },
+  {
+    "target_lemma": "zusätzlich",
+    "count": 2,
+    "relation_types": {
+      "synonym": 2
+    },
+    "source_lemmas": [
+      "außerdem",
+      "mehr"
     ],
     "score": 6
   },
@@ -10154,6 +10237,18 @@
     "score": 5
   },
   {
+    "target_lemma": "einige",
+    "count": 2,
+    "relation_types": {
+      "word_field": 1,
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "paar"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "einsperren",
     "count": 2,
     "relation_types": {
@@ -10590,18 +10685,6 @@
     "score": 5
   },
   {
-    "target_lemma": "keiner",
-    "count": 2,
-    "relation_types": {
-      "word_field": 1,
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "niemand"
-    ],
-    "score": 5
-  },
-  {
     "target_lemma": "Klassenarbeit",
     "count": 2,
     "relation_types": {
@@ -10811,18 +10894,6 @@
     "score": 5
   },
   {
-    "target_lemma": "nach",
-    "count": 2,
-    "relation_types": {
-      "word_field": 1,
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "zu"
-    ],
-    "score": 5
-  },
-  {
     "target_lemma": "nachgehen",
     "count": 2,
     "relation_types": {
@@ -10844,6 +10915,19 @@
     "source_lemmas": [
       "nachsehen",
       "recherchieren"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "nirgends",
+    "count": 2,
+    "relation_types": {
+      "word_field": 1,
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "nichts",
+      "nirgendwo"
     ],
     "score": 5
   },
@@ -10989,6 +11073,19 @@
     },
     "source_lemmas": [
       "glänzen"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "schließlich",
+    "count": 2,
+    "relation_types": {
+      "synonym": 1,
+      "word_field": 1
+    },
+    "source_lemmas": [
+      "endlich",
+      "erst"
     ],
     "score": 5
   },
@@ -11797,6 +11894,18 @@
     "score": 5
   },
   {
+    "target_lemma": "zweifach",
+    "count": 2,
+    "relation_types": {
+      "word_field": 1,
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "doppelt"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Zwirn",
     "count": 2,
     "relation_types": {
@@ -12481,6 +12590,28 @@
     "score": 5
   },
   {
+    "target_lemma": "Amerikaner",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Amerika"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "amerikanisch",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Amerika"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "amtlich",
     "count": 1,
     "relation_types": {
@@ -12521,17 +12652,6 @@
     },
     "source_lemmas": [
       "analysieren"
-    ],
-    "score": 5
-  },
-  {
-    "target_lemma": "andere",
-    "count": 1,
-    "relation_types": {
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "anders"
     ],
     "score": 5
   },
@@ -12840,6 +12960,17 @@
     },
     "source_lemmas": [
       "Asche"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "asiatisch",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Asien"
     ],
     "score": 5
   },
@@ -13372,17 +13503,6 @@
     "score": 5
   },
   {
-    "target_lemma": "außer",
-    "count": 1,
-    "relation_types": {
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "außen"
-    ],
-    "score": 5
-  },
-  {
     "target_lemma": "Bahnsteig",
     "count": 1,
     "relation_types": {
@@ -13779,6 +13899,28 @@
     "score": 5
   },
   {
+    "target_lemma": "beispielhaft",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Beispiel"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "beispielsweise",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Beispiel"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Beißer",
     "count": 1,
     "relation_types": {
@@ -13863,6 +14005,17 @@
     },
     "source_lemmas": [
       "bellen"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "Belohnung",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "belohnen"
     ],
     "score": 5
   },
@@ -13995,6 +14148,17 @@
     },
     "source_lemmas": [
       "Schild"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "beschimpfen",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "schimpfen"
     ],
     "score": 5
   },
@@ -14681,6 +14845,28 @@
     "score": 5
   },
   {
+    "target_lemma": "Brummbär",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "brummen"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "brummig",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "brummen"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Brunnenwasser",
     "count": 1,
     "relation_types": {
@@ -15165,6 +15351,17 @@
     "score": 5
   },
   {
+    "target_lemma": "dafür",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "für"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "damalig",
     "count": 1,
     "relation_types": {
@@ -15348,17 +15545,6 @@
     },
     "source_lemmas": [
       "Deutschland"
-    ],
-    "score": 5
-  },
-  {
-    "target_lemma": "dich",
-    "count": 1,
-    "relation_types": {
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "dir"
     ],
     "score": 5
   },
@@ -16474,6 +16660,17 @@
     "score": 5
   },
   {
+    "target_lemma": "erste",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "erstens"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Erstellung",
     "count": 1,
     "relation_types": {
@@ -16481,17 +16678,6 @@
     },
     "source_lemmas": [
       "erstellen"
-    ],
-    "score": 5
-  },
-  {
-    "target_lemma": "erstens",
-    "count": 1,
-    "relation_types": {
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "erst"
     ],
     "score": 5
   },
@@ -17618,17 +17804,6 @@
     "score": 5
   },
   {
-    "target_lemma": "gefallen",
-    "count": 1,
-    "relation_types": {
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "fallen"
-    ],
-    "score": 5
-  },
-  {
     "target_lemma": "gefangen",
     "count": 1,
     "relation_types": {
@@ -17871,13 +18046,13 @@
     "score": 5
   },
   {
-    "target_lemma": "genügen",
+    "target_lemma": "genügend",
     "count": 1,
     "relation_types": {
       "word_family": 1
     },
     "source_lemmas": [
-      "genügsam"
+      "genug"
     ],
     "score": 5
   },
@@ -18938,6 +19113,17 @@
     "score": 5
   },
   {
+    "target_lemma": "hereinkommen",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "herein"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "hergeben",
     "count": 1,
     "relation_types": {
@@ -18956,6 +19142,17 @@
     },
     "source_lemmas": [
       "Herr"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "herum",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "um"
     ],
     "score": 5
   },
@@ -19011,6 +19208,17 @@
     },
     "source_lemmas": [
       "Himmel"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "hinaus",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "hinein"
     ],
     "score": 5
   },
@@ -19631,6 +19839,17 @@
     "score": 5
   },
   {
+    "target_lemma": "irgendwo",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "nirgendwo"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "irre",
     "count": 1,
     "relation_types": {
@@ -19715,6 +19934,17 @@
     },
     "source_lemmas": [
       "jammern"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "jedes",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "jede"
     ],
     "score": 5
   },
@@ -20045,6 +20275,17 @@
     },
     "source_lemmas": [
       "Faustkeil"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "keine",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "kein"
     ],
     "score": 5
   },
@@ -21501,6 +21742,17 @@
     "score": 5
   },
   {
+    "target_lemma": "letztens",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "letzte"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Leuchter",
     "count": 1,
     "relation_types": {
@@ -22091,6 +22343,28 @@
     },
     "source_lemmas": [
       "Einkaufsmeile"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "meinetwegen",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "mein"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "meist",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "meistens"
     ],
     "score": 5
   },
@@ -22766,17 +23040,6 @@
     "score": 5
   },
   {
-    "target_lemma": "Nachname",
-    "count": 1,
-    "relation_types": {
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "Name"
-    ],
-    "score": 5
-  },
-  {
     "target_lemma": "nadeln",
     "count": 1,
     "relation_types": {
@@ -22927,17 +23190,6 @@
     },
     "source_lemmas": [
       "neutral"
-    ],
-    "score": 5
-  },
-  {
-    "target_lemma": "nicht",
-    "count": 1,
-    "relation_types": {
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "nichts"
     ],
     "score": 5
   },
@@ -25307,6 +25559,17 @@
     "score": 5
   },
   {
+    "target_lemma": "Schimpfwort",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "schimpfen"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Schlagsahne",
     "count": 1,
     "relation_types": {
@@ -26106,6 +26369,28 @@
     },
     "source_lemmas": [
       "Seil"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "seitdem",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "seit"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "seither",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "seit"
     ],
     "score": 5
   },
@@ -28838,6 +29123,17 @@
     "score": 5
   },
   {
+    "target_lemma": "Vampirin",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Vampir"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Vaterland",
     "count": 1,
     "relation_types": {
@@ -28988,6 +29284,17 @@
     },
     "source_lemmas": [
       "Verdauung"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "Verdopplung",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "verdoppeln"
     ],
     "score": 5
   },
@@ -29322,6 +29629,28 @@
     "score": 5
   },
   {
+    "target_lemma": "verrücken",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "verrückt"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "Verrücktheit",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "verrückt"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "versagen",
     "count": 1,
     "relation_types": {
@@ -29340,6 +29669,17 @@
     },
     "source_lemmas": [
       "schlammig"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "verschlimmern",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "schlimm"
     ],
     "score": 5
   },
@@ -29729,6 +30069,17 @@
     "score": 5
   },
   {
+    "target_lemma": "vorausgehen",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "voraus"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "vorbildlich",
     "count": 1,
     "relation_types": {
@@ -29769,17 +30120,6 @@
     },
     "source_lemmas": [
       "Vorleser"
-    ],
-    "score": 5
-  },
-  {
-    "target_lemma": "Vorname",
-    "count": 1,
-    "relation_types": {
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "Name"
     ],
     "score": 5
   },
@@ -30290,17 +30630,6 @@
     "score": 5
   },
   {
-    "target_lemma": "wen",
-    "count": 1,
-    "relation_types": {
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "wem"
-    ],
-    "score": 5
-  },
-  {
     "target_lemma": "Wendung",
     "count": 1,
     "relation_types": {
@@ -30319,17 +30648,6 @@
     },
     "source_lemmas": [
       "wenig"
-    ],
-    "score": 5
-  },
-  {
-    "target_lemma": "wer",
-    "count": 1,
-    "relation_types": {
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "wem"
     ],
     "score": 5
   },
@@ -30660,6 +30978,17 @@
     },
     "source_lemmas": [
       "wissen"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "wofür",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "für"
     ],
     "score": 5
   },
@@ -31368,6 +31697,17 @@
     "score": 5
   },
   {
+    "target_lemma": "zuletzt",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "letzte"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Zungenbrecher",
     "count": 1,
     "relation_types": {
@@ -31808,18 +32148,6 @@
     "score": 5
   },
   {
-    "target_lemma": "aber",
-    "count": 2,
-    "relation_types": {
-      "word_field": 2
-    },
-    "source_lemmas": [
-      "doch",
-      "oder"
-    ],
-    "score": 4
-  },
-  {
     "target_lemma": "begeistern",
     "count": 2,
     "relation_types": {
@@ -32060,18 +32388,6 @@
     "score": 4
   },
   {
-    "target_lemma": "schimpfen",
-    "count": 2,
-    "relation_types": {
-      "word_field": 2
-    },
-    "source_lemmas": [
-      "streiten",
-      "zanken"
-    ],
-    "score": 4
-  },
-  {
     "target_lemma": "seine",
     "count": 2,
     "relation_types": {
@@ -32092,6 +32408,18 @@
     "source_lemmas": [
       "berühren",
       "kuscheln"
+    ],
+    "score": 4
+  },
+  {
+    "target_lemma": "summen",
+    "count": 2,
+    "relation_types": {
+      "word_field": 2
+    },
+    "source_lemmas": [
+      "brummen",
+      "singen"
     ],
     "score": 4
   },
@@ -33115,6 +33443,17 @@
     "score": 3
   },
   {
+    "target_lemma": "ausreichend",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "genug"
+    ],
+    "score": 3
+  },
+  {
     "target_lemma": "ausrichten",
     "count": 1,
     "relation_types": {
@@ -33441,17 +33780,6 @@
     },
     "source_lemmas": [
       "enthalten"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Beispiel",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Vorbild"
     ],
     "score": 3
   },
@@ -33940,17 +34268,6 @@
     "score": 3
   },
   {
-    "target_lemma": "darunter",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "unten"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "das Gleichgewicht halten",
     "count": 1,
     "relation_types": {
@@ -33958,6 +34275,17 @@
     },
     "source_lemmas": [
       "balancieren"
+    ],
+    "score": 3
+  },
+  {
+    "target_lemma": "dazu",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "außerdem"
     ],
     "score": 3
   },
@@ -34024,6 +34352,17 @@
     },
     "source_lemmas": [
       "so"
+    ],
+    "score": 3
+  },
+  {
+    "target_lemma": "deshalb",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "also"
     ],
     "score": 3
   },
@@ -34981,6 +35320,17 @@
     },
     "source_lemmas": [
       "ungefähr"
+    ],
+    "score": 3
+  },
+  {
+    "target_lemma": "etwas",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "bisschen"
     ],
     "score": 3
   },
@@ -36785,17 +37135,6 @@
     },
     "source_lemmas": [
       "täglich"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "jeder",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "alle"
     ],
     "score": 3
   },
@@ -38853,6 +39192,17 @@
     },
     "source_lemmas": [
       "pausieren"
+    ],
+    "score": 3
+  },
+  {
+    "target_lemma": "raus",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "heraus"
     ],
     "score": 3
   },
@@ -41717,28 +42067,6 @@
     "score": 3
   },
   {
-    "target_lemma": "vorbei",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "vergangen"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "vorbeikommen",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "besuchen"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "vorbereitet",
     "count": 1,
     "relation_types": {
@@ -41856,6 +42184,17 @@
     },
     "source_lemmas": [
       "antreiben"
+    ],
+    "score": 3
+  },
+  {
+    "target_lemma": "vorüber",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "vorbei"
     ],
     "score": 3
   },
@@ -42179,6 +42518,17 @@
     "score": 3
   },
   {
+    "target_lemma": "weshalb",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "warum"
+    ],
+    "score": 3
+  },
+  {
     "target_lemma": "widerspiegeln",
     "count": 1,
     "relation_types": {
@@ -42197,6 +42547,17 @@
     },
     "source_lemmas": [
       "Ekel"
+    ],
+    "score": 3
+  },
+  {
+    "target_lemma": "wieso",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "warum"
     ],
     "score": 3
   },
@@ -42575,17 +42936,6 @@
     "score": 3
   },
   {
-    "target_lemma": "zunächst",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "erst"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "zur Toilette gehen",
     "count": 1,
     "relation_types": {
@@ -42791,17 +43141,6 @@
     },
     "source_lemmas": [
       "Trost"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "zusätzlich",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "mehr"
     ],
     "score": 3
   },
@@ -43594,17 +43933,6 @@
     },
     "source_lemmas": [
       "Damm"
-    ],
-    "score": 2
-  },
-  {
-    "target_lemma": "deine",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "meine"
     ],
     "score": 2
   },
@@ -44588,17 +44916,6 @@
     "score": 2
   },
   {
-    "target_lemma": "kein",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "einem"
-    ],
-    "score": 2
-  },
-  {
     "target_lemma": "Kennzeichen",
     "count": 1,
     "relation_types": {
@@ -44951,17 +45268,6 @@
     "score": 2
   },
   {
-    "target_lemma": "meckern",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "jammern"
-    ],
-    "score": 2
-  },
-  {
     "target_lemma": "meiner",
     "count": 1,
     "relation_types": {
@@ -45083,17 +45389,6 @@
     "score": 2
   },
   {
-    "target_lemma": "nachher",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "später"
-    ],
-    "score": 2
-  },
-  {
     "target_lemma": "Nachschlagewerk",
     "count": 1,
     "relation_types": {
@@ -45145,17 +45440,6 @@
     },
     "source_lemmas": [
       "schlürfen"
-    ],
-    "score": 2
-  },
-  {
-    "target_lemma": "nirgends",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "nichts"
     ],
     "score": 2
   },
@@ -45490,17 +45774,6 @@
     "score": 2
   },
   {
-    "target_lemma": "schließlich",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "erst"
-    ],
-    "score": 2
-  },
-  {
     "target_lemma": "schmelzbar",
     "count": 1,
     "relation_types": {
@@ -45629,17 +45902,6 @@
     },
     "source_lemmas": [
       "der Klassensprecher / die Klassensprecherin"
-    ],
-    "score": 2
-  },
-  {
-    "target_lemma": "seit",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "ab"
     ],
     "score": 2
   },
@@ -45776,6 +46038,17 @@
     "score": 2
   },
   {
+    "target_lemma": "sondern",
+    "count": 1,
+    "relation_types": {
+      "word_field": 1
+    },
+    "source_lemmas": [
+      "aber"
+    ],
+    "score": 2
+  },
+  {
     "target_lemma": "sorgsam",
     "count": 1,
     "relation_types": {
@@ -45904,17 +46177,6 @@
     },
     "source_lemmas": [
       "Stadtkarte"
-    ],
-    "score": 2
-  },
-  {
-    "target_lemma": "summen",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "singen"
     ],
     "score": 2
   },
@@ -46106,17 +46368,6 @@
     "score": 2
   },
   {
-    "target_lemma": "unter",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "in"
-    ],
-    "score": 2
-  },
-  {
     "target_lemma": "unterstreichen",
     "count": 1,
     "relation_types": {
@@ -46267,17 +46518,6 @@
     },
     "source_lemmas": [
       "winterlich"
-    ],
-    "score": 2
-  },
-  {
-    "target_lemma": "Versprechen",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "Vereinbarung"
     ],
     "score": 2
   },

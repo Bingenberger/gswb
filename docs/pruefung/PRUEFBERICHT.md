@@ -272,3 +272,18 @@ Die Liste aller Änderungen steht in `wortfamilien_wortfelder_aenderungen.csv`.
 - Neue Seite `/grundwortschatz` mit Filter nach Klassenstufe.
 - Kategorieseiten: Filter nach Klassenstufe.
 - API `/api/words`: neue Filter `klassenstufe=1/2` und `grundwortschatz=1`.
+
+### Fehlende NRW-Wörter ergänzt (11.12.2026)
+
+54 Wörter wurden neu angelegt. Sie folgen den Kategorie- und Beziehungsregeln oben und enthalten alle Pflichtfelder, Grammatik und Übersetzungen (en, fr, tr, ar):
+
+aber, also, Amerika, andere, Asien, außerdem, Beispiel, belohnen, besiegen, bevor, bisschen, brummen, danach, davor, dein, dich, doppelt, endlich, erstens, für, gefallen, genug, heraus, herein, hinein, jede, kein, kriegen, letzte, mein, meistens, nach, nämlich, nicht, nirgendwo, paar, schimpfen, schlimm, seit, um, unter, Vampir, verdoppeln, vermissen, verrückt, versprechen (mit „verspricht“), voraus, vorbei, Vorname, wachen, warum, wen, wer, zuerst.
+
+Weitere Festlegungen:
+- „welcher“ wurde dem vorhandenen Eintrag *welche* zugeordnet.
+- *dich* und *wen* sind eigene Einträge. Für Pronomen kennt die Suche keine Beugungsformen, deshalb würde sonst niemand sie finden.
+- Damit sind 532 von 533 Wörtern abgedeckt. Es fehlt nur *weg*: Es hat dieselbe Schreibung wie *Weg*, und das Wörterbuch kann pro Schreibung nur einen Eintrag führen.
+- Wie bei den vorhandenen Einträgen gelten ver- und vor- als Baustein, ohne zusätzliches „Merkwort mit V“.
+- *genug* ist ein Ableitungswort (genügen).
+
+Bild- und Tondateien gibt es für die neuen Wörter noch nicht.

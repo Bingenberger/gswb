@@ -1,0 +1,99 @@
+{
+  "lemma": "besiegen",
+  "wortart": "Verb",
+  "silben": "be-sie-gen",
+  "begriffserklaerung": "Wenn du jemanden besiegst, gewinnst du gegen ihn, zum Beispiel in einem Spiel oder bei einem Wettkampf.",
+  "beispielsatz": "Beim Fußballturnier haben wir die Klasse 4b besiegt.",
+  "rechtschreibstrategie": "„besiegen“ hat vorne den Baustein be-. Danach kommt der Wortstamm sieg wie in „Sieg“. Das lange i schreibst du mit ie.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "sieg"
+  ],
+  "bild_datei": "besiegen.webp",
+  "audio_datei": "besiegen.mp3",
+  "grammatische_formen": {
+    "infinitiv": "besiegen",
+    "praesens": {
+      "ich": "besiege",
+      "du": "besiegst",
+      "er_sie_es": "besiegt",
+      "wir": "besiegen",
+      "ihr": "besiegt",
+      "sie": "besiegen"
+    },
+    "perfekt": {
+      "ich": "habe besiegt",
+      "du": "hast besiegt",
+      "er_sie_es": "hat besiegt",
+      "wir": "haben besiegt",
+      "ihr": "habt besiegt",
+      "sie": "haben besiegt"
+    },
+    "praeteritum": {
+      "ich": "besiegte",
+      "du": "besiegtest",
+      "er_sie_es": "besiegte",
+      "wir": "besiegten",
+      "ihr": "besiegtet",
+      "sie": "besiegten"
+    }
+  },
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to defeat / to beat"
+    },
+    {
+      "language_code": "fr",
+      "translation": "vaincre / battre"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yenmek"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يهزم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sieg"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sieger"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "siegen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gewinnen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schlagen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schlagen"
+    }
+  ],
+  "fehlschreibungen": [
+    "besigen",
+    "bisiegen",
+    "besiehgen",
+    "besieken",
+    "pesiegen"
+  ],
+  "klassenstufe": "3/4",
+  "grundwortschatz_nrw": [
+    "besiegen"
+  ]
+}

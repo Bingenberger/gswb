@@ -1,0 +1,86 @@
+{
+  "lemma": "kriegen",
+  "wortart": "Verb",
+  "silben": "krie-gen",
+  "begriffserklaerung": "Kriegen bedeutet dasselbe wie „bekommen“. Man sagt es vor allem beim Sprechen im Alltag.",
+  "beispielsatz": "Zum Geburtstag kriege ich ein neues Fahrrad.",
+  "rechtschreibstrategie": "Sprich „krie-gen“: Das i ist lang, und du schreibst es mit ie. Das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "kriegen"
+  ],
+  "bild_datei": "kriegen.webp",
+  "audio_datei": "kriegen.mp3",
+  "grammatische_formen": {
+    "infinitiv": "kriegen",
+    "praesens": {
+      "ich": "kriege",
+      "du": "kriegst",
+      "er_sie_es": "kriegt",
+      "wir": "kriegen",
+      "ihr": "kriegt",
+      "sie": "kriegen"
+    },
+    "perfekt": {
+      "ich": "habe gekriegt",
+      "du": "hast gekriegt",
+      "er_sie_es": "hat gekriegt",
+      "wir": "haben gekriegt",
+      "ihr": "habt gekriegt",
+      "sie": "haben gekriegt"
+    },
+    "praeteritum": {
+      "ich": "kriegte",
+      "du": "kriegtest",
+      "er_sie_es": "kriegte",
+      "wir": "kriegten",
+      "ihr": "kriegtet",
+      "sie": "kriegten"
+    }
+  },
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to get"
+    },
+    {
+      "language_code": "fr",
+      "translation": "recevoir / avoir"
+    },
+    {
+      "language_code": "tr",
+      "translation": "almak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يحصل على"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "bekommen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "erhalten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "bekommen"
+    }
+  ],
+  "fehlschreibungen": [
+    "krigen",
+    "kriegn",
+    "kriehgen",
+    "griegen",
+    "kriken"
+  ],
+  "klassenstufe": "1/2",
+  "grundwortschatz_nrw": [
+    "kriegen"
+  ]
+}
