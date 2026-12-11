@@ -57,6 +57,7 @@ docker pull ghcr.io/bingenberger/gswb:0.1.0 && docker tag ghcr.io/bingenberger/g
 - **Übersetzungen** in Englisch, Französisch, Türkisch und Arabisch
 - **Rechtschreibkategorien** durchsuchbar – alle Wörter einer Kategorie auf einen Blick
 - **Grundwortschatz NRW und Klassenstufe** – Markierung der 533 Wörter der amtlichen NRW-Liste, Klassenstufe 1/2 oder 3/4 je Wort, Übersichtsseite `/grundwortschatz`, Filter auf Kategorieseiten und in `/api/words`
+- **Wortlisten für Lehrkräfte** – unter `/liste/neu` Lernwörter zusammenstellen (ohne Konto, mit geheimem Bearbeitungslink); Kinder öffnen die Liste per Link oder QR-Code, als JSON unter `/api/liste/<id>`. Für korrekte Links hinter einem Proxy `PUBLIC_BASE_URL` setzen (z. B. `https://woerterbuch.ihre-schule.de`). Die Listen liegen in derselben Datenbank und bleiben bei `import_words.py --rebuild` erhalten; nach einem Update einmal `python -m grundschul_woerterbuch.migrate` ausführen.
 - **Wort des Tages** auf der Startseite
 - **Schreibproben-Analyse** – Foto hochladen, Fehler markieren lassen (Gemini Vision)
 - **Suchfeld im Header** auf allen Wortseiten

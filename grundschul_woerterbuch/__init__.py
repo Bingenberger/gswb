@@ -23,6 +23,7 @@ def create_app(test_config=None):
     from .services.json_review_service import JsonReviewService
     from .services.search_service import SearchService
     from .services.word_list_service import WordListService
+    from .services.word_list_store import WordListStore
 
     package_dir = Path(__file__).resolve().parent
     base_dir = package_dir.parent
@@ -51,6 +52,8 @@ def create_app(test_config=None):
         HANDWRITING_GEMINI_MODEL=os.environ.get("HANDWRITING_GEMINI_MODEL", "gemini-2.5-flash"),
         GEMINI_CREDENTIALS_FILE=os.environ.get("GEMINI_CREDENTIALS_FILE", str(base_dir / "key.json")),
         GEMINI_LOCATION=os.environ.get("GEMINI_LOCATION", "global"),
+        # Feste Adresse fuer Teilen-Links und QR-Codes, z. B. https://woerterbuch.schule.de
+        PUBLIC_BASE_URL=os.environ.get("PUBLIC_BASE_URL", ""),
     )
 
     if test_config:
@@ -81,6 +84,7 @@ def create_app(test_config=None):
     app.extensions["word_list_service"] = WordListService(
         app.config["DATABASE"], app.config["MEDIA_IMAGE_DIR"], app.config["MEDIA_AUDIO_DIR"]
     )
+    app.extensions["word_list_store"] = WordListStore(app.config["DATABASE"])
     app.extensions["handwriting_service"] = handwriting_service
     app.extensions["json_review_service"] = json_review_service
 

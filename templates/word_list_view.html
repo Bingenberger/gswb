@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}{{ word_list.title }} | Grundschul-Wörterbuch{% endblock %}
+
+{% block content %}
+<article class="word-page">
+    <section class="card detail-card card-accent">
+        <div class="section-heading">
+            <img class="section-icon" src="{{ url_for('static', filename='vendor/phosphor/book-open-text.svg') }}" alt="">
+            <h1 style="font-size: 1.6rem;">{{ word_list.title }}</h1>
+        </div>
+        <p class="muted-hint">{{ cards | length }} Wörter. Tippe auf ein Wort, um mehr darüber zu erfahren.</p>
+        <ul class="word-list-cards">
+            {% for card in cards %}
+            <li>
+                <a class="word-list-card" href="{{ url_for('main.word_page', lemma=card.lemma) }}">
+                    {% if card.image_exists %}
+                    <img src="{{ url_for('static', filename='images/' ~ card.image_filename) }}" alt="">
+                    {% endif %}
+                    <span class="syllable-row">
+                        {% for syllable in card.syllable_parts or [card.lemma] %}
+                        <span class="syllable-arc syllable-{{ loop.cycle('odd', 'even') }}">{{ syllable }}</span>
+                        {% endfor %}
+                    </span>
+                </a>
+            </li>
+            {% endfor %}
+        </ul>
+    </section>
+</article>
+{% endblock %}

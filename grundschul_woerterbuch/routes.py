@@ -5,14 +5,16 @@ from pathlib import Path
 from flask import Blueprint, current_app, flash, jsonify, redirect, render_template, request, url_for
 from werkzeug.utils import secure_filename
 
+from .editor_auth import check_csrf
 from .services.handwriting_service import enrich_handwriting_analysis
+from .services.word_list_store import MAX_WORDS, split_word_input
 
 bp = Blueprint("main", __name__)
 
 
 @bp.after_request
 def add_api_cors_headers(response):
-    if request.endpoint in ("main.api_autocomplete", "main.api_word", "main.api_words", "main.api_word_filters") and request.method in ("GET", "HEAD", "OPTIONS"):
+    if request.endpoint in ("main.api_autocomplete", "main.api_word", "main.api_words", "main.api_word_filters", "main.api_word_list") and request.method in ("GET", "HEAD", "OPTIONS"):
         response.headers["Access-Control-Allow-Origin"] = "*"
         response.headers["Access-Control-Allow-Methods"] = "GET"
     return response
@@ -76,6 +78,116 @@ def basic_vocabulary():
     return render_template(
         "basic_vocabulary.html", entries=entries, grade_level=grade_level, grade_levels=GRADE_LEVELS
     )
+
+
+# --- Wortlisten fuer Lehrkraefte -------------------------------------------------------
+
+def _resolve_words(raw_text):
+    """Ordnet jede Eingabe einem Woerterbucheintrag zu (Kinder -> Kind, ist -> sein)."""
+    search_service = current_app.extensions["search_service"]
+    lemmas, unknown, seen = [], [], set()
+    for entry in split_word_input(raw_text):
+        match = search_service.resolve_query(entry)["match"]
+        if not match:
+            unknown.append(entry)
+            continue
+        if match["lemma"] not in seen:
+            seen.add(match["lemma"])
+            lemmas.append(match["lemma"])
+    return lemmas, unknown
+
+
+def _public_url(endpoint, **values):
+    base = current_app.config.get("PUBLIC_BASE_URL") or request.url_root
+    if current_app.config.get("SESSION_COOKIE_SECURE") and base.startswith("http://"):
+        base = "https://" + base[len("http://"):]
+    return base.rstrip("/") + url_for(endpoint, **values)
+
+
+def _qr_svg(url):
+    try:
+        import segno
+    except ImportError:  # pragma: no cover - QR-Code ist optional
+        return None
+    return segno.make(url, error="m").svg_inline(scale=6, dark="#1f2937", border=2)
+
+
+@bp.route("/liste/neu", methods=["GET", "POST"])
+def word_list_new():
+    title, words_text, unknown = "", "", []
+    if request.method == "POST":
+        check_csrf()
+        title = request.form.get("title", "")
+        words_text = request.form.get("words", "")
+        lemmas, unknown = _resolve_words(words_text)
+        if lemmas:
+            store = current_app.extensions["word_list_store"]
+            _, edit_token = store.create(title, lemmas)
+            if unknown:
+                flash("Nicht im Wörterbuch gefunden: " + ", ".join(unknown))
+            return redirect(url_for("main.word_list_edit", token=edit_token))
+        flash("Kein Wort der Eingabe steht im Wörterbuch.")
+    return render_template("word_list_new.html", title=title, words_text=words_text, max_words=MAX_WORDS)
+
+
+@bp.route("/liste/bearbeiten/<token>", methods=["GET", "POST"])
+def word_list_edit(token):
+    store = current_app.extensions["word_list_store"]
+    word_list = store.get_by_edit_token(token)
+    if not word_list:
+        return render_template("404.html", lemma="Wortliste"), 404
+    if request.method == "POST":
+        check_csrf()
+        if request.form.get("action") == "delete":
+            store.delete(token)
+            flash("Die Wortliste wurde gelöscht.")
+            return redirect(url_for("main.word_list_new"))
+        lemmas, unknown = _resolve_words(request.form.get("words", ""))
+        store.update(token, request.form.get("title", ""), lemmas)
+        flash("Gespeichert." + (" Nicht im Wörterbuch gefunden: " + ", ".join(unknown) if unknown else ""))
+        return redirect(url_for("main.word_list_edit", token=token))
+    share_url = _public_url("main.word_list_view", public_id=word_list["public_id"])
+    return render_template(
+        "word_list_edit.html",
+        word_list=word_list,
+        cards=current_app.extensions["word_repository"].get_word_cards(word_list["lemmas"]),
+        share_url=share_url,
+        edit_url=_public_url("main.word_list_edit", token=token),
+        qr_svg=_qr_svg(share_url),
+        max_words=MAX_WORDS,
+    )
+
+
+@bp.route("/liste/<public_id>")
+def word_list_view(public_id):
+    word_list = current_app.extensions["word_list_store"].get_by_public_id(public_id)
+    if not word_list:
+        return render_template("404.html", lemma="Wortliste"), 404
+    cards = current_app.extensions["word_repository"].get_word_cards(word_list["lemmas"])
+    for card in cards:
+        card["syllable_parts"] = split_syllables(card.get("syllables")) if not card["missing"] else []
+    return render_template("word_list_view.html", word_list=word_list, cards=[c for c in cards if not c["missing"]])
+
+
+@bp.route("/api/liste/<public_id>")
+def api_word_list(public_id):
+    word_list = current_app.extensions["word_list_store"].get_by_public_id(public_id)
+    if not word_list:
+        return jsonify({"error": "not_found"}), 404
+    cards = current_app.extensions["word_repository"].get_word_cards(word_list["lemmas"])
+    return jsonify({
+        "title": word_list["title"],
+        "words": [
+            {
+                "lemma": c["lemma"],
+                "syllables": split_syllables(c.get("syllables")),
+                "part_of_speech": c["part_of_speech"],
+                "image": url_for("static", filename="images/" + c["image_filename"]) if c["image_exists"] else None,
+                "audio": url_for("static", filename="audio/" + c["audio_filename"]) if c["audio_exists"] else None,
+            }
+            for c in cards if not c["missing"]
+        ],
+    })
 
 
 @bp.route("/writing-check", methods=["GET", "POST"])

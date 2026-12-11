@@ -30,6 +30,30 @@ class WordRepository:
             row = connection.execute(query, (lemma,)).fetchone()
         return dict(row) if row else None
 
+    def get_word_cards(self, lemmas):
+        """Kurzdaten fuer Wortkarten in der Reihenfolge der Liste; fehlende Woerter mit missing=True."""
+        if not lemmas:
+            return []
+        placeholders = ",".join("?" for _ in lemmas)
+        with self._connect() as connection:
+            rows = connection.execute(
+                f"SELECT lemma, syllables, part_of_speech, image_filename, audio_filename, grade_level"
+                f" FROM words WHERE lemma IN ({placeholders})",
+                list(lemmas),
+            ).fetchall()
+        by_lemma = {row["lemma"]: dict(row) for row in rows}
+        cards = []
+        for lemma in lemmas:
+            card = by_lemma.get(lemma)
+            if not card:
+                cards.append({"lemma": lemma, "missing": True})
+                continue
+            card["missing"] = False
+            card["image_exists"] = self._media_exists("static/images", card.get("image_filename"))
+            card["audio_exists"] = self._media_exists("static/audio", card.get("audio_filename"))
+            cards.append(card)
+        return cards
+
     def get_word_by_misspelling(self, normalized_variant):
         query = """
             SELECT w.*

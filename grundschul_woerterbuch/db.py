@@ -89,6 +89,24 @@ CREATE TABLE IF NOT EXISTS adjective_forms (
     FOREIGN KEY(word_id) REFERENCES words(id) ON DELETE CASCADE
 );
 
+-- Wortlisten von Lehrkraeften (bleiben bei import_words.py --rebuild erhalten)
+CREATE TABLE IF NOT EXISTS word_lists (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    public_id TEXT NOT NULL UNIQUE,
+    edit_token_hash TEXT NOT NULL UNIQUE,
+    title TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    updated_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS word_list_items (
+    list_id INTEGER NOT NULL,
+    position INTEGER NOT NULL,
+    lemma TEXT NOT NULL,
+    PRIMARY KEY(list_id, position),
+    FOREIGN KEY(list_id) REFERENCES word_lists(id) ON DELETE CASCADE
+);
+
 CREATE INDEX IF NOT EXISTS idx_words_normalized_lemma ON words(normalized_lemma);
 CREATE INDEX IF NOT EXISTS idx_misspellings_variant ON misspellings(variant);
 CREATE INDEX IF NOT EXISTS idx_relations_source_type ON relations(source_word_id, relation_type);

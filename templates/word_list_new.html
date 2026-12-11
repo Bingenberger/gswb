@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Wortliste erstellen | Grundschul-Wörterbuch{% endblock %}
+
+{% block content %}
+<article class="word-page">
+    <section class="card detail-card card-accent">
+        <div class="section-heading">
+            <img class="section-icon" src="{{ url_for('static', filename='vendor/phosphor/pencil-line.svg') }}" alt="">
+            <h1 style="font-size: 1.6rem;">Wortliste erstellen</h1>
+        </div>
+        <p class="muted-hint">
+            Für Lehrkräfte: Stellen Sie Lernwörter zusammen, z. B. für eine Woche oder ein Thema.
+            Die Kinder öffnen die Liste über einen Link oder QR-Code, ohne Anmeldung.
+            Gebeugte Formen werden zur Grundform (Kinder → Kind).
+        </p>
+        {% include "_flash.html" %}
+        <form class="word-list-form" method="post">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <label>Titel
+                <input name="title" maxlength="80" value="{{ title }}" placeholder="z. B. Lernwörter Woche 12, Klasse 3b">
+            </label>
+            <label>Wörter (eins pro Zeile oder mit Komma getrennt, höchstens {{ max_words }})
+                <textarea name="words" rows="10" required placeholder="Hund&#10;Baum&#10;fahren">{{ words_text }}</textarea>
+            </label>
+            <button class="primary-button" type="submit">Wortliste anlegen</button>
+        </form>
+        <p class="muted-hint">
+            Es gibt kein Konto. Nach dem Anlegen bekommen Sie einen geheimen Bearbeitungslink.
+            Speichern Sie ihn, nur damit können Sie die Liste später ändern oder löschen.
+            Bitte keine Namen von Kindern in den Titel schreiben.
+        </p>
+    </section>
+</article>
+{% endblock %}

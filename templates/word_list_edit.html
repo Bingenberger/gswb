@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}{{ word_list.title }} bearbeiten | Grundschul-Wörterbuch{% endblock %}
+
+{% block content %}
+<article class="word-page">
+    <section class="card detail-card card-accent">
+        <div class="section-heading">
+            <img class="section-icon" src="{{ url_for('static', filename='vendor/phosphor/pencil-line.svg') }}" alt="">
+            <h1 style="font-size: 1.6rem;">{{ word_list.title }}</h1>
+        </div>
+        {% include "_flash.html" %}
+        <div class="word-list-share">
+            {% if qr_svg %}<div class="word-list-qr">{{ qr_svg | safe }}</div>{% endif %}
+            <div>
+                <p><strong>Link für die Kinder</strong><br>
+                    <a href="{{ share_url }}">{{ share_url }}</a></p>
+                <p class="muted-hint">Den QR-Code können Sie ausdrucken oder an die Tafel projizieren.</p>
+                <p><strong>Ihr Bearbeitungslink – bitte speichern, nicht weitergeben</strong><br>
+                    <span class="word-list-secret">{{ edit_url }}</span></p>
+                <p><a class="secondary-button" href="{{ share_url }}">Ansicht für Kinder öffnen</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="card detail-card">
+        <h2>Liste bearbeiten</h2>
+        <form class="word-list-form" method="post">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <label>Titel <input name="title" maxlength="80" value="{{ word_list.title }}"></label>
+            <label>Wörter (höchstens {{ max_words }})
+                <textarea name="words" rows="10">{{ word_list.lemmas | join('\n') }}</textarea>
+            </label>
+            <button class="primary-button" type="submit">Speichern</button>
+        </form>
+        {% set missing = cards | selectattr('missing') | map(attribute='lemma') | list %}
+        {% if missing %}
+        <p class="muted-hint">Diese Wörter stehen nicht mehr im Wörterbuch und werden den Kindern nicht angezeigt: {{ missing | join(', ') }}</p>
+        {% endif %}
+        <form method="post" onsubmit="return confirm('Wortliste wirklich löschen?');">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <input type="hidden" name="action" value="delete">
+            <button class="secondary-button" type="submit">Wortliste löschen</button>
+        </form>
+    </section>
+</article>
+{% endblock %}

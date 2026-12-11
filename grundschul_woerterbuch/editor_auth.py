@@ -13,18 +13,20 @@ LOGIN = '''<!doctype html><html lang="de"><title>Redaktion anmelden</title>
 <button>Anmelden</button></form></html>'''
 
 
+def csrf_token():
+    if 'editor_csrf' not in session:
+        session['editor_csrf'] = secrets.token_urlsafe(32)
+    return session['editor_csrf']
+
+
+def check_csrf():
+    expected = session.get('editor_csrf', '')
+    supplied = request.form.get('csrf_token', '')
+    if not expected or not secrets.compare_digest(expected, supplied):
+        abort(403)
+
+
 def install_editor_auth(app):
-    def csrf_token():
-        if 'editor_csrf' not in session:
-            session['editor_csrf'] = secrets.token_urlsafe(32)
-        return session['editor_csrf']
-
-    def check_csrf():
-        expected = session.get('editor_csrf', '')
-        supplied = request.form.get('csrf_token', '')
-        if not expected or not secrets.compare_digest(expected, supplied):
-            abort(403)
-
     app.jinja_env.globals['csrf_token'] = csrf_token
 
     @app.before_request
