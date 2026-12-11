@@ -251,6 +251,7 @@ SPELLING_CATEGORY_ICONS = {
     "Merkwort mit ß":             "rs_icons/Symbol Merkwort.svg",
     "Merkwort mit X":             "rs_icons/Symbol Merkwort.svg",
     "Merkwort mit Qu":            "rs_icons/Symbol Merkwort.svg",
+    "Merkwort mit ä":             "rs_icons/Symbol Merkwort.svg",
     "Großschreibung":             "rs_icons/Symbol Großschreibung.svg",
 }
 

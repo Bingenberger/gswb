@@ -79,6 +79,7 @@ SCHEMA = {
                     "Merkwort mit X",
                     "Merkwort mit Qu",
                     "Merkwort mit doppeltem Vokal",
+                    "Merkwort mit ä",
                 ],
             },
             "description": "Eine oder mehrere passende Rechtschreibphaenomene. Mindestens eines ist Pflicht.",
@@ -440,14 +441,33 @@ Wichtige Regeln:
 - Setze bei 'wortart' genau den vorgegebenen Wert {part_of_speech}.
 - Bei Nomen: 'grammatische_formen' muss 'deklination' mit Nominativ, Genitiv, Dativ, Akkusativ in Singular und Plural enthalten.
 - Bei Verben: 'grammatische_formen' muss 'praesens', 'perfekt' und 'praeteritum' mit allen Personalformen enthalten.
-- Ordne das Wort in Rechtschreibkategorien ein:
-  - Wort mit Kürzezeichen: Doppelkonsonant, ck oder tz nach kurzem Vokal
-  - Verlängerungswort: Verlängern macht die Schreibung sichtbar (z.B. Hund→Hunde)
-  - Ableitungswort: verwandtes Wort erklaert die Schreibung
-  - Mitsprechwort: nur wenn kein anderes Phaenomen passt
-  - Bausteinwort: Zusammensetzungen
-  - Merkwort mit Dehnungs-h, ß, ie, V, X, Qu, doppeltem Vokal: bei entsprechendem Phaenomen
-- Jedes Wort muss mindestens eine Kategorie bekommen.
+- Ordne das Wort in eine oder mehrere Rechtschreibkategorien ein (FRESCH mit den Vorgaben der Schule). Erlaubt sind nur:
+  - Wort mit Kürzezeichen
+  - Verlängerungswort
+  - Ableitungswort
+  - Mitsprechwort
+  - Bausteinwort
+  - Merkwort mit Dehnungs-h
+  - Merkwort mit ß
+  - Merkwort mit ie
+  - Merkwort mit V
+  - Merkwort mit X
+  - Merkwort mit Qu
+  - Merkwort mit doppeltem Vokal
+  - Merkwort mit ä
+- Setze alle fuer Kinder wichtigen Phaenomene als Kategorie. Der Strategietext erklaert vor allem das schwierigste.
+- 'Wort mit Kürzezeichen': Doppelkonsonant, ck oder tz nach kurzem Vokal INNERHALB eines Wortbausteins (Mutter, Ball, Decke, Katze). Entsteht der doppelte Buchstabe nur an der Grenze zweier Bausteine (Fahr|rad, ab|biegen, an|nehmen, ver|raten), ist es KEIN Kürzezeichen, sondern ein Bausteinwort.
+- 'Verlängerungswort' NUR bei b, d oder g am Wortende bzw. am Ende eines Bausteins, die erst durch Verlängern hörbar werden (Hund -> Hunde, lieb -> lieber, König -> Könige, Hand|schuh -> Hände). NICHT bei -ng/-ung (Ring, Zeitung), NICHT bei p/t/k (alt), NICHT bei Doppelkonsonant oder ß am Ende (Ball, Fuß).
+- 'Ableitungswort', wenn ein verwandtes Wort die Schreibung erklaert, vor allem ä/äu von a/au (Bäcker -> backen, Häuser -> Haus). Verwechsle Ableiten (kalt -> Kälte) nicht mit Verlängern.
+- 'Bausteinwort' bei Zusammensetzungen UND bei Woertern mit Vorsilben (ver-, ent-, er-, be-, ge-, vor-, zer-) oder Nachsilben (-ung, -heit, -keit, -lich, -ig, -nis, -bar, -chen, -er). Eine blosse Nachsilbe ist kein Ableitungswort.
+- 'Mitsprechwort' nur, wenn das Wort lautgetreu ist und kein anderes Phaenomen passt. Nicht mit anderen Kategorien kombinieren. Das silbentrennende h (gehen, Ruhe) zaehlt als Mitsprechwort, es ist KEIN Dehnungs-h.
+- 'Merkwort mit Dehnungs-h' nur bei Vokal + h vor l, m, n oder r (Kohl, Bahn, Uhr, fahren).
+- 'Merkwort mit ie' nur bei echtem ie (nicht bei ei). 'Merkwort mit ß' nur bei ß (nicht bei ss). 'Merkwort mit V' nur bei v. 'Merkwort mit Qu' nur bei qu. 'Merkwort mit doppeltem Vokal' nur bei aa, ee oder oo (nicht bei ä, au, eu, ai).
+- 'Merkwort mit X' bei x und bei chs, das wie ks gesprochen wird (Fuchs, wachsen, sechs).
+- 'Merkwort mit ä' bei ä, das sich NICHT von einem verwandten Wort mit a ableiten laesst (Säge, Käfer, Bär, Märchen, spät). Laesst es sich ableiten, ist es ein Ableitungswort.
+- Fremdwoerter: nur zutreffende Kategorien setzen; der Text sagt kindgerecht, dass das Wort aus einer anderen Sprache kommt und man es sich merken muss.
+- Der Strategietext muss fachlich stimmen: keine erfundenen Doppelbuchstaben, kurze und lange Vokale richtig, richtige Silbentrennung, hoechstens drei kurze Saetze, Du-Form.
+- Jedes Wort muss mindestens ein Rechtschreibphaenomen bekommen, darf aber mehrere haben.
 
 Uebersetzungen muessen fuer en, fr, tr und ar enthalten sein.
 """.strip()

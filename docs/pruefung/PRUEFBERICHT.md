@@ -5,7 +5,7 @@ Stand: 11.12.2026 · geprüft: alle 5.819 Dateien in `data/import_words/`
 ## Kurzfassung
 
 - **Technisch** lassen sich alle Dateien einlesen; alle Pflichtfelder sind vorhanden. Es gibt aber systematische Datenfehler, vor allem bei den Fehlschreibungen (richtiges Wort als „Fehler“, andere echte Wörter als „Fehler“, kyrillische Buchstaben).
-- **Rechtschreibstrategien:** 2.637 von 5.819 Einträgen (45 %) sind inhaltlich beanstandet, davon **612 mit hoher Priorität**: Dort steht etwas fachlich Falsches, das Kinder so lernen würden (z. B. „Apfel hat ein doppeltes p“, „gleich mit stummem h“, „breit endet auf d“).
+- **Rechtschreibstrategien:** 2.697 von 5.819 Einträgen (46 %) sind inhaltlich beanstandet oder wegen der neuen Kategorien anzupassen, davon **617 mit hoher Priorität**: Dort steht etwas fachlich Falsches, das Kinder so lernen würden (z. B. „Apfel hat ein doppeltes p“, „gleich mit stummem h“, „breit endet auf d“).
 - Die Fehler sind **nicht zufällig**, sondern kommen aus der Erzeugung: Der Gemini-Prompt kennt eure Regeln nur grob, eine Skript-Heuristik setzt „Verlängerungswort“ falsch, und beim Import wird nur geprüft, ob eine Kategorie zur erlaubten Liste gehört, nicht ob sie zum Wort passt.
 - Für jeden beanstandeten Eintrag liegt ein **Korrekturvorschlag** vor (Kategorien + neuer Strategietext). Noch ist **nichts an den JSON-Dateien geändert**.
 
@@ -22,13 +22,16 @@ FRESCH mit den Abweichungen der Schule:
 | Bausteinwort | Zusammensetzungen **und** Wörter mit Vor-/Nachsilben |
 | Merkwort mit ie | bewusst als Merkwort geführt (Abweichung), nur bei echtem ie (nicht ei) |
 | Merkwort mit Dehnungs-h | Vokal + h vor l/m/n/r; das silbentrennende h (gehen) ist kein Dehnungs-h |
-| Merkwort mit ß / V / X / Qu / doppeltem Vokal | nur, wenn der Buchstabe wirklich im Wort steht (ss ≠ ß, ei ≠ ie, ä/äu ≠ doppelter Vokal) |
+| Merkwort mit ß / V / Qu / doppeltem Vokal | nur, wenn der Buchstabe wirklich im Wort steht (ss ≠ ß, ei ≠ ie, ä/äu ≠ doppelter Vokal) |
+| Merkwort mit X | x **und chs, wenn es „ks“ gesprochen wird** (Fuchs, wachsen, sechs); nicht bei ch|s an der Bausteingrenze (Buchstabe, Geruchssinn) |
+| Merkwort mit ä | **neue Kategorie:** ä, das sich nicht von einem a-Wort ableiten lässt (Säge, Käfer, Bär, Märchen, spät) |
+| silbentrennendes h | gehen, Ruhe: Mitsprechwort, kein Dehnungs-h |
 | Grundsatz | alle für Kinder wichtigen Phänomene werden gesetzt; der Text erklärt vor allem das schwierigste |
 | Fremdwörter | nur zutreffende Kategorien; Text sagt kindgerecht „Wort aus einer anderen Sprache, merken“ |
 
 ## Ergebnis Rechtschreibstrategien
 
-Geprüft wurde jeder Eintrag einzeln (Kategorie und Strategietext).
+Geprüft wurde jeder Eintrag einzeln (Kategorie und Strategietext). Nach den Entscheidungen zu ä und chs wurden alle 389 Wörter mit ä oder chs ein zweites Mal geprüft (163 Änderungen, davon 105 neu „Merkwort mit ä“ und 32 „Merkwort mit X“ wegen chs). Die Zahlen unten beziehen sich auf die erste Prüfung.
 
 | Priorität | Anzahl | Bedeutung |
 |---|---:|---|
@@ -109,25 +112,28 @@ Weitere inhaltliche Auffälligkeiten aus Stichproben außerhalb der Strategien (
 ## Ursachen in der Erzeugung
 
 1. `apply_spelling_heuristics()` in `generate_words_with_gemini.py` / `generate_words_with_claude.py` setzte „Verlängerungswort“ bei jedem Wort auf b/d/g – auch bei -ng. **Behoben** (-ng ausgenommen).
-2. Der Prompt beschreibt die Kategorien nur mit Stichworten; Bausteingrenzen, silbentrennendes h, „nur b/d/g“, ei ≠ ie usw. fehlen. Das Modell schreibt den Strategietext frei und ohne Kontrolle.
+2. Der Prompt beschrieb die Kategorien nur mit Stichworten (**inzwischen um die Schulregeln ergänzt**); Bausteingrenzen, silbentrennendes h, „nur b/d/g“, ei ≠ ie usw. fehlen. Das Modell schreibt den Strategietext frei und ohne Kontrolle.
 3. `import_words.py` prüft nur, ob die Kategorie in der erlaubten Liste steht.
 4. Fehlschreibungen werden ungefiltert übernommen (richtiges Wort, Homoglyphen).
 
-## Offene Entscheidungen der Schule
+## Entscheidungen der Schule (11.12.2026)
 
-Für drei Fälle hat das Kategoriensystem keine passende Kategorie. Die Vorschläge verwenden vorerst die genannte Behelfslösung; betroffene Zeilen sind in der Tabelle in der Spalte `offene_frage` markiert.
+| Fall | Entscheidung | umgesetzt |
+|---|---|---|
+| silbentrennendes h (sehen, Ruhe) | Mitsprechwort | in den Vorschlägen, Prompt, Prüfskript |
+| ä ohne verwandtes a-Wort (Säge, Käfer) | Merkwort → neue Kategorie **„Merkwort mit ä“** | Import, App (Merkwort-Symbol), Generatoren, Prüfskript, README, Vorschläge |
+| chs für „ks“ (Fuchs, Wachs) | Merkwort → **„Merkwort mit X“** gilt auch für chs | Generatoren, Prüfskript, Vorschläge |
 
-| Fall | Beispiele | Behelf in den Vorschlägen | betroffen |
-|---|---|---|---:|
-| silbentrennendes h | sehen, Ruhe, drehen, Schuh, Kuh | meist Mitsprechwort („Ru-he“), teils Ableitungswort (Schuh ← Schuhe), vereinzelt Dehnungs-h belassen | ~93 |
-| ä ohne verwandtes a-Wort | Säge, Käfer, Märchen, Bär | keine eigene Kategorie, ggf. Mitsprechwort + „merken“ | ~75 |
-| chs für „ks“ | Fuchs, Wachs, Wechsel | „Merkwort mit X“ entfernt | ~6 |
+Noch zu bestätigen (in der Tabelle in der Spalte `hinweis` markiert):
+
+- **Grenzfälle ä (13):** nähen/Nähmaschine als Ableitungswort (← Naht); Mädchen, Gefäß, ansässig, Gaststätte, täuschen als Merkwort mit ä, weil die Herleitung für Kinder nicht erkennbar ist; Gämse als Ableitungswort (← Gams); Krähe/krähen/mähen nur „Merkwort mit ä“, das h wird im Text über das Schwingen erklärt.
+- **Fremdwörter mit ä (26):** -tät (Aktivität), Prä- (Präsent), Archäologe, Chamäleon, Hyäne, Känguru, Kapitän, Sekretär, Ägypten – vorgeschlagen ist „Merkwort mit ä“.
 
 ## Dateien
 
 | Datei | Inhalt |
 |---|---|
-| `rechtschreibstrategien_vorschlaege.csv` | Prüftabelle (Excel/LibreOffice, Semikolon): alt/neu nebeneinander, sortiert nach Priorität, Spalte `freigabe` zum Abhaken |
+| `rechtschreibstrategien_vorschlaege.csv` | Prüftabelle (Excel/LibreOffice, Semikolon): alt/neu nebeneinander, sortiert nach Priorität, Spalte `hinweis` für Grenzfälle, Spalte `freigabe` zum Abhaken |
 | `rechtschreibstrategien_vorschlaege.jsonl` | dieselben Vorschläge maschinenlesbar |
 | `technischer_pruefbericht.txt` / `.json` | Ergebnis von `scripts/audit_word_json.py` |
 | `../../scripts/audit_word_json.py` | Prüfskript, jederzeit erneut ausführbar |
@@ -135,8 +141,8 @@ Für drei Fälle hat das Kategoriensystem keine passende Kategorie. Die Vorschl�
 
 ## Empfohlenes Vorgehen
 
-1. Offene Entscheidungen (oben) treffen.
-2. Tabelle durchsehen – mindestens alle 612 Zeilen „hoch“ – Text bei Bedarf direkt in `strategie_neu` anpassen und in `freigabe` „ja“ eintragen. Die Vorschläge sind maschinell erzeugt und gut, aber nicht unfehlbar.
+1. Grenzfälle in der Spalte `hinweis` bestätigen.
+2. Tabelle durchsehen – mindestens alle 617 Zeilen „hoch“ – Text bei Bedarf direkt in `strategie_neu` anpassen und in `freigabe` „ja“ eintragen. Die Vorschläge sind maschinell erzeugt und gut, aber nicht unfehlbar.
 3. `python3 scripts/apply_strategy_review.py --dry-run`, dann ohne `--dry-run`, dann `python3 scripts/import_words.py --rebuild`.
 4. Technische Fehler (Fehlschreibungen, Fremdzeichen, Dubletten, Selbstbeziehungen) automatisch bereinigen – das ist eindeutig und kann ohne Einzelprüfung geschehen.
-5. Prompt der Generatorskripte um die Regeln aus „Prüfgrundlage“ ergänzen und `audit_word_json.py` vor jedem Import laufen lassen, damit neue Wörter nicht dieselben Fehler bekommen.
+5. Der Prompt der Generatorskripte enthält jetzt die Regeln aus „Prüfgrundlage“ (erledigt). `audit_word_json.py` vor jedem Import laufen lassen, damit neue Wörter nicht dieselben Fehler bekommen.

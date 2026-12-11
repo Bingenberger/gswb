@@ -17,17 +17,17 @@ Gepruefte Dateien: 5819
    153  kat_kuerze_fehlt                     Doppelkonsonant/ck/tz im Wort, aber kein 'Wort mit Kürzezeichen'
     21  kat_kuerze_nur_bausteingrenze        'Wort mit Kürzezeichen', aber der Doppelkonsonant entsteht nur an einer Vorsilbengrenze (ab|biegen) → Bausteinwort
    114  kat_kuerze_ohne_grund                'Wort mit Kürzezeichen' ohne Doppelkonsonant/ck/tz
-    80  kat_mitsprech_mit_phaenomen          'Mitsprechwort', obwohl ein Merk-/Kürzephänomen im Wort steckt
+    65  kat_mitsprech_mit_phaenomen          'Mitsprechwort', obwohl ein Merk-/Kürzephänomen im Wort steckt
     27  kat_ss_ohne_grund                    'Merkwort mit ß' ohne ß
-   124  kat_umlaut_ableitung_fehlt           ä/äu im Wort, aber kein 'Ableitungswort'
+   124  kat_umlaut_ableitung_fehlt           ä/äu im Wort, aber weder 'Ableitungswort' noch 'Merkwort mit ä'
    268  kat_v_fehlt                          v im Wort, aber kein 'Merkwort mit V'
    109  kat_v_ohne_grund                     'Merkwort mit V' ohne v
      1  kat_verlaengerung_fehlt              Wort endet auf b/d/g (nicht -ng), aber kein 'Verlängerungswort'
    291  kat_verlaengerung_ng                 'Verlängerungswort' bei Wort auf -ng (g wird nicht durch Verlängern hörbar)
     68  kat_verlaengerung_nur_ptk            'Verlängerungswort' bei Auslaut p/t/k (laut Schulvorgabe nur b/d/g)
     94  kat_verlaengerung_ohne_auslaut       'Verlängerungswort', aber kein Wortteil endet auf b/d/g/p/t/k
-     4  kat_x_fehlt                          x im Wort, aber kein 'Merkwort mit X'
-    29  kat_x_ohne_grund                     'Merkwort mit X' ohne x
+     4  kat_x_fehlt                          x im Wort, aber kein 'Merkwort mit X' (chs wird nicht verlangt, da nicht immer ks)
+    23  kat_x_ohne_grund                     'Merkwort mit X' ohne x oder chs
   1365  kategorie_ohne_strategie             Kategorie gesetzt, aber der Strategietext erwaehnt sie nicht
      2  lemma_doppelt                        Lemma kommt (ohne Gross-/Kleinschreibung) mehrfach vor
     48  silben_passen_nicht                  Silben ergeben zusammengesetzt nicht das Lemma

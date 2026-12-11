@@ -399,7 +399,7 @@ sudo journalctl -u grundschul-woerterbuch -f
 
 ## Rechtschreibkategorien
 
-Das Wörterbuch kennt 12 Rechtschreibkategorien, jede mit eigenem SVG-Symbol in `static/rs_icons/`:
+Das Wörterbuch kennt 13 Rechtschreibkategorien, jede mit eigenem SVG-Symbol in `static/rs_icons/`:
 
 | Kategorie | Symbol |
 |---|---|
@@ -408,5 +408,5 @@ Das Wörterbuch kennt 12 Rechtschreibkategorien, jede mit eigenem SVG-Symbol in 
 | Wort mit Kürzezeichen | Symbol Kürzezeichen.svg |
 | Ableitungswort | Symbol Ableitung.svg |
 | Verlängerungswort | Symbol Verlängern.svg |
-| Merkwort mit ie / Dehnungs-h / V / ß / X / Qu / doppeltem Vokal | Symbol Merkwort.svg |
+| Merkwort mit ie / Dehnungs-h / V / ß / X (auch chs) / Qu / doppeltem Vokal / ä | Symbol Merkwort.svg |
 | Großschreibung | Symbol Großschreibung.svg |

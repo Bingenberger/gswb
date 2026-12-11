@@ -31,6 +31,7 @@ VALID_SPELLING_CATEGORIES = {
     "Merkwort mit X",
     "Merkwort mit Qu",
     "Merkwort mit doppeltem Vokal",
+    "Merkwort mit ä",
 }
 REQUIRED_FIELDS = ["lemma", "wortart", "silben", "beispielsatz", "begriffserklaerung"]
 

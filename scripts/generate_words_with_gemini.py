@@ -53,6 +53,7 @@ SCHEMA = {
                     "Merkwort mit X",
                     "Merkwort mit Qu",
                     "Merkwort mit doppeltem Vokal",
+                    "Merkwort mit ä",
                 ],
             },
             "description": "Eine oder mehrere passende Rechtschreibphaenomene. Mindestens eines ist Pflicht.",
@@ -492,7 +493,7 @@ Wichtige Regeln:
 - Setze im JSON bei 'wortart' genau den vorgegebenen Wert {part_of_speech}.
 - Bei Nomen muss 'grammatische_formen' zusaetzlich eine 'deklination' mit den vier Faellen Nominativ, Genitiv, Dativ und Akkusativ in Singular und Plural enthalten.
 - Bei Verben muss 'grammatische_formen' die Tabellen 'praesens', 'perfekt' und 'praeteritum' mit den Formen fuer ich, du, er_sie_es, wir, ihr und sie enthalten.
-- Ordne das Wort in eine oder mehrere Rechtschreibkategorien ein. Erlaubt sind nur:
+- Ordne das Wort in eine oder mehrere Rechtschreibkategorien ein (FRESCH mit den Vorgaben der Schule). Erlaubt sind nur:
   - Wort mit Kürzezeichen
   - Verlängerungswort
   - Ableitungswort
@@ -505,19 +506,19 @@ Wichtige Regeln:
   - Merkwort mit X
   - Merkwort mit Qu
   - Merkwort mit doppeltem Vokal
-- Nutze 'Wort mit Kürzezeichen' bei doppeltem Konsonanten, ck oder tz mit kurzem Vokal davor.
-- Nutze 'Verlängerungswort', wenn die Schreibung durch Verlängern deutlich wird, zum Beispiel Hund -> Hunde.
-- Achte dabei besonders auf auslautendes d/t, b/p und g/k. Wenn ein Wort am Ende mit d, b oder g geschrieben wird und die Verlängerung diese Schreibung sichtbar macht, ist es ein Verlängerungswort und kein Mitsprechwort.
-- Nutze 'Ableitungswort', wenn ein verwandtes Wort die Schreibung erklaert, zum Beispiel Bäcker -> backen.
-- Nutze 'Mitsprechwort' nur dann, wenn kein anderes Rechtschreibphaenomen passt und alle Phoneme des Wortes mit dem Basisgraphem verschriftet werden.
-- Nutze 'Bausteinwort' bei Zusammensetzungen oder erkennbaren Wortbausteinen.
-- Nutze 'Merkwort mit Dehnungs-h' bei Vokalverlaengerung mit h.
-- Nutze 'Merkwort mit ß' bei Wörtern mit ß.
-- Nutze 'Merkwort mit ie' bei Wörtern mit ie.
-- Nutze 'Merkwort mit V' bei Wörtern mit V.
-- Nutze 'Merkwort mit X' bei Wörtern mit X.
-- Nutze 'Merkwort mit Qu' bei Wörtern mit Qu.
-- Nutze 'Merkwort mit doppeltem Vokal' bei doppeltem Vokal.
+  - Merkwort mit ä
+- Setze alle fuer Kinder wichtigen Phaenomene als Kategorie. Der Strategietext erklaert vor allem das schwierigste.
+- 'Wort mit Kürzezeichen': Doppelkonsonant, ck oder tz nach kurzem Vokal INNERHALB eines Wortbausteins (Mutter, Ball, Decke, Katze). Entsteht der doppelte Buchstabe nur an der Grenze zweier Bausteine (Fahr|rad, ab|biegen, an|nehmen, ver|raten), ist es KEIN Kürzezeichen, sondern ein Bausteinwort.
+- 'Verlängerungswort' NUR bei b, d oder g am Wortende bzw. am Ende eines Bausteins, die erst durch Verlängern hörbar werden (Hund -> Hunde, lieb -> lieber, König -> Könige, Hand|schuh -> Hände). NICHT bei -ng/-ung (Ring, Zeitung), NICHT bei p/t/k (alt), NICHT bei Doppelkonsonant oder ß am Ende (Ball, Fuß).
+- 'Ableitungswort', wenn ein verwandtes Wort die Schreibung erklaert, vor allem ä/äu von a/au (Bäcker -> backen, Häuser -> Haus). Verwechsle Ableiten (kalt -> Kälte) nicht mit Verlängern.
+- 'Bausteinwort' bei Zusammensetzungen UND bei Woertern mit Vorsilben (ver-, ent-, er-, be-, ge-, vor-, zer-) oder Nachsilben (-ung, -heit, -keit, -lich, -ig, -nis, -bar, -chen, -er). Eine blosse Nachsilbe ist kein Ableitungswort.
+- 'Mitsprechwort' nur, wenn das Wort lautgetreu ist und kein anderes Phaenomen passt. Nicht mit anderen Kategorien kombinieren. Das silbentrennende h (gehen, Ruhe) zaehlt als Mitsprechwort, es ist KEIN Dehnungs-h.
+- 'Merkwort mit Dehnungs-h' nur bei Vokal + h vor l, m, n oder r (Kohl, Bahn, Uhr, fahren).
+- 'Merkwort mit ie' nur bei echtem ie (nicht bei ei). 'Merkwort mit ß' nur bei ß (nicht bei ss). 'Merkwort mit V' nur bei v. 'Merkwort mit Qu' nur bei qu. 'Merkwort mit doppeltem Vokal' nur bei aa, ee oder oo (nicht bei ä, au, eu, ai).
+- 'Merkwort mit X' bei x und bei chs, das wie ks gesprochen wird (Fuchs, wachsen, sechs).
+- 'Merkwort mit ä' bei ä, das sich NICHT von einem verwandten Wort mit a ableiten laesst (Säge, Käfer, Bär, Märchen, spät). Laesst es sich ableiten, ist es ein Ableitungswort.
+- Fremdwoerter: nur zutreffende Kategorien setzen; der Text sagt kindgerecht, dass das Wort aus einer anderen Sprache kommt und man es sich merken muss.
+- Der Strategietext muss fachlich stimmen: keine erfundenen Doppelbuchstaben, kurze und lange Vokale richtig, richtige Silbentrennung, hoechstens drei kurze Saetze, Du-Form.
 - Jedes Wort muss mindestens ein Rechtschreibphaenomen bekommen, darf aber mehrere haben.
 
 Uebersetzungen muessen genau fuer diese Sprachen enthalten sein:

@@ -28,7 +28,7 @@ VALID_CATEGORIES = {
     "Wort mit Kürzezeichen", "Verlängerungswort", "Ableitungswort",
     "Mitsprechwort", "Bausteinwort", "Merkwort mit Dehnungs-h",
     "Merkwort mit ß", "Merkwort mit ie", "Merkwort mit V", "Merkwort mit X",
-    "Merkwort mit Qu", "Merkwort mit doppeltem Vokal",
+    "Merkwort mit Qu", "Merkwort mit doppeltem Vokal", "Merkwort mit ä",
 }
 LANGS = {"en", "fr", "tr", "ar"}
 PERSONS = ["ich", "du", "er_sie_es", "wir", "ihr", "sie"]
@@ -72,15 +72,17 @@ CHECK_DESCRIPTIONS = {
     "kat_ss_ohne_grund": "'Merkwort mit ß' ohne ß",
     "kat_v_fehlt": "v im Wort, aber kein 'Merkwort mit V'",
     "kat_v_ohne_grund": "'Merkwort mit V' ohne v",
-    "kat_x_fehlt": "x im Wort, aber kein 'Merkwort mit X'",
-    "kat_x_ohne_grund": "'Merkwort mit X' ohne x",
+    "kat_x_fehlt": "x im Wort, aber kein 'Merkwort mit X' (chs wird nicht verlangt, da nicht immer ks)",
+    "kat_x_ohne_grund": "'Merkwort mit X' ohne x oder chs",
     "kat_qu_fehlt": "qu im Wort, aber kein 'Merkwort mit Qu'",
     "kat_qu_ohne_grund": "'Merkwort mit Qu' ohne qu",
     "kat_doppelvokal_fehlt": "aa/ee/oo im Wort, aber kein 'Merkwort mit doppeltem Vokal'",
     "kat_doppelvokal_ohne_grund": "'Merkwort mit doppeltem Vokal' ohne aa/ee/oo",
     "kat_dehnungs_h_fehlt": "Vokal+h vor l/m/n/r, aber kein 'Merkwort mit Dehnungs-h'",
     "kat_dehnungs_h_ohne_grund": "'Merkwort mit Dehnungs-h' ohne Vokal+h",
-    "kat_umlaut_ableitung_fehlt": "ä/äu im Wort, aber kein 'Ableitungswort'",
+    "kat_umlaut_ableitung_fehlt": "ä/äu im Wort, aber weder 'Ableitungswort' noch 'Merkwort mit ä'",
+    "kat_ae_ohne_grund": "'Merkwort mit ä' ohne ä",
+    "kat_ae_und_ableitung": "'Merkwort mit ä' und 'Ableitungswort' bei nur einem ä (bitte pruefen)",
     "kat_verlaengerung_ng": "'Verlängerungswort' bei Wort auf -ng (g wird nicht durch Verlängern hörbar)",
     "kat_verlaengerung_ohne_auslaut": "'Verlängerungswort', aber kein Wortteil endet auf b/d/g/p/t/k",
     "kat_verlaengerung_nur_ptk": "'Verlängerungswort' bei Auslaut p/t/k (laut Schulvorgabe nur b/d/g)",
@@ -281,7 +283,6 @@ def audit_file(path, payload):
         ("ie", "ie", "Merkwort mit ie", "kat_ie"),
         ("ß", "ß", "Merkwort mit ß", "kat_ss"),
         ("v", "v", "Merkwort mit V", "kat_v"),
-        ("x", "x", "Merkwort mit X", "kat_x"),
         ("qu", "qu", "Merkwort mit Qu", "kat_qu"),
     ]
     for needle, _, cat, key in simple:
@@ -289,6 +290,15 @@ def audit_file(path, payload):
             add(f"{key}_fehlt")
         if cat in catset and needle not in word:
             add(f"{key}_ohne_grund")
+    has_x = "x" in word or "chs" in word
+    if "x" in word and "Merkwort mit X" not in catset:
+        add("kat_x_fehlt")
+    if "Merkwort mit X" in catset and not has_x:
+        add("kat_x_ohne_grund")
+    if "Merkwort mit ä" in catset and "ä" not in word:
+        add("kat_ae_ohne_grund")
+    if "Merkwort mit ä" in catset and "Ableitungswort" in catset and word.count("ä") == 1:
+        add("kat_ae_und_ableitung", "ä ist entweder ableitbar oder ein Merkwort")
     if re.search(r"(aa|ee|oo)", word) and "Merkwort mit doppeltem Vokal" not in catset:
         add("kat_doppelvokal_fehlt", re.search(r"(aa|ee|oo)", word).group(0))
     if "Merkwort mit doppeltem Vokal" in catset and not re.search(r"(aa|ee|oo)", word):
@@ -297,7 +307,7 @@ def audit_file(path, payload):
         add("kat_dehnungs_h_fehlt", re.search(rf"[{VOWELS}]h[lmnr]", word).group(0))
     if "Merkwort mit Dehnungs-h" in catset and not has_any_vowel_h(word):
         add("kat_dehnungs_h_ohne_grund")
-    if re.search(r"ä", word) and "Ableitungswort" not in catset:
+    if re.search(r"ä", word) and not catset & {"Ableitungswort", "Merkwort mit ä"}:
         add("kat_umlaut_ableitung_fehlt")
 
     if "Verlängerungswort" in catset:
@@ -319,7 +329,7 @@ def audit_file(path, payload):
     if "Mitsprechwort" in catset and len(catset) > 1:
         add("kat_mitsprech_kombiniert", ", ".join(cats))
     if "Mitsprechwort" in catset and (
-        DOUBLE_CONS.search(word) or re.search(r"(ie|ß|v|x|qu|aa|ee|oo|ä)", word) or has_dehnungs_h(word)
+        DOUBLE_CONS.search(word) or re.search(r"(ie|ß|v|x|chs|qu|aa|ee|oo)", word) or has_dehnungs_h(word)
     ):
         add("kat_mitsprech_mit_phaenomen")
 
