@@ -189,7 +189,7 @@ class ExerciseService:
         query = f"""
             SELECT w.id, w.lemma, w.syllables, w.part_of_speech, w.spelling_strategy,
                    w.image_filename, w.audio_filename, w.grade_level,
-                   n.plural_form, a.comparative_form,
+                   w.example_sentence, n.article, n.plural_form, a.comparative_form,
                    (SELECT GROUP_CONCAT(category, '|') FROM spelling_categories sc WHERE sc.word_id = w.id) AS categories
             FROM words w
             LEFT JOIN noun_forms n ON n.word_id = w.id
@@ -219,9 +219,9 @@ class ExerciseService:
             params.append(grade_level)
         return self._query(" AND ".join(conditions), params, limit=limit, shuffle=True)
 
-    def build_items(self, rows, prefer=None):
+    def build_items(self, rows, prefer=None, limit=MAX_ITEMS):
         items = []
-        for row in rows[:MAX_ITEMS]:
+        for row in rows[:limit]:
             categories = row["categories"].split("|") if row["categories"] else []
             extension = _strip_article(row.get("plural_form")) or row.get("comparative_form")
             word = {"lemma": row["lemma"], "categories": categories, "extension": extension}
@@ -235,6 +235,8 @@ class ExerciseService:
                 "part_of_speech": row["part_of_speech"],
                 "categories": categories,
                 "strategy": row["spelling_strategy"],
+                "sentence": row.get("example_sentence"),
+                "article": row.get("article") if row["part_of_speech"] == "Nomen" else None,
                 "image": f"/static/images/{image}" if image else None,
                 "audio": f"/static/audio/{audio}" if audio else None,
                 "gap": gap,

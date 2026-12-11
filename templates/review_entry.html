@@ -7,6 +7,7 @@
     <aside class="review-sidebar card">
         <p class="eyebrow">Prüfliste</p>
         <p><strong>{{ entry.entries|length }}</strong> Dateien</p>
+        <p><a href="{{ url_for('main.review_reports') }}">Fehlermeldungen ansehen</a></p>
         <ul class="review-file-list">
             {% for item in entry.entries %}
             <li class="{% if item.slug == entry.slug %}is-current{% endif %}">

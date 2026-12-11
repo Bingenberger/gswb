@@ -107,6 +107,16 @@ CREATE TABLE IF NOT EXISTS word_list_items (
     FOREIGN KEY(list_id) REFERENCES word_lists(id) ON DELETE CASCADE
 );
 
+-- Fehlermeldungen zu Woertern (bleiben bei --rebuild erhalten)
+CREATE TABLE IF NOT EXISTS word_reports (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    lemma TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    message TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    done INTEGER NOT NULL DEFAULT 0
+);
+
 CREATE INDEX IF NOT EXISTS idx_words_normalized_lemma ON words(normalized_lemma);
 CREATE INDEX IF NOT EXISTS idx_misspellings_variant ON misspellings(variant);
 CREATE INDEX IF NOT EXISTS idx_relations_source_type ON relations(source_word_id, relation_type);

@@ -1744,3 +1744,26 @@ tr:last-child td {
     border-radius: 0.8rem;
     width: 14ch;
 }
+
+/* Fehler melden */
+.word-report-link {
+    text-align: center;
+    margin: 1rem 0 2rem;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.report-table th,
+.report-table td {
+    text-align: left;
+    padding: 0.5rem;
+    border-bottom: 1px solid var(--periwinkle-soft);
+    vertical-align: top;
+}
+
+.report-table tr.is-done {
+    opacity: 0.5;
+}

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Fehlermeldungen | Redaktion{% endblock %}
+
+{% block content %}
+<article class="word-page">
+    <section class="card detail-card card-accent">
+        <h1 style="font-size: 1.6rem;">Fehlermeldungen</h1>
+        <p class="muted-hint">
+            {% if show_all %}<a href="{{ url_for('main.review_reports') }}">Nur offene zeigen</a>
+            {% else %}<a href="{{ url_for('main.review_reports', alle=1) }}">Auch erledigte zeigen</a>{% endif %}
+            · <a href="{{ url_for('main.review_home') }}">Zur JSON-Prüfung</a>
+        </p>
+        {% if reports %}
+        <table class="report-table">
+            <tr><th>Wort</th><th>Art</th><th>Meldung</th><th>Datum</th><th></th></tr>
+            {% for report in reports %}
+            <tr class="{% if report.done %}is-done{% endif %}">
+                <td><a href="{{ url_for('main.word_page', lemma=report.lemma) }}">{{ report.lemma }}</a></td>
+                <td>{{ kinds.get(report.kind, report.kind) }}</td>
+                <td>{{ report.message }}</td>
+                <td>{{ report.created_at.replace('T', ' ') }}</td>
+                <td>
+                    <form method="post" style="display:inline">
+                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                        <input type="hidden" name="id" value="{{ report.id }}">
+                        <button class="secondary-button" type="submit">{% if report.done %}wieder öffnen{% else %}erledigt{% endif %}</button>
+                    </form>
+                    <form method="post" style="display:inline" onsubmit="return confirm('Meldung löschen?');">
+                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                        <input type="hidden" name="id" value="{{ report.id }}">
+                        <input type="hidden" name="action" value="delete">
+                        <button class="secondary-button" type="submit">löschen</button>
+                    </form>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+        {% else %}
+        <p class="muted">Keine Meldungen.</p>
+        {% endif %}
+    </section>
+</article>
+{% endblock %}

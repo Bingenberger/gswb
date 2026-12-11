@@ -1,0 +1,202 @@
+/* Druckansichten fuer Lehrkraefte (Wortkarten, Arbeitsblaetter) */
+@page {
+    size: A4;
+    margin: 14mm;
+}
+
+body.material {
+    background: #fff;
+    color: #111;
+    padding: 1rem;
+}
+
+.material-toolbar {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.material-toolbar button {
+    font: inherit;
+    padding: 0.5rem 1rem;
+    border-radius: 0.6rem;
+    border: 2px solid #c7d2fe;
+    background: #eef2ff;
+    cursor: pointer;
+}
+
+.sheet {
+    max-width: 182mm;
+    margin: 0 auto 2rem;
+}
+
+.sheet + .sheet {
+    break-before: page;
+}
+
+.sheet-head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 2px solid #111;
+    margin-bottom: 1rem;
+}
+
+.sheet-head > div:first-child {
+    flex: 1 1 20rem;
+}
+
+.sheet-head h1 {
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.sheet-head p {
+    margin: 0.2rem 0 0.5rem;
+}
+
+.sheet-name {
+    white-space: nowrap;
+    padding-bottom: 0.5rem;
+}
+
+.big-word {
+    font-family: inherit;
+    font-size: 1.8rem;
+    letter-spacing: 0.04em;
+}
+
+.cards-sheet {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+}
+
+.word-card-print {
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: 0.4rem;
+    height: 62mm;
+    border: 1px dashed #888;
+    break-inside: avoid;
+}
+
+.word-card-print img {
+    max-height: 30mm;
+    max-width: 70mm;
+    object-fit: contain;
+}
+
+.word-card-print .syllable-arc {
+    font-size: 2.2rem;
+}
+
+.card-article {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.syllable-task li,
+.gap-task li {
+    margin: 0 0 1.4rem;
+    break-inside: avoid;
+}
+
+.syllable-task li {
+    min-height: 3.4rem;
+}
+
+.gap-task li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.gap-icon {
+    width: 1.8rem;
+    height: 1.8rem;
+}
+
+.gap-box {
+    display: inline-block;
+    width: 2.2rem;
+    height: 2rem;
+    border: 2px solid #111;
+    border-radius: 0.3rem;
+    vertical-align: middle;
+    margin: 0 0.1rem;
+}
+
+.gap-options {
+    color: #555;
+}
+
+.write-line {
+    flex: 1 1 12rem;
+    border-bottom: 1px solid #111;
+    height: 2rem;
+}
+
+.word-bank {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.2rem;
+    padding: 0.8rem;
+    border: 2px solid #111;
+    border-radius: 0.6rem;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.sort-table {
+    width: 100%;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.sort-table th,
+.sort-table td,
+.sort-table tr:last-child td {
+    width: auto;
+    border: 1px solid #111;
+    padding: 0.4rem;
+    vertical-align: top;
+    height: 2.2rem;
+}
+
+.sort-table th {
+    font-size: 0.85rem;
+    hyphens: auto;
+    overflow-wrap: anywhere;
+    text-align: center;
+}
+
+.sort-table th img {
+    width: 2rem;
+    height: 2rem;
+}
+
+.dictation li {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+}
+
+@media print {
+    .material-toolbar,
+    .no-print {
+        display: none;
+    }
+
+    body.material {
+        padding: 0;
+    }
+}

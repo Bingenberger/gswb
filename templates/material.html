@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <title>{{ kind_label }} – {{ word_list.title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/material.css') }}">
+</head>
+<body class="material">
+    <div class="material-toolbar">
+        <button type="button" onclick="window.print()">Drucken / als PDF speichern</button>
+        <span>{{ kind_label }} · {{ items | length }} Wörter</span>
+    </div>
+
+    {% macro arcs(item) -%}
+    <span class="syllable-row">{% for s in item.syllables %}<span class="syllable-arc syllable-{{ loop.cycle('odd', 'even') }}">{{ s }}</span>{% endfor %}</span>
+    {%- endmacro %}
+
+    {% macro sheet_head(subtitle) -%}
+    <header class="sheet-head">
+        <div><h1>{{ word_list.title }}</h1><p>{{ subtitle }}</p></div>
+        <div class="sheet-name">Name: ____________________ &nbsp; Datum: __________</div>
+    </header>
+    {%- endmacro %}
+
+    {% if kind == "wortkarten" %}
+    <section class="sheet cards-sheet">
+        {% for item in items %}
+        <div class="word-card-print">
+            {% if item.image %}<img src="{{ item.image }}" alt="">{% endif %}
+            {% if item.article %}<span class="card-article">{{ item.article }}</span>{% endif %}
+            {{ arcs(item) }}
+        </div>
+        {% endfor %}
+    </section>
+
+    {% elif kind == "silben" %}
+    <section class="sheet">
+        {{ sheet_head("Sprich jedes Wort in Silben. Zeichne die Silbenbögen darunter.") }}
+        <ol class="syllable-task">
+            {% for item in items %}<li><span class="big-word">{{ item.lemma }}</span></li>{% endfor %}
+        </ol>
+    </section>
+    <section class="sheet solution">
+        <h2>Lösung</h2>
+        <ol class="syllable-task">{% for item in items %}<li>{{ arcs(item) }}</li>{% endfor %}</ol>
+    </section>
+
+    {% elif kind == "luecken" %}
+    <section class="sheet">
+        {{ sheet_head("Welcher Buchstabe fehlt? Denk an die Strategie und schreibe das ganze Wort.") }}
+        <ol class="gap-task">
+            {% for item in items if item.gap %}
+            <li>
+                {% if icons.get(item.gap.category) %}<img class="gap-icon" src="{{ url_for('static', filename=icons[item.gap.category]) }}" alt="{{ item.gap.category }}" title="{{ item.gap.category }}">{% endif %}
+                <span class="big-word">{{ item.gap.before }}<span class="gap-box"></span>{{ item.gap.after }}</span>
+                <span class="gap-options">({{ item.gap.options | join(' / ') }})</span>
+                <span class="write-line"></span>
+            </li>
+            {% endfor %}
+        </ol>
+        {% set skipped = items | rejectattr('gap') | map(attribute='lemma') | list %}
+        {% if skipped %}<p class="muted-hint no-print">Ohne Lücke (Mitsprechwörter u. a.): {{ skipped | join(', ') }}</p>{% endif %}
+    </section>
+    <section class="sheet solution">
+        <h2>Lösung</h2>
+        <ol class="gap-task">{% for item in items if item.gap %}<li><span class="big-word">{{ item.lemma }}</span> – {{ item.gap.category }}</li>{% endfor %}</ol>
+    </section>
+
+    {% elif kind == "sortieren" %}
+    <section class="sheet">
+        {{ sheet_head("Ordne die Wörter nach der Strategie, die dir beim Schreiben hilft.") }}
+        <div class="word-bank">{% for item in items %}<span>{{ item.lemma }}</span>{% endfor %}</div>
+        <table class="sort-table">
+            <tr>
+                {% for column in columns %}
+                <th>{% if icons.get(column) %}<img src="{{ url_for('static', filename=icons[column]) }}" alt="">{% endif %}<br>{{ column }}</th>
+                {% endfor %}
+            </tr>
+            {% for _ in range([items | length, 6] | min) %}
+            <tr>{% for column in columns %}<td></td>{% endfor %}</tr>
+            {% endfor %}
+        </table>
+    </section>
+    <section class="sheet solution">
+        <h2>Lösung</h2>
+        <table class="sort-table">
+            <tr>{% for column in columns %}<th>{{ column }}</th>{% endfor %}</tr>
+            <tr>{% for column in columns %}<td>{% for item in items if item.main_category == column %}{{ item.lemma }}<br>{% endfor %}</td>{% endfor %}</tr>
+        </table>
+    </section>
+
+    {% elif kind == "diktat" %}
+    <section class="sheet">
+        <h1>{{ word_list.title }} – Diktat</h1>
+        <p>Für die Lehrkraft: Beispielsätze aus dem Wörterbuch zu jedem Lernwort.</p>
+        <ol class="dictation">
+            {% for item in items if item.sentence %}<li>{{ item.sentence }}</li>{% endfor %}
+        </ol>
+    </section>
+    {% endif %}
+</body>
+</html>

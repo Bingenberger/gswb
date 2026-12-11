@@ -160,6 +160,7 @@ def word_list_edit(token):
         share_url=share_url,
         edit_url=_public_url("main.word_list_edit", token=token),
         qr_svg=_qr_svg(share_url),
+        material_types=MATERIAL_TYPES,
         max_words=MAX_WORDS,
     )
 
@@ -194,6 +195,109 @@ def api_word_list(public_id):
             for c in cards if not c["missing"]
         ],
     })
+
+
+# --- Material fuer Lehrkraefte ------------------------------------------------------
+
+MATERIAL_TYPES = {
+    "wortkarten": "Wortkarten",
+    "silben": "Silbenbögen zeichnen",
+    "luecken": "Lückenwörter mit Lösung",
+    "sortieren": "Nach Strategien sortieren",
+    "diktat": "Diktat (Beispielsätze)",
+}
+
+
+@bp.route("/liste/<public_id>/material/<kind>")
+def word_list_material(public_id, kind):
+    if kind not in MATERIAL_TYPES:
+        return render_template("404.html", lemma=kind), 404
+    word_list = current_app.extensions["word_list_store"].get_by_public_id(public_id)
+    if not word_list:
+        return render_template("404.html", lemma="Wortliste"), 404
+    service = current_app.extensions["exercise_service"]
+    items = service.build_items(service.words_for_lemmas(word_list["lemmas"]), limit=None)
+    for item in items:
+        gap = item["gap"]
+        item["main_category"] = gap["category"] if gap else (item["categories"][0] if item["categories"] else "Mitsprechwort")
+    columns = []
+    for item in items:
+        if item["main_category"] not in columns:
+            columns.append(item["main_category"])
+    return render_template(
+        "material.html",
+        word_list=word_list,
+        items=items,
+        kind=kind,
+        kind_label=MATERIAL_TYPES[kind],
+        columns=columns,
+        icons=SPELLING_CATEGORY_ICONS,
+    )
+
+
+# --- Fehler melden ---------------------------------------------------------------------
+
+REPORT_KINDS = {
+    "schreibung": "Schreibung oder Silben",
+    "erklaerung": "Erklärung oder Beispielsatz",
+    "strategie": "Rechtschreibstrategie",
+    "wortfamilie": "Wortfamilie oder Wortfeld",
+    "grammatik": "Grammatische Formen",
+    "uebersetzung": "Übersetzung",
+    "bild": "Bild oder Ton",
+    "sonstiges": "Sonstiges",
+}
+MAX_REPORTS_PER_SESSION = 10
+
+
+@bp.route("/word/<lemma>/melden", methods=["GET", "POST"])
+def word_report(lemma):
+    from flask import session
+
+    from .db import get_connection
+
+    repository = current_app.extensions["word_repository"]
+    word = repository.get_word_by_lemma(lemma)
+    if not word:
+        return render_template("404.html", lemma=lemma), 404
+    sent = False
+    if request.method == "POST":
+        check_csrf()
+        kind = request.form.get("kind", "")
+        message = " ".join(request.form.get("message", "").split())[:500]
+        # Honeypot-Feld: Menschen lassen es leer, einfache Bots fuellen es aus.
+        if request.form.get("website"):
+            sent = True
+        elif kind in REPORT_KINDS and message and session.get("reports_sent", 0) < MAX_REPORTS_PER_SESSION:
+            import datetime
+
+            with get_connection(current_app.config["DATABASE"]) as connection:
+                connection.execute(
+                    "INSERT INTO word_reports (lemma, kind, message, created_at) VALUES (?, ?, ?, ?)",
+                    (word["lemma"], kind, message, datetime.datetime.now().isoformat(timespec="minutes")),
+                )
+            session["reports_sent"] = session.get("reports_sent", 0) + 1
+            sent = True
+        else:
+            flash("Bitte wähle aus, was nicht stimmt, und beschreibe es kurz.")
+    return render_template("word_report.html", word=word, kinds=REPORT_KINDS, sent=sent)
+
+
+@bp.route("/review/meldungen", methods=["GET", "POST"])
+def review_reports():
+    from .db import get_connection
+
+    with get_connection(current_app.config["DATABASE"]) as connection:
+        if request.method == "POST":
+            report_id = request.form.get("id", type=int)
+            if request.form.get("action") == "delete":
+                connection.execute("DELETE FROM word_reports WHERE id = ?", (report_id,))
+            else:
+                connection.execute("UPDATE word_reports SET done = 1 - done WHERE id = ?", (report_id,))
+            return redirect(url_for("main.review_reports", alle=request.args.get("alle")))
+        query = "SELECT * FROM word_reports" + ("" if request.args.get("alle") else " WHERE done = 0")
+        reports = [dict(r) for r in connection.execute(query + " ORDER BY created_at DESC").fetchall()]
+    return render_template("review_reports.html", reports=reports, kinds=REPORT_KINDS, show_all=bool(request.args.get("alle")))
 
 
 # --- Uebungen -------------------------------------------------------------------------

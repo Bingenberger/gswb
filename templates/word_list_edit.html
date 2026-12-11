@@ -24,6 +24,16 @@
     </section>
 
     <section class="card detail-card">
+        <h2>Material zum Ausdrucken</h2>
+        <p class="muted-hint">Öffnet eine Druckansicht. Im Druckdialog können Sie auch „Als PDF speichern“ wählen.</p>
+        <nav class="level-filter">
+            {% for key, label in material_types.items() %}
+            <a class="level-pill" href="{{ url_for('main.word_list_material', public_id=word_list.public_id, kind=key) }}" target="_blank">{{ label }}</a>
+            {% endfor %}
+        </nav>
+    </section>
+
+    <section class="card detail-card">
         <h2>Liste bearbeiten</h2>
         <form class="word-list-form" method="post">
             <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">

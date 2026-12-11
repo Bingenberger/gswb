@@ -91,3 +91,7 @@ Optional word fields: `klassenstufe` ("1/2" or "3/4", an estimate by this projec
 Teacher word lists: tables `word_lists`/`word_list_items` (not touched by `clear_tables`), service `services/word_list_store.py`, routes `/liste/neu`, `/liste/bearbeiten/<token>` (only a SHA-256 hash of the token is stored), `/liste/<public_id>`, `/api/liste/<public_id>`. Forms use the shared CSRF helpers from `editor_auth.py`. QR codes via `segno`.
 
 Exercises: `services/exercise_service.py` builds gap tasks per spelling category (`build_gap`, order `GAP_RULES`, skips double consonants at morpheme boundaries via known words/stems), route `/ueben?liste=…|kategorie=…&stufe=…&modus=luecke|merken|silben`, front end `static/js/ueben.js` (textContent only, nothing stored).
+
+Printable material: route `/liste/<public_id>/material/<kind>` (`MATERIAL_TYPES`: wortkarten, silben, luecken, sortieren, diktat), template `templates/material.html` (standalone page, own `static/css/material.css` with `@page A4`), items from `ExerciseService.build_items(..., limit=None)`.
+
+Error reports: table `word_reports` (lemma, kind, message, created_at, done); public form `/word/<lemma>/melden` (CSRF via `check_csrf`, honeypot field `website`, `MAX_REPORTS_PER_SESSION`), review list `/review/meldungen` behind the editor login (`?alle=1` shows closed ones).

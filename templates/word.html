@@ -311,5 +311,9 @@
         <p class="muted">Für dieses Wort sind noch keine Formen hinterlegt.</p>
         {% endif %}
     </section>
+
+    <p class="word-report-link">
+        <a href="{{ url_for('main.word_report', lemma=word.lemma) }}">Stimmt hier etwas nicht? Fehler melden</a>
+    </p>
 </article>
 {% endblock %}
