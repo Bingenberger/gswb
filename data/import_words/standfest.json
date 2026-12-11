@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "stand",
+    "steh",
     "fest"
   ],
   "bild_datei": "standfest.webp",
@@ -43,24 +43,20 @@
       "target_lemma": "fest"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "stabil"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "sicher"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "mutig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "stabil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tapfer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stark"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sicher"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Apfel",
-    "Mus"
+    "apfel",
+    "mus"
   ],
   "bild_datei": "Apfelmus.webp",
   "audio_datei": "Apfelmus.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Marmelade"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kompott"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Schaum"
+    "schaum"
   ],
   "bild_datei": "schäumen.webp",
   "audio_datei": "schäumen.mp3",
@@ -68,20 +68,16 @@
       "target_lemma": "schaumig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "blubbern"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "sprudeln"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "waschen"
+      "target_lemma": "brodeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "brodeln"
+      "relation_type": "synonym",
+      "target_lemma": "blubbern"
     }
   ],
   "fehlschreibungen": [

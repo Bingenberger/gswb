@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "früh",
-    "Stück"
+    "stück"
   ],
   "bild_datei": "Frühstück.webp",
   "audio_datei": "Frühstück.mp3",
@@ -59,19 +59,11 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "Stück"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "frühstücken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mittagessen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abendbrot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mahlzeit"
     }
   ],
   "fehlschreibungen": [

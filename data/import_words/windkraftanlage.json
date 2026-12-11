@@ -9,9 +9,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wind",
-    "Kraft",
-    "Anlage"
+    "wind",
+    "kraft",
+    "anlage"
   ],
   "bild_datei": "Windkraftanlage.webp",
   "audio_datei": "Windkraftanlage.mp3",
@@ -45,14 +45,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Anlage"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Solaranlage"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
     },
     {
       "relation_type": "synonym",

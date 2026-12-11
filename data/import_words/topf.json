@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Topf"
+    "topf"
   ],
   "bild_datei": "Topf.webp",
   "audio_datei": "Topf.mp3",
@@ -38,18 +38,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Kochtopf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfanne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Deckel"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Kochtopf"
     }
   ],

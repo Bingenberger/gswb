@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "fließ",
-    "fluss"
+    "fließ"
   ],
   "bild_datei": "Fluss.webp",
   "audio_datei": "Fluss.mp3",
@@ -61,8 +60,8 @@
       "target_lemma": "Flüssigkeit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Strom"
+      "relation_type": "word_family",
+      "target_lemma": "Flussbett"
     },
     {
       "relation_type": "word_field",
@@ -70,11 +69,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "See"
+      "target_lemma": "Strom"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ufer"
+      "relation_type": "synonym",
+      "target_lemma": "Strom"
     }
   ],
   "fehlschreibungen": [

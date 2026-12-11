@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stecken",
-    "bleiben"
+    "steck",
+    "bleib"
   ],
   "bild_datei": "steckenbleiben.webp",
   "audio_datei": "steckenbleiben.mp3",
@@ -43,24 +43,16 @@
       "target_lemma": "bleiben"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "stocken"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "hängenbleiben"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "feststecken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stocken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufhören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nicht weiterkommen"
     }
   ],
   "grammatische_formen": {

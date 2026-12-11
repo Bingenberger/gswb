@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schwärm"
+    "schwarm"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -67,24 +67,20 @@
       "target_lemma": "Schwärmer"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Begeisterung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bewunderung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Begeisterung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Verliebtheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Liebe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefühl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bewunderung"
     }
   ]
 }

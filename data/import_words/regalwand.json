@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Regal",
-    "Wand"
+    "regal",
+    "wand"
   ],
   "bild_datei": "Regalwand.webp",
   "audio_datei": "Regalwand.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bücherregal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schrank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zimmer"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "weiß",
-    "Hai"
+    "hai"
   ],
   "bild_datei": "Weißer Hai.webp",
   "audio_datei": "Weißer Hai.mp3",
@@ -32,20 +32,7 @@
       "translation": "القرش الأبيض الكبير"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hai"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Raubfisch"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Weiße Hai",

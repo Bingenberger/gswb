@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Dreck"
+    "dreck"
   ],
   "bild_datei": "Dreck.webp",
   "audio_datei": "Dreck.mp3",
@@ -37,7 +37,7 @@
       "target_lemma": "dreckig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schmutz"
     },
     {
@@ -49,8 +49,8 @@
       "target_lemma": "Staub"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Erde"
+      "relation_type": "synonym",
+      "target_lemma": "Schmutz"
     }
   ],
   "grammatische_formen": {

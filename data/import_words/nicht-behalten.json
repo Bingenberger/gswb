@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "halt",
-    "behalten"
+    "halt"
   ],
   "bild_datei": "nicht behalten.webp",
   "audio_datei": "nicht behalten.mp3",
@@ -42,10 +41,6 @@
       "target_lemma": "halten"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "vergessen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "zurückgeben"
     },
@@ -55,6 +50,10 @@
     },
     {
       "relation_type": "word_field",
+      "target_lemma": "vergessen"
+    },
+    {
+      "relation_type": "synonym",
       "target_lemma": "vergessen"
     }
   ],

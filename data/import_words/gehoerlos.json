@@ -46,20 +46,16 @@
       "target_lemma": "Gehör"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "taub"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "blind"
+      "target_lemma": "schwerhörig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gebärdensprache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Behinderung"
+      "relation_type": "synonym",
+      "target_lemma": "taub"
     }
   ],
   "fehlschreibungen": [

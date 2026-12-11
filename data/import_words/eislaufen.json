@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Eis",
-    "laufen"
+    "eis",
+    "lauf"
   ],
   "bild_datei": "eislaufen.webp",
   "audio_datei": "eislaufen.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlittschuh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winter"
     },
     {
       "relation_type": "synonym",

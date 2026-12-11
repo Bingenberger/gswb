@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "ampel"
+  ],
   "bild_datei": "Ampel.webp",
   "audio_datei": "Ampel.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "إشارة المرور"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zebrastreifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkehr"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Ampel",

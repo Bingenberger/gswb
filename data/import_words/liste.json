@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "list"
+    "liste"
   ],
   "bild_datei": "Liste.webp",
   "audio_datei": "Liste.mp3",
@@ -43,18 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Aufzählung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tabelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Notiz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zettel"
     }
   ],
   "grammatische_formen": {

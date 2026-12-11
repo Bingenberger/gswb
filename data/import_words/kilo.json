@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kilo"
+    "kilo"
   ],
   "bild_datei": "Kilo.webp",
   "audio_datei": "Kilo.mp3",
@@ -35,18 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kilogramm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gramm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gewicht"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Siren"
+    "sirene"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -56,18 +56,5 @@
       "translation": "صفارة إنذار"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Alarm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenwagen"
-    }
-  ]
+  "beziehungen": []
 }

@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "tracht",
     "betracht"
   ],
   "bild_datei": "betrachten.webp",
@@ -42,20 +41,24 @@
       "target_lemma": "Betrachter"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "anschauen"
+      "relation_type": "word_field",
+      "target_lemma": "sehen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "ansehen"
+      "relation_type": "word_field",
+      "target_lemma": "anschauen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "beobachten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "untersuchen"
+      "relation_type": "synonym",
+      "target_lemma": "anschauen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "ansehen"
     }
   ],
   "grammatische_formen": {

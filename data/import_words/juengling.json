@@ -61,20 +61,16 @@
       "target_lemma": "Jugend"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "Junge"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "Jugendlicher"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Mädchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jugend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erwachsener"
+      "relation_type": "synonym",
+      "target_lemma": "Jugendlicher"
     }
   ],
   "fehlschreibungen": [

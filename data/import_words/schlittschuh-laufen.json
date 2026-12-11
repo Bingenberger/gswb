@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schlitt",
-    "Schuh",
+    "schlitten",
+    "schuh",
     "lauf"
   ],
   "bild_datei": "Schlittschuh laufen.webp",
@@ -46,10 +46,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Eislaufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wintersport"
     },
     {
       "relation_type": "synonym",

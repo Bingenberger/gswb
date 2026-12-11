@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "setz",
-    "Satz"
+    "setz"
   ],
   "bild_datei": "besetzen.webp",
   "audio_datei": "besetzen.mp3",
@@ -70,24 +69,16 @@
       "target_lemma": "Besetzung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "reservieren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "belegen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "einnehmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reservieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sitzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "blockieren"
     }
   ],
   "fehlschreibungen": [

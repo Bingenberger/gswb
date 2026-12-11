@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Holz",
-    "unter"
+    "holz"
   ],
   "bild_datei": "Unterholz.webp",
   "audio_datei": "Unterholz.mp3",
@@ -36,18 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Holz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Busch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strauch"
     }
   ],
   "grammatische_formen": {

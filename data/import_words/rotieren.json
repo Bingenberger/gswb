@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "rotier",
-    "Rotation"
+    "rotier"
   ],
   "bild_datei": "rotieren.webp",
   "audio_datei": "rotieren.mp3",
@@ -39,15 +38,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "rotierend"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sich drehen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "kreisen"
+      "target_lemma": "Rotor"
     },
     {
       "relation_type": "word_field",
@@ -59,6 +50,14 @@
     },
     {
       "relation_type": "word_field",
+      "target_lemma": "kreisen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sich drehen"
+    },
+    {
+      "relation_type": "synonym",
       "target_lemma": "kreisen"
     }
   ],

@@ -9,8 +9,7 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Experte",
-    "Expertise"
+    "experte"
   ],
   "bild_datei": "Expertin.webp",
   "audio_datei": "Expertin.mp3",
@@ -40,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Expertise"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Fachfrau"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wissenschaftlerin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Forscherin"
     }
   ],
   "grammatische_formen": {

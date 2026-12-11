@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "setz",
-    "zusammen"
+    "setz"
   ],
   "bild_datei": "zusammensetzen.webp",
   "audio_datei": "zusammensetzen.mp3",
@@ -43,24 +42,20 @@
       "target_lemma": "Zusammensetzung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "zusammenbauen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zusammenfügen"
+      "relation_type": "word_field",
+      "target_lemma": "bauen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "basteln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "bauen"
+      "relation_type": "synonym",
+      "target_lemma": "zusammenbauen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Puzzle"
+      "relation_type": "synonym",
+      "target_lemma": "zusammenfügen"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,9 @@
     "Wort mit Kürzezeichen",
     "Merkwort mit ie"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "batterie"
+  ],
   "bild_datei": "Batterie.webp",
   "audio_datei": "Batterie.mp3",
   "uebersetzungen": [
@@ -30,20 +32,7 @@
       "translation": "بطارية"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Taschenlampe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ladegerät"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Batterie",

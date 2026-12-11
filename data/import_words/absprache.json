@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sprech",
-    "sprach"
+    "sprech"
   ],
   "bild_datei": "Absprache.webp",
   "audio_datei": "Absprache.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "Sprache"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Abmachung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Vereinbarung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Einigung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Versprechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gespräch"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zeit",
-    "Schrift"
+    "zeit",
+    "schreib"
   ],
   "bild_datei": "Zeitschrift.webp",
   "audio_datei": "Zeitschrift.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "Schrift"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Magazin"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Zeitung"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Buch"
+      "target_lemma": "Heft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Heft"
+      "relation_type": "synonym",
+      "target_lemma": "Magazin"
     }
   ],
   "grammatische_formen": {

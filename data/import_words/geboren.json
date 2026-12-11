@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "gebären",
-    "Geburt"
+    "gebär"
   ],
   "bild_datei": "geboren.webp",
   "audio_datei": "geboren.mp3",
@@ -40,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "gebären"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geburtstag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baby"
     },
     {
       "relation_type": "synonym",

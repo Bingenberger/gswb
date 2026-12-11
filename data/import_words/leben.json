@@ -34,19 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "leb"
+      "target_lemma": "lebendig"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Lebensmittel"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "wohnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "atmen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "existieren"
     }
   ],
   "grammatische_formen": {

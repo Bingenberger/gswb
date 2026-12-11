@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Preis",
-    "Etikett"
+    "preis",
+    "etikett"
   ],
   "bild_datei": "Preisetikett.webp",
   "audio_datei": "Preisetikett.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Etikett"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kassenzette"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schaufenster"
     },
     {
       "relation_type": "synonym",

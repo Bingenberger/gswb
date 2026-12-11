@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Feuer",
-    "Stein"
+    "feuer",
+    "stein"
   ],
   "bild_datei": "Feuerstein.webp",
   "audio_datei": "Feuerstein.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Funken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Steinzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lagerfeuer"
     }
   ],
   "grammatische_formen": {

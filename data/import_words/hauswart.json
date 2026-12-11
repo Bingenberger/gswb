@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Haus",
+    "haus",
     "wart"
   ],
   "bild_datei": "Hauswart.webp",
@@ -40,22 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hausmeister"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Hausmeister"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebäude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beruf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Bremse",
     "brems"
   ],
   "bild_datei": "bremsen.webp",
@@ -43,15 +42,19 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "fahren"
+      "target_lemma": "anhalten"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "anhalten"
+      "target_lemma": "stoppen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "anhalten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "stoppen"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "Spaß"
+    "spaß"
   ],
   "bild_datei": "Spaß.webp",
   "audio_datei": "Spaß.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Spaßvogel"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Freude"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Vergnügen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Freude"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Vergnügen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freude"
     }
   ],
   "grammatische_formen": {

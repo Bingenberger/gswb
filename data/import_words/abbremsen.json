@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bremsen",
-    "Bremse"
+    "brems"
   ],
   "bild_datei": "abbremsen.webp",
   "audio_datei": "abbremsen.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "Bremse"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "verlangsamen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "anhalten"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "fahren"
+      "target_lemma": "anhalten"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "stoppen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "beschleunigen"
+      "relation_type": "synonym",
+      "target_lemma": "verlangsamen"
     }
   ],
   "grammatische_formen": {

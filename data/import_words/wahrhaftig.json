@@ -43,23 +43,19 @@
       "target_lemma": "Wahrheit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ehrlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "aufrichtig"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "ehrlich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "treu"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "aufrichtig"
     }
   ],

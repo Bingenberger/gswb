@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Fisch"
+    "fisch"
   ],
   "bild_datei": "Fischer.webp",
   "audio_datei": "Fischer.mp3",
@@ -58,18 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "fischen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Angel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Netz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Boot"
     }
   ],
   "fehlschreibungen": [

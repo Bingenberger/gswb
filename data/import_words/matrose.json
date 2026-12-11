@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Matros-"
+    "matrose"
   ],
   "bild_datei": "Matrose.webp",
   "audio_datei": "Matrose.mp3",
@@ -32,18 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Matrosen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kapitän"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiff"
-    },
     {
       "relation_type": "synonym",
       "target_lemma": "Seemann"

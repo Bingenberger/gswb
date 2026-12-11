@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "foto",
-    "fotograf"
+    "foto"
   ],
   "bild_datei": "Fotograf.webp",
   "audio_datei": "Fotograf.mp3",
@@ -44,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Fotografie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kamera"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bild"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Bildmacher"
     }
   ],
   "grammatische_formen": {

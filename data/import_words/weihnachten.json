@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "weihn",
-    "Nacht"
+    "weih",
+    "nacht"
   ],
   "bild_datei": "Weihnachten.webp",
   "audio_datei": "Weihnachten.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Weihnachtsbaum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Advent"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschenk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tannenbaum"
     }
   ],
   "fehlschreibungen": [

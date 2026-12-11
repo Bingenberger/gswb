@@ -10,8 +10,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "fahr",
-    "Rad"
+    "rad",
+    "fahr"
   ],
   "bild_datei": "Rad fahren.webp",
   "audio_datei": "Rad fahren.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Fahrrad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrrad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Helm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Radweg"
     },
     {
       "relation_type": "synonym",

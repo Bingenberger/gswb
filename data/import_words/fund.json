@@ -9,8 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "find",
-    "fund"
+    "find"
   ],
   "bild_datei": "Fund.webp",
   "audio_datei": "Fund.mp3",
@@ -46,20 +45,12 @@
       "target_lemma": "Fundort"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Entdeckung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schatz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Archäologie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausgrabung"
+      "relation_type": "synonym",
+      "target_lemma": "Entdeckung"
     }
   ],
   "grammatische_formen": {

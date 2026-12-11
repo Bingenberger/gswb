@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "stell",
-    "Platz"
+    "platz"
   ],
   "bild_datei": "Stellplatz.webp",
   "audio_datei": "Stellplatz.mp3",
@@ -64,10 +64,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Parkplatz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garage"
     },
     {
       "relation_type": "synonym",

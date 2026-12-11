@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Gewerbe"
+    "werb"
   ],
   "bild_datei": "gewerblich.webp",
   "audio_datei": "gewerblich.mp3",
@@ -37,20 +37,16 @@
       "target_lemma": "Gewerbe"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Gewerbetreibende"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "beruflich"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "kaufmännisch"
+      "target_lemma": "geschäftlich"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "beruflich"
+      "target_lemma": "geschäftlich"
     }
   ],
   "grammatische_formen": {

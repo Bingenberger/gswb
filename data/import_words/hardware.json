@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Bausteinwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "hardware"
+  ],
   "bild_datei": "Hardware.webp",
   "audio_datei": "Hardware.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "عتاد الحاسوب"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Software"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tastatur"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Hardware",

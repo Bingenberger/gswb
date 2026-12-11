@@ -11,8 +11,7 @@
   ],
   "wortfamilie_basen": [
     "wider",
-    "stand",
-    "stehen"
+    "steh"
   ],
   "bild_datei": "Widerstand.webp",
   "audio_datei": "Widerstand.mp3",
@@ -48,24 +47,20 @@
       "target_lemma": "standhalten"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gegenwehr"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Ablehnung"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Protest"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Mut"
+      "relation_type": "synonym",
+      "target_lemma": "Gegenwehr"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Kampf"
+      "relation_type": "synonym",
+      "target_lemma": "Ablehnung"
     }
   ],
   "grammatische_formen": {

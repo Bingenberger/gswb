@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "dauern",
-    "andauern"
+    "dauer"
   ],
   "bild_datei": "andauernd.webp",
   "audio_datei": "andauernd.mp3",
@@ -43,24 +42,20 @@
       "target_lemma": "andauern"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "immer"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "pausenlos"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ständig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "immer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "dauernd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "immerzu"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "pausenlos"
     }
   ],
   "grammatische_formen": {},

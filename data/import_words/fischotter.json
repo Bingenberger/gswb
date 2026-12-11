@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Fisch",
-    "Otter"
+    "fisch",
+    "otter"
   ],
   "bild_datei": "Fischotter.webp",
   "audio_datei": "Fischotter.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Otter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Biber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wassertier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fluss"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Garten"
+    "garten"
   ],
   "bild_datei": "Gärtner.webp",
   "audio_datei": "Gärtner.mp3",
@@ -58,18 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Gärtnerei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blume"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflanze"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Gartenpfleger"
     }
   ],
   "fehlschreibungen": [

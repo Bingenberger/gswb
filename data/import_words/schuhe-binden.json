@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schuh",
+    "schuh",
     "bind"
   ],
   "bild_datei": "Schuhe binden.webp",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "binden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schnürsenkel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schleife"
     },
     {
       "relation_type": "synonym",

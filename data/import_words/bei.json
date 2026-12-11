@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "bei"
+  ],
   "bild_datei": "bei.webp",
   "audio_datei": "bei.mp3",
   "uebersetzungen": [
@@ -37,10 +39,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "an"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "neben"
     }
   ],
   "grammatische_formen": {},

@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "drei",
-    "Eck"
+    "ecke"
   ],
   "bild_datei": "Dreieck.webp",
   "audio_datei": "Dreieck.mp3",
@@ -40,7 +40,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Eck"
+      "target_lemma": "Ecke"
     },
     {
       "relation_type": "word_family",
@@ -53,10 +53,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Kreis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geometrie"
     }
   ],
   "grammatische_formen": {

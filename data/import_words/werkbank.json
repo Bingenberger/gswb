@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Werk",
-    "Bank"
+    "werk",
+    "bank"
   ],
   "bild_datei": "Werkbank.webp",
   "audio_datei": "Werkbank.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hammer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkstatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Säge"
     }
   ],
   "grammatische_formen": {

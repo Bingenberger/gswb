@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "bereit",
-    "Einsatz"
+    "setz",
+    "bereit"
   ],
   "bild_datei": "einsatzbereit.webp",
   "audio_datei": "einsatzbereit.mp3",
@@ -44,19 +44,7 @@
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "bereit"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "fertig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rettung"
     }
   ],
   "grammatische_formen": {

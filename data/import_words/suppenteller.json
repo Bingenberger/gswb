@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Suppe",
-    "Teller"
+    "suppe",
+    "teller"
   ],
   "bild_datei": "Suppenteller.webp",
   "audio_datei": "Suppenteller.mp3",
@@ -64,14 +64,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Schüssel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Löffel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Essteller"
     }
   ],
   "fehlschreibungen": [

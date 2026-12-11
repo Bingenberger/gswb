@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "rein",
-    "reinigen"
+    "rein"
   ],
   "bild_datei": "Verunreinigung.webp",
   "audio_datei": "Verunreinigung.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "rein"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Verschmutzung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltverschmutzung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Müll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abfall"
+      "relation_type": "synonym",
+      "target_lemma": "Verschmutzung"
     }
   ],
   "grammatische_formen": {

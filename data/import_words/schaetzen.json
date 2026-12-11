@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "schätz"
+    "schatz"
   ],
   "bild_datei": "schätzen.webp",
   "audio_datei": "schätzen.mp3",
@@ -66,27 +66,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "geschätzt"
+      "target_lemma": "Schatz"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "raten"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "vermuten"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "überschlagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "messen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zählen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vergleichen"
+      "target_lemma": "vermuten"
     }
   ],
   "fehlschreibungen": [

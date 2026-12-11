@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Reagenz",
-    "Glas"
+    "reagenz",
+    "glas"
   ],
   "bild_datei": "Reagenzglas.webp",
   "audio_datei": "Reagenzglas.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Glas"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Labor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Experiment"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mikroskop"
     }
   ],
   "fehlschreibungen": [

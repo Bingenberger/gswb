@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "leuch"
+    "leucht"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -65,20 +65,16 @@
       "target_lemma": "Leuchter"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Lampe"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Licht"
+      "target_lemma": "Lampe"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Laterne"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Kerze"
+      "relation_type": "synonym",
+      "target_lemma": "Lampe"
     }
   ],
   "bild_datei": "Leuchte.webp",

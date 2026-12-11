@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zeit",
-    "Leiste"
+    "zeit",
+    "leiste"
   ],
   "bild_datei": "Zeitleiste.webp",
   "audio_datei": "Zeitleiste.mp3",
@@ -43,15 +43,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Kalender"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschichte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tabelle"
+      "target_lemma": "Zeitstrahl"
     }
   ],
   "grammatische_formen": {

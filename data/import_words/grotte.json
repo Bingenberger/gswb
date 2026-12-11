@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "grotte"
+  ],
   "bild_datei": "Grotte.webp",
   "audio_datei": "Grotte.mp3",
   "uebersetzungen": [
@@ -33,10 +35,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Höhle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Felsen"
     },
     {
       "relation_type": "synonym",

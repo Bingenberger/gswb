@@ -61,15 +61,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Blitz"
+      "target_lemma": "Flitzer"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "rasen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sausen"
+      "relation_type": "word_field",
+      "target_lemma": "gehen"
     },
     {
       "relation_type": "word_field",
@@ -77,11 +73,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "sprinten"
+      "target_lemma": "sausen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "huschen"
+      "relation_type": "synonym",
+      "target_lemma": "sausen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "rasen"
     }
   ],
   "fehlschreibungen": [

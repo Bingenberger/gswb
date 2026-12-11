@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Idol"
+    "idol"
   ],
   "bild_datei": "Idol.webp",
   "audio_datei": "Idol.mp3",
@@ -52,24 +52,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "idolisieren"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Vorbild"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Star"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fan"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bewunderung"
+      "relation_type": "synonym",
+      "target_lemma": "Vorbild"
     }
   ],
   "fehlschreibungen": [

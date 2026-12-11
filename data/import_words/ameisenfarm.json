@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ameise",
-    "Farm"
+    "ameise",
+    "farm"
   ],
   "bild_datei": "Ameisenfarm.webp",
   "audio_datei": "Ameisenfarm.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Farm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ameisenbau"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Terrarium"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
     }
   ],
   "grammatische_formen": {

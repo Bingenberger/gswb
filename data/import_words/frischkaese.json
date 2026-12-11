@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "frisch",
-    "Käse"
+    "käse"
   ],
   "bild_datei": "Frischkäse.webp",
   "audio_datei": "Frischkäse.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Käse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Butter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Quark"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Joghurt"
     }
   ],
   "grammatische_formen": {

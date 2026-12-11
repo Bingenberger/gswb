@@ -11,8 +11,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Tee",
-    "Kanne"
+    "tee",
+    "kanne"
   ],
   "bild_datei": "Teekanne.webp",
   "audio_datei": "Teekanne.mp3",
@@ -61,14 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kanne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tasse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasserkocher"
     },
     {
       "relation_type": "word_field",

@@ -35,23 +35,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "stehlen"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Diebstahl"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Polizei"
+      "relation_type": "word_family",
+      "target_lemma": "Diebin"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Strafe"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Räuber"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Einbrecher"
     }
   ],
   "grammatische_formen": {

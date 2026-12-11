@@ -65,24 +65,16 @@
       "target_lemma": "Beweis"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Tipp"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Tipp"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Zeichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erklärung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachricht"
     }
   ],
   "bild_datei": "Hinweis.webp",

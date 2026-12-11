@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "säen",
-    "Saat"
+    "sä"
   ],
   "bild_datei": "Samen.webp",
   "audio_datei": "Samen.mp3",
@@ -61,20 +60,8 @@
       "target_lemma": "Saat"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Pflanze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Korn"
-    },
-    {
       "relation_type": "synonym",
-      "target_lemma": "Keim"
+      "target_lemma": "Korn"
     }
   ],
   "fehlschreibungen": [

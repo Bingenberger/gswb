@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "geben",
-    "rück"
+    "geb"
   ],
   "bild_datei": "zurückgeben.webp",
   "audio_datei": "zurückgeben.mp3",
@@ -43,24 +42,12 @@
       "target_lemma": "Rückgabe"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "zurückbringen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zurücklegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ausleihen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "leihen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "abgeben"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "zurückbringen"
     }
   ],
   "grammatische_formen": {

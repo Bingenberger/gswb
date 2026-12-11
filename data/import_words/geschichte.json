@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schehen",
-    "geschehen"
+    "gescheh"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -69,7 +68,7 @@
       "target_lemma": "Geschehnis"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Erzählung"
     },
     {
@@ -77,12 +76,8 @@
       "target_lemma": "Märchen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Buch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
+      "relation_type": "synonym",
+      "target_lemma": "Erzählung"
     }
   ]
 }

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Auge",
-    "binden"
+    "auge",
+    "bind"
   ],
   "bild_datei": "Augenbinde.webp",
   "audio_datei": "Augenbinde.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "binden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verband"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tuch"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Schlafmaske"
     }
   ],
   "fehlschreibungen": [

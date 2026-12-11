@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Sekunde",
-    "zeigen"
+    "sekunde",
+    "zeig"
   ],
   "bild_datei": "Sekundenzeiger.webp",
   "audio_datei": "Sekundenzeiger.mp3",
@@ -67,10 +67,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Stundenzeiger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Uhr"
     }
   ],
   "fehlschreibungen": [

@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "tragen",
-    "zusammen"
+    "trag"
   ],
   "bild_datei": "zusammentragen.webp",
   "audio_datei": "zusammentragen.mp3",
@@ -70,24 +69,16 @@
       "target_lemma": "Träger"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "einsammeln"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "sammeln"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "anhäufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "einsammeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stapeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufräumen"
     }
   ],
   "fehlschreibungen": [

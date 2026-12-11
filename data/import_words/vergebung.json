@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "geben",
-    "vergeben"
+    "geb"
   ],
   "bild_datei": "Vergebung.webp",
   "audio_datei": "Vergebung.mp3",
@@ -39,11 +38,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "vergab"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Verzeihung"
+      "target_lemma": "geben"
     },
     {
       "relation_type": "word_field",
@@ -54,8 +49,8 @@
       "target_lemma": "Versöhnung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Friede"
+      "relation_type": "synonym",
+      "target_lemma": "Verzeihung"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Marder"
+    "marder"
   ],
   "bild_datei": "Marder.webp",
   "audio_datei": "Marder.mp3",
@@ -31,20 +31,7 @@
       "translation": "ابن عرس"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fuchs"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wiesel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Iltis"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Marder",

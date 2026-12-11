@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Rasse"
+    "rasse"
   ],
   "bild_datei": "Rasse.webp",
   "audio_datei": "Rasse.mp3",
@@ -42,11 +42,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Hund"
+      "target_lemma": "Art"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Tier"
+      "target_lemma": "Sorte"
     },
     {
       "relation_type": "synonym",

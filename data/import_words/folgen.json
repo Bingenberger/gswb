@@ -38,11 +38,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Folger"
+      "target_lemma": "folgsam"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "folgsam"
+      "relation_type": "word_field",
+      "target_lemma": "begleiten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "nachgehen"
     },
     {
       "relation_type": "synonym",
@@ -51,18 +55,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "hinterhergehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "begleiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "führen"
     }
   ],
   "grammatische_formen": {

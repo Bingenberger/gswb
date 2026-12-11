@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "statten",
-    "Statt"
+    "statt"
   ],
   "bild_datei": "Ausstattung.webp",
   "audio_datei": "Ausstattung.mp3",
@@ -68,18 +67,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Ausrüstung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Möbel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gerät"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Hase",
-    "Ostern"
+    "hase",
+    "ostern"
   ],
   "bild_datei": "Osterhase.webp",
   "audio_datei": "Osterhase.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Ostern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Osterei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Osternest"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frühling"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Feuer",
-    "Salamander"
+    "feuer",
+    "salamander"
   ],
   "bild_datei": "Feuersalamander.webp",
   "audio_datei": "Feuersalamander.mp3",
@@ -34,16 +34,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Molch"
+      "relation_type": "word_family",
+      "target_lemma": "Feuer"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Frosch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lurch"
+      "relation_type": "word_family",
+      "target_lemma": "Salamander"
     }
   ],
   "grammatische_formen": {

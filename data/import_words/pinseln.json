@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Pinsel"
+    "pinsel"
   ],
   "bild_datei": "pinseln.webp",
   "audio_datei": "pinseln.mp3",
@@ -68,10 +68,6 @@
       "target_lemma": "Pinselstrich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "malen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "zeichnen"
     },
@@ -82,6 +78,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "streichen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "malen"
     }
   ],
   "fehlschreibungen": [

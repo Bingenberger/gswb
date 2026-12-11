@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kleid",
-    "falten"
+    "kleid",
+    "falt"
   ],
   "bild_datei": "Kleidung falten.webp",
   "audio_datei": "Kleidung falten.mp3",
@@ -42,12 +42,8 @@
       "target_lemma": "Falte"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wäsche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haushalt"
+      "relation_type": "word_family",
+      "target_lemma": "falten"
     },
     {
       "relation_type": "synonym",

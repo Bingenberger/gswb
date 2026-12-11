@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Flaum"
+    "flausch"
   ],
   "bild_datei": "flauschig.webp",
   "audio_datei": "flauschig.mp3",
@@ -34,8 +34,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Flaum"
+      "relation_type": "word_field",
+      "target_lemma": "weich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "kuschelig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "zart"
     },
     {
       "relation_type": "synonym",
@@ -44,18 +52,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "kuschelig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "samtig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zart"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fluffig"
     }
   ],
   "grammatische_formen": {

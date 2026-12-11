@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "zeichen",
-    "zeichn"
+    "zeichen"
   ],
   "bild_datei": "Zeichner.webp",
   "audio_datei": "Zeichner.mp3",
@@ -42,20 +41,8 @@
       "target_lemma": "Zeichnung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Künstler"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Maler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pinsel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Skizze"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fühlen",
-    "Gefühl"
+    "fühl"
   ],
   "bild_datei": "gefühllos.webp",
   "audio_datei": "gefühllos.mp3",
@@ -43,20 +42,24 @@
       "target_lemma": "Gefühl"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "kalt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "herzlos"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gleichgültig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "herzlos"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "kalt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "grausam"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gleichgültig"
     }
   ],
   "grammatische_formen": {

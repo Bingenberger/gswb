@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Strom",
-    "Mast"
+    "strom",
+    "mast"
   ],
   "bild_datei": "Strommast.webp",
   "audio_datei": "Strommast.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mast"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stromleitung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kraftwerk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kabel"
     }
   ],
   "grammatische_formen": {

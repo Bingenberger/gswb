@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Tier"
+    "tier"
   ],
   "bild_datei": "Tiere.webp",
   "audio_datei": "Tiere.mp3",
@@ -43,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tierpark"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zoo"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Natur"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Lebewesen"
     }
   ],
   "grammatische_formen": {

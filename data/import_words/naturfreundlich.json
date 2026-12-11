@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Natur",
-    "Freund"
+    "natur",
+    "freund"
   ],
   "bild_datei": "naturfreundlich.webp",
   "audio_datei": "naturfreundlich.mp3",
@@ -42,10 +42,6 @@
       "target_lemma": "Freund"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "umweltfreundlich"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "nachhaltig"
     },
@@ -56,6 +52,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "ökologisch"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "umweltfreundlich"
     }
   ],
   "grammatische_formen": {

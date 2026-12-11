@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Feld",
-    "Maus"
+    "feld",
+    "maus"
   ],
   "bild_datei": "Feldmaus.webp",
   "audio_datei": "Feldmaus.mp3",
@@ -60,22 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Feld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wühlmaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hamster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Igel"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Wühlmaus"
     }
   ],
   "fehlschreibungen": [

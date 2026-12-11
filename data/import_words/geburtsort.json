@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Geburt",
-    "Ort"
+    "gebär",
+    "ort"
   ],
   "bild_datei": "Geburtsort.webp",
   "audio_datei": "Geburtsort.mp3",
@@ -62,15 +62,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Geburtstag"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Heimatort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausweis"
     }
   ],
   "fehlschreibungen": [

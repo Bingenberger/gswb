@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Fisch",
-    "Netz"
+    "fisch",
+    "netz"
   ],
   "bild_datei": "Fischernetz.webp",
   "audio_datei": "Fischernetz.mp3",
@@ -62,16 +62,8 @@
       "target_lemma": "Netz"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Fischer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Angel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
     }
   ],
   "fehlschreibungen": [

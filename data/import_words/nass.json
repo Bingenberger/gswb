@@ -46,20 +46,12 @@
       "target_lemma": "nässen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "feucht"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Regen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfütze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "trocken"
+      "relation_type": "synonym",
+      "target_lemma": "feucht"
     }
   ],
   "fehlschreibungen": [

@@ -42,16 +42,8 @@
       "target_lemma": "Entdecker"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "finden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufspüren"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "forschen"
+      "target_lemma": "finden"
     },
     {
       "relation_type": "word_field",
@@ -60,6 +52,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "suchen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "finden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "aufspüren"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Kante"
+    "kant"
   ],
   "grammatische_formen": {
     "positiv": "kantig",
@@ -30,23 +30,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Kanten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "eckig"
+      "target_lemma": "kanten"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "rund"
+      "target_lemma": "eckig"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "spitz"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "glatt"
+      "relation_type": "synonym",
+      "target_lemma": "eckig"
     }
   ],
   "uebersetzungen": [

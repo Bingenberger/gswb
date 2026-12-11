@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kuchen",
-    "Teller"
+    "kuchen",
+    "teller"
   ],
   "bild_datei": "Kuchenteller.webp",
   "audio_datei": "Kuchenteller.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Teller"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tortenteller"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dessertteller"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kuchengabel"
     }
   ],
   "fehlschreibungen": [

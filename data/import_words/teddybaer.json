@@ -11,7 +11,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Bär"
+    "teddy",
+    "bär"
   ],
   "bild_datei": "Teddybär.webp",
   "audio_datei": "Teddybär.mp3",
@@ -36,15 +37,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Teddy"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Bär"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Kuscheltier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spielzeug"
     }
   ],
   "grammatische_formen": {

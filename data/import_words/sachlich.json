@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Sache"
+    "sache"
   ],
   "bild_datei": "sachlich.webp",
   "audio_datei": "sachlich.mp3",
@@ -41,20 +41,16 @@
       "target_lemma": "Sachlichkeit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "neutral"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "ruhig"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "fair"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "vernünftig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "neutral"
     }
   ],
   "grammatische_formen": {

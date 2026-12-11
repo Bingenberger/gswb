@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kanal"
+    "kanal"
   ],
   "bild_datei": "Kanal.webp",
   "audio_datei": "Kanal.mp3",
@@ -54,14 +54,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Fluss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hafen"
     }
   ],
   "fehlschreibungen": [

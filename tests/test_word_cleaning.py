@@ -58,6 +58,19 @@ class WordCleaningTest(unittest.TestCase):
         cleaned, _ = clean_payload(payload)
         self.assertEqual(cleaned["beziehungen"], [{"relation_type": "word_field", "target_lemma": "Katze"}])
 
+    def test_family_targets_are_not_repeated_in_word_field_and_bases_are_lowercase(self):
+        payload = base_payload(beziehungen=[
+            {"relation_type": "word_family", "target_lemma": "Hündin"},
+            {"relation_type": "word_field", "target_lemma": "Hündin"},
+            {"relation_type": "synonym", "target_lemma": "Köter"},
+        ])
+        cleaned, _ = clean_payload(payload)
+        self.assertEqual(
+            [(r["relation_type"], r["target_lemma"]) for r in cleaned["beziehungen"]],
+            [("word_family", "Hündin"), ("synonym", "Köter")],
+        )
+        self.assertEqual(cleaned["wortfamilie_basen"], ["hund"])
+
     def test_clean_payload_is_idempotent(self):
         cleaned, _ = clean_payload(base_payload(fehlschreibungen=["Hund", "Hunt"]))
         _, changes = clean_payload(cleaned)

@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "fiktiv",
-    "Fiktion"
+    "fiktion"
   ],
   "bild_datei": "Fiktion.webp",
   "audio_datei": "Fiktion.mp3",
@@ -57,20 +56,16 @@
       "target_lemma": "fiktiv"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Erfindung"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Geschichte"
+      "target_lemma": "Erfindung"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Fantasie"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Roman"
+      "relation_type": "synonym",
+      "target_lemma": "Erfindung"
     }
   ],
   "fehlschreibungen": [

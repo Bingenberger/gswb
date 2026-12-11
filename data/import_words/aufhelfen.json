@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "helfen"
+    "helf"
   ],
   "bild_datei": "aufhelfen.webp",
   "audio_datei": "aufhelfen.mp3",
@@ -41,16 +41,12 @@
       "target_lemma": "Hilfe"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "hochhelfen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "unterstützen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "aufstehen"
+      "relation_type": "synonym",
+      "target_lemma": "hochhelfen"
     }
   ],
   "grammatische_formen": {

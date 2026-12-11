@@ -61,20 +61,12 @@
       "target_lemma": "sichern"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schutz"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gefahr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Helm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regel"
+      "relation_type": "synonym",
+      "target_lemma": "Schutz"
     }
   ],
   "fehlschreibungen": [

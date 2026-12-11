@@ -32,12 +32,20 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_family",
+      "target_lemma": "windig"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Windrad"
+    },
+    {
       "relation_type": "word_field",
       "target_lemma": "Sturm"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Regen"
+      "target_lemma": "Brise"
     },
     {
       "relation_type": "synonym",

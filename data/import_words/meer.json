@@ -32,20 +32,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "Ozean"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "See"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Welle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ozean"
+      "relation_type": "synonym",
+      "target_lemma": "See"
     }
   ],
   "uebersetzungen": [

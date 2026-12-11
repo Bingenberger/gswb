@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "handeln",
-    "Weise"
+    "handel",
+    "weise"
   ],
   "bild_datei": "Handlungsweise.webp",
   "audio_datei": "Handlungsweise.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "Handlung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Verhalten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Vorgehensweise"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Benehmen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Entscheidung"
+      "relation_type": "synonym",
+      "target_lemma": "Verhalten"
     }
   ],
   "grammatische_formen": {

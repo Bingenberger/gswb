@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schild",
-    "Zusatz"
+    "setz",
+    "schild"
   ],
   "bild_datei": "Zusatzschild.webp",
   "audio_datei": "Zusatzschild.mp3",
@@ -46,14 +46,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Verkehrsschild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straßenschild"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Ergänzungsschild"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "waag"
+    "waage"
   ],
   "bild_datei": "Waage.webp",
   "audio_datei": "Waage.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "abwägen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gewicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Messung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Messer"
     }
   ],
   "grammatische_formen": {

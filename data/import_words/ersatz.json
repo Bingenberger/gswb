@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "satz",
-    "setzen"
+    "setz"
   ],
   "bild_datei": "Ersatz.webp",
   "audio_datei": "Ersatz.mp3",
@@ -40,19 +39,11 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "setzen"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Ersatzteile"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Stellvertreter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reparatur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tausch"
     }
   ],
   "grammatische_formen": {

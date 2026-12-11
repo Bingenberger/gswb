@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "schalten"
+    "schalt"
   ],
   "bild_datei": "Schalter.webp",
   "audio_datei": "Schalter.mp3",
@@ -39,10 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schaltung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Steckdose"
     },
     {
       "relation_type": "word_field",

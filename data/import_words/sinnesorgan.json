@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Sinn",
-    "Organ"
+    "sinn",
+    "organ"
   ],
   "bild_datei": "Sinnesorgan.webp",
   "audio_datei": "Sinnesorgan.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Organ"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Auge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ohr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nase"
     }
   ],
   "grammatische_formen": {

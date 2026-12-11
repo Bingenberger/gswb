@@ -11,8 +11,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "zähl",
-    "erzähl"
+    "zahl"
   ],
   "bild_datei": "Erzähler.webp",
   "audio_datei": "Erzähler.mp3",
@@ -42,22 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Erzählung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Geschichtenerzähler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschichte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Buch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Autor"
     }
   ],
   "grammatische_formen": {

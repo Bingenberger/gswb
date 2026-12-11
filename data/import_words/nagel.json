@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Nagel"
+    "nagel"
   ],
   "bild_datei": "Nagel.webp",
   "audio_datei": "Nagel.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Nagelpflege"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hammer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schraube"
     },
     {
       "relation_type": "synonym",

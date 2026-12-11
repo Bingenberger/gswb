@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Wut"
+    "wut"
   ],
   "bild_datei": "wütend.webp",
   "audio_datei": "wütend.mp3",
@@ -47,24 +47,20 @@
       "target_lemma": "wüten"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "zornig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "ärgerlich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ärgerlich"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "sauer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "traurig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ängstlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fröhlich"
     }
   ],
   "fehlschreibungen": [

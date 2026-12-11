@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schutz",
-    "schütz"
+    "schutz"
   ],
   "bild_datei": "beschützen.webp",
   "audio_datei": "beschützen.mp3",
@@ -43,24 +42,24 @@
       "target_lemma": "Schutzhelm"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schützen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "verteidigen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "bewachen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "schützen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "bewachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "helfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "retten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verteidigen"
     }
   ],
   "grammatische_formen": {

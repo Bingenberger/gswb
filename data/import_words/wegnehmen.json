@@ -10,8 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "nehm",
-    "weg"
+    "nehm"
   ],
   "bild_datei": "wegnehmen.webp",
   "audio_datei": "wegnehmen.mp3",
@@ -70,14 +69,6 @@
       "target_lemma": "Wegnahme"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "entreißen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "abnehmen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "stehlen"
     },
@@ -86,8 +77,12 @@
       "target_lemma": "klauen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "zurückgeben"
+      "relation_type": "synonym",
+      "target_lemma": "entreißen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "abnehmen"
     }
   ],
   "fehlschreibungen": [

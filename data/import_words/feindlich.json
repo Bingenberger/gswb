@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Feind"
+    "feind"
   ],
   "bild_datei": "feindlich.webp",
   "audio_datei": "feindlich.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "Feindschaft"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "unfreundlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "feindselig"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "böse"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "gefährlich"
+      "target_lemma": "unfreundlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "feindselig"
     }
   ],
   "grammatische_formen": {

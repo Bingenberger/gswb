@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Grille"
+    "grille"
   ],
   "bild_datei": "Grille.webp",
   "audio_datei": "Grille.mp3",
@@ -31,20 +31,7 @@
       "translation": "جندب"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heuschrecke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zikade"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Grille",

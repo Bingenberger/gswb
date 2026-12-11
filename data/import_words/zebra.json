@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "zebra"
+  ],
   "bild_datei": "Zebra.webp",
   "audio_datei": "Zebra.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "حمار وحشي"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pferd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Löwe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Savanne"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Zebra",

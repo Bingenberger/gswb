@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Mensch"
+    "mensch"
   ],
   "bild_datei": "Menschen.webp",
   "audio_datei": "Menschen.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "menschlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesellschaft"
     },
     {
       "relation_type": "synonym",

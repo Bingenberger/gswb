@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Treppe",
-    "gehen"
+    "treppe",
+    "geh"
   ],
   "bild_datei": "Treppe hochgehen.webp",
   "audio_datei": "Treppe hochgehen.mp3",
@@ -43,20 +43,16 @@
       "target_lemma": "Treppe"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Treppe hinaufsteigen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Treppe hinuntergehen"
+      "target_lemma": "steigen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "klettern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "steigen"
+      "relation_type": "synonym",
+      "target_lemma": "Treppe hinaufsteigen"
     }
   ],
   "grammatische_formen": {

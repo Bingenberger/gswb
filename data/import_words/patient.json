@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Patient"
+    "patient"
   ],
   "bild_datei": "Patient.webp",
   "audio_datei": "Patient.mp3",
@@ -35,14 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Patientin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,6 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kosten",
     "kost"
   ],
   "bild_datei": "kostbar.webp",
@@ -35,23 +34,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Kosten"
+      "target_lemma": "kosten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "wertvoll"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "teuer"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "wertvoll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wertvoll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schatz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "selten"
     }
   ],
   "grammatische_formen": {

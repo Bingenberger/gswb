@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Zweifel"
+    "zweifel"
   ],
   "bild_datei": "zweifelnd.webp",
   "audio_datei": "zweifelnd.mp3",
@@ -45,24 +45,20 @@
       "target_lemma": "zweifelhaft"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "unsicher"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "nachdenklich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "unsicher"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "unschlüssig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "überlegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zögern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nachdenklich"
     }
   ],
   "grammatische_formen": {

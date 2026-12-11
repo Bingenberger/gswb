@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Welle",
-    "Sittich"
+    "welle",
+    "sittich"
   ],
   "bild_datei": "Wellensittich.webp",
   "audio_datei": "Wellensittich.mp3",
@@ -52,20 +52,7 @@
       "translation": "طائر الحب (البادجي)"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Papagei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Wellensitich",
     "Wellensittisch",

@@ -10,7 +10,6 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "kennen",
     "kenn"
   ],
   "bild_datei": "erkennen.webp",
@@ -43,20 +42,20 @@
       "target_lemma": "Erkenntnis"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wiedererkennen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "bemerken"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "sehen"
     },
     {
       "relation_type": "word_field",
+      "target_lemma": "bemerken"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "wahrnehmen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "bemerken"
     }
   ],
   "grammatische_formen": {

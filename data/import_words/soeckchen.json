@@ -11,7 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Socke"
+    "socke"
   ],
   "bild_datei": "Söckchen.webp",
   "audio_datei": "Söckchen.mp3",
@@ -59,19 +59,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Strumpf"
+      "target_lemma": "Socken"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Strumpf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schuh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kleidung"
     }
   ],
   "fehlschreibungen": [

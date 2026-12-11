@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Mechanik",
-    "Mechanismus"
+    "mechanik"
   ],
   "bild_datei": "mechanisch.webp",
   "audio_datei": "mechanisch.mp3",
@@ -44,14 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mechaniker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "elektrisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "automatisch"
     },
     {
       "relation_type": "synonym",

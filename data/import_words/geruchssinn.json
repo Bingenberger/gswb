@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Geruch",
-    "Sinn"
+    "riech",
+    "sinn"
   ],
   "bild_datei": "Geruchssinn.webp",
   "audio_datei": "Geruchssinn.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "riechen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Geschmackssinn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tastsinn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nase"
+      "relation_type": "word_family",
+      "target_lemma": "Sinn"
     }
   ],
   "grammatische_formen": {

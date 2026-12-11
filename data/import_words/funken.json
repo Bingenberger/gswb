@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Funk"
+    "funk"
   ],
   "bild_datei": "funken.webp",
   "audio_datei": "funken.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "senden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "empfangen"
     },
     {
       "relation_type": "synonym",

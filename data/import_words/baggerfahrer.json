@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Bagger",
-    "fahren"
+    "bagger",
+    "fahr"
   ],
   "bild_datei": "Baggerfahrer.webp",
   "audio_datei": "Baggerfahrer.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "fahren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baustelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauarbeiter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kran"
     }
   ],
   "grammatische_formen": {

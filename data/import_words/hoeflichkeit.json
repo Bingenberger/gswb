@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "höflich",
-    "Hof"
+    "hof"
   ],
   "bild_datei": "Höflichkeit.webp",
   "audio_datei": "Höflichkeit.mp3",
@@ -43,10 +42,6 @@
       "target_lemma": "unhöflich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Freundlichkeit"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Respekt"
     },
@@ -57,6 +52,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Rücksicht"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Freundlichkeit"
     }
   ],
   "grammatische_formen": {

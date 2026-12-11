@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "frieren",
-    "Schrank"
+    "frier",
+    "schrank"
   ],
   "bild_datei": "Gefrierschrank.webp",
   "audio_datei": "Gefrierschrank.mp3",
@@ -36,19 +36,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "frieren"
+      "target_lemma": "gefrieren"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "einfrieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kühlschrank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tiefkühltruhe"
+      "target_lemma": "Schrank"
     },
     {
       "relation_type": "synonym",

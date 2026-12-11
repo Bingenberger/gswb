@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "artikel"
+  ],
   "bild_datei": "Artikel.webp",
   "audio_datei": "Artikel.mp3",
   "uebersetzungen": [
@@ -31,16 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Nomen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pronomen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeitung"
+      "relation_type": "synonym",
+      "target_lemma": "Begleiter"
     }
   ],
   "grammatische_formen": {

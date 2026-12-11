@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Heim"
+    "heim"
   ],
   "bild_datei": "heimisch.webp",
   "audio_datei": "heimisch.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "vertraut"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "geborgen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "einheimisch"
     }
   ],
   "grammatische_formen": {

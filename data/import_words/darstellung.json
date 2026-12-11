@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stellen"
+    "stell"
   ],
   "bild_datei": "Darstellung.webp",
   "audio_datei": "Darstellung.mp3",
@@ -65,24 +65,12 @@
       "target_lemma": "Darsteller"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Beschreibung"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Abbildung"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Bild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufführung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erklärung"
+      "target_lemma": "Beschreibung"
     }
   ],
   "fehlschreibungen": [

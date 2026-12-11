@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Rücksicht",
-    "sehen"
+    "rück",
+    "seh"
   ],
   "bild_datei": "rücksichtsvoll.webp",
   "audio_datei": "rücksichtsvoll.mp3",
@@ -43,14 +43,6 @@
       "target_lemma": "rücksichtslos"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "fürsorglich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufmerksam"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "freundlich"
     },
@@ -61,6 +53,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "höflich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "fürsorglich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "aufmerksam"
     }
   ],
   "grammatische_formen": {

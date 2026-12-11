@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "groß",
-    "Teil"
+    "teil"
   ],
   "bild_datei": "Großteil.webp",
   "audio_datei": "Großteil.mp3",
@@ -62,7 +62,7 @@
       "target_lemma": "Teil"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Mehrheit"
     },
     {
@@ -70,12 +70,8 @@
       "target_lemma": "Menge"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Hälfte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Anteil"
+      "relation_type": "synonym",
+      "target_lemma": "Mehrheit"
     }
   ],
   "fehlschreibungen": [

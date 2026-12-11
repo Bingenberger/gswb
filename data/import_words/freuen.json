@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Freude",
-    "freuen"
+    "freu"
   ],
   "bild_datei": "freuen.webp",
   "audio_datei": "freuen.mp3",
@@ -42,20 +41,8 @@
       "target_lemma": "freudig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "sich erfreuen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lachen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "jubeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "staunen"
     }
   ],
   "grammatische_formen": {

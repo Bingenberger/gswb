@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "geben",
-    "Gabe"
+    "geb"
   ],
   "bild_datei": "Eingabe.webp",
   "audio_datei": "Eingabe.mp3",
@@ -44,14 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "eingeben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tastatur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
     },
     {
       "relation_type": "synonym",

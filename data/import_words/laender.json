@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Land"
+    "land"
   ],
   "bild_datei": "Länder.webp",
   "audio_datei": "Länder.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Landkarte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kontinent"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Staat"
     },
     {
       "relation_type": "synonym",

@@ -12,8 +12,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Erde",
-    "Mann"
+    "erde",
+    "mann"
   ],
   "bild_datei": "Erdmännchen.webp",
   "audio_datei": "Erdmännchen.mp3",
@@ -61,19 +61,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Männchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wüstentier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Säugetier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zoo"
+      "target_lemma": "Mann"
     }
   ],
   "fehlschreibungen": [

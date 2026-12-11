@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zeit"
+    "zeit"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -62,7 +62,7 @@
       "target_lemma": "Zeit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Pause"
     },
     {
@@ -70,8 +70,8 @@
       "target_lemma": "Erholung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
+      "relation_type": "synonym",
+      "target_lemma": "Pause"
     }
   ]
 }

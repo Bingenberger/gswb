@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Zahn"
+    "zahn"
   ],
   "bild_datei": "zahnig.webp",
   "audio_datei": "zahnig.mp3",
@@ -40,19 +40,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "zähnen"
+      "target_lemma": "gezahnt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "gezackt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "spitz"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "gezahnt"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "wiss",
-    "weis"
+    "wiss"
   ],
   "bild_datei": "wissen.webp",
   "audio_datei": "wissen.mp3",
@@ -40,22 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "wissentlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "kennen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lernen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verstehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erinnern"
     }
   ],
   "grammatische_formen": {

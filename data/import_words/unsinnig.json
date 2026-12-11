@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Sinn"
+    "sinn"
   ],
   "bild_datei": "unsinnig.webp",
   "audio_datei": "unsinnig.mp3",
@@ -48,24 +48,16 @@
       "target_lemma": "sinnlos"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "albern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sinnlos"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "dumm"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "verrückt"
+      "target_lemma": "albern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "merkwürdig"
+      "relation_type": "synonym",
+      "target_lemma": "albern"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "leid",
-    "leiden"
+    "leid"
   ],
   "bild_datei": "leiden.webp",
   "audio_datei": "leiden.mp3",
@@ -43,23 +42,11 @@
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "schmerzen"
+      "target_lemma": "ertragen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "dulden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schmerz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weinen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "traurig"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "ziehen",
-    "weg"
+    "zieh"
   ],
   "bild_datei": "wegziehen.webp",
   "audio_datei": "wegziehen.mp3",
@@ -70,24 +69,16 @@
       "target_lemma": "Umzug"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "umziehen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "umziehen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "fortziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "einziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "umziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umzug"
     }
   ],
   "fehlschreibungen": [

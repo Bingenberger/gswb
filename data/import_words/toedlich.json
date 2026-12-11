@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Tod"
+    "tod"
   ],
   "bild_datei": "tödlich.webp",
   "audio_datei": "tödlich.mp3",
@@ -43,20 +43,12 @@
       "target_lemma": "töten"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "lebensbedrohlich"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "gefährlich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unfall"
+      "relation_type": "synonym",
+      "target_lemma": "lebensbedrohlich"
     }
   ],
   "grammatische_formen": {

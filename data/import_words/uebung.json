@@ -38,11 +38,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "geübt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Training"
+      "target_lemma": "Übungsaufgabe"
     },
     {
       "relation_type": "word_field",
@@ -50,11 +46,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Lernen"
+      "target_lemma": "Training"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
+      "relation_type": "synonym",
+      "target_lemma": "Training"
     }
   ],
   "grammatische_formen": {

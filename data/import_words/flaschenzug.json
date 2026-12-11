@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Flasche",
-    "ziehen"
+    "flasche",
+    "zieh"
   ],
   "bild_datei": "Flaschenzug.webp",
   "audio_datei": "Flaschenzug.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "ziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hebel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rolle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kran"
     }
   ],
   "grammatische_formen": {

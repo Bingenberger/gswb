@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "stimm",
-    "bestimm"
+    "stimm"
   ],
   "bild_datei": "bestimmt.webp",
   "audio_datei": "bestimmt.mp3",
@@ -43,20 +42,16 @@
       "target_lemma": "Bestimmung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "sicherlich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "sicher"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "gewiss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sicherlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wahrscheinlich"
     }
   ],
   "grammatische_formen": {},

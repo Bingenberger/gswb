@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Geld",
-    "Beutel"
+    "geld",
+    "beutel"
   ],
   "bild_datei": "Geldbeutel.webp",
   "audio_datei": "Geldbeutel.mp3",
@@ -48,19 +48,7 @@
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "Brieftasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Münze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geldschein"
+      "target_lemma": "Geldbörse"
     }
   ],
   "grammatische_formen": {

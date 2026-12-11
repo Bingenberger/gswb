@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "schwer",
-    "Punkt"
+    "punkt"
   ],
   "bild_datei": "Schwerpunkt.webp",
   "audio_datei": "Schwerpunkt.mp3",
@@ -43,14 +43,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Gleichgewicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mittelpunkt"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Mittelpunkt"
     }
   ],

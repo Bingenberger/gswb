@@ -11,8 +11,7 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "schließ",
-    "schloss"
+    "schließ"
   ],
   "bild_datei": "einschließen.webp",
   "audio_datei": "einschließen.mp3",
@@ -48,24 +47,16 @@
       "target_lemma": "Schloss"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "einsperren"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "einschränken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "abschließen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "einperren"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "verschließen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "einsperren"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Hafen"
+    "hafen"
   ],
   "bild_datei": "Hafen.webp",
   "audio_datei": "Hafen.mp3",
@@ -39,22 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hafenarbeiter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Anker"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Port"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "stecken",
-    "Steck"
+    "steck"
   ],
   "bild_datei": "anstecken.webp",
   "audio_datei": "anstecken.mp3",
@@ -41,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Ansteckung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "krank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankheit"
     },
     {
       "relation_type": "synonym",

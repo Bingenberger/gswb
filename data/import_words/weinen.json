@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "wein"
+    "weinen"
   ],
   "bild_datei": "weinen.webp",
   "audio_datei": "weinen.mp3",
@@ -68,20 +68,16 @@
       "target_lemma": "verweinen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "schluchzen"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "heulen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "traurig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Träne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schluchzen"
+      "relation_type": "synonym",
+      "target_lemma": "heulen"
     }
   ],
   "fehlschreibungen": [

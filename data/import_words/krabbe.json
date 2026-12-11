@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Krabbe"
+    "krabbe"
   ],
   "bild_datei": "Krabbe.webp",
   "audio_datei": "Krabbe.mp3",
@@ -50,20 +50,7 @@
       "translation": "سرطان البحر"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hummer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garnele"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Krabe",
     "Crabe",

@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Gummi",
-    "Stiefel"
+    "gummi",
+    "stiefel"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -61,19 +61,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Gummi"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Stiefel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenjacke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenschirm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfütze"
     }
   ],
   "bild_datei": "Gummistiefel.webp",

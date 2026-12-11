@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "krank",
-    "Schwester"
+    "schwester"
   ],
   "bild_datei": "Krankenschwester.webp",
   "audio_datei": "Krankenschwester.mp3",
@@ -61,20 +61,12 @@
       "target_lemma": "Schwester"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Krankenpfleger"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Pflegerin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfleger"
     }
   ],
   "fehlschreibungen": [

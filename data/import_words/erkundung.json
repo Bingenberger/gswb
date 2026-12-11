@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "kund",
-    "erkund"
+    "kund"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -63,27 +62,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Kunde"
+      "target_lemma": "Kundschafter"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Entdeckung"
+      "relation_type": "word_field",
+      "target_lemma": "Erforschung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Erforschung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Expedition"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
     }
   ],
   "bild_datei": "Erkundung.webp",

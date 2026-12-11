@@ -10,8 +10,7 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "schmeißen",
-    "weg"
+    "schmeiß"
   ],
   "bild_datei": "wegschmeißen.webp",
   "audio_datei": "wegschmeißen.mp3",
@@ -39,16 +38,16 @@
       "target_lemma": "schmeißen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wegwerfen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "entsorgen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "loswerden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "wegwerfen"
     }
   ],
   "grammatische_formen": {

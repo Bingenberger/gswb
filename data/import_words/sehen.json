@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "seh",
-    "sich"
+    "seh"
   ],
   "bild_datei": "sehen.webp",
   "audio_datei": "sehen.mp3",
@@ -46,16 +45,8 @@
       "target_lemma": "Seher"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "erblicken"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "schauen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "hören"
+      "target_lemma": "schauen"
     },
     {
       "relation_type": "word_field",
@@ -63,7 +54,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Auge"
+      "target_lemma": "blicken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "erblicken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schauen"
     }
   ],
   "grammatische_formen": {

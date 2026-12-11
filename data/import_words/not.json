@@ -41,24 +41,16 @@
       "target_lemma": "Notfall"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Elend"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Bedrängnis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hilfe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefahr"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Armut"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Elend"
     }
   ],
   "grammatische_formen": {

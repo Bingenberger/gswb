@@ -10,7 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Etikett"
+    "etikett"
   ],
   "bild_datei": "etikettieren.webp",
   "audio_datei": "etikettieren.mp3",
@@ -38,28 +38,16 @@
       "target_lemma": "Etikett"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Etikettierung"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "beschriften"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "ankleben"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "aufkleben"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "kennzeichnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sortieren"
+      "relation_type": "synonym",
+      "target_lemma": "beschriften"
     }
   ],
   "grammatische_formen": {

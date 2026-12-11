@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "agieren",
     "aktiv"
   ],
   "bild_datei": "Aktion.webp",
@@ -61,24 +60,12 @@
       "target_lemma": "agieren"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Unternehmung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Vorhaben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Projekt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Plan"
+      "relation_type": "synonym",
+      "target_lemma": "Unternehmung"
     }
   ],
   "fehlschreibungen": [

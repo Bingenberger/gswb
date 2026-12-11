@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Probe",
-    "probier"
+    "probe"
   ],
   "bild_datei": "probieren.webp",
   "audio_datei": "probieren.mp3",
@@ -42,20 +41,20 @@
       "target_lemma": "ausprobieren"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "versuchen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "kosten"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "testen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schmecken"
+      "relation_type": "synonym",
+      "target_lemma": "versuchen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "kosten"
     }
   ],
   "grammatische_formen": {

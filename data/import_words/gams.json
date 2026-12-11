@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Gams"
+    "gämse"
   ],
   "bild_datei": "Gams.webp",
   "audio_datei": "Gams.mp3",
@@ -34,19 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Gamsleder"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Steinbock"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bergziege"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Gämse"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gamsleder"
     }
   ],
   "grammatische_formen": {

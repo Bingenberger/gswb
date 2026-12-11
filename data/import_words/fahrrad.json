@@ -37,23 +37,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "fahr"
+      "target_lemma": "fahren"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "rad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Helm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pedale"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Rad"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fahrradhelm"
     }
   ],
   "grammatische_formen": {

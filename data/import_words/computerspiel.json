@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Spiel",
-    "Computer"
+    "computer",
+    "spiel"
   ],
   "bild_datei": "Computerspiel.webp",
   "audio_datei": "Computerspiel.mp3",
@@ -36,23 +36,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Computer"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Spiel"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "spielen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Konsole"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spielkonsole"
     }
   ],
   "grammatische_formen": {

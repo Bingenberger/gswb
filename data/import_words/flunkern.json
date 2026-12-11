@@ -34,7 +34,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Flunkerer"
+      "target_lemma": "Flunkerei"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "lügen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schwindeln"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "mogeln"
     },
     {
       "relation_type": "synonym",
@@ -43,14 +55,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "schwindeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "mogeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "täuschen"
     }
   ],
   "grammatische_formen": {

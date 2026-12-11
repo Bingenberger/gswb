@@ -9,8 +9,7 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "außen",
-    "außer"
+    "außen"
   ],
   "bild_datei": "außen.webp",
   "audio_datei": "außen.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "äußer"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "draußen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "draußen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "innen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "draußen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "drinnen"
     }
   ],
   "grammatische_formen": {},

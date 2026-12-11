@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wert",
-    "Stoff"
+    "wert",
+    "stoff"
   ],
   "bild_datei": "Wertstoff.webp",
   "audio_datei": "Wertstoff.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stoff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Müll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltschutz"
     }
   ],
   "grammatische_formen": {

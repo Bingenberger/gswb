@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Schraube",
-    "ziehen"
+    "schraub",
+    "zieh"
   ],
   "bild_datei": "Schraubenzieher.webp",
   "audio_datei": "Schraubenzieher.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "ziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hammer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
     },
     {
       "relation_type": "synonym",

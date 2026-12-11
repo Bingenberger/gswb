@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Insekt"
+    "insekt"
   ],
   "bild_datei": "Insekt.webp",
   "audio_datei": "Insekt.mp3",
@@ -39,22 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Insektenspray"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Käfer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schmetterling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Biene"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kerbtier"
     }
   ],
   "grammatische_formen": {

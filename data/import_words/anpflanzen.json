@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Pflanz",
-    "Pflanze"
+    "pflanz"
   ],
   "bild_datei": "anpflanzen.webp",
   "audio_datei": "anpflanzen.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "pflanzen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "einpflanzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gießen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "säen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "ernten"
+      "relation_type": "synonym",
+      "target_lemma": "einpflanzen"
     }
   ],
   "grammatische_formen": {

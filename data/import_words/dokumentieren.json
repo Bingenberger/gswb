@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Dokument"
+    "dokument"
   ],
   "bild_datei": "dokumentieren.webp",
   "audio_datei": "dokumentieren.mp3",
@@ -41,24 +41,24 @@
       "target_lemma": "Dokumentation"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "aufschreiben"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "festhalten"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "fotografieren"
+      "target_lemma": "festhalten"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "aufzeichnen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "berichten"
+      "relation_type": "synonym",
+      "target_lemma": "aufschreiben"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "festhalten"
     }
   ],
   "grammatische_formen": {

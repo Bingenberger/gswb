@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Person"
+    "person"
   ],
   "beziehungen": [
     {
@@ -38,18 +38,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Mensch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gruppe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Individuum"
     }
   ],
   "fehlschreibungen": [

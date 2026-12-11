@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Prozent",
-    "Zeichen"
+    "prozent",
+    "zeichen"
   ],
   "bild_datei": "Prozentzeichen.webp",
   "audio_datei": "Prozentzeichen.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zeichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Prozentrechnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Symbol"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mathematik"
     }
   ],
   "fehlschreibungen": [

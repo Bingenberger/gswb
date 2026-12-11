@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Trick",
-    "Film"
+    "trick",
+    "film"
   ],
   "bild_datei": "Trickfilm.webp",
   "audio_datei": "Trickfilm.mp3",
@@ -60,10 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Film"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kino"
     },
     {
       "relation_type": "word_field",

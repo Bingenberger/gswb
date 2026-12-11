@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "machen"
+    "mach"
   ],
   "bild_datei": "zumachen.webp",
   "audio_datei": "zumachen.mp3",
@@ -37,16 +37,16 @@
       "target_lemma": "machen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schließen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "aufmachen"
+      "target_lemma": "verschließen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "verschließen"
+      "relation_type": "synonym",
+      "target_lemma": "schließen"
     }
   ],
   "grammatische_formen": {

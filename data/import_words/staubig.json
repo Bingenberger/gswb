@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Staub"
+    "staub"
   ],
   "bild_datei": "staubig.webp",
   "audio_datei": "staubig.mp3",
@@ -46,10 +46,6 @@
       "target_lemma": "abstauben"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "schmutzig"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "schmutzig"
     },
@@ -59,6 +55,10 @@
     },
     {
       "relation_type": "word_field",
+      "target_lemma": "verstaubt"
+    },
+    {
+      "relation_type": "synonym",
       "target_lemma": "verstaubt"
     }
   ],

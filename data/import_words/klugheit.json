@@ -57,8 +57,12 @@
       "target_lemma": "klug"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "klüger"
+      "relation_type": "word_field",
+      "target_lemma": "Verstand"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Intelligenz"
     },
     {
       "relation_type": "synonym",
@@ -67,18 +71,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Schlauheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verstand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wissen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Intelligenz"
     }
   ],
   "fehlschreibungen": [

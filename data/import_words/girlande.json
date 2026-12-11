@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "girlande"
+  ],
   "bild_datei": "Girlande.webp",
   "audio_datei": "Girlande.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "إكليل زهور"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dekoration"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Luftballon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wimpelkette"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Girlande",

@@ -41,20 +41,20 @@
       "target_lemma": "Abfindung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "akzeptieren"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "hinnehmen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "dulden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "einverstanden sein"
+      "relation_type": "synonym",
+      "target_lemma": "akzeptieren"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "hinnehmen"
     }
   ],
   "grammatische_formen": {

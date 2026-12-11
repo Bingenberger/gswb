@@ -9,7 +9,6 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Reparatur",
     "reparier"
   ],
   "bild_datei": "reparieren.webp",
@@ -42,24 +41,16 @@
       "target_lemma": "reparierbar"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "flicken"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "flicken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "instand setzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkstatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
     }
   ],
   "grammatische_formen": {

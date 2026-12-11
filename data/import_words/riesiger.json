@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Riese",
-    "riesig"
+    "riese"
   ],
   "bild_datei": "riesiger.webp",
   "audio_datei": "riesiger.mp3",
@@ -42,14 +41,6 @@
       "target_lemma": "Riese"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "riesengroß"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "gigantisch"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "groß"
     },
@@ -58,8 +49,12 @@
       "target_lemma": "gewaltig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "winzig"
+      "relation_type": "synonym",
+      "target_lemma": "riesengroß"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "gigantisch"
     }
   ],
   "grammatische_formen": {

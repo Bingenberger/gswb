@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "gewinnen",
-    "Gewinn"
+    "gewinn"
   ],
   "bild_datei": "Gewinner.webp",
   "audio_datei": "Gewinner.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "Gewinn"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Sieger"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Medaille"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pokal"
+      "relation_type": "synonym",
+      "target_lemma": "Sieger"
     }
   ],
   "grammatische_formen": {

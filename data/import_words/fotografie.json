@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "foto",
-    "fotograf"
+    "foto"
   ],
   "bild_datei": "Fotografie.webp",
   "audio_datei": "Fotografie.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "Fotograf"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Aufnahme"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Foto"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Bild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kamera"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Album"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufnahme"
     }
   ],
   "grammatische_formen": {

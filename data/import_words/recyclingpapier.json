@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Papier",
-    "recyceln"
+    "recycel",
+    "papier"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -68,18 +68,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "recyceln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltschutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mülltrennung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Altpapier"
     }
   ]
 }

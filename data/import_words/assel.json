@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "assel"
+  ],
   "bild_datei": "Assel.webp",
   "audio_datei": "Assel.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "قمل الخشب"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Käfer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schnecke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tausendfüßler"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Assel",

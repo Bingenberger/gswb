@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Volk"
+    "volk"
   ],
   "bild_datei": "Bevölkerung.webp",
   "audio_datei": "Bevölkerung.mp3",
@@ -44,14 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Einwohner"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesellschaft"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Einwohnerschaft"
     }
   ],
   "grammatische_formen": {

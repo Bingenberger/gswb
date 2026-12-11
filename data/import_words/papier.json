@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Papier"
+    "papier"
   ],
   "beziehungen": [
     {
@@ -38,14 +38,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Papierkorb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heft"
     },
     {
       "relation_type": "synonym",

@@ -10,7 +10,8 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Schwein"
+    "meer",
+    "schwein"
   ],
   "bild_datei": "Meerschweinchen.webp",
   "audio_datei": "Meerschweinchen.mp3",
@@ -35,19 +36,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Meer"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Schwein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hamster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kaninchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
     }
   ],
   "grammatische_formen": {

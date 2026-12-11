@@ -41,24 +41,20 @@
       "target_lemma": "Pflückkorb"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ernten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "abzupfen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "sammeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Obst"
+      "relation_type": "synonym",
+      "target_lemma": "ernten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
+      "relation_type": "synonym",
+      "target_lemma": "abzupfen"
     }
   ],
   "grammatische_formen": {

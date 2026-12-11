@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "sauber",
-    "machen"
+    "mach"
   ],
   "bild_datei": "sauber machen.webp",
   "audio_datei": "sauber machen.mp3",
@@ -34,12 +34,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "reinigen"
+      "relation_type": "word_family",
+      "target_lemma": "sauber"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "putzen"
+      "relation_type": "word_family",
+      "target_lemma": "säubern"
     },
     {
       "relation_type": "word_field",
@@ -52,6 +52,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "wischen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "reinigen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "putzen"
     }
   ],
   "grammatische_formen": {

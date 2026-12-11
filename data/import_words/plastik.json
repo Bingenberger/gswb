@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Plastik"
+    "plastik"
   ],
   "bild_datei": "Plastik.webp",
   "audio_datei": "Plastik.mp3",
@@ -41,16 +41,8 @@
       "target_lemma": "Plastikmüll"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Müll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verpackung"
+      "relation_type": "synonym",
+      "target_lemma": "Kunststoff"
     }
   ],
   "grammatische_formen": {

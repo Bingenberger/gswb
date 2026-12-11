@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Pilz",
-    "Stein"
+    "stein",
+    "pilz"
   ],
   "bild_datei": "Steinpilz.webp",
   "audio_datei": "Steinpilz.mp3",
@@ -57,16 +57,8 @@
       "target_lemma": "Pilz"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Pfifferling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Champignon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
+      "relation_type": "word_family",
+      "target_lemma": "Stein"
     }
   ],
   "fehlschreibungen": [

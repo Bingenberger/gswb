@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "legen",
-    "zusammen"
+    "leg"
   ],
   "bild_datei": "zusammenlegen.webp",
   "audio_datei": "zusammenlegen.mp3",
@@ -70,24 +69,16 @@
       "target_lemma": "zusammen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "stapeln"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "vereinen"
+      "relation_type": "word_field",
+      "target_lemma": "falten"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "ordnen"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "falten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufräumen"
     }
   ],
   "fehlschreibungen": [

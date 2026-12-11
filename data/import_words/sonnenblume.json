@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Sonne",
-    "Blume"
+    "sonne",
+    "blume"
   ],
   "bild_datei": "Sonnenblume.webp",
   "audio_datei": "Sonnenblume.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Blume"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tulpe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Samen"
     }
   ],
   "fehlschreibungen": [

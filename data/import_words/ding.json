@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Ding"
+    "ding"
   ],
   "bild_datei": "Ding.webp",
   "audio_datei": "Ding.mp3",
@@ -33,12 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Dinge"
+      "relation_type": "word_field",
+      "target_lemma": "Sache"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "dingfest"
+      "relation_type": "word_field",
+      "target_lemma": "Gegenstand"
     },
     {
       "relation_type": "synonym",
@@ -47,14 +47,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Gegenstand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Objekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeug"
     }
   ],
   "grammatische_formen": {

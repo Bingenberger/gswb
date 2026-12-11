@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "laden",
-    "einladen"
+    "lad"
   ],
   "bild_datei": "Einladung.webp",
   "audio_datei": "Einladung.mp3",
@@ -39,23 +38,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "laden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Einladekarte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geburtstag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Party"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fest"
+      "target_lemma": "Einladungskarte"
     }
   ],
   "grammatische_formen": {

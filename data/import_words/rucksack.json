@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Ruck",
-    "Sack"
+    "ruck",
+    "sack"
   ],
   "bild_datei": "Rucksack.webp",
   "audio_datei": "Rucksack.mp3",
@@ -56,10 +56,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Sack"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Schulranzen"
     },
     {
       "relation_type": "word_field",

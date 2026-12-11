@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kommunikation",
-    "kommunikativ"
+    "kommunizier"
   ],
   "bild_datei": "kommunizieren.webp",
   "audio_datei": "kommunizieren.mp3",
@@ -39,8 +38,16 @@
       "target_lemma": "Kommunikation"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "kommunikativ"
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "reden"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "sprechen"
     },
     {
       "relation_type": "synonym",
@@ -49,18 +56,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "reden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "telefonieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schreiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zuhören"
     }
   ],
   "grammatische_formen": {

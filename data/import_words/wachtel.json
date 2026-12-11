@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "wachtel"
+  ],
   "bild_datei": "Wachtel.webp",
   "audio_datei": "Wachtel.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "سمان"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fasan"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rebhuhn"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Wachtel",

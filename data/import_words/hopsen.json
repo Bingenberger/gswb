@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "hops",
-    "hopsen"
+    "hops"
   ],
   "bild_datei": "hopsen.webp",
   "audio_datei": "hopsen.mp3",
@@ -34,12 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Hops"
+      "relation_type": "word_field",
+      "target_lemma": "springen"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "hopsala"
+      "relation_type": "word_field",
+      "target_lemma": "hüpfen"
     },
     {
       "relation_type": "synonym",
@@ -48,18 +47,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "springen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tanzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "toben"
     }
   ],
   "grammatische_formen": {

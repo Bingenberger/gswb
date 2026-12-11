@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Kostüm"
+    "kostüm"
   ],
   "bild_datei": "kostümieren.webp",
   "audio_datei": "kostümieren.mp3",
@@ -42,20 +42,12 @@
       "target_lemma": "Kostümierung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verkleiden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Karneval"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Theater"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fasching"
+      "relation_type": "synonym",
+      "target_lemma": "verkleiden"
     }
   ],
   "grammatische_formen": {

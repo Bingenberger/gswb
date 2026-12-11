@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Wolke"
+    "wolke"
   ],
   "bild_datei": "bewölkt.webp",
   "audio_datei": "bewölkt.mp3",
@@ -38,27 +38,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Wolken"
+      "target_lemma": "wolkig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wolkig"
+      "relation_type": "word_field",
+      "target_lemma": "trüb"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "bedeckt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wetter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Himmel"
     }
   ],
   "grammatische_formen": {

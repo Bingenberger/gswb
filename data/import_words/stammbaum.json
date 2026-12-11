@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stamm",
-    "Baum"
+    "stamm",
+    "baum"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -65,14 +65,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Baum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vorfahren"
     },
     {
       "relation_type": "synonym",

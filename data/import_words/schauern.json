@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schauer"
+    "schauer"
   ],
   "bild_datei": "schauern.webp",
   "audio_datei": "schauern.mp3",
@@ -41,20 +41,20 @@
       "target_lemma": "schaurig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "frösteln"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zittern"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "gruseln"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "erschrecken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "frösteln"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "zittern"
     }
   ],
   "grammatische_formen": {

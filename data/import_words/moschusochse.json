@@ -10,7 +10,8 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Ochse"
+    "moschus",
+    "ochse"
   ],
   "bild_datei": "Moschusochse.webp",
   "audio_datei": "Moschusochse.mp3",
@@ -36,18 +37,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Ochse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bison"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rentier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Polarfuchs"
     }
   ],
   "grammatische_formen": {

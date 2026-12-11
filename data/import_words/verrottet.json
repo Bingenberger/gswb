@@ -11,7 +11,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "rotten"
+    "rott"
   ],
   "bild_datei": "verrottet.webp",
   "audio_datei": "verrottet.mp3",
@@ -41,11 +41,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "rotten"
+      "target_lemma": "verrotten"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Verrottung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "verfault"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schimmelig"
     },
     {
       "relation_type": "synonym",
@@ -54,18 +62,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "morsch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schimmelig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verfault"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zerfallen"
     }
   ],
   "fehlschreibungen": [

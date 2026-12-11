@@ -41,20 +41,24 @@
       "target_lemma": "gemeinsam"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "böse"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "fies"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "unfair"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "fies"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "grausam"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "unfair"
+      "relation_type": "synonym",
+      "target_lemma": "böse"
     }
   ],
   "grammatische_formen": {

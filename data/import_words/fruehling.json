@@ -57,16 +57,12 @@
       "target_lemma": "früh"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Sommer"
+      "relation_type": "word_family",
+      "target_lemma": "Frühblüher"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Blüte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jahreszeit"
+      "relation_type": "synonym",
+      "target_lemma": "Frühjahr"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "kleben",
-    "fest"
+    "fest",
+    "kleb"
   ],
   "bild_datei": "festkleben.webp",
   "audio_datei": "festkleben.mp3",
@@ -46,24 +46,20 @@
       "target_lemma": "Klebstoff"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "ankleben"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "befestigen"
+      "relation_type": "word_family",
+      "target_lemma": "fest"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "aufkleben"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Klebstoff"
+      "relation_type": "synonym",
+      "target_lemma": "ankleben"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schere"
+      "relation_type": "synonym",
+      "target_lemma": "befestigen"
     }
   ],
   "grammatische_formen": {

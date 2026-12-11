@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Dekor"
+    "dekor"
   ],
   "bild_datei": "dekorieren.webp",
   "audio_datei": "dekorieren.mp3",
@@ -68,24 +68,20 @@
       "target_lemma": "Dekor"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schmücken"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "verzieren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "schmücken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "verzieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gestalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bemalen"
     }
   ],
   "fehlschreibungen": [

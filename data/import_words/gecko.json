@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "gecko"
+  ],
   "bild_datei": "Gecko.webp",
   "audio_datei": "Gecko.mp3",
   "grammatische_formen": {
@@ -48,20 +50,7 @@
       "translation": "أبو بريص"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eidechse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Chamäleon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reptil"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Gecco",
     "Geko",

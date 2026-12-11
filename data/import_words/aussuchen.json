@@ -68,24 +68,16 @@
       "target_lemma": "Suche"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "auswählen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "auserwählen"
+      "relation_type": "word_field",
+      "target_lemma": "wählen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "entscheiden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "kaufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wünschen"
+      "relation_type": "synonym",
+      "target_lemma": "auswählen"
     }
   ],
   "fehlschreibungen": [

@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "frei",
-    "Tag"
+    "tag"
   ],
   "bild_datei": "Freitag.webp",
   "audio_datei": "Freitag.mp3",
@@ -35,16 +34,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wochentag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Donnerstag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Samstag"
+      "relation_type": "word_family",
+      "target_lemma": "Tag"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Knopf",
-    "knöpfen"
+    "knopf"
   ],
   "bild_datei": "zuknöpfen.webp",
   "audio_datei": "zuknöpfen.mp3",
@@ -44,15 +43,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "anziehen"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "schließen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zuschließen"
     }
   ],
   "grammatische_formen": {

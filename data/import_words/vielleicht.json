@@ -34,24 +34,16 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "wahrscheinlich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "möglicherweise"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "eventuell"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wahrscheinlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bestimmt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sicher"
     }
   ],
   "grammatische_formen": {},

@@ -65,23 +65,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "bedrohlich"
+      "target_lemma": "bedrohen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "einschüchtern"
+      "relation_type": "word_family",
+      "target_lemma": "bedrohlich"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "warnen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "bedrohen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "angst machen"
+      "relation_type": "synonym",
+      "target_lemma": "einschüchtern"
     }
   ],
   "fehlschreibungen": [

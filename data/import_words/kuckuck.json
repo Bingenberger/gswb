@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kuckuck"
+    "kuckuck"
   ],
   "bild_datei": "Kuckuck.webp",
   "audio_datei": "Kuckuck.mp3",
@@ -31,20 +31,7 @@
       "translation": "وقواق"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nest"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Kuckuck",

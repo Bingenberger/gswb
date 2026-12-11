@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "brenn",
-    "Stoff"
+    "stoff"
   ],
   "bild_datei": "Brennstoff.webp",
   "audio_datei": "Brennstoff.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stoff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kohle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Holz"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Treibstoff"
     }
   ],
   "fehlschreibungen": [

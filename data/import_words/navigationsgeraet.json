@@ -11,8 +11,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "navigier",
-    "Gerät"
+    "navig",
+    "gerät"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -69,16 +69,8 @@
       "target_lemma": "Navigation"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Landkarte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kompass"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Routenplaner"
+      "relation_type": "word_family",
+      "target_lemma": "Gerät"
     },
     {
       "relation_type": "synonym",

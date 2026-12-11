@@ -9,7 +9,7 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "Larve"
+    "larve"
   ],
   "bild_datei": "Larve.webp",
   "audio_datei": "Larve.mp3",
@@ -31,24 +31,7 @@
       "translation": "يرقة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Larven"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Raupe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Puppe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Larve",

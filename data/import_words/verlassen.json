@@ -11,7 +11,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "lassen"
+    "lass"
   ],
   "bild_datei": "verlassen.webp",
   "audio_datei": "verlassen.mp3",
@@ -70,20 +70,20 @@
       "target_lemma": "Verlassenheit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "weggehen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "fortgehen"
+      "relation_type": "word_field",
+      "target_lemma": "gehen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "abreisen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "aufbrechen"
+      "relation_type": "synonym",
+      "target_lemma": "weggehen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "fortgehen"
     }
   ],
   "fehlschreibungen": [

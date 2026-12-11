@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "reis"
+    "reise"
   ],
   "bild_datei": "Reise.webp",
   "audio_datei": "Reise.mp3",
@@ -45,24 +45,20 @@
       "target_lemma": "abreisen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Ausflug"
+      "relation_type": "word_field",
+      "target_lemma": "Fahrt"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Fahrt"
+      "relation_type": "word_field",
+      "target_lemma": "Ausflug"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Urlaub"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Koffer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
+      "relation_type": "synonym",
+      "target_lemma": "Fahrt"
     }
   ],
   "grammatische_formen": {

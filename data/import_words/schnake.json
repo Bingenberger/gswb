@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schnake"
+    "schnake"
   ],
   "bild_datei": "Schnake.webp",
   "audio_datei": "Schnake.mp3",
@@ -35,14 +35,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Mücke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Daddy Longlegs"
     }
   ],
   "grammatische_formen": {

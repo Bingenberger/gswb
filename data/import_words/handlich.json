@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hand"
+    "hand"
   ],
   "grammatische_formen": {
     "positiv": "handlich",
@@ -48,24 +48,16 @@
       "target_lemma": "Hand"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "händisch"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "praktisch"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "kompakt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "leicht"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "tragbar"
+      "relation_type": "synonym",
+      "target_lemma": "praktisch"
     }
   ],
   "bild_datei": "handlich.webp",

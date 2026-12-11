@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wald",
-    "Arbeit"
+    "wald",
+    "arbeit"
   ],
   "bild_datei": "Waldarbeiter / die Waldarbeiterin.webp",
   "audio_datei": "Waldarbeiter / die Waldarbeiterin.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Arbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Förster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Holzfäller"
     },
     {
       "relation_type": "synonym",

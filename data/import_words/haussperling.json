@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Haus",
-    "Sperling"
+    "haus",
+    "sperling"
   ],
   "bild_datei": "Haussperling.webp",
   "audio_datei": "Haussperling.mp3",
@@ -63,18 +63,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Spatz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Amsel"
     }
   ],
   "fehlschreibungen": [

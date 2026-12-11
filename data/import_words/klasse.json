@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Klasse"
+    "klasse"
   ],
   "beziehungen": [
     {
@@ -38,22 +38,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Klassenkamerad"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "klassisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unterricht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lehrer"
     },
     {
       "relation_type": "synonym",

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "stauen",
-    "Stau"
+    "stau"
   ],
   "bild_datei": "verstauen.webp",
   "audio_datei": "verstauen.mp3",
@@ -42,14 +41,6 @@
       "target_lemma": "Stau"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "einräumen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verpacken"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "einpacken"
     },
@@ -60,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "lagern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "einräumen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verpacken"
     }
   ],
   "grammatische_formen": {

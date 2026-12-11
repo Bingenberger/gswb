@@ -34,27 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Schicksal"
+      "target_lemma": "abschicken"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "abschicken"
+      "relation_type": "word_field",
+      "target_lemma": "senden"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "senden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Paket"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Post"
     }
   ],
   "grammatische_formen": {

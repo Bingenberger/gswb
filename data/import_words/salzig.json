@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Salz"
+    "salz"
   ],
   "grammatische_formen": {
     "positiv": "salzig",
@@ -32,10 +32,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "salzen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "versalzen"
     },
     {
       "relation_type": "word_field",

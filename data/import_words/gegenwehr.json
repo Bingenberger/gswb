@@ -10,8 +10,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "wehren",
-    "gegen"
+    "gegen",
+    "wehr"
   ],
   "bild_datei": "Gegenwehr.webp",
   "audio_datei": "Gegenwehr.mp3",
@@ -62,20 +62,16 @@
       "target_lemma": "Abwehr"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Verteidigung"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Streit"
+      "target_lemma": "Widerstand"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kampf"
+      "relation_type": "synonym",
+      "target_lemma": "Verteidigung"
     }
   ],
   "fehlschreibungen": [

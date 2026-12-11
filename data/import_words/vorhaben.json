@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "haben",
-    "vor"
+    "hab"
   ],
   "bild_datei": "Vorhaben.webp",
   "audio_datei": "Vorhaben.mp3",
@@ -57,24 +56,20 @@
       "target_lemma": "haben"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Plan"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Absicht"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Ziel"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wunsch"
+      "relation_type": "synonym",
+      "target_lemma": "Plan"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Idee"
+      "relation_type": "synonym",
+      "target_lemma": "Absicht"
     }
   ],
   "fehlschreibungen": [

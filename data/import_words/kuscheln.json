@@ -68,12 +68,8 @@
       "target_lemma": "kuschelweich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schmusen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "knuddeln"
     },
     {
       "relation_type": "word_field",
@@ -81,11 +77,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Geborgenheit"
+      "target_lemma": "streicheln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "streicheln"
+      "relation_type": "synonym",
+      "target_lemma": "schmusen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "knuddeln"
     }
   ],
   "fehlschreibungen": [

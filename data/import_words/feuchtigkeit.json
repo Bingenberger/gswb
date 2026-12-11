@@ -58,20 +58,12 @@
       "target_lemma": "befeuchten"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Nässe"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Regen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasser"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nebel"
+      "relation_type": "synonym",
+      "target_lemma": "Nässe"
     }
   ],
   "fehlschreibungen": [

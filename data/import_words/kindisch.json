@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kind"
+    "kind"
   ],
   "bild_datei": "kindisch.webp",
   "audio_datei": "kindisch.mp3",
@@ -41,15 +41,15 @@
       "target_lemma": "kindlich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "unreif"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "albern"
     },
     {
       "relation_type": "word_field",
+      "target_lemma": "unreif"
+    },
+    {
+      "relation_type": "synonym",
       "target_lemma": "unreif"
     }
   ],

@@ -73,24 +73,20 @@
       "target_lemma": "Nährstoff"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "ernähren"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "füttern"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ernähren"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "füttern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "essen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wachsen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "pflegen"
     }
   ],
   "fehlschreibungen": [

@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Geschäft"
+    "schaff"
   ],
   "bild_datei": "geschäftig.webp",
   "audio_datei": "geschäftig.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "beschäftigt"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "eifrig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "betriebsam"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "fleißig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "rührig"
+      "relation_type": "synonym",
+      "target_lemma": "eifrig"
     }
   ],
   "grammatische_formen": {

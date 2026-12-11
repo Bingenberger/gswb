@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "nass",
-    "nässen"
+    "nass"
   ],
   "bild_datei": "benässen.webp",
   "audio_datei": "benässen.mp3",
@@ -43,14 +42,6 @@
       "target_lemma": "nässen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "befeuchten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "anfeuchten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "gießen"
     },
@@ -61,6 +52,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "tränken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "befeuchten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "anfeuchten"
     }
   ],
   "grammatische_formen": {

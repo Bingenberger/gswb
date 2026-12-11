@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Spiel",
-    "Schau"
+    "schau",
+    "spiel"
   ],
   "bild_datei": "schauspielern.webp",
   "audio_datei": "schauspielern.mp3",
@@ -48,23 +48,7 @@
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "spielen"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "darstellen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Theater"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bühne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rolle"
     }
   ],
   "grammatische_formen": {

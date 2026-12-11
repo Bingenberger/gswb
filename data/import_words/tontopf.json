@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ton",
-    "Topf"
+    "ton",
+    "topf"
   ],
   "bild_datei": "Tontopf.webp",
   "audio_datei": "Tontopf.mp3",
@@ -63,14 +63,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Blumentopf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vase"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Keramik"
     },
     {
       "relation_type": "synonym",

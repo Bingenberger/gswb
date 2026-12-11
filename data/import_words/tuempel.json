@@ -31,7 +31,7 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Teich"
     },
     {
@@ -39,12 +39,8 @@
       "target_lemma": "See"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Frosch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bach"
+      "relation_type": "synonym",
+      "target_lemma": "Teich"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Baum"
+    "baum"
   ],
   "bild_datei": "Baum.webp",
   "audio_datei": "Baum.mp3",
@@ -35,26 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bäumchen"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "baumeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ast"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blatt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Gehölz"
     }
   ],
   "grammatische_formen": {

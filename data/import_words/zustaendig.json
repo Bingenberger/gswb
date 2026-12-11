@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Stand",
-    "Zustand"
+    "steh"
   ],
   "bild_datei": "zuständig.webp",
   "audio_datei": "zuständig.mp3",
@@ -43,16 +42,12 @@
       "target_lemma": "Zuständigkeit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verantwortlich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verantwortung"
+      "relation_type": "synonym",
+      "target_lemma": "verantwortlich"
     }
   ],
   "grammatische_formen": {

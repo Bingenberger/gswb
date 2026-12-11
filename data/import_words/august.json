@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "august"
+  ],
   "bild_datei": "August.webp",
   "audio_datei": "August.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "أغسطس"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Juli"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "September"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sommer"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der August",

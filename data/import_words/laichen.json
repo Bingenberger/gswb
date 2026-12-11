@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Laich"
+    "laich"
   ],
   "bild_datei": "laichen.webp",
   "audio_datei": "laichen.mp3",
@@ -66,14 +66,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Laichzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frosch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fisch"
     },
     {
       "relation_type": "synonym",

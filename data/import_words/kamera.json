@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kamera"
+    "kamera"
   ],
   "bild_datei": "Kamera.webp",
   "audio_datei": "Kamera.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kamerafrau"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Foto"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Film"
     },
     {
       "relation_type": "synonym",

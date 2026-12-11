@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Plötzlichkeit"
+    "plötzlich"
   ],
   "bild_datei": "plötzlich.webp",
   "audio_datei": "plötzlich.mp3",
@@ -37,20 +37,20 @@
       "target_lemma": "Plötzlichkeit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "auf einmal"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "unerwartet"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "überraschend"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "sofort"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "auf einmal"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "unerwartet"
     }
   ],
   "grammatische_formen": {},

@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Dank"
+    "dank"
   ],
   "bild_datei": "dankbar.webp",
   "audio_datei": "dankbar.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "danken"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "froh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "höflich"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "gehen",
-    "weg"
+    "geh"
   ],
   "bild_datei": "weggehen.webp",
   "audio_datei": "weggehen.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "Weg"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "verlassen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "fortgehen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "aufbrechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ankommen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verlassen"
     }
   ],
   "grammatische_formen": {

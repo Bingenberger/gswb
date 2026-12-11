@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Licht",
-    "leuchten"
+    "leucht"
   ],
   "bild_datei": "beleuchten.webp",
   "audio_datei": "beleuchten.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "Licht"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "anstrahlen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Lampe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kerze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Taschenlampe"
+      "relation_type": "synonym",
+      "target_lemma": "anstrahlen"
     }
   ],
   "grammatische_formen": {

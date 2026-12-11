@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "klettern"
+    "kletter"
   ],
   "bild_datei": "klettern.webp",
   "audio_datei": "klettern.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "Klettergerüst"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "steigen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "steigen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "kraxeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "springen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "turnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Leiter"
     }
   ],
   "grammatische_formen": {

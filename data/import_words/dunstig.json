@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Dunst"
+    "dunst"
   ],
   "bild_datei": "dunstig.webp",
   "audio_datei": "dunstig.mp3",
@@ -38,8 +38,12 @@
       "target_lemma": "Dunst"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "dunsten"
+      "relation_type": "word_field",
+      "target_lemma": "neblig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "trüb"
     },
     {
       "relation_type": "synonym",
@@ -48,18 +52,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "trüb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "neblig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wetter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Himmel"
     }
   ],
   "grammatische_formen": {

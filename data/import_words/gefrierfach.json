@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "frieren",
-    "Fach"
+    "frier",
+    "fach"
   ],
   "bild_datei": "Gefrierfach.webp",
   "audio_datei": "Gefrierfach.mp3",
@@ -55,23 +55,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "frieren"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "gefrieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Kühlschrank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tiefkühltruhe"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Gefrierabteil"
+      "relation_type": "word_family",
+      "target_lemma": "Fach"
     }
   ],
   "fehlschreibungen": [

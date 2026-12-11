@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Nacht",
-    "Mitte"
+    "mitte",
+    "nacht"
   ],
   "bild_datei": "Mitternacht.webp",
   "audio_datei": "Mitternacht.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mitte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nacht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Uhrzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dunkelheit"
     }
   ],
   "fehlschreibungen": [

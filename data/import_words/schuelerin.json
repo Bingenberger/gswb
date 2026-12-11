@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schule",
-    "Schüler"
+    "schule"
   ],
   "bild_datei": "Schülerin.webp",
   "audio_datei": "Schülerin.mp3",
@@ -59,18 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schüler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lehrerin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klasse"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Lernende"
     }
   ],
   "fehlschreibungen": [

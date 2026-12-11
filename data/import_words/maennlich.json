@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Mann",
-    "männ"
+    "mann"
   ],
   "bild_datei": "männlich.webp",
   "audio_datei": "männlich.mp3",
@@ -41,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Männchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weiblich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschlecht"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "maskulin"
     }
   ],
   "grammatische_formen": {

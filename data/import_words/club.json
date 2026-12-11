@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Club"
+    "club"
   ],
   "bild_datei": "Club.webp",
   "audio_datei": "Club.mp3",
@@ -33,16 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Verein"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Mitglied"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gruppe"
+      "relation_type": "synonym",
+      "target_lemma": "Verein"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "hindern"
+    "hinder"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -46,16 +46,12 @@
       "target_lemma": "Behinderung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Hürde"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Sperre"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Barrikade"
+      "relation_type": "synonym",
+      "target_lemma": "Hürde"
     }
   ],
   "uebersetzungen": [

@@ -9,7 +9,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Träne"
+    "träne"
   ],
   "bild_datei": "tränen.webp",
   "audio_datei": "tränen.mp3",
@@ -37,20 +37,12 @@
       "target_lemma": "Träne"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "verweint"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "weinen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "schluchzen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "weinen"
     }
   ],
   "grammatische_formen": {

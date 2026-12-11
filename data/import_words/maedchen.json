@@ -10,7 +10,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Mägd"
+    "mädchen"
   ],
   "bild_datei": "Mädchen.webp",
   "audio_datei": "Mädchen.mp3",
@@ -35,18 +35,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Magd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Junge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kind"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Mädel"
     }
   ],

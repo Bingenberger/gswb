@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sehen"
+    "seh"
   ],
   "bild_datei": "umsehen.webp",
   "audio_datei": "umsehen.mp3",
@@ -41,16 +41,16 @@
       "target_lemma": "ansehen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "schauen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "beobachten"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "blicken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schauen"
     }
   ],
   "grammatische_formen": {

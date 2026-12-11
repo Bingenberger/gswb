@@ -9,7 +9,7 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "kurv"
+    "kurve"
   ],
   "bild_datei": "Kurve.webp",
   "audio_datei": "Kurve.mp3",
@@ -60,20 +60,16 @@
       "target_lemma": "kurvig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Biegung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Bogen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Kreuzung"
+      "target_lemma": "Biegung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Biegung"
     }
   ],
   "fehlschreibungen": [

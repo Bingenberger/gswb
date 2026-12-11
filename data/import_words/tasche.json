@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tasch"
+    "tasche"
   ],
   "bild_datei": "Tasche.webp",
   "audio_datei": "Tasche.mp3",
@@ -38,7 +38,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "einstecken"
+      "target_lemma": "Taschengeld"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Taschenlampe"
     },
     {
       "relation_type": "word_field",

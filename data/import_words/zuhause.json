@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Haus"
+    "haus"
   ],
   "bild_datei": "Zuhause.webp",
   "audio_datei": "Zuhause.mp3",
@@ -41,20 +41,16 @@
       "target_lemma": "Haushalt"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Heimat"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Familie"
+      "target_lemma": "Heimat"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Wohnung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Zimmer"
+      "relation_type": "synonym",
+      "target_lemma": "Heimat"
     }
   ],
   "grammatische_formen": {

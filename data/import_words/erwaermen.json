@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "warm",
-    "Wärme"
+    "warm"
   ],
   "bild_datei": "erwärmen.webp",
   "audio_datei": "erwärmen.mp3",
@@ -43,24 +42,20 @@
       "target_lemma": "Wärme"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "heizen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "aufwärmen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "aufwärmen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "erhitzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kochen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "heizen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schmelzen"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Beutel",
-    "Jute"
+    "jute",
+    "beutel"
   ],
   "bild_datei": "Jutebeutel.webp",
   "audio_datei": "Jutebeutel.mp3",
@@ -39,15 +39,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Einkaufstasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tragetasche"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Stoffbeutel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Einkaufstasche"
     }
   ],
   "grammatische_formen": {

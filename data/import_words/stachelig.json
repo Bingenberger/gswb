@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Stachel"
+    "stachel"
   ],
   "bild_datei": "stachelig.webp",
   "audio_datei": "stachelig.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "stacheln"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "dornig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "spitz"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "spitz"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "dornig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Igel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kaktus"
     }
   ],
   "grammatische_formen": {

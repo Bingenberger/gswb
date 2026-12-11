@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Woll"
+    "wolle"
   ],
   "bild_datei": "Wolle.webp",
   "audio_datei": "Wolle.mp3",
@@ -34,23 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "wollen"
+      "target_lemma": "wollig"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Wollpullover"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schaf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stricken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Faden"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Zeit"
+    "zeit"
   ],
   "bild_datei": "zeitlich.webp",
   "audio_datei": "zeitlich.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "rechtzeitig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "pünktlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "früh"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "terminlich"
     }
   ],
   "grammatische_formen": {

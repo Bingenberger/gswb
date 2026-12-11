@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Boden"
+    "boden"
   ],
   "bild_datei": "Boden.webp",
   "audio_datei": "Boden.mp3",
@@ -41,16 +41,16 @@
       "target_lemma": "Bodenschatz"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "Fußboden"
+    },
+    {
       "relation_type": "word_field",
       "target_lemma": "Erde"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Fußboden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Fußboden"
+      "target_lemma": "Grund"
     }
   ],
   "grammatische_formen": {

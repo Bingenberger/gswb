@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "setzen",
-    "Satz"
+    "setz"
   ],
   "bild_datei": "Besatzung.webp",
   "audio_datei": "Besatzung.mp3",
@@ -64,18 +63,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Mannschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kapitän"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flugzeug"
     }
   ],
   "fehlschreibungen": [

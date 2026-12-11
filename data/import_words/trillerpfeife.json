@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Pfeife",
-    "triller"
+    "triller",
+    "pfeif"
   ],
   "bild_datei": "Trillerpfeife.webp",
   "audio_datei": "Trillerpfeife.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "pfeifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiedsrichter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Pfeife"
     }
   ],
   "fehlschreibungen": [

@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "See",
-    "Hund"
+    "see",
+    "hund"
   ],
   "bild_datei": "Seehund.webp",
   "audio_datei": "Seehund.mp3",
@@ -61,14 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Delfin"
     },
     {
       "relation_type": "synonym",

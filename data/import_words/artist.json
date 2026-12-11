@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Artistik"
+    "artist"
   ],
   "bild_datei": "Artist.webp",
   "audio_datei": "Artist.mp3",
@@ -39,10 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "artistisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zirkus"
     },
     {
       "relation_type": "word_field",

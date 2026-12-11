@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Nomad"
+    "nomad"
   ],
   "bild_datei": "Nomade / die Nomadin.webp",
   "audio_datei": "Nomade / die Nomadin.mp3",
@@ -39,22 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Nomadentum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zelt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wüste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wanderung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Wanderer"
     }
   ],
   "grammatische_formen": {

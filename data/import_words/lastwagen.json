@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Last",
-    "Wagen"
+    "last",
+    "wagen"
   ],
   "bild_datei": "Lastwagen.webp",
   "audio_datei": "Lastwagen.mp3",
@@ -48,18 +48,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Truck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Auto"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
     }
   ],
   "grammatische_formen": {

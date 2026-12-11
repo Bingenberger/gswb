@@ -41,20 +41,16 @@
       "target_lemma": "gefährden"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Risiko"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Unfall"
+      "target_lemma": "Bedrohung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Warnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schutz"
+      "relation_type": "synonym",
+      "target_lemma": "Risiko"
     }
   ],
   "grammatische_formen": {

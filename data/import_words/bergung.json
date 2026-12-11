@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "berg"
+    "bergen"
   ],
   "bild_datei": "Bergung.webp",
   "audio_datei": "Bergung.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Rettung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
     },
     {
       "relation_type": "synonym",

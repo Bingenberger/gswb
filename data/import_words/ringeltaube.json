@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Taube",
-    "Ringel"
+    "ring",
+    "taube"
   ],
   "bild_datei": "Ringeltaube.webp",
   "audio_datei": "Ringeltaube.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Ringel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stadttaube"
     }
   ],
   "fehlschreibungen": [

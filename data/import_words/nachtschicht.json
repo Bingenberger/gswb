@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Nacht",
-    "Schicht"
+    "nacht",
+    "schicht"
   ],
   "bild_datei": "Nachtschicht.webp",
   "audio_datei": "Nachtschicht.mp3",
@@ -59,14 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frühschicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spätschicht"
     },
     {
       "relation_type": "synonym",

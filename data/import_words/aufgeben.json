@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "geben",
-    "auf"
+    "geb"
   ],
   "bild_datei": "aufgeben.webp",
   "audio_datei": "aufgeben.mp3",
@@ -42,24 +41,12 @@
       "target_lemma": "Aufgabe"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "kapitulieren"
+      "relation_type": "word_field",
+      "target_lemma": "aufhören"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "aufhören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kämpfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "durchhalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "versuchen"
     }
   ],
   "grammatische_formen": {

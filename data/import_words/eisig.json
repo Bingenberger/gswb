@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Eis"
+    "eis"
   ],
   "bild_datei": "eisig.webp",
   "audio_datei": "eisig.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "Eiszeit"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "kalt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "frostig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "eiskalt"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "frostig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kalt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frost"
     }
   ],
   "grammatische_formen": {

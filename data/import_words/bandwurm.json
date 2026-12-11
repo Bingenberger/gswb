@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Wurm",
-    "Band"
+    "bind",
+    "wurm"
   ],
   "bild_datei": "Bandwurm.webp",
   "audio_datei": "Bandwurm.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Band"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Parasit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spulwurm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenwurm"
     }
   ],
   "fehlschreibungen": [

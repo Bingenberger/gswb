@@ -34,15 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "recht"
+      "target_lemma": "Recht"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Gerechtigkeit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "fair"
     },
     {
       "relation_type": "word_field",
@@ -53,8 +49,8 @@
       "target_lemma": "ehrlich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "gleich"
+      "relation_type": "synonym",
+      "target_lemma": "fair"
     }
   ],
   "grammatische_formen": {

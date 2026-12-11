@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "bau",
-    "bauen"
+    "bau"
   ],
   "bild_datei": "bebaut.webp",
   "audio_datei": "bebaut.mp3",
@@ -44,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Gebäude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Grundstück"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zugebaut"
     }
   ],
   "grammatische_formen": {

@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "kick",
-    "Ball"
+    "ball"
   ],
   "bild_datei": "Ball kicken.webp",
   "audio_datei": "Ball kicken.mp3",
@@ -55,19 +55,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "kick"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Ball"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fußball"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tor schießen"
+      "relation_type": "word_family",
+      "target_lemma": "kicken"
     },
     {
       "relation_type": "synonym",

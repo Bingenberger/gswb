@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Handy",
-    "Sucht"
+    "handy",
+    "sucht"
   ],
   "bild_datei": "Handysucht.webp",
   "audio_datei": "Handysucht.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Handy"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bildschirmzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Internet"
     },
     {
       "relation_type": "synonym",

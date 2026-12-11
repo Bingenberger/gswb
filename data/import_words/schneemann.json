@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Schnee",
-    "Mann"
+    "schnee",
+    "mann"
   ],
   "bild_datei": "Schneemann.webp",
   "audio_datei": "Schneemann.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schneeball"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlitten"
     }
   ],
   "fehlschreibungen": [

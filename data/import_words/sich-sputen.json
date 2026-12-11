@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "sputen"
+    "sput"
   ],
   "bild_datei": "sich sputen.webp",
   "audio_datei": "sich sputen.mp3",
@@ -33,20 +33,20 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "eilen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "hetzen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "sich beeilen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "eilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rennen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hetzen"
     }
   ],
   "grammatische_formen": {

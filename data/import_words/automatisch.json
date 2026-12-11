@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Automat"
+    "automat"
   ],
   "bild_datei": "automatisch.webp",
   "audio_datei": "automatisch.mp3",
@@ -42,19 +42,7 @@
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "selbsttätig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Maschine"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Roboter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Technik"
+      "target_lemma": "von selbst"
     }
   ],
   "grammatische_formen": {

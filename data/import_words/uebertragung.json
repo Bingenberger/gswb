@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "tragen"
+    "trag"
   ],
   "bild_datei": "Übertragung.webp",
   "audio_datei": "Übertragung.mp3",
@@ -60,20 +60,12 @@
       "target_lemma": "übertragen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Sendung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fernsehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Radio"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ansteckung"
+      "relation_type": "synonym",
+      "target_lemma": "Sendung"
     }
   ],
   "fehlschreibungen": [

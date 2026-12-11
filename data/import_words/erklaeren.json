@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "klar",
-    "klär"
+    "klar"
   ],
   "bild_datei": "erklären.webp",
   "audio_datei": "erklären.mp3",
@@ -40,27 +39,23 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "klären"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Erklärung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "beschreiben"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "erläutern"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "zeigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lernen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "unterrichten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verstehen"
+      "target_lemma": "erläutern"
     }
   ],
   "grammatische_formen": {

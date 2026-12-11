@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Pult"
+    "pult"
   ],
   "bild_datei": "Pult.webp",
   "audio_datei": "Pult.mp3",
@@ -34,15 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_field",
-      "target_lemma": "Tafel"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Schreibtisch"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Stehpult"
     }
   ],
   "grammatische_formen": {

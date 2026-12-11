@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Arbeit",
-    "Ende"
+    "arbeit",
+    "ende"
   ],
   "bild_datei": "Arbeitsende.webp",
   "audio_datei": "Arbeitsende.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Ende"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feierabend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arbeitszeit"
     },
     {
       "relation_type": "synonym",

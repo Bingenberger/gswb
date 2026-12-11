@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Acker",
-    "bauen"
+    "acker",
+    "bau"
   ],
   "bild_datei": "Ackerbau.webp",
   "audio_datei": "Ackerbau.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "bauen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ernte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Getreide"
     },
     {
       "relation_type": "synonym",

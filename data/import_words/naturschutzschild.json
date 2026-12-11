@@ -11,9 +11,9 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Natur",
-    "Schutz",
-    "Schild"
+    "natur",
+    "schutz",
+    "schild"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -72,18 +72,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Naturschutzgebiet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltschutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hinweisschild"
     }
   ],
   "bild_datei": "Naturschutzschild.webp",

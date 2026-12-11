@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "bieg",
-    "bog"
+    "bieg"
   ],
   "bild_datei": "Bogen.webp",
   "audio_datei": "Bogen.mp3",
@@ -39,15 +38,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "gebogen"
+      "target_lemma": "Regenbogen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Pfeil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kurve"
+      "relation_type": "word_family",
+      "target_lemma": "Ellenbogen"
     },
     {
       "relation_type": "synonym",

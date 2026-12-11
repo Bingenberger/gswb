@@ -41,20 +41,12 @@
       "target_lemma": "trocknen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "dürr"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "nass"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "feucht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wetter"
+      "relation_type": "synonym",
+      "target_lemma": "dürr"
     }
   ],
   "grammatische_formen": {

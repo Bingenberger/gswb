@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "schmeck",
-    "Sinn"
+    "sinn"
   ],
   "bild_datei": "Geschmackssinn.webp",
   "audio_datei": "Geschmackssinn.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "Geschmack"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Geruchssinn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zunge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sinne"
+      "relation_type": "word_family",
+      "target_lemma": "Sinn"
     }
   ],
   "grammatische_formen": {

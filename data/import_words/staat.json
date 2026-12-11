@@ -9,7 +9,7 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Staat"
+    "staat"
   ],
   "bild_datei": "Staat.webp",
   "audio_datei": "Staat.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Land"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regierung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesetz"
     },
     {
       "relation_type": "synonym",

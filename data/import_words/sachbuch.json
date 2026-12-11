@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Sach",
-    "Buch"
+    "sache",
+    "buch"
   ],
   "bild_datei": "Sachbuch.webp",
   "audio_datei": "Sachbuch.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Sache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Roman"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lexikon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bibliothek"
     }
   ],
   "grammatische_formen": {

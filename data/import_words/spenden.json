@@ -41,24 +41,20 @@
       "target_lemma": "Spender"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "geben"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schenken"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "schenken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "geben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "helfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "teilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verschenken"
     }
   ],
   "grammatische_formen": {

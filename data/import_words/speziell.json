@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Spezial",
-    "speziell"
+    "spezial"
   ],
   "bild_datei": "speziell.webp",
   "audio_datei": "speziell.mp3",
@@ -42,20 +41,20 @@
       "target_lemma": "spezialisieren"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "besonders"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "extra"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "einzigartig"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "außergewöhnlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "besonders"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "extra"
     }
   ],
   "grammatische_formen": {

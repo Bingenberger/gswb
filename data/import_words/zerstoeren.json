@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "stör",
-    "zerstör"
+    "stör"
   ],
   "bild_datei": "zerstören.webp",
   "audio_datei": "zerstören.mp3",
@@ -43,14 +42,6 @@
       "target_lemma": "Zerstörung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "kaputtmachen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "demolieren"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "beschädigen"
     },
@@ -61,6 +52,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "vernichten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "kaputtmachen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "demolieren"
     }
   ],
   "grammatische_formen": {

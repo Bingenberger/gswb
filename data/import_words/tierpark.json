@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Tier",
-    "Park"
+    "tier",
+    "park"
   ],
   "bild_datei": "Tierpark.webp",
   "audio_datei": "Tierpark.mp3",
@@ -62,20 +62,16 @@
       "target_lemma": "Park"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Zoo"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Zootier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gehege"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Wildpark"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Zoo"
     }
   ],
   "fehlschreibungen": [

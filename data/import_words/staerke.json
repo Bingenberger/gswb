@@ -64,16 +64,12 @@
       "target_lemma": "stärken"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Kraft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Mut"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausdauer"
+      "relation_type": "synonym",
+      "target_lemma": "Kraft"
     }
   ],
   "bild_datei": "Stärke.webp",

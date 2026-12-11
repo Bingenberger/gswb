@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Raum"
+    "raum"
   ],
   "bild_datei": "räumen.webp",
   "audio_datei": "räumen.mp3",
@@ -41,24 +41,12 @@
       "target_lemma": "aufräumen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "aufräumen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wegräumen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "putzen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "ordnen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "säubern"
+      "relation_type": "synonym",
+      "target_lemma": "wegräumen"
     }
   ],
   "grammatische_formen": {

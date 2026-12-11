@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "geh",
-    "gang"
+    "geh"
   ],
   "bild_datei": "umgehen.webp",
   "audio_datei": "umgehen.mp3",
@@ -42,20 +41,20 @@
       "target_lemma": "Umgang"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "vermeiden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "ausweichen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "vorbeigehen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "meiden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "vermeiden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "ausweichen"
     }
   ],
   "grammatische_formen": {

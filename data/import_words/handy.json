@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "handy"
+  ],
   "bild_datei": "Handy.webp",
   "audio_datei": "Handy.mp3",
   "uebersetzungen": [
@@ -33,14 +35,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Telefon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tablet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachricht"
     }
   ],
   "grammatische_formen": {

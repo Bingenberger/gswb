@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Natur",
-    "Gas"
+    "natur",
+    "gas"
   ],
   "bild_datei": "Naturgas.webp",
   "audio_datei": "Naturgas.mp3",
@@ -42,16 +42,8 @@
       "target_lemma": "Gas"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Erdöl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Energie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heizung"
+      "relation_type": "synonym",
+      "target_lemma": "Erdgas"
     }
   ],
   "grammatische_formen": {

@@ -41,24 +41,20 @@
       "target_lemma": "knallig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Krach"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Lärm"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Donner"
+      "target_lemma": "Lärm"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Geräusch"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Explosion"
+      "relation_type": "synonym",
+      "target_lemma": "Krach"
     }
   ],
   "grammatische_formen": {

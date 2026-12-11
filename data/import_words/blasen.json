@@ -68,20 +68,16 @@
       "target_lemma": "Blasinstrument"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "pusten"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Trompete"
+      "target_lemma": "hauchen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flöte"
+      "relation_type": "synonym",
+      "target_lemma": "pusten"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Wurzel"
+    "wurzel"
   ],
   "bild_datei": "Wurzel.webp",
   "audio_datei": "Wurzel.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wurzelgemüse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stamm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ast"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blatt"
     }
   ],
   "grammatische_formen": {

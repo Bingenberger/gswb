@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "zucchini"
+  ],
   "bild_datei": "Zucchini.webp",
   "audio_datei": "Zucchini.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "كوسا"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemüse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gurke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kürbis"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Zucchini",

@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "nicken"
+    "nick"
   ],
   "bild_datei": "einnicken.webp",
   "audio_datei": "einnicken.mp3",
@@ -38,8 +38,12 @@
       "target_lemma": "nicken"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "einschlafen"
+      "relation_type": "word_field",
+      "target_lemma": "schlafen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "dösen"
     },
     {
       "relation_type": "synonym",
@@ -48,18 +52,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "dösen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schlafen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "träumen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gähnen"
     }
   ],
   "grammatische_formen": {

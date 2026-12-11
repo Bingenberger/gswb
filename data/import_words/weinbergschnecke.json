@@ -10,7 +10,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Schneck"
+    "wein",
+    "berg",
+    "schnecke"
   ],
   "bild_datei": "Weinbergschnecke.webp",
   "audio_datei": "Weinbergschnecke.mp3",
@@ -36,18 +38,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schnecke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gartenwirbelloser"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schneckenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schleim"
     }
   ],
   "grammatische_formen": {

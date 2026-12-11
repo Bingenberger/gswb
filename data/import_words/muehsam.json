@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Mühe"
+    "mühe"
   ],
   "bild_datei": "mühsam.webp",
   "audio_datei": "mühsam.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "mühen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "anstrengend"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "schwierig"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "erschöpft"
+      "target_lemma": "anstrengend"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "schwer"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "geduldig"
+      "relation_type": "synonym",
+      "target_lemma": "anstrengend"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schwierig"
     }
   ],
   "grammatische_formen": {

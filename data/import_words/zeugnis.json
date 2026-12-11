@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "zeug",
-    "Zeuge"
+    "zeuge"
   ],
   "bild_datei": "Zeugnis.webp",
   "audio_datei": "Zeugnis.mp3",
@@ -63,15 +62,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Note"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Schulbericht"
+      "target_lemma": "Urkunde"
     }
   ],
   "fehlschreibungen": [

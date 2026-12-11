@@ -9,7 +9,7 @@
     "Merkwort mit Qu"
   ],
   "wortfamilie_basen": [
-    "Aqua"
+    "aquarium"
   ],
   "bild_datei": "Aquarium.webp",
   "audio_datei": "Aquarium.mp3",
@@ -50,24 +50,7 @@
       "translation": "حوض السمك"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Aquarell"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasserpflanze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Terrarium"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Akuarium",
     "Aquarrium",

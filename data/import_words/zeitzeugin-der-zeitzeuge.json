@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zeit",
-    "Zeuge"
+    "zeit",
+    "zeug"
   ],
   "bild_datei": "Zeitzeugin / der Zeitzeuge.webp",
   "audio_datei": "Zeitzeugin / der Zeitzeuge.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschichte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erinnerung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Augenzeuge"
     }
   ],
   "grammatische_formen": {

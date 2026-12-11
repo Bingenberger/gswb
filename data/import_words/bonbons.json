@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Bonbon"
+    "bonbon"
   ],
   "bild_datei": "Bonbons.webp",
   "audio_datei": "Bonbons.mp3",
@@ -35,14 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bonbon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Süßigkeiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zucker"
     },
     {
       "relation_type": "synonym",

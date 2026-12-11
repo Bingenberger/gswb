@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Weide",
-    "Baum"
+    "weide",
+    "baum"
   ],
   "bild_datei": "Weidenbaum.webp",
   "audio_datei": "Weidenbaum.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Baum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fluss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Birke"
     }
   ],
   "fehlschreibungen": [

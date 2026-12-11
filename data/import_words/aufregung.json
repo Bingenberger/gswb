@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "regen",
-    "Regung"
+    "reg"
   ],
   "bild_datei": "Aufregung.webp",
   "audio_datei": "Aufregung.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "aufgeregt"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Spannung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Unruhe"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Spannung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Nervosität"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Angst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefühl"
     }
   ],
   "grammatische_formen": {

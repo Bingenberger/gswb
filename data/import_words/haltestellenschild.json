@@ -12,8 +12,8 @@
   ],
   "wortfamilie_basen": [
     "halt",
-    "Stelle",
-    "Schild"
+    "stell",
+    "schild"
   ],
   "bild_datei": "Haltestellenschild.webp",
   "audio_datei": "Haltestellenschild.mp3",
@@ -43,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bushaltestelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrplan"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straßenbahn"
     }
   ],
   "grammatische_formen": {

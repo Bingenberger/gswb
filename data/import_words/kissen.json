@@ -28,22 +28,9 @@
     }
   },
   "wortfamilie_basen": [
-    "Kissen"
+    "kissen"
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bett"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Decke"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Polster"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Kisen",
     "Kisssen"

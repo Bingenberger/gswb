@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Bügel",
-    "Eisen"
+    "bügel",
+    "eisen"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -65,16 +65,8 @@
       "target_lemma": "Bügelbrett"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wäsche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haushalt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Falte"
+      "relation_type": "word_family",
+      "target_lemma": "Eisen"
     }
   ],
   "bild_datei": "Bügeleisen.webp",

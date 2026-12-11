@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "gemein",
-    "Gemeinschaft"
+    "gemein"
   ],
   "bild_datei": "gemeinsam.webp",
   "audio_datei": "gemeinsam.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "Gemeinde"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "zusammen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Team"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "helfen"
+      "relation_type": "synonym",
+      "target_lemma": "zusammen"
     }
   ],
   "grammatische_formen": {

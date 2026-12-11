@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "schreib",
-    "Maschine"
+    "maschine"
   ],
   "bild_datei": "Schreibmaschine.webp",
   "audio_datei": "Schreibmaschine.mp3",
@@ -40,19 +40,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Schrift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Drucker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tastatur"
+      "target_lemma": "Maschine"
     }
   ],
   "grammatische_formen": {

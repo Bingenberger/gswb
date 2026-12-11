@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "geben"
+    "geb"
   ],
   "bild_datei": "vergeben.webp",
   "audio_datei": "vergeben.mp3",
@@ -41,7 +41,7 @@
       "target_lemma": "Vergebung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verzeihen"
     },
     {
@@ -49,8 +49,8 @@
       "target_lemma": "entschuldigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "versöhnen"
+      "relation_type": "synonym",
+      "target_lemma": "verzeihen"
     }
   ],
   "grammatische_formen": {

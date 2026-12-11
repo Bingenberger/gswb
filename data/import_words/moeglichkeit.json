@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "möglich",
-    "mögen"
+    "mög"
   ],
   "bild_datei": "Möglichkeit.webp",
   "audio_datei": "Möglichkeit.mp3",
@@ -61,24 +60,20 @@
       "target_lemma": "unmöglich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Chance"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gelegenheit"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Chance"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Gelegenheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Auswahl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entscheidung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wahl"
     }
   ],
   "fehlschreibungen": [

@@ -10,7 +10,6 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "trug",
     "trüg"
   ],
   "bild_datei": "Betrug.webp",
@@ -43,20 +42,20 @@
       "target_lemma": "Betrüger"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Täuschung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Schwindel"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Lüge"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Diebstahl"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Täuschung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Schwindel"
     }
   ],
   "grammatische_formen": {

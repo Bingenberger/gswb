@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "graben"
+    "grab"
   ],
   "bild_datei": "ausgraben.webp",
   "audio_datei": "ausgraben.mp3",
@@ -41,16 +41,12 @@
       "target_lemma": "eingraben"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "buddeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schaufeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "freilegen"
+      "relation_type": "synonym",
+      "target_lemma": "buddeln"
     }
   ],
   "grammatische_formen": {

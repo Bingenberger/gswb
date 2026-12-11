@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Merkwort mit V"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "von"
+  ],
   "bild_datei": "von.webp",
   "audio_datei": "von.mp3",
   "uebersetzungen": [
@@ -33,10 +35,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "aus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bei"
     },
     {
       "relation_type": "synonym",

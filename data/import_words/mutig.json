@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Mut"
+    "mut"
   ],
   "bild_datei": "mutig.webp",
   "audio_datei": "mutig.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "ermutigen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "tapfer"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "furchtlos"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "stark"
+      "target_lemma": "tapfer"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "kühn"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Held"
+      "relation_type": "synonym",
+      "target_lemma": "tapfer"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "furchtlos"
     }
   ],
   "grammatische_formen": {

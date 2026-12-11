@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kalender"
+    "kalender"
   ],
   "bild_datei": "Kalender.webp",
   "audio_datei": "Kalender.mp3",
@@ -58,18 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kalenderjahr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Uhr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Datum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Termin"
     }
   ],
   "fehlschreibungen": [

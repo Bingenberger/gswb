@@ -10,8 +10,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Stuhl",
-    "Kreis"
+    "stuhl",
+    "kreis"
   ],
   "bild_datei": "Stuhlkreis.webp",
   "audio_datei": "Stuhlkreis.mp3",
@@ -44,15 +44,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Klassenraum"
+      "target_lemma": "Sitzkreis"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Morgenkreis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sitzordnung"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Seil",
-    "springen"
+    "seil",
+    "spring"
   ],
   "bild_datei": "Seilspringen.webp",
   "audio_datei": "Seilspringen.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "springen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hüpfspiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pausenspiel"
     },
     {
       "relation_type": "synonym",

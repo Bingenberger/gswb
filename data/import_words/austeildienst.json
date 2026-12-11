@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "teilen",
-    "Dienst"
+    "teil",
+    "dien"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -66,18 +66,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Dienst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klassendienst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tafeldienst"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Verteilerdienst"
     }
   ]
 }

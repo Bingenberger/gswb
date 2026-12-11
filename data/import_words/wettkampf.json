@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wett",
-    "Kampf"
+    "wett",
+    "kampf"
   ],
   "bild_datei": "Wettkampf.webp",
   "audio_datei": "Wettkampf.mp3",
@@ -43,20 +43,16 @@
       "target_lemma": "Wette"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Wettbewerb"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Sport"
+      "target_lemma": "Wettbewerb"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Turnier"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Sieger"
+      "relation_type": "synonym",
+      "target_lemma": "Wettbewerb"
     }
   ],
   "grammatische_formen": {

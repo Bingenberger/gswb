@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "sterb",
-    "storb"
+    "sterb"
   ],
   "bild_datei": "gestorben.webp",
   "audio_datei": "gestorben.mp3",
@@ -36,22 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "sterben"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "der Tod"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "begraben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "trauern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verschieden"
     }
   ],
   "grammatische_formen": {

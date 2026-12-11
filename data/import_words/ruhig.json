@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ruhe"
+    "ruh"
   ],
   "bild_datei": "ruhig.webp",
   "audio_datei": "ruhig.mp3",
@@ -42,14 +42,6 @@
       "target_lemma": "beruhigen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "still"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "friedlich"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "leise"
     },
@@ -60,6 +52,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "sanft"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "still"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "friedlich"
     }
   ],
   "grammatische_formen": {

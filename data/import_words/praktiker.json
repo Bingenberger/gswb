@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Praxis",
-    "praktisch"
+    "prakt"
   ],
   "bild_datei": "Praktiker.webp",
   "audio_datei": "Praktiker.mp3",
@@ -35,23 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Praxis"
+      "target_lemma": "praktisch"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "praktisch"
+      "target_lemma": "Praktikum"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Fachmann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handwerker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Experte"
     }
   ],
   "grammatische_formen": {

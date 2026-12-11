@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Dach",
-    "obdach"
+    "dach"
   ],
   "bild_datei": "Obdach.webp",
   "audio_datei": "Obdach.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "obdachlos"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Unterkunft"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Unterkunft"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Zuflucht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wohnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haus"
     }
   ],
   "grammatische_formen": {

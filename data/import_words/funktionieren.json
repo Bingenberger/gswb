@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Funktion"
+    "funktion"
   ],
   "bild_datei": "funktionieren.webp",
   "audio_datei": "funktionieren.mp3",
@@ -68,24 +68,24 @@
       "target_lemma": "funktionsfähig"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "klappen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "laufen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gehen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "klappen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Maschine"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gerät"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reparieren"
     }
   ],
   "fehlschreibungen": [

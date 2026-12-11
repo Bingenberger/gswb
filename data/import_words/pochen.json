@@ -60,18 +60,6 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Pochern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "klopfen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "hämmern"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "schlagen"
     },
@@ -82,6 +70,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "pulsieren"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "klopfen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "hämmern"
     }
   ],
   "fehlschreibungen": [

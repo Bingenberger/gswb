@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Fuß",
-    "Ball"
+    "fuß",
+    "ball"
   ],
   "bild_datei": "Fußballer.webp",
   "audio_datei": "Fußballer.mp3",
@@ -64,19 +64,11 @@
     },
     {
       "relation_type": "synonym",
+      "target_lemma": "Fußballspieler"
+    },
+    {
+      "relation_type": "synonym",
       "target_lemma": "Kicker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Torwart"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mannschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stadion"
     }
   ],
   "fehlschreibungen": [

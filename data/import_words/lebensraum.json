@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "leben",
-    "Raum"
+    "leb",
+    "raum"
   ],
   "bild_datei": "Lebensraum.webp",
   "audio_datei": "Lebensraum.mp3",
@@ -59,22 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Raum"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Heimat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Natur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umwelt"
     }
   ],
   "fehlschreibungen": [

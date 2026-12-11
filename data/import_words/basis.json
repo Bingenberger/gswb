@@ -28,17 +28,9 @@
     }
   },
   "wortfamilie_basen": [
-    "bas-"
+    "basis"
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "bas-"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Grundlage"
-    },
     {
       "relation_type": "word_field",
       "target_lemma": "Fundament"
@@ -50,6 +42,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Unterlage"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Grundlage"
     }
   ],
   "fehlschreibungen": [

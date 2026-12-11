@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bringen",
-    "weg"
+    "bring"
   ],
   "bild_datei": "wegbringen.webp",
   "audio_datei": "wegbringen.mp3",
@@ -46,24 +45,16 @@
       "target_lemma": "hinbringen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "tragen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "fortbringen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "abtransportieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tragen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "räumen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "holen"
     }
   ],
   "grammatische_formen": {

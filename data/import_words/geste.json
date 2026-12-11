@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Gest-"
+    "geste"
   ],
   "bild_datei": "Geste.webp",
   "audio_datei": "Geste.mp3",
@@ -38,15 +38,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Mimik"
+      "target_lemma": "Gebärde"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Körpersprache"
+      "target_lemma": "Zeichen"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "Zeichen"
+      "target_lemma": "Gebärde"
     }
   ],
   "grammatische_formen": {

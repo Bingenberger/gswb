@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Profil"
+    "profil"
   ],
   "bild_datei": "Profil.webp",
   "audio_datei": "Profil.mp3",
@@ -35,14 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "profilieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Porträt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Silhouette"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Blech"
+    "blech"
   ],
   "bild_datei": "blechern.webp",
   "audio_datei": "blechern.mp3",
@@ -44,14 +44,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Blechdose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "metallisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schrill"
     },
     {
       "relation_type": "synonym",

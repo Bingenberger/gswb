@@ -10,9 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "verstehen",
-    "ständig",
-    "verständig"
+    "steh"
   ],
   "bild_datei": "Verständigung.webp",
   "audio_datei": "Verständigung.mp3",
@@ -48,24 +46,16 @@
       "target_lemma": "verständlich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Gespräch"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Kommunikation"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Absprache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gespräch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sprache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachricht"
     }
   ],
   "grammatische_formen": {

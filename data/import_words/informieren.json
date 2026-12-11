@@ -64,8 +64,16 @@
       "target_lemma": "Information"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "informiert"
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "mitteilen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "erklären"
     },
     {
       "relation_type": "synonym",
@@ -74,18 +82,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "berichten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "benachrichtigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erzählen"
     }
   ],
   "fehlschreibungen": [

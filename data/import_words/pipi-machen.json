@@ -9,7 +9,8 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "machen"
+    "pipi",
+    "mach"
   ],
   "bild_datei": "Pipi machen.webp",
   "audio_datei": "Pipi machen.mp3",
@@ -33,24 +34,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "urinieren"
+      "relation_type": "word_family",
+      "target_lemma": "machen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Wasser lassen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Toilette"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klo"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Windel"
     }
   ],
   "grammatische_formen": {

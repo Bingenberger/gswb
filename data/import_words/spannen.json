@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "spann",
-    "Span"
+    "spann"
   ],
   "bild_datei": "spannen.webp",
   "audio_datei": "spannen.mp3",
@@ -46,14 +45,6 @@
       "target_lemma": "spannend"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "straffen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "dehnen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "ziehen"
     },
@@ -64,6 +55,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "straffen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "straffen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "dehnen"
     }
   ],
   "grammatische_formen": {

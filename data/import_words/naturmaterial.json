@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Natur",
-    "Material"
+    "natur",
+    "material"
   ],
   "bild_datei": "Naturmaterial.webp",
   "audio_datei": "Naturmaterial.mp3",
@@ -42,16 +42,8 @@
       "target_lemma": "natürlich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Holz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blatt"
+      "relation_type": "word_family",
+      "target_lemma": "Material"
     }
   ],
   "grammatische_formen": {

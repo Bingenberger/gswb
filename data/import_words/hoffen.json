@@ -68,20 +68,12 @@
       "target_lemma": "hoffnungslos"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "wünschen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "träumen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "glauben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "warten"
+      "relation_type": "synonym",
+      "target_lemma": "wünschen"
     }
   ],
   "fehlschreibungen": [

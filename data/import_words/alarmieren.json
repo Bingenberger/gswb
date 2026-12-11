@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Alarm"
+    "alarm"
   ],
   "bild_datei": "alarmieren.webp",
   "audio_datei": "alarmieren.mp3",
@@ -68,24 +68,20 @@
       "target_lemma": "Alarmanlage"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "warnen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "rufen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "warnen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "benachrichtigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "retten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Notfall"
     }
   ],
   "fehlschreibungen": [

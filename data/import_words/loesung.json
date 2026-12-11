@@ -61,24 +61,20 @@
       "target_lemma": "lösbar"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Antwort"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ergebnis"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Antwort"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Ergebnis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rätsel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Problem"
     }
   ],
   "fehlschreibungen": [

@@ -68,7 +68,7 @@
       "target_lemma": "Rutschbahn"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "gleiten"
     },
     {
@@ -76,12 +76,8 @@
       "target_lemma": "schlittern"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "gleiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "klettern"
     }
   ],
   "fehlschreibungen": [

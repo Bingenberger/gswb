@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Creme"
+    "creme"
   ],
   "bild_datei": "Creme.webp",
   "audio_datei": "Creme.mp3",
@@ -42,15 +42,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Lotion"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Salbe"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Paste"
+      "relation_type": "word_field",
+      "target_lemma": "Lotion"
     }
   ],
   "grammatische_formen": {

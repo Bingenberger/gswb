@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Frett"
+    "frettchen"
   ],
   "bild_datei": "Frettchen.webp",
   "audio_datei": "Frettchen.mp3",
@@ -51,20 +51,7 @@
       "translation": "ابن عرس المستأنس"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hamster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kaninchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Marder"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Fretchen",
     "Fretschen",

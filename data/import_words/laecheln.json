@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "lächel",
-    "lach"
+    "lächel"
   ],
   "bild_datei": "Lächeln.webp",
   "audio_datei": "Lächeln.mp3",
@@ -38,20 +37,8 @@
       "target_lemma": "lachen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Grinsen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefühl"
     }
   ],
   "grammatische_formen": {

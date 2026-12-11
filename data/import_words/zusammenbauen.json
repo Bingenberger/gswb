@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "bauen",
-    "zusammen"
+    "bau"
   ],
   "bild_datei": "zusammenbauen.webp",
   "audio_datei": "zusammenbauen.mp3",
@@ -43,20 +42,12 @@
       "target_lemma": "Bau"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "montieren"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "basteln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "reparieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "konstruieren"
+      "relation_type": "synonym",
+      "target_lemma": "montieren"
     }
   ],
   "grammatische_formen": {

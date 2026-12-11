@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "lieg",
-    "lag"
+    "lieg"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -67,14 +66,6 @@
       "target_lemma": "Ablage"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Position"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Situation"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Ort"
     },
@@ -85,6 +76,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Platz"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Position"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Situation"
     }
   ]
 }

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
-    "holen"
+    "wasser",
+    "hol"
   ],
   "bild_datei": "Wasserholen.webp",
   "audio_datei": "Wasserholen.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "holen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brunnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eimer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Quelle"
     }
   ],
   "grammatische_formen": {

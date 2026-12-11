@@ -34,10 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Frühe"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "frühzeitig"
     },
     {
@@ -45,20 +41,16 @@
       "target_lemma": "Frühling"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "früher"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "zeitig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Morgen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Uhrzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufstehen"
+      "relation_type": "synonym",
+      "target_lemma": "zeitig"
     }
   ],
   "grammatische_formen": {

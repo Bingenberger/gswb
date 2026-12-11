@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Merkwort mit V"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "adjektiv"
+  ],
   "bild_datei": "Adjektiv.webp",
   "audio_datei": "Adjektiv.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "الصفة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nomen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wortart"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Adjektiv",

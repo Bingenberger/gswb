@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "schuld",
-    "entschuldig"
+    "schuld"
   ],
   "bild_datei": "Entschuldigung.webp",
   "audio_datei": "Entschuldigung.mp3",
@@ -43,20 +42,8 @@
       "target_lemma": "Schuld"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Abbitte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bitte"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Verzeihung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Danke"
     }
   ],
   "grammatische_formen": {

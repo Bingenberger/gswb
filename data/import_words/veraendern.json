@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "ander",
-    "änder"
+    "ander"
   ],
   "bild_datei": "verändern.webp",
   "audio_datei": "verändern.mp3",
@@ -70,14 +69,6 @@
       "target_lemma": "Veränderung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "umändern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "umgestalten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "verwandeln"
     },
@@ -88,6 +79,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "erneuern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "umändern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "umgestalten"
     }
   ],
   "fehlschreibungen": [

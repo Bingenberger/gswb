@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "benzin"
+  ],
   "bild_datei": "Benzin.webp",
   "audio_datei": "Benzin.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "بنزين"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tankstelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Motor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kraftstoff"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Benzin",

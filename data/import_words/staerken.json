@@ -41,16 +41,12 @@
       "target_lemma": "Stärke"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "kräftigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "trainieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "üben"
+      "relation_type": "synonym",
+      "target_lemma": "kräftigen"
     }
   ],
   "grammatische_formen": {

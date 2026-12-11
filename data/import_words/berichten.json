@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Bericht"
+    "richt"
   ],
   "grammatische_formen": {
     "infinitiv": "berichten",
@@ -74,24 +74,24 @@
       "target_lemma": "Berichterstatter"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "erzählen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "beschreiben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "erzählen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "mitteilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "informieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beschreiben"
     }
   ]
 }

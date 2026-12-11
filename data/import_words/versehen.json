@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "sehen"
+    "seh"
   ],
   "bild_datei": "Versehen.webp",
   "audio_datei": "Versehen.mp3",
@@ -57,24 +57,20 @@
       "target_lemma": "sehen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Fehler"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Irrtum"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Missgeschick"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Unfall"
+      "relation_type": "synonym",
+      "target_lemma": "Fehler"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Entschuldigung"
+      "relation_type": "synonym",
+      "target_lemma": "Irrtum"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "rechnen",
-    "Rechnung"
+    "rechn"
   ],
   "bild_datei": "ausrechnen.webp",
   "audio_datei": "ausrechnen.mp3",
@@ -44,18 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "berechnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "addieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "subtrahieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ergebnis"
     }
   ],
   "grammatische_formen": {

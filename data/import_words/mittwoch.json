@@ -10,7 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Woche"
+    "mitte",
+    "woche"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -61,15 +62,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Mitte"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Woche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Montag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Donnerstag"
     }
   ]
 }

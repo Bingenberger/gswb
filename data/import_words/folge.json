@@ -38,11 +38,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Folger"
+      "target_lemma": "Reihenfolge"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Reihenfolge"
+      "relation_type": "word_field",
+      "target_lemma": "Ergebnis"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Reihe"
     },
     {
       "relation_type": "synonym",
@@ -51,18 +55,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Episode"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Serie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reihe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ursache"
     }
   ],
   "grammatische_formen": {

@@ -12,9 +12,9 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Fuß",
-    "Ball",
-    "Spiel"
+    "fuß",
+    "ball",
+    "spiel"
   ],
   "bild_datei": "Fußballspieler.webp",
   "audio_datei": "Fußballspieler.mp3",
@@ -65,12 +65,8 @@
       "target_lemma": "Fußball"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Tor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mannschaft"
+      "relation_type": "synonym",
+      "target_lemma": "Fußballer"
     },
     {
       "relation_type": "synonym",

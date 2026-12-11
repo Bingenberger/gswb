@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "diskutier",
-    "Diskussion"
+    "diskutier"
   ],
   "bild_datei": "diskutieren.webp",
   "audio_datei": "diskutieren.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Diskussionsrunde"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "reden"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "besprechen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "besprechen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "reden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "streiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "überzeugen"
     }
   ],
   "grammatische_formen": {

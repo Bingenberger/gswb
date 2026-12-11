@@ -11,8 +11,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Gast",
-    "Stätte"
+    "gast",
+    "stätte"
   ],
   "bild_datei": "Gaststätte.webp",
   "audio_datei": "Gaststätte.mp3",
@@ -63,24 +63,20 @@
       "target_lemma": "Stätte"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Restaurant"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Wirtshaus"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Restaurant"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Wirtshaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Speisekarte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kellner"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mahlzeit"
     }
   ],
   "fehlschreibungen": [

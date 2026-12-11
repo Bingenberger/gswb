@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ton",
-    "Scherbe"
+    "ton",
+    "scherbe"
   ],
   "bild_datei": "Tonscherbe.webp",
   "audio_datei": "Tonscherbe.mp3",
@@ -44,14 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Topfscherbe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Keramik"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Archäologie"
     },
     {
       "relation_type": "synonym",

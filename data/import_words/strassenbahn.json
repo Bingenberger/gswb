@@ -11,8 +11,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Bahn",
-    "Straße"
+    "straße",
+    "bahn"
   ],
   "bild_datei": "Straßenbahn.webp",
   "audio_datei": "Straßenbahn.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "U-Bahn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zug"
     }
   ],
   "grammatische_formen": {

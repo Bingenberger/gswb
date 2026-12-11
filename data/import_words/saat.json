@@ -28,8 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "sä-",
-    "saat-"
+    "sä"
   ],
   "beziehungen": [
     {
@@ -43,14 +42,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Samen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ernte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Acker"
     },
     {
       "relation_type": "synonym",

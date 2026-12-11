@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "drucken",
-    "Druck"
+    "druck"
   ],
   "bild_datei": "Ausdruck.webp",
   "audio_datei": "Ausdruck.mp3",
@@ -66,24 +65,20 @@
       "target_lemma": "ausdrücken"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Begriff"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Begriff"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Bezeichnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sprache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesichtsausdruck"
     }
   ],
   "fehlschreibungen": [

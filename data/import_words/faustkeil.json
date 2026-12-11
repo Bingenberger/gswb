@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Faust",
-    "Keil"
+    "faust",
+    "keil"
   ],
   "bild_datei": "Faustkeil.webp",
   "audio_datei": "Faustkeil.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Keil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Steinzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Höhlenmensch"
     }
   ],
   "grammatische_formen": {

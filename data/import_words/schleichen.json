@@ -68,24 +68,20 @@
       "target_lemma": "Schleichweg"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "gehen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "tappen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "kriechen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "huschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "flüstern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verstecken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tappen"
     }
   ],
   "fehlschreibungen": []

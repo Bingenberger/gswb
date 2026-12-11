@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "leiten",
-    "Leitung"
+    "leit"
   ],
   "bild_datei": "Anleitung.webp",
   "audio_datei": "Anleitung.mp3",
@@ -61,24 +60,20 @@
       "target_lemma": "Leitung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Anweisung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Erklärung"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "Gebrauchsanweisung"
+      "target_lemma": "Anweisung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Erklärung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauanleitung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rezept"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handbuch"
     }
   ],
   "fehlschreibungen": [

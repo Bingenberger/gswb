@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Tisch"
+    "tisch"
   ],
   "bild_datei": "Tischler.webp",
   "audio_datei": "Tischler.mp3",
@@ -41,7 +41,7 @@
       "target_lemma": "Tischlerei"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schreiner"
     },
     {
@@ -49,12 +49,8 @@
       "target_lemma": "Zimmermann"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Handwerker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Holz"
+      "relation_type": "synonym",
+      "target_lemma": "Schreiner"
     }
   ],
   "grammatische_formen": {

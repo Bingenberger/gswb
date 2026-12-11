@@ -9,8 +9,8 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "bind",
-    "Zopf"
+    "zopf",
+    "bind"
   ],
   "bild_datei": "Zopf binden.webp",
   "audio_datei": "Zopf binden.mp3",
@@ -44,14 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "flechten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kämmen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Zopf machen"
     }
   ],
   "grammatische_formen": {

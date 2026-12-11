@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stütze",
-    "stützen"
+    "stütz"
   ],
   "bild_datei": "unterstützen.webp",
   "audio_datei": "unterstützen.mp3",
@@ -43,14 +42,6 @@
       "target_lemma": "Unterstützung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "helfen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "beistehen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "helfen"
     },
@@ -59,8 +50,12 @@
       "target_lemma": "fördern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "begleiten"
+      "relation_type": "synonym",
+      "target_lemma": "helfen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "beistehen"
     }
   ],
   "grammatische_formen": {

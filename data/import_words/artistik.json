@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Artist"
+    "artist"
   ],
   "bild_datei": "Artistik.webp",
   "audio_datei": "Artistik.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "artistisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zirkus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Akrobatik"
     },
     {
       "relation_type": "synonym",

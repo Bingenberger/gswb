@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "schleif"
+    "schleife"
   ],
   "bild_datei": "Schleife.webp",
   "audio_datei": "Schleife.mp3",
@@ -52,24 +52,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "schleifen"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Schleifer"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Schluppe"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Knoten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Band"
     },
     {
       "relation_type": "word_field",

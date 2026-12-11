@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fertig",
-    "Fertigung"
+    "fertig"
   ],
   "bild_datei": "anfertigen.webp",
   "audio_datei": "anfertigen.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "Fertigung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "herstellen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "basteln"
+      "relation_type": "word_field",
+      "target_lemma": "machen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "bauen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "gestalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zeichnen"
+      "relation_type": "synonym",
+      "target_lemma": "herstellen"
     }
   ],
   "grammatische_formen": {

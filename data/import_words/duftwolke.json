@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Duft",
-    "Wolke"
+    "duft",
+    "wolke"
   ],
   "bild_datei": "Duftwolke.webp",
   "audio_datei": "Duftwolke.mp3",
@@ -44,14 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Geruch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Parfüm"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Dufthauch"
     }
   ],
   "grammatische_formen": {

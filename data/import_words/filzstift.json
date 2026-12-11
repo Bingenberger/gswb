@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stift"
+    "filz",
+    "stift"
   ],
   "bild_datei": "Filzstift.webp",
   "audio_datei": "Filzstift.mp3",
@@ -37,16 +38,8 @@
       "target_lemma": "Stift"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Buntstift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pinsel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wachsmalstift"
+      "relation_type": "word_family",
+      "target_lemma": "Filz"
     }
   ],
   "grammatische_formen": {

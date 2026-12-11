@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "reis"
+    "reise"
   ],
   "bild_datei": "Reisender.webp",
   "audio_datei": "Reisender.mp3",
@@ -41,16 +41,8 @@
       "target_lemma": "Reise"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Bahnhof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gepäck"
-    },
-    {
       "relation_type": "synonym",
-      "target_lemma": "Reisende"
+      "target_lemma": "Fahrgast"
     }
   ],
   "grammatische_formen": {

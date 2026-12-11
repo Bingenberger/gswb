@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "verstehen",
-    "stand"
+    "steh"
   ],
   "bild_datei": "Verstand.webp",
   "audio_datei": "Verstand.mp3",
@@ -47,24 +46,16 @@
       "target_lemma": "Verständnis"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Intellekt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Köpfchen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Klugheit"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Denken"
+      "target_lemma": "Vernunft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wissen"
+      "relation_type": "synonym",
+      "target_lemma": "Köpfchen"
     }
   ],
   "grammatische_formen": {

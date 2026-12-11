@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Frau"
+    "frau"
   ],
   "bild_datei": "Frauen.webp",
   "audio_datei": "Frauen.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Frauenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Männer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kinder"
     },
     {
       "relation_type": "synonym",

@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "setzen"
+    "setz"
   ],
   "bild_datei": "versetzen.webp",
   "audio_datei": "versetzen.mp3",
@@ -69,24 +69,16 @@
       "target_lemma": "Versetzung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "verschieben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "umsetzen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "verlegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "umziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wechseln"
     }
   ],
   "fehlschreibungen": [

@@ -38,24 +38,16 @@
       "target_lemma": "Existenz"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "vorhanden sein"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "leben"
+      "relation_type": "word_field",
+      "target_lemma": "bestehen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "sein"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "vorkommen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bestehen"
+      "relation_type": "synonym",
+      "target_lemma": "vorhanden sein"
     }
   ],
   "grammatische_formen": {

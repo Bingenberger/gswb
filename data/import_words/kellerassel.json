@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Keller",
-    "Assel"
+    "keller",
+    "assel"
   ],
   "bild_datei": "Kellerassel.webp",
   "audio_datei": "Kellerassel.mp3",
@@ -35,16 +35,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Käfer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wurm"
+      "relation_type": "word_family",
+      "target_lemma": "Keller"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "drohn"
+    "drohne"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -53,24 +53,7 @@
       "translation": "طائرة بدون طيار"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "drohnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flugzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hubschrauber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fernsteuerung"
-    }
-  ],
+  "beziehungen": [],
   "bild_datei": "Drohne.webp",
   "audio_datei": "Drohne.mp3"
 }

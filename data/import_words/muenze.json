@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "münz"
+    "münze"
   ],
   "bild_datei": "Münze.webp",
   "audio_datei": "Münze.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Münzautomat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geldschein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geldbörse"
     },
     {
       "relation_type": "synonym",

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Nudel",
-    "Holz"
+    "nudel",
+    "holz"
   ],
   "bild_datei": "Nudelholz.webp",
   "audio_datei": "Nudelholz.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Holz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Backen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küche"
     }
   ],
   "fehlschreibungen": [

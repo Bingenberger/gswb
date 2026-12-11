@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "öffentlich",
-    "Öffentlichkeit"
+    "offen"
   ],
   "bild_datei": "öffentlich.webp",
   "audio_datei": "öffentlich.mp3",
@@ -38,16 +37,8 @@
       "target_lemma": "Öffentlichkeit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "allgemein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gemeinsam"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "privat"
+      "relation_type": "word_family",
+      "target_lemma": "offen"
     }
   ],
   "grammatische_formen": {

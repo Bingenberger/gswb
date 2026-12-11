@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "mit"
+  ],
   "bild_datei": "mit.webp",
   "audio_datei": "mit.mp3",
   "uebersetzungen": [
@@ -31,16 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "bei"
+      "relation_type": "word_family",
+      "target_lemma": "mitnehmen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "zusammen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "samt"
+      "relation_type": "word_family",
+      "target_lemma": "mitbringen"
     }
   ],
   "grammatische_formen": {},

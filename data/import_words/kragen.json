@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kragen"
+    "kragen"
   ],
   "bild_datei": "Kragen.webp",
   "audio_datei": "Kragen.mp3",
@@ -31,20 +31,7 @@
       "translation": "ياقة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hemd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jacke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kleidung"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Kragen",

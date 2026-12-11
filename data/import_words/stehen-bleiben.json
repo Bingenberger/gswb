@@ -42,24 +42,20 @@
       "target_lemma": "bleiben"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "anhalten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "stoppen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "anhalten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "stoppen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "warten"
     }
   ],
   "grammatische_formen": {

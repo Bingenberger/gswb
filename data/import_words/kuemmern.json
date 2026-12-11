@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "kümmern"
+    "kümmer"
   ],
   "bild_datei": "kümmern.webp",
   "audio_datei": "kümmern.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "bekümmert"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "sorgen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufpassen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "helfen"
+      "target_lemma": "sorgen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "pflegen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "beschützen"
+      "relation_type": "synonym",
+      "target_lemma": "sorgen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "aufpassen"
     }
   ],
   "grammatische_formen": {

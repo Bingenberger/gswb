@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "häng",
-    "hang"
+    "häng"
   ],
   "bild_datei": "hängen.webp",
   "audio_datei": "hängen.mp3",
@@ -35,7 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Haken"
+      "target_lemma": "Hang"
     },
     {
       "relation_type": "word_family",
@@ -46,20 +45,12 @@
       "target_lemma": "abhängen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "baumeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "befestigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lehnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "liegen"
+      "relation_type": "synonym",
+      "target_lemma": "baumeln"
     }
   ],
   "grammatische_formen": {

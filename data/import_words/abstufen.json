@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stufe"
+    "stufe"
   ],
   "bild_datei": "abstufen.webp",
   "audio_datei": "abstufen.mp3",
@@ -47,10 +47,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "sortieren"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "staffeln"
     }
   ],
   "grammatische_formen": {

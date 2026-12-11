@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hand",
+    "hand",
     "stopp"
   ],
   "bild_datei": "Stopp-Hand.webp",
@@ -42,10 +42,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Handzeichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkehrszeichen"
     },
     {
       "relation_type": "synonym",

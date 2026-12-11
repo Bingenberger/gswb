@@ -10,9 +10,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "öffentlich",
-    "Verkehr",
-    "Mittel"
+    "offen",
+    "verkehr",
+    "mittel"
   ],
   "bild_datei": "öffentliche Verkehrsmittel.webp",
   "audio_datei": "öffentliche Verkehrsmittel.mp3",
@@ -57,18 +57,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Verkehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straßenbahn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "U-Bahn"
     }
   ],
   "fehlschreibungen": [

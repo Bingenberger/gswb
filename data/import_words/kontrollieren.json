@@ -10,7 +10,6 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kontrolle",
     "kontroll"
   ],
   "bild_datei": "kontrollieren.webp",
@@ -70,24 +69,20 @@
       "target_lemma": "Kontrolleur"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "prüfen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "untersuchen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "nachprüfen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "überprüfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "prüfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beobachten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "untersuchen"
     }
   ],
   "fehlschreibungen": [

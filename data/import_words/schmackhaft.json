@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schmack",
-    "schmecken"
+    "schmeck"
   ],
   "bild_datei": "schmackhaft.webp",
   "audio_datei": "schmackhaft.mp3",
@@ -43,24 +42,16 @@
       "target_lemma": "Geschmack"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "lecker"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "lecker"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "köstlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Essen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschmack"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "genießen"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Lärm"
+    "lärm"
   ],
   "bild_datei": "lärmen.webp",
   "audio_datei": "lärmen.mp3",
@@ -41,24 +41,8 @@
       "target_lemma": "lärmend"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "toben"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "krachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schreien"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "trampeln"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Pflanze",
-    "Teil"
+    "pflanz",
+    "teil"
   ],
   "bild_datei": "Pflanzenteil.webp",
   "audio_datei": "Pflanzenteil.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Teil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wurzel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blüte"
     }
   ],
   "grammatische_formen": {

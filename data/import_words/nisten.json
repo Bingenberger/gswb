@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Nest",
     "nist"
   ],
   "bild_datei": "nisten.webp",
@@ -44,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "brüten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bauen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "horsten"
     }
   ],
   "grammatische_formen": {

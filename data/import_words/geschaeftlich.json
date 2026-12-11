@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Geschäft"
+    "schaff"
   ],
   "bild_datei": "geschäftlich.webp",
   "audio_datei": "geschäftlich.mp3",
@@ -41,20 +41,12 @@
       "target_lemma": "Geschäftsmann"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "beruflich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Arbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beruf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handel"
+      "relation_type": "synonym",
+      "target_lemma": "beruflich"
     }
   ],
   "grammatische_formen": {

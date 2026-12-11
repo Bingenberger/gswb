@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Telefon"
+    "telefon"
   ],
   "bild_datei": "telefonieren.webp",
   "audio_datei": "telefonieren.mp3",
@@ -41,20 +41,12 @@
       "target_lemma": "Telefonat"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "anrufen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "simsen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sprechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handy"
+      "relation_type": "synonym",
+      "target_lemma": "anrufen"
     }
   ],
   "grammatische_formen": {

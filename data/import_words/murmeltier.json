@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "murmeln",
-    "Tier"
+    "tier"
   ],
   "bild_datei": "Murmeltier.webp",
   "audio_datei": "Murmeltier.mp3",
@@ -54,23 +53,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "murmeln"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eichhörnchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winterschlaf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hamster"
     }
   ],
   "fehlschreibungen": [

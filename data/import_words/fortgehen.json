@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "gehen",
-    "fort"
+    "geh"
   ],
   "bild_datei": "fortgehen.webp",
   "audio_datei": "fortgehen.mp3",
@@ -69,24 +68,24 @@
       "target_lemma": "Gang"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "weggehen"
+      "relation_type": "word_family",
+      "target_lemma": "fort"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "aufbrechen"
+      "relation_type": "word_field",
+      "target_lemma": "weggehen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "verlassen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "ankommen"
+      "relation_type": "synonym",
+      "target_lemma": "weggehen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "reisen"
+      "relation_type": "synonym",
+      "target_lemma": "aufbrechen"
     }
   ],
   "fehlschreibungen": [

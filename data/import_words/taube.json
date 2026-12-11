@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Taub"
+    "taube"
   ],
   "bild_datei": "Taube.webp",
   "audio_datei": "Taube.mp3",
@@ -39,22 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Taubenschlag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Amsel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spatz"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Friedenstaube"
     }
   ],
   "grammatische_formen": {

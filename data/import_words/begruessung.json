@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "grüß",
-    "Gruß"
+    "grüß"
   ],
   "bild_datei": "Begrüßung.webp",
   "audio_datei": "Begrüßung.mp3",
@@ -62,20 +61,8 @@
       "target_lemma": "Gruß"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Gruß"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Abschied"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Willkommen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Höflichkeit"
+      "target_lemma": "Empfang"
     }
   ],
   "fehlschreibungen": [

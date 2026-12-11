@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schalten"
+    "schalt"
   ],
   "bild_datei": "anschalten.webp",
   "audio_datei": "anschalten.mp3",
@@ -43,18 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "einschalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Licht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fernseher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Kondensat",
-    "Kondensation"
+    "kondens"
   ],
   "bild_datei": "kondensieren.webp",
   "audio_datei": "kondensieren.mp3",
@@ -43,15 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "verdampfen"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "beschlagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "abkühlen"
     }
   ],
   "grammatische_formen": {

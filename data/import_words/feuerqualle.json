@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Feuer",
-    "Qualle"
+    "feuer",
+    "qualle"
   ],
   "bild_datei": "Feuerqualle.webp",
   "audio_datei": "Feuerqualle.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Feuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Qualle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meerestier"
     }
   ],
   "fehlschreibungen": [

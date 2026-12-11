@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Papier",
-    "Toilette"
+    "toilette",
+    "papier"
   ],
   "bild_datei": "Toilettenpapier.webp",
   "audio_datei": "Toilettenpapier.mp3",
@@ -42,14 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Toilette"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Badezimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klopapier"
     },
     {
       "relation_type": "synonym",

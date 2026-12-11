@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "geben",
-    "Gabe"
+    "geb"
   ],
   "bild_datei": "Ausgabe.webp",
   "audio_datei": "Ausgabe.mp3",
@@ -67,18 +66,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Verteilung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einnahme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heft"
     }
   ],
   "fehlschreibungen": [

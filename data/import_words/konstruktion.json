@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "konstruieren",
-    "Konstrukt"
+    "konstruier"
   ],
   "bild_datei": "Konstruktion.webp",
   "audio_datei": "Konstruktion.mp3",
@@ -61,20 +60,12 @@
       "target_lemma": "Konstrukteur"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Bauwerk"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Brücke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebäude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Maschine"
+      "relation_type": "synonym",
+      "target_lemma": "Bauwerk"
     }
   ],
   "fehlschreibungen": [

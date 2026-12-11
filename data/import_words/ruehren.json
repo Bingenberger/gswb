@@ -45,24 +45,16 @@
       "target_lemma": "umrühren"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "umrühren"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "mischen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "kochen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "backen"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "vermengen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "mischen"
     }
   ],
   "grammatische_formen": {

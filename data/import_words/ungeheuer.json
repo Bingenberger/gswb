@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "geheuer",
-    "Ungeheuer"
+    "geheuer"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -66,24 +65,16 @@
       "target_lemma": "ungeheuerlich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Monster"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Monster"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Bestie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Drache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gespenst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Märchen"
     }
   ],
   "bild_datei": "Ungeheuer.webp",

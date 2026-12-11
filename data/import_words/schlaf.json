@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "schlaf",
-    "schläf"
+    "schlaf"
   ],
   "bild_datei": "Schlaf.webp",
   "audio_datei": "Schlaf.mp3",
@@ -44,22 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schlafzimmer"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Ruhe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Traum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Müdigkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nacht"
     }
   ],
   "grammatische_formen": {

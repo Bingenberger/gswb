@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "druck",
-    "drück"
+    "druck"
   ],
   "bild_datei": "Druck.webp",
   "audio_datei": "Druck.mp3",
@@ -48,22 +47,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Abdruck"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kraft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stempel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Drucker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Buch"
     }
   ],
   "grammatische_formen": {

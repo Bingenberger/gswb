@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "zentral",
-    "zentrieren"
+    "zentrum"
   ],
   "bild_datei": "Zentrum.webp",
   "audio_datei": "Zentrum.mp3",
@@ -42,16 +41,12 @@
       "target_lemma": "zentrieren"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Mitte"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Stadt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Marktplatz"
+      "relation_type": "synonym",
+      "target_lemma": "Mitte"
     }
   ],
   "grammatische_formen": {

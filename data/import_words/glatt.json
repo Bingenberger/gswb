@@ -41,24 +41,24 @@
       "target_lemma": "Glätte"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "Glatteis"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "eben"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "rutschig"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "rau"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weich"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "glitschig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "eben"
     }
   ],
   "grammatische_formen": {

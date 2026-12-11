@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stellen",
-    "fest"
+    "fest",
+    "stell"
   ],
   "bild_datei": "feststellen.webp",
   "audio_datei": "feststellen.mp3",
@@ -43,24 +43,24 @@
       "target_lemma": "Feststellung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "herausfinden"
+      "relation_type": "word_field",
+      "target_lemma": "bemerken"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "bemerken"
+      "relation_type": "word_field",
+      "target_lemma": "erkennen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "entdecken"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "untersuchen"
+      "relation_type": "synonym",
+      "target_lemma": "herausfinden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "erkennen"
+      "relation_type": "synonym",
+      "target_lemma": "bemerken"
     }
   ],
   "grammatische_formen": {

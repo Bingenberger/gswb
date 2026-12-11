@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Laub",
-    "Baum"
+    "laub",
+    "baum"
   ],
   "bild_datei": "Laubbaum.webp",
   "audio_datei": "Laubbaum.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Baum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nadelbaum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blatt"
     }
   ],
   "grammatische_formen": {

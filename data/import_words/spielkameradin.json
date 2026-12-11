@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Spiel",
-    "Kamerad"
+    "spiel",
+    "kamerad"
   ],
   "bild_datei": "Spielkameradin.webp",
   "audio_datei": "Spielkameradin.mp3",
@@ -63,20 +63,16 @@
       "target_lemma": "Kamerad"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Freundin"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Spielkamerad"
+      "target_lemma": "Freundin"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Schulfreundin"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Spielplatz"
+      "relation_type": "synonym",
+      "target_lemma": "Freundin"
     }
   ],
   "fehlschreibungen": [

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Film",
-    "Trick"
+    "film",
+    "trick"
   ],
   "bild_datei": "Filmtrick.webp",
   "audio_datei": "Filmtrick.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Trick"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spezialeffekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kino"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zauber"
     },
     {
       "relation_type": "synonym",

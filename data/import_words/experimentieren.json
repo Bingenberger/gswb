@@ -10,7 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Experiment"
+    "experiment"
   ],
   "bild_datei": "experimentieren.webp",
   "audio_datei": "experimentieren.mp3",
@@ -38,8 +38,12 @@
       "target_lemma": "Experiment"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Experimentierung"
+      "relation_type": "word_field",
+      "target_lemma": "ausprobieren"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "forschen"
     },
     {
       "relation_type": "synonym",
@@ -48,18 +52,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "testen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "forschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "untersuchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beobachten"
     }
   ],
   "grammatische_formen": {

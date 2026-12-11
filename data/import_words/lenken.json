@@ -68,16 +68,20 @@
       "target_lemma": "Lenkung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "Lenker"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "steuern"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "fahren"
+      "target_lemma": "führen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "bremsen"
+      "relation_type": "synonym",
+      "target_lemma": "steuern"
     }
   ],
   "fehlschreibungen": [

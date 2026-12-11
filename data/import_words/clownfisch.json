@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Fisch"
+    "clown",
+    "fisch"
   ],
   "bild_datei": "Clownfisch.webp",
   "audio_datei": "Clownfisch.mp3",
@@ -34,19 +35,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Clown"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Fisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Seeanemone"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Korallenriff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meeresfisch"
     }
   ],
   "grammatische_formen": {

@@ -57,7 +57,7 @@
       "target_lemma": "saugen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Baby"
     },
     {
@@ -65,12 +65,8 @@
       "target_lemma": "Kleinkind"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Mutter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Windel"
+      "relation_type": "synonym",
+      "target_lemma": "Baby"
     }
   ],
   "fehlschreibungen": [

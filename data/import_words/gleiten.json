@@ -68,12 +68,8 @@
       "target_lemma": "Gleitschirm"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "rutschen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "schlittern"
     },
     {
       "relation_type": "word_field",
@@ -81,11 +77,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "surfen"
+      "target_lemma": "schlittern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schleifen"
+      "relation_type": "synonym",
+      "target_lemma": "rutschen"
     }
   ],
   "fehlschreibungen": [

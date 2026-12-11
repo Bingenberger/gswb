@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Hygiene",
-    "Artikel"
+    "hygiene",
+    "artikel"
   ],
   "bild_datei": "Hygieneartikel.webp",
   "audio_datei": "Hygieneartikel.mp3",
@@ -55,18 +55,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hygiene"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zahnbürste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Seife"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Shampoo"
     }
   ],
   "fehlschreibungen": [

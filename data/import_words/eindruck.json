@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "drucken",
-    "drücken"
+    "druck"
   ],
   "bild_datei": "Eindruck.webp",
   "audio_datei": "Eindruck.mp3",
@@ -55,7 +54,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "drucken"
+      "target_lemma": "drücken"
     },
     {
       "relation_type": "word_family",
@@ -64,26 +63,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "eindrucksvoll"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Gefühl"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Wirkung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erlebnis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meinung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wahrnehmung"
     }
   ],
   "fehlschreibungen": [

@@ -28,8 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "bieten",
-    "Gebot"
+    "biet"
   ],
   "beziehungen": [
     {
@@ -45,12 +44,8 @@
       "target_lemma": "Angebot"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Regel"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Vorschrift"
     },
     {
       "relation_type": "word_field",
@@ -58,11 +53,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Pflicht"
+      "target_lemma": "Vorschrift"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Verbot"
+      "relation_type": "synonym",
+      "target_lemma": "Regel"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Vorschrift"
     }
   ],
   "fehlschreibungen": [

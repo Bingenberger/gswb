@@ -42,12 +42,8 @@
       "target_lemma": "Gebrauch"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "nützlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verwendbar"
     },
     {
       "relation_type": "word_field",
@@ -56,6 +52,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "hilfreich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "nützlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verwendbar"
     }
   ],
   "grammatische_formen": {

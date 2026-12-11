@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Brust"
+    "brust"
   ],
   "bild_datei": "Brust.webp",
   "audio_datei": "Brust.mp3",
@@ -34,23 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "brüsten"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Brustkorb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rücken"
     }
   ],
   "grammatische_formen": {

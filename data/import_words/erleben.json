@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "leben",
-    "Erlebnis"
+    "leb"
   ],
   "bild_datei": "erleben.webp",
   "audio_datei": "erleben.mp3",
@@ -40,22 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Erlebnis"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "mitmachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fühlen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entdecken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "abenteuer"
     }
   ],
   "grammatische_formen": {

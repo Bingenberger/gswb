@@ -28,10 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "brüderlich",
-    "Brüderlichkeit",
-    "Bruderschaft",
-    "verbrüdern"
+    "bruder"
   ],
   "beziehungen": [
     {
@@ -41,18 +38,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bruderschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schwester"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Geschwister"
     }
   ],
   "fehlschreibungen": [

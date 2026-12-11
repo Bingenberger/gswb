@@ -9,7 +9,7 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "Nerv"
+    "nerv"
   ],
   "bild_datei": "nervös.webp",
   "audio_datei": "nervös.mp3",
@@ -41,14 +41,6 @@
       "target_lemma": "nerven"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "aufgeregt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "unruhig"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "ängstlich"
     },
@@ -59,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "zappelig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "aufgeregt"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "unruhig"
     }
   ],
   "grammatische_formen": {

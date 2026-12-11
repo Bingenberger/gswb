@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Akzept"
+    "akzeptier"
   ],
   "bild_datei": "akzeptieren.webp",
   "audio_datei": "akzeptieren.mp3",
@@ -37,20 +37,16 @@
       "target_lemma": "Akzeptanz"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "annehmen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zustimmen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "dulden"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "einverstanden sein"
+      "target_lemma": "hinnehmen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "annehmen"
     }
   ],
   "grammatische_formen": {

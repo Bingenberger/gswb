@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Netz"
+    "netz"
   ],
   "bild_datei": "vernetzen.webp",
   "audio_datei": "vernetzen.mp3",
@@ -44,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "verbinden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
     },
     {
       "relation_type": "synonym",

@@ -10,8 +10,8 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Zaun",
-    "Eidechse"
+    "zaun",
+    "eidechse"
   ],
   "bild_datei": "Zauneidechse.webp",
   "audio_datei": "Zauneidechse.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zaun"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eidechse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reptil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gecko"
     }
   ],
   "fehlschreibungen": [

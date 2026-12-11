@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "prob"
+    "probe"
   ],
   "bild_datei": "Probe.webp",
   "audio_datei": "Probe.mp3",
@@ -60,24 +60,20 @@
       "target_lemma": "probieren"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Test"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Versuch"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Übung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Test"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufführung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klassenarbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Experiment"
     }
   ],
   "fehlschreibungen": [

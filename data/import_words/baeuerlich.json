@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Bauer"
+    "bau"
   ],
   "bild_datei": "bäuerlich.webp",
   "audio_datei": "bäuerlich.mp3",
@@ -44,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "ländlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Landwirtschaft"
     },
     {
       "relation_type": "synonym",

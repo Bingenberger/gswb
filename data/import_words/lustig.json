@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Lust"
+    "lust"
   ],
   "bild_datei": "lustig.webp",
   "audio_datei": "lustig.mp3",
@@ -38,14 +38,6 @@
       "target_lemma": "Lust"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "witzig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "komisch"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "fröhlich"
     },
@@ -54,8 +46,12 @@
       "target_lemma": "albern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Spaß"
+      "relation_type": "synonym",
+      "target_lemma": "witzig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "komisch"
     }
   ],
   "grammatische_formen": {

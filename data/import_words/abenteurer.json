@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Abenteuer"
+    "abenteuer"
   ],
   "bild_datei": "Abenteurer.webp",
   "audio_datei": "Abenteurer.mp3",
@@ -42,16 +42,8 @@
       "target_lemma": "abenteuerlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Entdecker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Held"
     },
     {
       "relation_type": "word_field",

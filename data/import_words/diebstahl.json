@@ -12,8 +12,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Dieb",
-    "stehlen"
+    "dieb",
+    "stehl"
   ],
   "bild_datei": "Diebstahl.webp",
   "audio_datei": "Diebstahl.mp3",
@@ -45,20 +45,12 @@
       "target_lemma": "stehlen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Raub"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Polizei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strafe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verbrechen"
+      "target_lemma": "Einbruch"
     }
   ],
   "grammatische_formen": {

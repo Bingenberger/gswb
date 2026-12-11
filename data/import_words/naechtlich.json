@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Nacht"
+    "nacht"
   ],
   "bild_datei": "nächtlich.webp",
   "audio_datei": "nächtlich.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mitternacht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "dunkel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "still"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "nachtaktiv"
     }
   ],
   "grammatische_formen": {

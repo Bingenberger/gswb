@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "End"
+    "ende"
   ],
   "bild_datei": "enden.webp",
   "audio_datei": "enden.mp3",
@@ -68,20 +68,20 @@
       "target_lemma": "endlos"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "aufhören"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "stoppen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "aufhören"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "abschließen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beginnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stoppen"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "brauchen",
-    "Gebrauch"
+    "brauch"
   ],
   "bild_datei": "Gebrauchte.webp",
   "audio_datei": "Gebrauchte.mp3",
@@ -40,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "brauchen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Secondhand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flohmarkt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Secondhandladen"
     }
   ],
   "grammatische_formen": {

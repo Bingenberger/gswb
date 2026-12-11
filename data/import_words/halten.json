@@ -45,24 +45,16 @@
       "target_lemma": "aufhalten"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "festhalten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "greifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tragen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "packen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "stoppen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "festhalten"
     }
   ],
   "grammatische_formen": {

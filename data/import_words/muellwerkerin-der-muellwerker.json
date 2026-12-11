@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Müll",
-    "Werk"
+    "müll",
+    "werk"
   ],
   "bild_datei": "Müllwerkerin / der Müllwerker.webp",
   "audio_datei": "Müllwerkerin / der Müllwerker.mp3",
@@ -60,14 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Werk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mülltonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Müllauto"
     },
     {
       "relation_type": "synonym",

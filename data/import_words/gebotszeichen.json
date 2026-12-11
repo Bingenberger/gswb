@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Gebot",
-    "Zeichen"
+    "biet",
+    "zeich"
   ],
   "bild_datei": "Gebotszeichen.webp",
   "audio_datei": "Gebotszeichen.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zeichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkehrszeichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verbotszeichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Warnzeichen"
     }
   ],
   "grammatische_formen": {

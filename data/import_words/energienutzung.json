@@ -11,7 +11,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Energie",
+    "energie",
     "nutz"
   ],
   "bild_datei": "Energienutzung.webp",
@@ -60,23 +60,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "nutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umwelt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Energiesparen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Energieverbrauch"
+      "target_lemma": "nutzen"
     }
   ],
   "fehlschreibungen": [

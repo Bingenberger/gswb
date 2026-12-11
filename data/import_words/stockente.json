@@ -10,7 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Ente"
+    "stock",
+    "ente"
   ],
   "bild_datei": "Stockente.webp",
   "audio_datei": "Stockente.mp3",
@@ -38,12 +39,8 @@
       "target_lemma": "Ente"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teich"
+      "relation_type": "word_family",
+      "target_lemma": "Stock"
     },
     {
       "relation_type": "word_field",

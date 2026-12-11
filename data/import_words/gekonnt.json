@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "können"
+    "könn"
   ],
   "grammatische_formen": {
     "positiv": "gekonnt",
@@ -50,24 +50,20 @@
       "target_lemma": "können"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "geschickt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "meisterhaft"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "talentiert"
+      "target_lemma": "geschickt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "gewandt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fertigkeit"
+      "relation_type": "synonym",
+      "target_lemma": "geschickt"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "meisterhaft"
     }
   ]
 }

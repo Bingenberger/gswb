@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stadt",
-    "Teil"
+    "stadt",
+    "teil"
   ],
   "bild_datei": "Stadtteil.webp",
   "audio_datei": "Stadtteil.mp3",
@@ -61,20 +61,12 @@
       "target_lemma": "Teil"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Viertel"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachbarschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinde"
+      "relation_type": "synonym",
+      "target_lemma": "Viertel"
     }
   ],
   "fehlschreibungen": [

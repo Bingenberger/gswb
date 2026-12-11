@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "steig",
-    "Bürger"
+    "bürger",
+    "steig"
   ],
   "bild_datei": "Bürgersteig.webp",
   "audio_datei": "Bürgersteig.mp3",
@@ -36,11 +36,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Steig"
+      "target_lemma": "Bürger"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "steigen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Weg"
     },
     {
       "relation_type": "synonym",
@@ -49,18 +53,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Fußweg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ampel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zebrastreifen"
     }
   ],
   "grammatische_formen": {

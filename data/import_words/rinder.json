@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Rind"
+    "rind"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -65,18 +65,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Rindfleisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kuh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weide"
     }
   ]
 }

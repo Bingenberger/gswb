@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
-    "ab"
+    "wasser"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -60,26 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wasser"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Abfluss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kläranlage"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kanal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rohr"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Schmutzwasser"
     }
   ],
   "bild_datei": "Abwasser.webp",

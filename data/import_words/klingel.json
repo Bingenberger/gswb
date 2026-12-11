@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "klingel",
     "kling"
   ],
   "bild_datei": "Klingel.webp",
@@ -58,11 +57,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Klingen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Türklingel"
+      "target_lemma": "klingen"
     },
     {
       "relation_type": "word_field",

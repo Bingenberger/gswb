@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Sturz"
+    "stürz"
   ],
   "bild_datei": "stürzen.webp",
   "audio_datei": "stürzen.mp3",
@@ -68,24 +68,20 @@
       "target_lemma": "gestürzt"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "fallen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "kippen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "fallen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "hinfallen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rutschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stolpern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kippen"
     }
   ],
   "fehlschreibungen": [

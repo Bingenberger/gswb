@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "leben",
-    "Phase"
+    "leb",
+    "phase"
   ],
   "bild_datei": "Lebensphase.webp",
   "audio_datei": "Lebensphase.mp3",
@@ -39,18 +39,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Lebensabschnitt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kindheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jugend"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Lebensabschnitt"
     }
   ],

@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "schnull"
+    "schnuller"
   ],
   "bild_datei": "Schnuller.webp",
   "audio_datei": "Schnuller.mp3",
@@ -50,20 +50,7 @@
       "translation": "لهاية"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baby"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Windel"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Schnuler",
     "Schnulller",

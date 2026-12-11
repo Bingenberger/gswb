@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Mittag",
-    "Tag"
+    "mitte",
+    "tag"
   ],
   "bild_datei": "Nachmittag.webp",
   "audio_datei": "Nachmittag.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Morgen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mittag"
     }
   ],
   "fehlschreibungen": [

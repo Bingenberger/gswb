@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
-    "Becken"
+    "wasser",
+    "becken"
   ],
   "bild_datei": "Wasserbecken.webp",
   "audio_datei": "Wasserbecken.mp3",
@@ -60,22 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Becken"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Bassin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brunnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schwimmbad"
     }
   ],
   "fehlschreibungen": [

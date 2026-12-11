@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Ei",
-    "Form"
+    "ei",
+    "form"
   ],
   "bild_datei": "eiförmig.webp",
   "audio_datei": "eiförmig.mp3",
@@ -44,7 +44,7 @@
       "target_lemma": "Form"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "oval"
     },
     {
@@ -52,12 +52,8 @@
       "target_lemma": "rund"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "kugelförmig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "länglich"
+      "relation_type": "synonym",
+      "target_lemma": "oval"
     }
   ],
   "grammatische_formen": {

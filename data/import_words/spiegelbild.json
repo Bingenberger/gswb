@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Spiegel",
-    "Bild"
+    "spiegel",
+    "bild"
   ],
   "bild_datei": "Spiegelbild.webp",
   "audio_datei": "Spiegelbild.mp3",
@@ -42,14 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spiegel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schatten"
     },
     {
       "relation_type": "synonym",

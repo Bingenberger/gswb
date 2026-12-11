@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "müd"
+    "müde"
   ],
   "grammatische_formen": {
     "positiv": "müde",
@@ -25,24 +25,24 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_family",
+      "target_lemma": "Müdigkeit"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schläfrig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "erschöpft"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "erschöpft"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "schläfrig"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Müdigkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schlafen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "träumen"
     }
   ],
   "bild_datei": "müde.webp",

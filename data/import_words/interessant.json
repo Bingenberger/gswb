@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Interesse"
+    "interesse"
   ],
   "bild_datei": "interessant.webp",
   "audio_datei": "interessant.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "interessieren"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "spannend"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "faszinierend"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "neugierig"
+      "target_lemma": "spannend"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "aufregend"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "wissenswert"
+      "relation_type": "synonym",
+      "target_lemma": "spannend"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "faszinierend"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Dorf"
+    "dorf"
   ],
   "bild_datei": "Dörfchen.webp",
   "audio_datei": "Dörfchen.mp3",
@@ -40,22 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "dörflich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Weiler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dorf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stadt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinde"
     }
   ],
   "grammatische_formen": {

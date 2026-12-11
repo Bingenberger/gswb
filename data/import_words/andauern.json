@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "dauern",
-    "Dauer"
+    "dauer"
   ],
   "bild_datei": "andauern.webp",
   "audio_datei": "andauern.mp3",
@@ -42,20 +41,16 @@
       "target_lemma": "Dauer"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "anhalten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "anhalten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "weitergehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufhören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bleiben"
     }
   ],
   "grammatische_formen": {

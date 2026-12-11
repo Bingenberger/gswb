@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "gehen",
-    "über"
+    "geh"
   ],
   "bild_datei": "hinübergehen.webp",
   "audio_datei": "hinübergehen.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "übergehen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "überqueren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "überqueren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "überqueren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "spazieren"
     }
   ],
   "grammatische_formen": {

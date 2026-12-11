@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Park",
-    "Platz"
+    "park",
+    "platz"
   ],
   "bild_datei": "Parkplatz.webp",
   "audio_datei": "Parkplatz.mp3",
@@ -60,14 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Platz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garage"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
     },
     {
       "relation_type": "synonym",

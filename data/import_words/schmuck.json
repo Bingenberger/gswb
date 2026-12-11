@@ -9,7 +9,6 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "schmück",
     "schmuck"
   ],
   "bild_datei": "Schmuck.webp",
@@ -40,22 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schmuckstück"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "geschmückt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ring"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kette"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Armband"
     },
     {
       "relation_type": "synonym",

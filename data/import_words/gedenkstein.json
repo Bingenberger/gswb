@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "denk",
-    "Stein"
+    "stein"
   ],
   "bild_datei": "Gedenkstein.webp",
   "audio_datei": "Gedenkstein.mp3",
@@ -44,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Denkmal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Grab"
     },
     {
       "relation_type": "synonym",

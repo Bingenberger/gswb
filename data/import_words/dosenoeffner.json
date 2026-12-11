@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Dose",
-    "öffnen"
+    "dose",
+    "öffn"
   ],
   "bild_datei": "Dosenöffner.webp",
   "audio_datei": "Dosenöffner.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "öffnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küchengerät"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flaschöffner"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Konservendose"
     }
   ],
   "fehlschreibungen": [

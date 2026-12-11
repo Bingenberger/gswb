@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Recycling",
-    "Symbol"
+    "recycel",
+    "symbol"
   ],
   "bild_datei": "Recycling-Symbol.webp",
   "audio_datei": "Recycling-Symbol.mp3",
@@ -59,14 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Symbol"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mülltrennung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltschutz"
     },
     {
       "relation_type": "synonym",

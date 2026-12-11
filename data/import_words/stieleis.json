@@ -10,7 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Eis"
+    "stiel",
+    "eis"
   ],
   "bild_datei": "Stieleis.webp",
   "audio_datei": "Stieleis.mp3",
@@ -35,19 +36,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Stiel"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Eis"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Speiseeis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eiscreme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eiswaffel"
     }
   ],
   "grammatische_formen": {

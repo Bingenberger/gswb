@@ -9,7 +9,6 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "rück",
     "zurück"
   ],
   "bild_datei": "zurück.webp",
@@ -40,22 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "zurückkehren"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "rückwärts"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vorwärts"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hin"
     }
   ],
   "grammatische_formen": {},

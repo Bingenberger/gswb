@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "lied",
-    "sing"
+    "lied"
   ],
   "bild_datei": "Lied.webp",
   "audio_datei": "Lied.mp3",
@@ -36,15 +35,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "singen"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Liederbuch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Musik"
     },
     {
       "relation_type": "word_field",

@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "bad",
-    "hos"
+    "hose"
   ],
   "bild_datei": "Badehose.webp",
   "audio_datei": "Badehose.mp3",
@@ -54,23 +54,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "bad"
+      "target_lemma": "Bad"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "hos"
+      "target_lemma": "Hose"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Badeanzug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schwimmbad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strand"
     }
   ],
   "fehlschreibungen": [

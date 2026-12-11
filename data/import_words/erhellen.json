@@ -69,7 +69,7 @@
       "target_lemma": "Helligkeit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "beleuchten"
     },
     {
@@ -77,12 +77,8 @@
       "target_lemma": "leuchten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "strahlen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "scheinen"
+      "relation_type": "synonym",
+      "target_lemma": "beleuchten"
     }
   ],
   "fehlschreibungen": [

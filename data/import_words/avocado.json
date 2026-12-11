@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Merkwort mit V"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "avocado"
+  ],
   "bild_datei": "Avocado.webp",
   "audio_datei": "Avocado.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "أفوكادو"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frucht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemüse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Banane"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Avocado",

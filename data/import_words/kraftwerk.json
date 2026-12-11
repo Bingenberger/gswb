@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kraft",
-    "Werk"
+    "kraft",
+    "werk"
   ],
   "bild_datei": "Kraftwerk.webp",
   "audio_datei": "Kraftwerk.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Werk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Energie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Windrad"
     }
   ],
   "grammatische_formen": {

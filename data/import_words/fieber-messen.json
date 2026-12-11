@@ -11,7 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Fieber",
+    "fieber",
     "mess"
   ],
   "bild_datei": "Fieber messen.webp",
@@ -42,14 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Fieber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "krank sein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Thermometer"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Schnur"
+    "schnur"
   ],
   "bild_datei": "schnüren.webp",
   "audio_datei": "schnüren.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "binden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "knoten"
     },
     {
       "relation_type": "synonym",

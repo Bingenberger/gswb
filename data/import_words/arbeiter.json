@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Arbeit"
+    "arbeit"
   ],
   "bild_datei": "Arbeiter.webp",
   "audio_datei": "Arbeiter.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Handwerker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baustelle"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Werktätiger"
     }
   ],
   "grammatische_formen": {

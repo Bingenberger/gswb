@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Dreieck",
-    "Geo"
+    "drei",
+    "ecke"
   ],
   "bild_datei": "Geodreieck.webp",
   "audio_datei": "Geodreieck.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Geometrie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lineal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zirkel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winkelmesser"
     }
   ],
   "grammatische_formen": {

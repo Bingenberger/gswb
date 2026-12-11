@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
-    "Dampf"
+    "wasser",
+    "dampf"
   ],
   "bild_datei": "Wasserdampf.webp",
   "audio_datei": "Wasserdampf.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Dampf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wolke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nebel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verdunstung"
     }
   ],
   "fehlschreibungen": [

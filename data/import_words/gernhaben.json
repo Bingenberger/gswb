@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "haben",
-    "gern"
+    "gern",
+    "hab"
   ],
   "bild_datei": "gernhaben.webp",
   "audio_datei": "gernhaben.mp3",
@@ -34,20 +34,24 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "gern"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "haben"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "mögen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "lieben"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zuneigung"
+      "relation_type": "synonym",
+      "target_lemma": "mögen"
     }
   ],
   "grammatische_formen": {

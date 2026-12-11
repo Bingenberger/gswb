@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "malen"
+    "mal"
   ],
   "bild_datei": "bemalen.webp",
   "audio_datei": "bemalen.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Malerei"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "anmalen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "färben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "anmalen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "anstreichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zeichnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gestalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "färben"
     }
   ],
   "grammatische_formen": {

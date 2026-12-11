@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sammeln",
-    "Sammel"
+    "sammel"
   ],
   "bild_datei": "aufsammeln.webp",
   "audio_datei": "aufsammeln.mp3",
@@ -43,20 +42,16 @@
       "target_lemma": "Sammlung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "aufheben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "aufheben"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "einsammeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufräumen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "suchen"
     }
   ],
   "grammatische_formen": {

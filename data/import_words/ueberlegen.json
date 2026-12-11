@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "legen",
-    "überlegen"
+    "leg"
   ],
   "bild_datei": "überlegen.webp",
   "audio_datei": "überlegen.mp3",
@@ -42,20 +41,20 @@
       "target_lemma": "überlegt"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "denken"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "nachdenken"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "nachdenken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "grübeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entscheiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "planen"
     }
   ],
   "grammatische_formen": {

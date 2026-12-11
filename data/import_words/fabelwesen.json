@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Fabel",
-    "Wesen"
+    "fabel",
+    "wesen"
   ],
   "bild_datei": "Fabelwesen.webp",
   "audio_datei": "Fabelwesen.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wesen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Drache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einhorn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Märchen"
     },
     {
       "relation_type": "synonym",

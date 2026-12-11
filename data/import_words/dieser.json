@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Merkwort mit ie"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "dies"
+  ],
   "bild_datei": "dieser.webp",
   "audio_datei": "dieser.mp3",
   "uebersetzungen": [
@@ -31,12 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "jener"
+      "relation_type": "word_family",
+      "target_lemma": "dies"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "derjenige"
+      "relation_type": "word_family",
+      "target_lemma": "diese"
     },
     {
       "relation_type": "synonym",

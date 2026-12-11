@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Feuer",
-    "Stelle"
+    "feuer",
+    "stell"
   ],
   "bild_datei": "Feuerstelle.webp",
   "audio_datei": "Feuerstelle.mp3",
@@ -62,16 +62,8 @@
       "target_lemma": "Stelle"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Lagerfeuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Grillplatz"
-    },
-    {
       "relation_type": "synonym",
-      "target_lemma": "Feuerplätzchen"
+      "target_lemma": "Feuerplatz"
     }
   ],
   "fehlschreibungen": [

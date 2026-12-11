@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "schütz"
+    "schieß"
   ],
   "bild_datei": "Schütze.webp",
   "audio_datei": "Schütze.mp3",
@@ -53,23 +53,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "schützen"
+      "target_lemma": "schießen"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Schutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bogenschütze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zielscheibe"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Bogenschütze"
+      "target_lemma": "Schuss"
     }
   ],
   "fehlschreibungen": [

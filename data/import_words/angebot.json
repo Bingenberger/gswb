@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "biet",
-    "bot"
+    "biet"
   ],
   "bild_datei": "Angebot.webp",
   "audio_datei": "Angebot.mp3",
@@ -41,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "anbieten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Preis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rabatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kauf"
     },
     {
       "relation_type": "synonym",

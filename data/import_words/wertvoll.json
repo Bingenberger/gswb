@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wert",
+    "wert",
     "voll"
   ],
   "bild_datei": "wertvoll.webp",
@@ -48,24 +48,12 @@
       "target_lemma": "voll"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "kostbar"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wichtig"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "kostbar"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "selten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "besonders"
+      "relation_type": "synonym",
+      "target_lemma": "kostbar"
     }
   ],
   "fehlschreibungen": [

@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Gewicht"
+    "wieg"
   ],
   "bild_datei": "gewichtig.webp",
   "audio_datei": "gewichtig.mp3",
@@ -38,16 +38,8 @@
       "target_lemma": "Gewicht"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "gewichten"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "wichtig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "bedeutsam"
     },
     {
       "relation_type": "word_field",
@@ -55,11 +47,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "ernst"
+      "target_lemma": "schwer"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schwer"
+      "relation_type": "synonym",
+      "target_lemma": "wichtig"
     }
   ],
   "grammatische_formen": {

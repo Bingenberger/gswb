@@ -31,20 +31,20 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "danach"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "später"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "danach"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "anschließend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zuerst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "später"
     }
   ],
   "grammatische_formen": {},

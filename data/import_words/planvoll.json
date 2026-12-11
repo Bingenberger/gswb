@@ -11,7 +11,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Plan",
+    "plan",
     "voll"
   ],
   "bild_datei": "planvoll.webp",
@@ -44,20 +44,20 @@
       "target_lemma": "planen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "ordentlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "durchdacht"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "organisiert"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "sorgfältig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "ordentlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "durchdacht"
     }
   ],
   "grammatische_formen": {

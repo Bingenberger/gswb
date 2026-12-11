@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Gunst"
+    "gunst"
   ],
   "bild_datei": "günstig.webp",
   "audio_datei": "günstig.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "ungünstig"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "billig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "preiswert"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "billig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "preiswert"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "teuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Preis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Angebot"
     }
   ],
   "grammatische_formen": {

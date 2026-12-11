@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Berg",
-    "Gebirge"
+    "berg"
   ],
   "bild_datei": "gebirgig.webp",
   "audio_datei": "gebirgig.mp3",
@@ -43,20 +42,16 @@
       "target_lemma": "Berg"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "bergig"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Tal"
+      "target_lemma": "hügelig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Landschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gipfel"
+      "relation_type": "synonym",
+      "target_lemma": "bergig"
     }
   ],
   "grammatische_formen": {

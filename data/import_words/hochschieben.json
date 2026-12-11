@@ -10,7 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "schieben",
+    "schieb",
     "hoch"
   ],
   "bild_datei": "hochschieben.webp",
@@ -43,24 +43,12 @@
       "target_lemma": "Schub"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "drücken"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "hochdrücken"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "hochstoßen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "anheben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hochheben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hinaufschieben"
     }
   ],
   "grammatische_formen": {

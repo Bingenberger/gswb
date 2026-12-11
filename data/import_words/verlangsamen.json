@@ -10,7 +10,6 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "langsam",
     "lang"
   ],
   "bild_datei": "verlangsamen.webp",
@@ -43,20 +42,12 @@
       "target_lemma": "Verlangsamung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "abbremsen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "bremsen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "anhalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beschleunigen"
+      "relation_type": "synonym",
+      "target_lemma": "abbremsen"
     }
   ],
   "grammatische_formen": {

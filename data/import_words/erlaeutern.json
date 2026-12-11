@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "laut",
-    "Erläuterung"
+    "lauter"
   ],
   "bild_datei": "erläutern.webp",
   "audio_datei": "erläutern.mp3",
@@ -39,24 +38,20 @@
       "target_lemma": "Erläuterung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "erklären"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "beschreiben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "erklären"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "beschreiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zeigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "unterrichten"
     }
   ],
   "grammatische_formen": {

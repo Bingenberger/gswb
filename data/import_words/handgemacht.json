@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hand",
-    "machen"
+    "hand",
+    "mach"
   ],
   "bild_datei": "handgemacht.webp",
   "audio_datei": "handgemacht.mp3",
@@ -43,20 +43,12 @@
       "target_lemma": "machen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "selbstgemacht"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handwerk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "herstellen"
+      "relation_type": "synonym",
+      "target_lemma": "selbstgemacht"
     }
   ],
   "grammatische_formen": {

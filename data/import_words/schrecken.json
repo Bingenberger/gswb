@@ -53,23 +53,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "schrecklich"
+      "target_lemma": "erschrecken"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Angst"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
       "target_lemma": "Schreck"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Angst"
+      "relation_type": "word_family",
+      "target_lemma": "schrecklich"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Gefahr"
+      "target_lemma": "Angst"
     },
     {
       "relation_type": "word_field",

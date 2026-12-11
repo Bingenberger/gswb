@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Autor"
+    "autor"
   ],
   "bild_datei": "Autor.webp",
   "audio_datei": "Autor.mp3",
@@ -41,20 +41,16 @@
       "target_lemma": "Autorschaft"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schriftsteller"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Buch"
+      "target_lemma": "Dichter"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Verlag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschichte"
+      "relation_type": "synonym",
+      "target_lemma": "Schriftsteller"
     }
   ],
   "grammatische_formen": {

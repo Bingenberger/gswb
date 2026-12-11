@@ -9,8 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "schlag",
-    "schläg"
+    "schlag"
   ],
   "bild_datei": "Schlag.webp",
   "audio_datei": "Schlag.mp3",
@@ -46,24 +45,20 @@
       "target_lemma": "Anschlag"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Stoß"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hieb"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Hieb"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Stoß"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hammer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kraft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Treffer"
     }
   ],
   "grammatische_formen": {

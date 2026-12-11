@@ -61,24 +61,20 @@
       "target_lemma": "Anmeldung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Nachricht"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Mitteilung"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Bericht"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Zeitung"
+      "relation_type": "synonym",
+      "target_lemma": "Nachricht"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Durchsage"
+      "relation_type": "synonym",
+      "target_lemma": "Mitteilung"
     }
   ],
   "fehlschreibungen": [

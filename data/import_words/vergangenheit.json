@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "gehen",
-    "gang"
+    "geh"
   ],
   "bild_datei": "Vergangenheit.webp",
   "audio_datei": "Vergangenheit.mp3",
@@ -41,22 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "vergangen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "früher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gegenwart"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zukunft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschichte"
     }
   ],
   "grammatische_formen": {

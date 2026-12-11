@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "kalt",
-    "Eis"
+    "eis"
   ],
   "bild_datei": "kalt / eisig.webp",
   "audio_datei": "kalt / eisig.mp3",
@@ -35,14 +35,6 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "frisch"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "frostig"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "Kälte"
     },
@@ -52,15 +44,19 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Schnee"
+      "target_lemma": "kühl"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Winter"
+      "target_lemma": "frostig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Frost"
+      "relation_type": "synonym",
+      "target_lemma": "frisch"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "frostig"
     }
   ],
   "grammatische_formen": {

@@ -41,24 +41,20 @@
       "target_lemma": "herbe"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "bitter"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "sauer"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "süß"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "salzig"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "scharf"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "bitter"
     }
   ],
   "grammatische_formen": {

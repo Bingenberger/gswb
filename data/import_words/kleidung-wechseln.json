@@ -10,8 +10,8 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Kleid",
-    "Wechsel"
+    "kleid",
+    "wechsel"
   ],
   "bild_datei": "Kleidung wechseln.webp",
   "audio_datei": "Kleidung wechseln.mp3",
@@ -43,20 +43,12 @@
       "target_lemma": "Wechsel"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "umziehen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "anziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ausziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kleidung"
+      "relation_type": "synonym",
+      "target_lemma": "umziehen"
     }
   ],
   "grammatische_formen": {

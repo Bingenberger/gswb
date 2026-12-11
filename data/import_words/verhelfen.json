@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "helfen"
+    "helf"
   ],
   "bild_datei": "verhelfen.webp",
   "audio_datei": "verhelfen.mp3",
@@ -41,16 +41,12 @@
       "target_lemma": "Helfer"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "unterstützen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "helfen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "fördern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "unterstützen"
     }
   ],
   "grammatische_formen": {

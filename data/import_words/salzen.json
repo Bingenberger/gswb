@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Salz"
+    "salz"
   ],
   "grammatische_formen": {
     "infinitiv": "salzen",
@@ -57,10 +57,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "würzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kochen"
     },
     {
       "relation_type": "synonym",

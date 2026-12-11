@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "ruhig",
-    "Ruhe"
+    "ruh"
   ],
   "bild_datei": "beruhigen.webp",
   "audio_datei": "beruhigen.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Ruhe"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "trösten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "besänftigen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "besänftigen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "trösten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "trösten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "helfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entspannen"
     }
   ],
   "grammatische_formen": {

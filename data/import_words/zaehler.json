@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "zähl"
+    "zahl"
   ],
   "bild_datei": "Zähler.webp",
   "audio_datei": "Zähler.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zahl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bruch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Messung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Messgerät"
     }
   ],
   "fehlschreibungen": [

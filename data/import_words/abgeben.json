@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "geben"
+    "geb"
   ],
   "bild_datei": "abgeben.webp",
   "audio_datei": "abgeben.mp3",
@@ -41,20 +41,16 @@
       "target_lemma": "angeben"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schenken"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "überreichen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "einreichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "teilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schenken"
     }
   ],
   "grammatische_formen": {

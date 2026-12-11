@@ -38,7 +38,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "dümmer"
+      "target_lemma": "Dummkopf"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "blöd"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "doof"
     },
     {
       "relation_type": "synonym",
@@ -46,19 +54,7 @@
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "töricht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "klug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schlau"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weise"
+      "target_lemma": "doof"
     }
   ],
   "grammatische_formen": {

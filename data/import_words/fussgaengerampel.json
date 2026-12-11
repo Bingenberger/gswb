@@ -11,9 +11,9 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Fuß",
-    "Gang",
-    "Ampel"
+    "fuß",
+    "geh",
+    "ampel"
   ],
   "bild_datei": "Fußgängerampel.webp",
   "audio_datei": "Fußgängerampel.mp3",
@@ -61,19 +61,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Fußweg"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Ampel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zebrastreifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
     }
   ],
   "fehlschreibungen": [

@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "februar"
+  ],
   "bild_datei": "Februar.webp",
   "audio_datei": "Februar.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "فبراير"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Januar"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "März"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Monat"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Februar",

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "find",
-    "empfind"
+    "find"
   ],
   "bild_datei": "Empfindung.webp",
   "audio_datei": "Empfindung.mp3",
@@ -61,16 +60,16 @@
       "target_lemma": "empfindlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gefühl"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Emotion"
+      "target_lemma": "Wahrnehmung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wahrnehmung"
+      "relation_type": "synonym",
+      "target_lemma": "Gefühl"
     }
   ],
   "fehlschreibungen": [

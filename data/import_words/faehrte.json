@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "fahren",
-    "Fahr"
+    "fahr"
   ],
   "bild_datei": "Fährte.webp",
   "audio_datei": "Fährte.mp3",
@@ -55,23 +54,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Fahrt"
+      "target_lemma": "fahren"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "aufspüren"
+      "target_lemma": "Fahrt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Spur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abdruck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jagd"
     },
     {
       "relation_type": "synonym",

@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schul",
-    "Kind"
+    "schule",
+    "kind"
   ],
   "bild_datei": "Schulkind.webp",
   "audio_datei": "Schulkind.mp3",
@@ -45,10 +45,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Schüler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klasse"
     },
     {
       "relation_type": "synonym",

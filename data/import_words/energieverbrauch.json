@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Energie",
-    "brauchen"
+    "energie",
+    "brauch"
   ],
   "bild_datei": "Energieverbrauch.webp",
   "audio_datei": "Energieverbrauch.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "verbrauchen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Stromsparen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachhaltigkeit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Energiebedarf"
+      "relation_type": "word_family",
+      "target_lemma": "brauchen"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hamster",
-    "Rad"
+    "hamster",
+    "rad"
   ],
   "bild_datei": "Hamsterrad.webp",
   "audio_datei": "Hamsterrad.mp3",
@@ -43,15 +43,7 @@
       "target_lemma": "Rad"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Käfig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Laufrad"
     }
   ],

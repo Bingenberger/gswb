@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stamm",
-    "stammen"
+    "stamm"
   ],
   "bild_datei": "abstammen.webp",
   "audio_datei": "abstammen.mp3",
@@ -76,18 +75,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "stammen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vorfahren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herkunft"
     }
   ],
   "fehlschreibungen": [

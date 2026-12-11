@@ -34,15 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "der Morgen"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "morgens"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "am nächsten Tag"
     },
     {
       "relation_type": "word_field",
@@ -55,6 +47,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "übermorgen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "am nächsten Tag"
     }
   ],
   "grammatische_formen": {},

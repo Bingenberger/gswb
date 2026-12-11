@@ -30,7 +30,7 @@
     }
   },
   "wortfamilie_basen": [
-    "ändern"
+    "ander"
   ],
   "fehlschreibungen": [
     "Verändrung",
@@ -68,20 +68,16 @@
       "target_lemma": "Änderung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "Wechsel"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "Wandel"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Entwicklung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unterschied"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wechsel"
+      "relation_type": "synonym",
+      "target_lemma": "Wandel"
     }
   ]
 }

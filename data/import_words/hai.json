@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "hai"
+  ],
   "bild_datei": "Hai.webp",
   "audio_datei": "Hai.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "سمكة القرش"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flosse"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Hai",

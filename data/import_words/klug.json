@@ -48,8 +48,16 @@
       "target_lemma": "Klugheit"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "klüger"
+      "relation_type": "word_field",
+      "target_lemma": "schlau"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "intelligent"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "weise"
     },
     {
       "relation_type": "synonym",
@@ -58,18 +66,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "clever"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "intelligent"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "begabt"
     }
   ]
 }

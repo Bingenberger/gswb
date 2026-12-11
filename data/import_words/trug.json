@@ -9,7 +9,6 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "trug",
     "trüg"
   ],
   "bild_datei": "Trug.webp",
@@ -42,20 +41,20 @@
       "target_lemma": "trügerisch"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Lüge"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Betrug"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Täuschung"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Schwindel"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Lüge"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Betrug"
     }
   ],
   "grammatische_formen": {

@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "fossil"
+  ],
   "bild_datei": "Fossil / die Fossilien.webp",
   "audio_datei": "Fossil / die Fossilien.mp3",
   "uebersetzungen": [
@@ -31,15 +33,11 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Dinosaurier"
+      "relation_type": "word_family",
+      "target_lemma": "fossil"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gestein"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Versteinerung"
     }
   ],

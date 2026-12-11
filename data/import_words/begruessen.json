@@ -9,8 +9,7 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "Gruß",
-    "grüßen"
+    "grüß"
   ],
   "bild_datei": "begrüßen.webp",
   "audio_datei": "begrüßen.mp3",
@@ -42,16 +41,12 @@
       "target_lemma": "grüßen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "empfangen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "willkommen heißen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verabschieden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "winken"
     }
   ],
   "grammatische_formen": {

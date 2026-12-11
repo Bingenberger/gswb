@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Tasche",
-    "Tuch"
+    "tasche",
+    "tuch"
   ],
   "bild_datei": "Taschentuch.webp",
   "audio_datei": "Taschentuch.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tuch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schnupfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nase"
     },
     {
       "relation_type": "synonym",

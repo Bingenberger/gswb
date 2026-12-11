@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Spur"
+    "spur"
   ],
   "bild_datei": "spüren.webp",
   "audio_datei": "spüren.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "aufspüren"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "fühlen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "merken"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "fühlen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "wahrnehmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "riechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schmecken"
     }
   ],
   "grammatische_formen": {

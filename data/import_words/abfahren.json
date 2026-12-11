@@ -42,20 +42,16 @@
       "target_lemma": "Abfahrt"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "weggehen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "aufbrechen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "losfahren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ankommen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reisen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bahnhof"
     }
   ],
   "grammatische_formen": {

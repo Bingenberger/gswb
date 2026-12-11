@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "halt",
-    "nachhaltig"
+    "halt"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -67,23 +66,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "nachhalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltschutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klimaschutz"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Umweltbewusstsein"
+      "target_lemma": "halten"
     }
   ]
 }

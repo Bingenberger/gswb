@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Regel",
-    "Blut"
+    "regel",
+    "blut"
   ],
   "bild_datei": "Regelblutung.webp",
   "audio_datei": "Regelblutung.mp3",
@@ -39,7 +39,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Blutung"
+      "target_lemma": "Blut"
     },
     {
       "relation_type": "synonym",
@@ -48,18 +48,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Menstruation"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pubertät"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Körper"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesundheit"
     }
   ],
   "grammatische_formen": {

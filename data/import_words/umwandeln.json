@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "wandel",
-    "wand"
+    "wandel"
   ],
   "bild_datei": "umwandeln.webp",
   "audio_datei": "umwandeln.mp3",
@@ -46,20 +45,12 @@
       "target_lemma": "Umwandlung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "verwandeln"
+      "relation_type": "word_field",
+      "target_lemma": "verändern"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "verändern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "recyceln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erneuern"
     }
   ],
   "grammatische_formen": {

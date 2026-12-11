@@ -34,11 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "malen"
+      "target_lemma": "abbilden"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "abbilden"
+      "target_lemma": "bilden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bildschirm"
     },
     {
       "relation_type": "word_field",
@@ -49,7 +53,7 @@
       "target_lemma": "Zeichnung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gemälde"
     }
   ],

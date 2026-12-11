@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "heben"
+    "heb"
   ],
   "bild_datei": "anheben.webp",
   "audio_datei": "anheben.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Hebel"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "hochheben"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "hochziehen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "tragen"
+      "target_lemma": "hochheben"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "stemmen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "ablegen"
+      "relation_type": "synonym",
+      "target_lemma": "hochheben"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "hochziehen"
     }
   ],
   "grammatische_formen": {

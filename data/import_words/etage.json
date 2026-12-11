@@ -31,16 +31,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Stockwerk"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gebäude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Treppe"
+      "relation_type": "synonym",
+      "target_lemma": "Stockwerk"
     }
   ],
   "grammatische_formen": {

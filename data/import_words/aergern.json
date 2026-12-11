@@ -9,7 +9,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Ärger"
+    "ärger"
   ],
   "bild_datei": "ärgern.webp",
   "audio_datei": "ärgern.mp3",
@@ -41,20 +41,20 @@
       "target_lemma": "ärgerlich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "necken"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "stören"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "necken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "reizen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "streiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zanken"
     }
   ],
   "grammatische_formen": {

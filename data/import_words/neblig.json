@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Nebel"
+    "nebel"
   ],
   "bild_datei": "neblig.webp",
   "audio_datei": "neblig.mp3",
@@ -42,14 +42,6 @@
       "target_lemma": "nebeln"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "diesig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "trüb"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "bewölkt"
     },
@@ -60,6 +52,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "feucht"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "diesig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "trüb"
     }
   ],
   "grammatische_formen": {

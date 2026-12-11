@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zahn",
-    "Schmerz"
+    "zahn",
+    "schmerz"
   ],
   "bild_datei": "Zahnschmerzen.webp",
   "audio_datei": "Zahnschmerzen.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schmerz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zahnarzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Karies"
     },
     {
       "relation_type": "synonym",

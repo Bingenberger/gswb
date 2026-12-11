@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bitten",
-    "Bitte"
+    "bitt"
   ],
   "bild_datei": "erbitten.webp",
   "audio_datei": "erbitten.mp3",
@@ -70,24 +69,8 @@
       "target_lemma": "Bitte"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "bitten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "flehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "anflehen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "wünschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verlangen"
     }
   ],
   "fehlschreibungen": [

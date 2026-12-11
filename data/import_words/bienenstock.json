@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Biene",
-    "Stock"
+    "biene",
+    "stock"
   ],
   "bild_datei": "Bienenstock.webp",
   "audio_datei": "Bienenstock.mp3",
@@ -59,16 +59,8 @@
       "target_lemma": "Biene"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Honig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Imker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bienenwabe"
+      "relation_type": "word_family",
+      "target_lemma": "Stock"
     }
   ],
   "fehlschreibungen": [

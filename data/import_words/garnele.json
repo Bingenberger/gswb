@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "garnele"
+  ],
   "bild_datei": "Garnele.webp",
   "audio_datei": "Garnele.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "جمبري"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krabbe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hummer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fisch"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Garnele",

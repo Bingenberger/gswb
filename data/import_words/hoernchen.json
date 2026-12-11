@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Horn",
-    "Hörn-"
+    "horn"
   ],
   "bild_datei": "Hörnchen.webp",
   "audio_datei": "Hörnchen.mp3",
@@ -38,20 +37,8 @@
       "target_lemma": "Horn"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Hörner"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Croissant"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brötchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebäck"
     }
   ],
   "grammatische_formen": {

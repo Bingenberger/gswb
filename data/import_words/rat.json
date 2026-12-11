@@ -45,20 +45,20 @@
       "target_lemma": "Beratung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Tipp"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hinweis"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Tipp"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Hinweis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hilfe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gespräch"
     }
   ],
   "grammatische_formen": {

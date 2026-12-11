@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hand",
-    "Schuh"
+    "hand",
+    "schuh"
   ],
   "bild_datei": "Handschuhe.webp",
   "audio_datei": "Handschuhe.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schuh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mütze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jacke"
     }
   ],
   "grammatische_formen": {

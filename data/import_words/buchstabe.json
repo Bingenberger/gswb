@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "buchstab"
+    "buchstabe"
   ],
   "bild_datei": "Buchstabe.webp",
   "audio_datei": "Buchstabe.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "buchstäblich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Alphabet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schrift"
     }
   ],
   "grammatische_formen": {

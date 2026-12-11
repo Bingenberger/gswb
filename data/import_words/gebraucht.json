@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "brauchen"
+    "brauch"
   ],
   "bild_datei": "gebraucht.webp",
   "audio_datei": "gebraucht.mp3",
@@ -41,16 +41,16 @@
       "target_lemma": "Gebrauch"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "benutzt"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "verwenden"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "nutzen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "benutzt"
     }
   ],
   "grammatische_formen": {

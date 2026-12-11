@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Spatz"
+    "spatz"
   ],
   "bild_datei": "Spatz.webp",
   "audio_datei": "Spatz.mp3",
@@ -37,16 +37,8 @@
       "target_lemma": "Spätzchen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Amsel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meise"
+      "relation_type": "synonym",
+      "target_lemma": "Sperling"
     }
   ],
   "grammatische_formen": {

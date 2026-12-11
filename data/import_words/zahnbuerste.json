@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zahn",
-    "Bürste"
+    "zahn",
+    "bürste"
   ],
   "bild_datei": "Zahnbürste.webp",
   "audio_datei": "Zahnbürste.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bürste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zahnpasta"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zähneputzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Badezimmer"
     }
   ],
   "grammatische_formen": {

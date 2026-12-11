@@ -9,7 +9,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Fohlen"
+    "fohlen"
   ],
   "bild_datei": "Fohlen.webp",
   "audio_datei": "Fohlen.mp3",
@@ -31,20 +31,7 @@
       "translation": "مُهر"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pferd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wiese"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Fohlen",

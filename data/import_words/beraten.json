@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "rat",
-    "raten"
+    "rat"
   ],
   "bild_datei": "beraten.webp",
   "audio_datei": "beraten.mp3",
@@ -46,14 +45,6 @@
       "target_lemma": "Beratung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "empfehlen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "helfen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "erklären"
     },
@@ -64,6 +55,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "besprechen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "empfehlen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "helfen"
     }
   ],
   "grammatische_formen": {

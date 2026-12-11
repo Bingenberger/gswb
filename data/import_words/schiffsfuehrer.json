@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Schiff",
-    "führen"
+    "schiff",
+    "führ"
   ],
   "bild_datei": "Schiffsführer.webp",
   "audio_datei": "Schiffsführer.mp3",
@@ -63,20 +63,12 @@
       "target_lemma": "führen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Kapitän"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Hafen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Matrose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Steuer"
+      "relation_type": "synonym",
+      "target_lemma": "Kapitän"
     }
   ],
   "fehlschreibungen": [

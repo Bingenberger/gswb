@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "deuten",
-    "bedeuten"
+    "deut"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -69,18 +68,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Sinn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wörterbuch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erklärung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sprache"
     }
   ],
   "bild_datei": "Bedeutung.webp",

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Antwort",
-    "antworten"
+    "antwort"
   ],
   "bild_datei": "Verantwortung.webp",
   "audio_datei": "Verantwortung.mp3",
@@ -46,20 +45,16 @@
       "target_lemma": "verantwortungsvoll"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Pflicht"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Vertrauen"
+      "target_lemma": "Pflicht"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Aufgabe"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fürsorge"
+      "relation_type": "synonym",
+      "target_lemma": "Pflicht"
     }
   ],
   "grammatische_formen": {

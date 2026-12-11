@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Meister"
+    "meister"
   ],
   "bild_datei": "meistern.webp",
   "audio_datei": "meistern.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "Meisterschaft"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schaffen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "schaffen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "bewältigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "üben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gewinnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "leisten"
     }
   ],
   "grammatische_formen": {

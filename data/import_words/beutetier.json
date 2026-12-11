@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Beute",
-    "Tier"
+    "beute",
+    "tier"
   ],
   "bild_datei": "Beutetier.webp",
   "audio_datei": "Beutetier.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Raubtier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nahrungskette"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Opfertier"
     }
   ],
   "grammatische_formen": {

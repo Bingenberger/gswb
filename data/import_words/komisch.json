@@ -14,7 +14,7 @@
     "superlativ": "am komischsten"
   },
   "wortfamilie_basen": [
-    "Komik"
+    "komik"
   ],
   "fehlschreibungen": [
     "kommisch",
@@ -52,14 +52,6 @@
       "target_lemma": "Komiker"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "lustig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "seltsam"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "merkwürdig"
     },
@@ -70,6 +62,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "sonderbar"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "lustig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "seltsam"
     }
   ]
 }

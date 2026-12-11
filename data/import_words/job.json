@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Job"
+    "job"
   ],
   "bild_datei": "Job.webp",
   "audio_datei": "Job.mp3",
@@ -37,11 +37,11 @@
       "target_lemma": "jobben"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Arbeit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Beruf"
     },
     {
@@ -49,12 +49,12 @@
       "target_lemma": "Stelle"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Büro"
+      "relation_type": "synonym",
+      "target_lemma": "Arbeit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Chef"
+      "relation_type": "synonym",
+      "target_lemma": "Beruf"
     }
   ],
   "grammatische_formen": {

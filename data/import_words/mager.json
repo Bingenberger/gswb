@@ -41,14 +41,6 @@
       "target_lemma": "abmagern"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "dünn"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "schlank"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "dünn"
     },
@@ -57,8 +49,12 @@
       "target_lemma": "schlank"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schwach"
+      "relation_type": "synonym",
+      "target_lemma": "dünn"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schlank"
     }
   ],
   "grammatische_formen": {

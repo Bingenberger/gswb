@@ -9,7 +9,6 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "zeichen",
     "zeichn"
   ],
   "bild_datei": "abzeichnen.webp",
@@ -46,24 +45,16 @@
       "target_lemma": "Zeichen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "malen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "nachzeichnen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "nachmalen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "malen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "skizzieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kopieren"
     }
   ],
   "grammatische_formen": {

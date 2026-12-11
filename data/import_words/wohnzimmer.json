@@ -12,7 +12,7 @@
   ],
   "wortfamilie_basen": [
     "wohn",
-    "Zimmer"
+    "zimmer"
   ],
   "bild_datei": "Wohnzimmer.webp",
   "audio_datei": "Wohnzimmer.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlafzimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Badezimmer"
     },
     {
       "relation_type": "synonym",

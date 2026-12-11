@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "warn",
-    "Weste"
+    "weste"
   ],
   "bild_datei": "Warnweste.webp",
   "audio_datei": "Warnweste.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Weste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sicherheitsausrüstung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straßenverkehr"
     },
     {
       "relation_type": "synonym",

@@ -10,7 +10,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Käfer"
+    "mai",
+    "käfer"
   ],
   "bild_datei": "Maikäfer.webp",
   "audio_datei": "Maikäfer.mp3",
@@ -35,19 +36,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Mai"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Käfer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schmetterling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Marienkäfer"
     }
   ],
   "grammatische_formen": {

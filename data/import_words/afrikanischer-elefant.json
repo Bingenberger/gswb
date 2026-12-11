@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Elefant",
-    "Afrika"
+    "elefant",
+    "afrika"
   ],
   "bild_datei": "Afrikanischer Elefant.webp",
   "audio_datei": "Afrikanischer Elefant.mp3",
@@ -34,16 +34,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Savanne"
+      "relation_type": "word_family",
+      "target_lemma": "Elefant"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Asiatischer Elefant"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rüssel"
+      "relation_type": "word_family",
+      "target_lemma": "Afrika"
     }
   ],
   "grammatische_formen": {

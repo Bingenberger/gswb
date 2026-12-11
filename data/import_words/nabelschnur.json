@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Nabel",
-    "Schnur"
+    "nabel",
+    "schnur"
   ],
   "bild_datei": "Nabelschnur.webp",
   "audio_datei": "Nabelschnur.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schnur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geburt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baby"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mutter"
     }
   ],
   "grammatische_formen": {

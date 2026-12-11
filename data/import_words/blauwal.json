@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wal"
+    "blau",
+    "wal"
   ],
   "bild_datei": "Blauwal.webp",
   "audio_datei": "Blauwal.mp3",
@@ -53,19 +54,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "blau"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Wal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Delfin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hai"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
     }
   ],
   "fehlschreibungen": [

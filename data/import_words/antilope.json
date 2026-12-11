@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "antilope"
+  ],
   "bild_datei": "Antilope.webp",
   "audio_datei": "Antilope.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "ظبي"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zebra"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gepard"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Savanne"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Antilope",

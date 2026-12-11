@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Teufel",
-    "Tasmanien"
+    "teufel",
+    "tasmanien"
   ],
   "bild_datei": "Tasmanischer Teufel.webp",
   "audio_datei": "Tasmanischer Teufel.mp3",
@@ -32,20 +32,7 @@
       "translation": "شيطان تسمانيا"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beuteltier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Känguru"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Koala"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Tasmanische Teufel",

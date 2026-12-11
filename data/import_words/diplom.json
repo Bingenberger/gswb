@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Diplom"
+    "diplom"
   ],
   "bild_datei": "Diplom.webp",
   "audio_datei": "Diplom.mp3",
@@ -32,10 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Diplomat"
-    },
     {
       "relation_type": "word_family",
       "target_lemma": "Diplomarbeit"

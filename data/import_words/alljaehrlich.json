@@ -12,8 +12,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Jahr",
-    "jährlich"
+    "jahr"
   ],
   "bild_datei": "alljährlich.webp",
   "audio_datei": "alljährlich.mp3",
@@ -46,23 +45,7 @@
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "jährlich"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "jedes Jahr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "monatlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "täglich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wöchentlich"
     }
   ],
   "grammatische_formen": {},

@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "groß",
-    "werden"
+    "werd"
   ],
   "bild_datei": "größer werden.webp",
   "audio_datei": "größer werden.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "Größe"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wachsen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "wachsen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reifen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "zunehmen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "wachsen"
     }
   ],
   "grammatische_formen": {

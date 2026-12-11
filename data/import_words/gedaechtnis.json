@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "denk",
-    "dacht"
+    "denk"
   ],
   "bild_datei": "Gedächtnis.webp",
   "audio_datei": "Gedächtnis.mp3",
@@ -59,23 +58,11 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "Gedanke"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "Erinnerung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Erinnerungsvermögen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gehirn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lernen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Konzentration"
     }
   ],
   "fehlschreibungen": [

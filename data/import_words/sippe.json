@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Sippe"
+    "sippe"
   ],
   "bild_datei": "Sippe.webp",
   "audio_datei": "Sippe.mp3",
@@ -33,20 +33,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Clan"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Verwandtschaft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Stamm"
+      "relation_type": "synonym",
+      "target_lemma": "Familie"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Clan"
     }
   ],
   "grammatische_formen": {

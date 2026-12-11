@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Welt",
-    "um"
+    "welt"
   ],
   "bild_datei": "Umwelt.webp",
   "audio_datei": "Umwelt.mp3",
@@ -44,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Natur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klima"
     },
     {
       "relation_type": "synonym",

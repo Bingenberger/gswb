@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Grenze",
-    "grenzen"
+    "grenz"
   ],
   "bild_datei": "begrenzen.webp",
   "audio_datei": "begrenzen.mp3",
@@ -42,20 +41,20 @@
       "target_lemma": "Begrenzung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "einschränken"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "abgrenzen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "trennen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "einzäunen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "einschränken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "abgrenzen"
     }
   ],
   "grammatische_formen": {

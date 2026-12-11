@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Gleis"
+    "gleis"
   ],
   "bild_datei": "Gleis.webp",
   "audio_datei": "Gleis.mp3",
@@ -35,14 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Gleisanlage"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bahnsteig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zug"
     },
     {
       "relation_type": "word_field",

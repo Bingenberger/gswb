@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schlagen"
+    "schlag"
   ],
   "bild_datei": "einschlagen.webp",
   "audio_datei": "einschlagen.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "hämmern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nageln"
     },
     {
       "relation_type": "synonym",

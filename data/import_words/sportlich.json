@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Sport"
+    "sport"
   ],
   "bild_datei": "sportlich.webp",
   "audio_datei": "sportlich.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "Sportler"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "athletisch"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "flink"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bewegung"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "fit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Training"
+      "relation_type": "synonym",
+      "target_lemma": "fit"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "athletisch"
     }
   ],
   "grammatische_formen": {

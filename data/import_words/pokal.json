@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Pokal"
+    "pokal"
   ],
   "bild_datei": "Pokal.webp",
   "audio_datei": "Pokal.mp3",
@@ -33,16 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Trophäe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sieger"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Blut",
-    "Kreis",
+    "blut",
+    "kreis",
     "lauf"
   ],
   "bild_datei": "Blutkreislauf.webp",
@@ -62,16 +62,12 @@
       "target_lemma": "Kreislauf"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Herz"
+      "relation_type": "word_family",
+      "target_lemma": "Kreis"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ader"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Körper"
+      "relation_type": "word_family",
+      "target_lemma": "laufen"
     }
   ],
   "fehlschreibungen": [

@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Bühne",
-    "Bild"
+    "bühne",
+    "bild"
   ],
   "bild_datei": "Bühnenbild.webp",
   "audio_datei": "Bühnenbild.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Theater"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kulisse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dekoration"
     },
     {
       "relation_type": "synonym",

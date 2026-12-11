@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Storch"
+    "storch"
   ],
   "bild_datei": "Storch.webp",
   "audio_datei": "Storch.mp3",
@@ -58,18 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Storchennest"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kranich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reiher"
     }
   ],
   "fehlschreibungen": [

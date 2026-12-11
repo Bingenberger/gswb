@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "wissen"
+    "wiss"
   ],
   "bild_datei": "Wissenschaft.webp",
   "audio_datei": "Wissenschaft.mp3",
@@ -44,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Forschung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Experiment"
     },
     {
       "relation_type": "synonym",

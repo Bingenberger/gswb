@@ -11,7 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Tag"
+    "tag"
   ],
   "bild_datei": "täglich.webp",
   "audio_datei": "täglich.mp3",
@@ -45,18 +45,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "jeden Tag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wöchentlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "monatlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "jährlich"
     }
   ],
   "grammatische_formen": {

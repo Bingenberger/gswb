@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Gast",
-    "geben"
+    "gast",
+    "geb"
   ],
   "bild_datei": "Gastgeber.webp",
   "audio_datei": "Gastgeber.mp3",
@@ -59,22 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "geben"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Gastgeberin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einladung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gast"
     }
   ],
   "fehlschreibungen": [

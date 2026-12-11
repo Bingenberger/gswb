@@ -37,20 +37,20 @@
       "target_lemma": "Check"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "prüfen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "nachschauen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "kontrollieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "untersuchen"
+      "relation_type": "synonym",
+      "target_lemma": "prüfen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "nachschauen"
     }
   ],
   "grammatische_formen": {

@@ -28,8 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "heiß",
-    "hitz"
+    "heiß"
   ],
   "bild_datei": "Hitze.webp",
   "audio_datei": "Hitze.mp3",
@@ -61,20 +60,8 @@
       "target_lemma": "erhitzen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Wärme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sommer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuer"
     }
   ],
   "fehlschreibungen": [

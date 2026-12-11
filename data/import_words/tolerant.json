@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Toleranz",
-    "tolerier"
+    "toler"
   ],
   "bild_datei": "tolerant.webp",
   "audio_datei": "tolerant.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "tolerieren"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "offen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "verständnisvoll"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "verständnisvoll"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "offen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "respektvoll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "freundlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fair"
     }
   ],
   "grammatische_formen": {

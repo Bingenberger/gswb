@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "wurf",
-    "werfen"
+    "werf"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -66,12 +65,8 @@
       "target_lemma": "entwerfen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Skizze"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Zeichnung"
+      "target_lemma": "Skizze"
     },
     {
       "relation_type": "word_field",
@@ -79,7 +74,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Idee"
+      "target_lemma": "Zeichnung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Skizze"
     }
   ],
   "bild_datei": "Entwurf.webp",

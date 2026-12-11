@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Molch"
+    "teich",
+    "molch"
   ],
   "bild_datei": "Teichmolch.webp",
   "audio_datei": "Teichmolch.mp3",
@@ -37,15 +38,7 @@
       "target_lemma": "Molch"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Frosch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Salamander"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Teich"
     }
   ],

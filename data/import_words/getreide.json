@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "treid"
+    "getreide"
   ],
   "bild_datei": "Getreide.webp",
   "audio_datei": "Getreide.mp3",
@@ -61,15 +61,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Weizen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Roggen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ernte"
+      "target_lemma": "Korn"
     }
   ],
   "fehlschreibungen": [

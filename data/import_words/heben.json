@@ -45,24 +45,20 @@
       "target_lemma": "anheben"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "hochheben"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "hochnehmen"
+      "relation_type": "word_field",
+      "target_lemma": "stemmen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "tragen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "stemmen"
+      "relation_type": "synonym",
+      "target_lemma": "hochheben"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "ziehen"
+      "relation_type": "synonym",
+      "target_lemma": "hochnehmen"
     }
   ],
   "grammatische_formen": {

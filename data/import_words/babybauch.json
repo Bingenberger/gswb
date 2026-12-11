@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Baby",
-    "Bauch"
+    "baby",
+    "bauch"
   ],
   "bild_datei": "Babybauch.webp",
   "audio_datei": "Babybauch.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bauch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schwangerschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geburt"
     }
   ],
   "grammatische_formen": {

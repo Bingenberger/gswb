@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zahn",
-    "Arzt"
+    "zahn",
+    "arzt"
   ],
   "bild_datei": "Zahnarzt.webp",
   "audio_datei": "Zahnarzt.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zahnbürste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Praxis"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Dentist"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Luft"
+    "luft"
   ],
   "bild_datei": "lüften.webp",
   "audio_datei": "lüften.mp3",
@@ -35,14 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Luft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "atmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "heizen"
     },
     {
       "relation_type": "synonym",

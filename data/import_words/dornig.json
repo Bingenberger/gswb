@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Dorn"
+    "dorn"
   ],
   "bild_datei": "dornig.webp",
   "audio_datei": "dornig.mp3",
@@ -42,16 +42,16 @@
       "target_lemma": "Dornenstrauch"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "stachelig"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Strauch"
+      "target_lemma": "spitz"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Rose"
+      "relation_type": "synonym",
+      "target_lemma": "stachelig"
     }
   ],
   "grammatische_formen": {

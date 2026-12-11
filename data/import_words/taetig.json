@@ -11,8 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Tat",
-    "tätig"
+    "tu"
   ],
   "bild_datei": "tätig.webp",
   "audio_datei": "tätig.mp3",
@@ -44,20 +43,20 @@
       "target_lemma": "Tätigkeit"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "aktiv"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "beschäftigt"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "aktiv"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "fleißig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "arbeiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beruf"
     }
   ],
   "grammatische_formen": {

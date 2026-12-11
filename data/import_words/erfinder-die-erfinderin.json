@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "find",
-    "erfind"
+    "find"
   ],
   "bild_datei": "Erfinder / die Erfinderin.webp",
   "audio_datei": "Erfinder / die Erfinderin.mp3",
@@ -40,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Erfindung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wissenschaftler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Forscher"
     },
     {
       "relation_type": "synonym",

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
-    "Becher"
+    "wasser",
+    "becher"
   ],
   "bild_datei": "Wasserbecher.webp",
   "audio_datei": "Wasserbecher.mp3",
@@ -60,14 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Becher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trinkflasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Glas"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Büffel"
+    "büffel"
   ],
   "bild_datei": "Büffel.webp",
   "audio_datei": "Büffel.mp3",
@@ -31,20 +31,7 @@
       "translation": "جاموس"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kuh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herde"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Büffel",

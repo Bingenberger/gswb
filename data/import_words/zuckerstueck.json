@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zucker",
-    "Stück"
+    "zucker",
+    "stück"
   ],
   "bild_datei": "Zuckerstück.webp",
   "audio_datei": "Zuckerstück.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stück"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Würfelzucker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Süßigkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tee"
     },
     {
       "relation_type": "synonym",

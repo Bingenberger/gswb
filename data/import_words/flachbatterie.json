@@ -12,7 +12,7 @@
   ],
   "wortfamilie_basen": [
     "flach",
-    "Batterie"
+    "batterie"
   ],
   "bild_datei": "Flachbatterie.webp",
   "audio_datei": "Flachbatterie.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Batterie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Akku"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Taschenlampe"
     }
   ],
   "grammatische_formen": {

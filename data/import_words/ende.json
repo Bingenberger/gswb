@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "end"
+    "ende"
   ],
   "bild_datei": "Ende.webp",
   "audio_datei": "Ende.mp3",
@@ -60,24 +60,16 @@
       "target_lemma": "endlich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Schluss"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Schluss"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Abschluss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Anfang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mitte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ziel"
     }
   ],
   "fehlschreibungen": [

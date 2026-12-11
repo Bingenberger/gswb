@@ -79,24 +79,20 @@
       "target_lemma": "wertvoll"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "bewerten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "beurteilen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "bewerten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "beurteilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiedsrichter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Punktestand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wettbewerb"
     }
   ]
 }

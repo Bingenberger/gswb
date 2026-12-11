@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "aprikose"
+  ],
   "bild_datei": "Aprikose.webp",
   "audio_datei": "Aprikose.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "مِشْمِش"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfirsich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflaume"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Obst"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Aprikose",

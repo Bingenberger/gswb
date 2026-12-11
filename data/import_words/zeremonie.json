@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "zeremonial",
-    "zeremoniell"
+    "zeremonie"
   ],
   "bild_datei": "Zeremonie.webp",
   "audio_datei": "Zeremonie.mp3",
@@ -38,7 +37,7 @@
       "target_lemma": "zeremoniell"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Feier"
     },
     {
@@ -46,12 +45,8 @@
       "target_lemma": "Fest"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ritual"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ehrung"
+      "relation_type": "synonym",
+      "target_lemma": "Feier"
     }
   ],
   "grammatische_formen": {

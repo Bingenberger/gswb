@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wunder"
+    "wunder"
   ],
   "bild_datei": "wunderbar.webp",
   "audio_datei": "wunderbar.mp3",
@@ -41,14 +41,6 @@
       "target_lemma": "wundern"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "toll"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "großartig"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "schön"
     },
@@ -59,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "herrlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "toll"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "großartig"
     }
   ],
   "grammatische_formen": {

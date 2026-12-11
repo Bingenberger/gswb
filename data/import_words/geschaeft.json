@@ -61,20 +61,12 @@
       "target_lemma": "Geschäftsmann"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Laden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Markt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Supermarkt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einkauf"
+      "relation_type": "synonym",
+      "target_lemma": "Laden"
     }
   ],
   "fehlschreibungen": [

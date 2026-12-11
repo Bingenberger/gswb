@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Küche",
-    "Chef"
+    "koch",
+    "chef"
   ],
   "bild_datei": "Küchenchef.webp",
   "audio_datei": "Küchenchef.mp3",
@@ -63,18 +63,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Chefkoch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Restaurant"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kochen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Speisekarte"
     }
   ],
   "fehlschreibungen": [

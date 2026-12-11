@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "lassen",
-    "Zulassung"
+    "lass"
   ],
   "bild_datei": "zulassen.webp",
   "audio_datei": "zulassen.mp3",
@@ -43,20 +42,20 @@
       "target_lemma": "Zulassung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "erlauben"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "genehmigen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "erlauben"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "gestatten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verbieten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "genehmigen"
     }
   ],
   "grammatische_formen": {

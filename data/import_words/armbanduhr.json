@@ -11,9 +11,9 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Arm",
-    "Band",
-    "Uhr"
+    "arm",
+    "band",
+    "uhr"
   ],
   "bild_datei": "Armbanduhr.webp",
   "audio_datei": "Armbanduhr.mp3",
@@ -38,22 +38,14 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Uhr"
+      "target_lemma": "Arm"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Band"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Taschenuhr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wanduhr"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
       "target_lemma": "Uhr"
     }
   ],

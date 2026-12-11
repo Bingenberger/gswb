@@ -41,20 +41,16 @@
       "target_lemma": "Tauschhandel"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "wechseln"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "kaufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schenken"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "handeln"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "wechseln"
     }
   ],
   "grammatische_formen": {

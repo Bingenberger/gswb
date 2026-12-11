@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Haut",
-    "Arzt"
+    "haut",
+    "arzt"
   ],
   "bild_datei": "Hautarzt.webp",
   "audio_datei": "Hautarzt.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kinderarzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausschlag"
     }
   ],
   "grammatische_formen": {

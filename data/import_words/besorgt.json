@@ -42,24 +42,20 @@
       "target_lemma": "sorgen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ängstlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "unruhig"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "traurig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ängstlich"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "nervös"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "unruhig"
     }
   ],
   "grammatische_formen": {

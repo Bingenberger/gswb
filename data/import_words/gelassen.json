@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "lassen",
-    "Gelassenheit"
+    "lass"
   ],
   "bild_datei": "gelassen.webp",
   "audio_datei": "gelassen.mp3",
@@ -43,12 +42,8 @@
       "target_lemma": "Gelassenheit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ruhig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "entspannt"
     },
     {
       "relation_type": "word_field",
@@ -56,7 +51,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "besonnen"
+      "target_lemma": "entspannt"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "ruhig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "entspannt"
     }
   ],
   "grammatische_formen": {

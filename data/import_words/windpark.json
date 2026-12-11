@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wind",
-    "Park"
+    "wind",
+    "park"
   ],
   "bild_datei": "Windpark.webp",
   "audio_datei": "Windpark.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Park"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Windrad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Energie"
     }
   ],
   "fehlschreibungen": [

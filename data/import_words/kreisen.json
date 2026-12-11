@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Kreis"
+    "kreis"
   ],
   "bild_datei": "kreisen.webp",
   "audio_datei": "kreisen.mp3",
@@ -68,24 +68,20 @@
       "target_lemma": "kreisförmig"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "drehen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "rotieren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "drehen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "umkreisen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fliegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schweben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rotieren"
     }
   ],
   "fehlschreibungen": [

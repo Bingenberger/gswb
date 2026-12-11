@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "zeichen",
-    "zeig"
+    "zeichen"
   ],
   "bild_datei": "Zeichen.webp",
   "audio_datei": "Zeichen.mp3",
@@ -70,24 +69,20 @@
       "target_lemma": "bezeichnen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Symbol"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Signal"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Symbol"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Markierung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Buchstabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfeil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Signal"
     }
   ]
 }

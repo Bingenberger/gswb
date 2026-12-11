@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "sach"
+    "sache"
   ],
   "bild_datei": "Sache.webp",
   "audio_datei": "Sache.mp3",
@@ -60,20 +60,20 @@
       "target_lemma": "Sachverhalt"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Ding"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gegenstand"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Ding"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Gegenstand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Besitz"
     }
   ],
   "fehlschreibungen": [

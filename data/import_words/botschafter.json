@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Botschaft"
+    "bote"
   ],
   "bild_datei": "Botschafter.webp",
   "audio_datei": "Botschafter.mp3",
@@ -37,12 +37,8 @@
       "target_lemma": "Botschaft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Diplomat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regierung"
+      "relation_type": "word_family",
+      "target_lemma": "Bote"
     },
     {
       "relation_type": "synonym",

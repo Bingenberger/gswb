@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Glück"
+    "glück"
   ],
   "bild_datei": "unglücklich.webp",
   "audio_datei": "unglücklich.mp3",
@@ -47,24 +47,16 @@
       "target_lemma": "glücklich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "traurig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "traurig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "betrübt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weinen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kummer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trauer"
     }
   ],
   "fehlschreibungen": [

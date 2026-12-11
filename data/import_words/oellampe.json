@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Öl",
-    "Lampe"
+    "öl",
+    "lampe"
   ],
   "bild_datei": "Öllampe.webp",
   "audio_datei": "Öllampe.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Lampe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kerze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fackel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Laterne"
     }
   ],
   "fehlschreibungen": [

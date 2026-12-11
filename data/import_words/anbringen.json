@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bringen"
+    "bring"
   ],
   "bild_datei": "anbringen.webp",
   "audio_datei": "anbringen.mp3",
@@ -41,20 +41,16 @@
       "target_lemma": "mitbringen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "befestigen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "befestigen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "aufhängen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "montieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
     }
   ],
   "grammatische_formen": {

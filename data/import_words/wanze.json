@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "wanze"
+  ],
   "bild_datei": "Wanze.webp",
   "audio_datei": "Wanze.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "بقة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Käfer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Laus"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Wanze",

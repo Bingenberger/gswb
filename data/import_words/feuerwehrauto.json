@@ -10,9 +10,9 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Feuer",
-    "Wehr",
-    "Auto"
+    "feuer",
+    "wehr",
+    "auto"
   ],
   "bild_datei": "Feuerwehrauto.webp",
   "audio_datei": "Feuerwehrauto.mp3",
@@ -63,12 +63,8 @@
       "target_lemma": "Feuer"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenwagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Polizeiauto"
+      "relation_type": "word_family",
+      "target_lemma": "Auto"
     },
     {
       "relation_type": "synonym",

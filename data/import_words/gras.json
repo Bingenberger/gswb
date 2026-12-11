@@ -34,10 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Gräser"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "grasen"
     },
     {
@@ -45,19 +41,11 @@
       "target_lemma": "grasgrün"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wiese"
+      "relation_type": "word_family",
+      "target_lemma": "Grashalm"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Blume"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rasen"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Rasen"
     }
   ],

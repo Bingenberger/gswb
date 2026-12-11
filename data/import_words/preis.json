@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Preis"
+    "preis"
   ],
   "bild_datei": "Preis.webp",
   "audio_datei": "Preis.mp3",
@@ -51,18 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Auszeichnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kaufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gewinn"
     }
   ],
   "grammatische_formen": {

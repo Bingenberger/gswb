@@ -11,8 +11,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Boot",
-    "fahrt"
+    "boot",
+    "fahr"
   ],
   "bild_datei": "Bootfahrt.webp",
   "audio_datei": "Bootfahrt.mp3",
@@ -63,20 +63,12 @@
       "target_lemma": "Fahrt"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "fahren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Bootsausflug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Segelboot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ruderboot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "See"
     }
   ],
   "fehlschreibungen": [

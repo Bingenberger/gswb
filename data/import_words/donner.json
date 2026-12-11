@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "donn"
+    "donner"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -63,18 +63,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Donnerwetter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blitz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gewitter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regen"
     }
   ],
   "bild_datei": "Donner.webp",

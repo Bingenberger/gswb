@@ -11,7 +11,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Müll",
+    "müll",
     "sortier"
   ],
   "bild_datei": "Müllsortierung.webp",
@@ -44,16 +44,8 @@
       "target_lemma": "sortieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mülltonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltschutz"
+      "relation_type": "synonym",
+      "target_lemma": "Mülltrennung"
     },
     {
       "relation_type": "synonym",

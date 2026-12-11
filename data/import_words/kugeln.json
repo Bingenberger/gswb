@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kugel"
+    "kugel"
   ],
   "bild_datei": "kugeln.webp",
   "audio_datei": "kugeln.mp3",
@@ -41,16 +41,12 @@
       "target_lemma": "kugelrund"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "rollen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "rutschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schlittern"
+      "relation_type": "synonym",
+      "target_lemma": "rollen"
     }
   ],
   "grammatische_formen": {

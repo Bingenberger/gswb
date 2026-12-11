@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Stachel"
+    "stachel"
   ],
   "bild_datei": "stacheln.webp",
   "audio_datei": "stacheln.mp3",
@@ -41,20 +41,20 @@
       "target_lemma": "stachelig"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "antreiben"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "anspornen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "anspornen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "antreiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "motivieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "herausfordern"
     }
   ],
   "grammatische_formen": {

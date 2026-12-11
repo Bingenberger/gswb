@@ -11,7 +11,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Gefahr"
+    "gefahr"
   ],
   "bild_datei": "ungefährlich.webp",
   "audio_datei": "ungefährlich.mp3",
@@ -48,23 +48,19 @@
       "target_lemma": "gefährlich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "sicher"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "harmlos"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "harmlos"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "sicher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gefährlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vorsichtig"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "sicher"
     }
   ],

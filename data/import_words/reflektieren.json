@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Reflektion",
-    "Reflex"
+    "reflektier"
   ],
   "bild_datei": "reflektieren.webp",
   "audio_datei": "reflektieren.mp3",
@@ -35,19 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Reflex"
+      "target_lemma": "Reflexion"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Reflexion"
+      "target_lemma": "Reflektor"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "spiegeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nachdenken"
     },
     {
       "relation_type": "synonym",

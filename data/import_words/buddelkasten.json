@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "buddeln",
-    "Kasten"
+    "buddel",
+    "kasten"
   ],
   "bild_datei": "Buddelkasten.webp",
   "audio_datei": "Buddelkasten.mp3",
@@ -40,23 +40,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Buddelei"
+      "target_lemma": "Kasten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Sandkasten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spielplatz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schaukel"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kraut"
+    "kraut"
   ],
   "bild_datei": "Kraut.webp",
   "audio_datei": "Kraut.mp3",
@@ -34,27 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Kräuter"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "krautig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflanze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemüse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gewürz"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Pflanze"
     }
   ],
   "grammatische_formen": {

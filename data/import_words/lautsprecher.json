@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "laut",
-    "sprechen"
+    "sprech"
   ],
   "bild_datei": "Lautsprecher.webp",
   "audio_datei": "Lautsprecher.mp3",
@@ -59,14 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "sprechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mikrofon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Radio"
     },
     {
       "relation_type": "synonym",

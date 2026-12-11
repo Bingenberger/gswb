@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stoff",
-    "wandeln"
+    "stoff",
+    "wandel"
   ],
   "bild_datei": "Stoffumwandlung.webp",
   "audio_datei": "Stoffumwandlung.mp3",
@@ -60,14 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wandlung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verbrennung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reaktion"
     },
     {
       "relation_type": "synonym",

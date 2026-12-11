@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Reihe",
-    "folgen"
+    "reih",
+    "folg"
   ],
   "bild_datei": "Reihenfolge.webp",
   "audio_datei": "Reihenfolge.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "folgen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Ordnung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Abfolge"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Ordnung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Abfolge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Liste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schritt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Plan"
     }
   ],
   "grammatische_formen": {

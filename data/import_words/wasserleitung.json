@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
-    "leiten"
+    "wasser",
+    "leit"
   ],
   "bild_datei": "Wasserleitung.webp",
   "audio_datei": "Wasserleitung.mp3",
@@ -63,15 +63,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Wasserhahn"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Rohr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kanal"
     }
   ],
   "fehlschreibungen": [

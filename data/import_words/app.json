@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "app"
+  ],
   "bild_datei": "App.webp",
   "audio_datei": "App.mp3",
   "uebersetzungen": [
@@ -30,14 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Smartphone"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tablet"
-    },
     {
       "relation_type": "word_field",
       "target_lemma": "Programm"

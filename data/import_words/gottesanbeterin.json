@@ -10,7 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "beten"
+    "gott",
+    "bet"
   ],
   "bild_datei": "Gottesanbeterin.webp",
   "audio_datei": "Gottesanbeterin.mp3",
@@ -35,15 +36,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Gott"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "beten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heuschrecke"
     }
   ],
   "grammatische_formen": {

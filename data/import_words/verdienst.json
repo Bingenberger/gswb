@@ -62,24 +62,20 @@
       "target_lemma": "verdienen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Lohn"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Leistung"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Gehalt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Arbeit"
+      "relation_type": "synonym",
+      "target_lemma": "Lohn"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Belohnung"
+      "relation_type": "synonym",
+      "target_lemma": "Leistung"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Stempel"
+    "stempel"
   ],
   "bild_datei": "stempeln.webp",
   "audio_datei": "stempeln.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "drucken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "malen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "abstempeln"
     }
   ],
   "grammatische_formen": {

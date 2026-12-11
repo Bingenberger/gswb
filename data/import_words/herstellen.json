@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stell",
-    "her"
+    "stell"
   ],
   "bild_datei": "herstellen.webp",
   "audio_datei": "herstellen.mp3",
@@ -43,12 +42,8 @@
       "target_lemma": "Herstellung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "fertigen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "anfertigen"
+      "relation_type": "word_field",
+      "target_lemma": "machen"
     },
     {
       "relation_type": "word_field",
@@ -59,8 +54,12 @@
       "target_lemma": "basteln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "produzieren"
+      "relation_type": "synonym",
+      "target_lemma": "fertigen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "anfertigen"
     }
   ],
   "grammatische_formen": {

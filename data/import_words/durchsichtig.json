@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "sehen",
-    "sicht"
+    "seh"
   ],
   "bild_datei": "durchsichtig.webp",
   "audio_datei": "durchsichtig.mp3",
@@ -36,11 +35,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "sicht"
+      "target_lemma": "sehen"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "sehen"
+      "target_lemma": "Sicht"
     },
     {
       "relation_type": "synonym",
@@ -49,18 +48,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "transparent"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "durchscheinend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Glas"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "unsichtbar"
     }
   ],
   "grammatische_formen": {

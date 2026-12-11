@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Architektur"
+    "architekt"
   ],
   "bild_datei": "Architektin / der Architekt.webp",
   "audio_datei": "Architektin / der Architekt.mp3",
@@ -34,19 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Architekt"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Architektur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauingenieur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebäude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauplan"
     }
   ],
   "grammatische_formen": {

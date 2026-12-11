@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "geb",
-    "gib"
+    "geb"
   ],
   "bild_datei": "geben.webp",
   "audio_datei": "geben.mp3",
@@ -46,24 +45,24 @@
       "target_lemma": "vergeben"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "überreichen"
+      "relation_type": "word_field",
+      "target_lemma": "reichen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schenken"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "nehmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "teilen"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "bringen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "reichen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "überreichen"
     }
   ],
   "grammatische_formen": {

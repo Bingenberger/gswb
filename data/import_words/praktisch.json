@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Praxis",
-    "praktisch"
+    "prakt"
   ],
   "bild_datei": "praktisch.webp",
   "audio_datei": "praktisch.mp3",
@@ -35,19 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Praxis"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "unpraktisch"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "nützlich"
+      "relation_type": "word_family",
+      "target_lemma": "Praktiker"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "hilfreich"
+      "relation_type": "word_family",
+      "target_lemma": "Praktikum"
     },
     {
       "relation_type": "word_field",
@@ -56,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "handlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "nützlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "hilfreich"
     }
   ],
   "grammatische_formen": {

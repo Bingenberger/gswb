@@ -10,7 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "gelb"
+    "gelb",
+    "sack"
   ],
   "bild_datei": "Gelbe Sack / die Gelbe Tonne.webp",
   "audio_datei": "Gelbe Sack / die Gelbe Tonne.mp3",
@@ -35,19 +36,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Gelbton"
+      "target_lemma": "gelb"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Mülltrennung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verpackung"
+      "relation_type": "word_family",
+      "target_lemma": "Sack"
     }
   ],
   "grammatische_formen": {

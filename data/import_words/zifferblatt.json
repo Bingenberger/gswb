@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ziffer",
-    "Blatt"
+    "ziffer",
+    "blatt"
   ],
   "bild_datei": "Zifferblatt.webp",
   "audio_datei": "Zifferblatt.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Blatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Uhr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeiger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Uhrzeit"
     }
   ],
   "grammatische_formen": {

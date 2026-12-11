@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kirch"
+    "kirche"
   ],
   "bild_datei": "Kirche.webp",
   "audio_datei": "Kirche.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kirchturm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Glocke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gottesdienst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebet"
     }
   ],
   "grammatische_formen": {

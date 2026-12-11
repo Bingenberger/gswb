@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "streng",
-    "Anstrengung"
+    "streng"
   ],
   "bild_datei": "anstrengend.webp",
   "audio_datei": "anstrengend.mp3",
@@ -43,16 +42,8 @@
       "target_lemma": "Anstrengung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "ermüdend"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "erschöpfend"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "müde"
+      "target_lemma": "schwer"
     },
     {
       "relation_type": "word_field",
@@ -60,7 +51,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "erschöpft"
+      "target_lemma": "mühsam"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "ermüdend"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "erschöpfend"
     }
   ],
   "grammatische_formen": {

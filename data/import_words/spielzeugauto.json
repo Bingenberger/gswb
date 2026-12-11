@@ -10,8 +10,9 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Spiel",
-    "Zeug"
+    "spiel",
+    "zeug",
+    "auto"
   ],
   "bild_datei": "Spielzeugauto.webp",
   "audio_datei": "Spielzeugauto.mp3",
@@ -55,18 +56,14 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Spielzeug"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Spiel"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Zeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spielzeug"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Auto"
     },
     {

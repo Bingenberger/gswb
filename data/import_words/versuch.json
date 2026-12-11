@@ -65,24 +65,20 @@
       "target_lemma": "Versuchung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Experiment"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Probe"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Probe"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Experiment"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Experiment"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ergebnis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beobachtung"
     }
   ],
   "bild_datei": "Versuch.webp",

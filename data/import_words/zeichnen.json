@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Zeichen",
-    "zeich-"
+    "zeichen"
   ],
   "bild_datei": "zeichnen.webp",
   "audio_datei": "zeichnen.mp3",
@@ -46,20 +45,12 @@
       "target_lemma": "Zeichner"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "skizzieren"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "malen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stift"
+      "relation_type": "synonym",
+      "target_lemma": "skizzieren"
     }
   ],
   "grammatische_formen": {

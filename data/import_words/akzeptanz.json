@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "akzept"
+    "akzeptier"
   ],
   "bild_datei": "Akzeptanz.webp",
   "audio_datei": "Akzeptanz.mp3",
@@ -60,7 +60,7 @@
       "target_lemma": "akzeptabel"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Toleranz"
     },
     {
@@ -68,12 +68,8 @@
       "target_lemma": "Respekt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Offenheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinschaft"
+      "relation_type": "synonym",
+      "target_lemma": "Toleranz"
     }
   ],
   "fehlschreibungen": [

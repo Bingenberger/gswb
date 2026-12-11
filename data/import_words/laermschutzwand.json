@@ -12,9 +12,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Lärm",
-    "Schutz",
-    "Wand"
+    "lärm",
+    "schutz",
+    "wand"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -72,18 +72,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schallschutzwand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Autobahn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straßenlärm"
     },
     {
       "relation_type": "synonym",

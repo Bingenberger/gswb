@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Strumpf",
-    "Hose"
+    "strumpf",
+    "hose"
   ],
   "bild_datei": "Strumpfhose.webp",
   "audio_datei": "Strumpfhose.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Socke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Leggings"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rock"
     }
   ],
   "fehlschreibungen": [

@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Feier",
-    "Tag"
+    "feier",
+    "tag"
   ],
   "bild_datei": "Feiertag.webp",
   "audio_datei": "Feiertag.mp3",
@@ -44,11 +44,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Urlaub"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fest"
+      "target_lemma": "Festtag"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Blut"
+    "blut"
   ],
   "bild_datei": "bluten.webp",
   "audio_datei": "bluten.mp3",
@@ -65,19 +65,11 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "blutig"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Blutung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wunde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verletzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflaster"
     }
   ],
   "fehlschreibungen": [

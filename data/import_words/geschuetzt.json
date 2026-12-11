@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schütz"
+    "schutz"
   ],
   "bild_datei": "geschützt.webp",
   "audio_datei": "geschützt.mp3",
@@ -46,24 +46,24 @@
       "target_lemma": "Schutzhelm"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "sicher"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gesichert"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "behütet"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "gesichert"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "behütet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sicher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "retten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bewachen"
     }
   ],
   "grammatische_formen": {

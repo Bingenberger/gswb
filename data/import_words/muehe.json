@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "müh"
+    "mühe"
   ],
   "bild_datei": "Mühe.webp",
   "audio_datei": "Mühe.mp3",
@@ -45,24 +45,16 @@
       "target_lemma": "mühelos"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Anstrengung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Anstrengung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Arbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fleiß"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausdauer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kraft"
     }
   ],
   "grammatische_formen": {

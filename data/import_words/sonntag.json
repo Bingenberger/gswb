@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Sonne",
-    "Tag"
+    "sonne",
+    "tag"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -66,18 +66,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Samstag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Woche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Montag"
     }
   ],
   "bild_datei": "Sonntag.webp",

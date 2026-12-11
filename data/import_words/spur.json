@@ -34,7 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "spuren"
+      "target_lemma": "spüren"
     },
     {
       "relation_type": "word_family",
@@ -45,24 +45,20 @@
       "target_lemma": "aufspüren"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Fährte"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Abdruck"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Abdruck"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Fährte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fußabdruck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hinweis"
     }
   ],
   "grammatische_formen": {

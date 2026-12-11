@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "bewegen",
-    "Bewegung"
+    "beweg"
   ],
   "bild_datei": "unbeweglich.webp",
   "audio_datei": "unbeweglich.mp3",
@@ -52,14 +51,6 @@
       "target_lemma": "beweglich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "starr"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "reglos"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "still"
     },
@@ -70,6 +61,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "steif"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "starr"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "reglos"
     }
   ],
   "fehlschreibungen": [

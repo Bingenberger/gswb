@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fach",
-    "ein"
+    "ein",
+    "fach"
   ],
   "bild_datei": "einfach.webp",
   "audio_datei": "einfach.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "Einfachheit"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "leicht"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "leicht"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "unkompliziert"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schwer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schwierig"
     }
   ],
   "grammatische_formen": {

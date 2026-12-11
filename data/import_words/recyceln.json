@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "recycel",
-    "Recycling"
+    "recycel"
   ],
   "bild_datei": "recyceln.webp",
   "audio_datei": "recyceln.mp3",
@@ -40,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "recycelbar"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mülltrennung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltschutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wertstoff"
     },
     {
       "relation_type": "synonym",

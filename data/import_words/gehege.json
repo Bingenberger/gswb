@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "hegen"
+    "heg"
   ],
   "bild_datei": "Gehege.webp",
   "audio_datei": "Gehege.mp3",
@@ -35,18 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "hegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zoo"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Käfig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Tiergehege"
     }
   ],
   "grammatische_formen": {

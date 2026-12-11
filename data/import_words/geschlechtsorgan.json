@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Geschlecht",
-    "Organ"
+    "geschlecht",
+    "organ"
   ],
   "bild_datei": "Geschlechtsorgan.webp",
   "audio_datei": "Geschlechtsorgan.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Organ"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Körper"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fortpflanzung"
     }
   ],
   "grammatische_formen": {

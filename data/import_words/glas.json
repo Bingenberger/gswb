@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Glas"
+    "glas"
   ],
   "bild_datei": "Glas.webp",
   "audio_datei": "Glas.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "gläsern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tasse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Becher"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Trinkglas"
     }
   ],
   "grammatische_formen": {

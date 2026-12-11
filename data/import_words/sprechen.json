@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "sprech",
-    "sprich"
+    "sprech"
   ],
   "grammatische_formen": {
     "infinitiv": "sprechen",
@@ -76,24 +75,24 @@
       "target_lemma": "Gespräch"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "reden"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "erzählen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "reden"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "sagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fragen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "antworten"
     }
   ]
 }

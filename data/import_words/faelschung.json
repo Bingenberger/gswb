@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "falsch",
-    "fälsch"
+    "falsch"
   ],
   "bild_datei": "Fälschung.webp",
   "audio_datei": "Fälschung.mp3",
@@ -66,20 +65,16 @@
       "target_lemma": "Fälscher"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Betrug"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Nachahmung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Kopie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Betrug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lüge"
     }
   ],
   "fehlschreibungen": [

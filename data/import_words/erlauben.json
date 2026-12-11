@@ -9,7 +9,6 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "laub",
     "erlaub"
   ],
   "bild_datei": "erlauben.webp",
@@ -35,11 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "die Erlaubnis"
+      "target_lemma": "Erlaubnis"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "erlaubt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gestatten"
     },
     {
       "relation_type": "synonym",
@@ -48,14 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "genehmigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verbieten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "dürfen"
     }
   ],
   "grammatische_formen": {

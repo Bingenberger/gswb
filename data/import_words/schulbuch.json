@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schule",
-    "Buch"
+    "schule",
+    "buch"
   ],
   "bild_datei": "Schulbuch.webp",
   "audio_datei": "Schulbuch.mp3",
@@ -63,18 +63,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Lehrbuch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ranzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tafel"
     }
   ],
   "fehlschreibungen": [

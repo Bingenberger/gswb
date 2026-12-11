@@ -9,9 +9,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wüste",
-    "springen",
-    "Maus"
+    "wüste",
+    "spring",
+    "maus"
   ],
   "bild_datei": "Wüstenspringmaus.webp",
   "audio_datei": "Wüstenspringmaus.mp3",
@@ -45,18 +45,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Maus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wüste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Känguru"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nagetier"
     }
   ],
   "grammatische_formen": {

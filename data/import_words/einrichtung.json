@@ -9,7 +9,6 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "richten",
     "richt"
   ],
   "bild_datei": "Einrichtung.webp",
@@ -58,31 +57,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Ausrichtung"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "einrichten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Ausstattung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Möblierung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Möbel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebäude"
     }
   ],
   "fehlschreibungen": [

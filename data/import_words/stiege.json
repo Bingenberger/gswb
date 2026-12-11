@@ -41,7 +41,7 @@
       "target_lemma": "Steigung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Treppe"
     },
     {
@@ -49,12 +49,8 @@
       "target_lemma": "Stufe"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Geländer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgang"
+      "relation_type": "synonym",
+      "target_lemma": "Treppe"
     }
   ],
   "grammatische_formen": {

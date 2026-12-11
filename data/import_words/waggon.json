@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "waggon"
+  ],
   "bild_datei": "Waggon.webp",
   "audio_datei": "Waggon.mp3",
   "uebersetzungen": [
@@ -32,15 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_field",
-      "target_lemma": "Zug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lokomotive"
+      "target_lemma": "Wagen"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "Zugwagen"
+      "target_lemma": "Wagen"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Fehler",
+    "fehl",
     "frei"
   ],
   "bild_datei": "fehlerfrei.webp",
@@ -43,24 +43,20 @@
       "target_lemma": "frei"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "richtig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "korrekt"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "richtig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "perfekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sorgfältig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "genau"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "korrekt"
     }
   ],
   "grammatische_formen": {

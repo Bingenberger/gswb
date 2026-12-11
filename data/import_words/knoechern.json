@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Knochen"
+    "knochen"
   ],
   "bild_datei": "knöchern.webp",
   "audio_datei": "knöchern.mp3",
@@ -40,22 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Knochen"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Knöchel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hart"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Skelett"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "knochig"
     }
   ],
   "fehlschreibungen": []

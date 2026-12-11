@@ -68,20 +68,12 @@
       "target_lemma": "antippen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schreiben"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Tastatur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handy"
+      "relation_type": "synonym",
+      "target_lemma": "schreiben"
     }
   ],
   "fehlschreibungen": [

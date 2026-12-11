@@ -9,9 +9,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Werk",
-    "Zeug",
-    "Gürtel"
+    "werk",
+    "zeug",
+    "gürtel"
   ],
   "bild_datei": "Werkzeuggürtel.webp",
   "audio_datei": "Werkzeuggürtel.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Gürtel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hammer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handwerker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schraubenzieher"
     }
   ],
   "fehlschreibungen": [

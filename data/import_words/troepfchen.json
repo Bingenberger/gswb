@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Tropf"
+    "tropf"
   ],
   "bild_datei": "Tröpfchen.webp",
   "audio_datei": "Tröpfchen.mp3",
@@ -59,22 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "tröpfeln"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Tropfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasser"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tau"
     }
   ],
   "fehlschreibungen": [

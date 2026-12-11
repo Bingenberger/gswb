@@ -12,6 +12,7 @@
   ],
   "wortfamilie_basen": [
     "roll",
+    "schuh",
     "fahr"
   ],
   "bild_datei": "Rollschuh fahren.webp",
@@ -42,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "fahren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Skateboard fahren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrrad fahren"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Inliner fahren"
     }
   ],
   "grammatische_formen": {

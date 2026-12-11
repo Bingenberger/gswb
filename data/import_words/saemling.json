@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sä",
-    "Samen"
+    "sä"
   ],
   "bild_datei": "Sämling.webp",
   "audio_datei": "Sämling.mp3",
@@ -60,14 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Samen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflanze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
     },
     {
       "relation_type": "synonym",

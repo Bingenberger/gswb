@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "konstrukt",
-    "Konstruktion"
+    "konstruier"
   ],
   "bild_datei": "konstruieren.webp",
   "audio_datei": "konstruieren.mp3",
@@ -42,24 +41,24 @@
       "target_lemma": "Konstrukteur"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "bauen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "entwerfen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "erfinden"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "bauen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "entwerfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "planen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erfinden"
     }
   ],
   "grammatische_formen": {

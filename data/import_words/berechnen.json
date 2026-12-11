@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "rechnen",
-    "Rechnung"
+    "rechn"
   ],
   "bild_datei": "berechnen.webp",
   "audio_datei": "berechnen.mp3",
@@ -42,24 +41,12 @@
       "target_lemma": "Rechnung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ausrechnen"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "rechnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "addieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "messen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zählen"
+      "target_lemma": "ausrechnen"
     }
   ],
   "grammatische_formen": {

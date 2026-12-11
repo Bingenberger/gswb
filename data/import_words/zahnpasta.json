@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zahn",
-    "Pasta"
+    "zahn",
+    "pasta"
   ],
   "bild_datei": "Zahnpasta.webp",
   "audio_datei": "Zahnpasta.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zahnbürste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zahnbürste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zähneputzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mundwasser"
     },
     {
       "relation_type": "synonym",

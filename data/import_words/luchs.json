@@ -9,7 +9,7 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Luchs"
+    "luchs"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -57,18 +57,5 @@
       "translation": "وشق"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wolf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bär"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wildkatze"
-    }
-  ]
+  "beziehungen": []
 }

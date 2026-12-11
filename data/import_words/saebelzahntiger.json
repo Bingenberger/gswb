@@ -11,9 +11,9 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Säbel",
-    "Zahn",
-    "Tiger"
+    "säbel",
+    "zahn",
+    "tiger"
   ],
   "bild_datei": "Säbelzahntiger.webp",
   "audio_datei": "Säbelzahntiger.mp3",
@@ -37,16 +37,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Dinosaurier"
+      "relation_type": "word_family",
+      "target_lemma": "Zahn"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Mammut"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Urzeit"
+      "relation_type": "word_family",
+      "target_lemma": "Tiger"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "schlüpf",
-    "Schlupf"
+    "schlüpf"
   ],
   "bild_datei": "Schlupf.webp",
   "audio_datei": "Schlupf.mp3",
@@ -44,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Versteck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Durchgang"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Schlupfloch"
     }
   ],
   "grammatische_formen": {

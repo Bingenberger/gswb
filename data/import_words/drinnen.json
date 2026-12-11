@@ -9,7 +9,6 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "drin",
     "innen"
   ],
   "bild_datei": "drinnen.webp",
@@ -34,16 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
       "target_lemma": "innen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "draußen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zimmer"
     }
   ],
   "grammatische_formen": {},

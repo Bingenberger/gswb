@@ -9,7 +9,6 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "teidig",
     "verteidig"
   ],
   "bild_datei": "Verteidigung.webp",
@@ -42,20 +41,12 @@
       "target_lemma": "Verteidiger"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schutz"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Angriff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schutzschild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Burg"
+      "relation_type": "synonym",
+      "target_lemma": "Schutz"
     }
   ],
   "grammatische_formen": {

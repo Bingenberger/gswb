@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Chef"
+    "chef"
   ],
   "bild_datei": "Chef.webp",
   "audio_datei": "Chef.mp3",
@@ -43,18 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Leiter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Betrieb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mitarbeiter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Büro"
     }
   ],
   "grammatische_formen": {

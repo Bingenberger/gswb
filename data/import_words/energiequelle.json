@@ -12,8 +12,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Energie",
-    "Quelle"
+    "energie",
+    "quell"
   ],
   "bild_datei": "Energiequelle.webp",
   "audio_datei": "Energiequelle.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Quelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonnenkraft"
     },
     {
       "relation_type": "synonym",

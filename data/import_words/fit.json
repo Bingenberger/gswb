@@ -41,24 +41,20 @@
       "target_lemma": "fithalten"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "gesund"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "sportlich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "gesund"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "sportlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bewegung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesundheit"
     }
   ],
   "grammatische_formen": {

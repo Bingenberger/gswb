@@ -9,7 +9,7 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Hex"
+    "hexe"
   ],
   "bild_datei": "Hexe.webp",
   "audio_datei": "Hexe.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Zauberer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Besen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zaubertrank"
     },
     {
       "relation_type": "synonym",

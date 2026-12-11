@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "ziehen",
-    "Person"
+    "zieh",
+    "person"
   ],
   "bild_datei": "Bezugsperson.webp",
   "audio_datei": "Bezugsperson.mp3",
@@ -39,12 +39,8 @@
       "target_lemma": "ziehen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vertrauen"
+      "relation_type": "word_family",
+      "target_lemma": "Person"
     },
     {
       "relation_type": "synonym",

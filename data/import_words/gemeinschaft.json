@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "gemein",
-    "mein"
+    "gemein"
   ],
   "bild_datei": "Gemeinschaft.webp",
   "audio_datei": "Gemeinschaft.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "gemeinsam"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Gruppe"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Gemeinsamkeit"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
+      "target_lemma": "Gruppe"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Team"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
+      "relation_type": "synonym",
+      "target_lemma": "Gruppe"
     }
   ],
   "grammatische_formen": {

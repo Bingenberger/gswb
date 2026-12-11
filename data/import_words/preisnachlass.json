@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Preis",
-    "lassen"
+    "preis",
+    "lass"
   ],
   "bild_datei": "Preisnachlass.webp",
   "audio_datei": "Preisnachlass.mp3",
@@ -68,18 +68,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Ermäßigung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Angebot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einkaufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonderpreis"
     }
   ],
   "fehlschreibungen": [

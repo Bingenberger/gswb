@@ -34,15 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Lass"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "lässig"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "zulassen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "erlauben"
     },
     {
       "relation_type": "synonym",
@@ -51,18 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "gestatten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "dürfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erlauben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "freigeben"
     }
   ],
   "grammatische_formen": {

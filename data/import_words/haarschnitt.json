@@ -11,9 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Haar",
-    "schneid",
-    "schnitt"
+    "haar",
+    "schneid"
   ],
   "bild_datei": "Haarschnitt.webp",
   "audio_datei": "Haarschnitt.mp3",
@@ -64,20 +63,12 @@
       "target_lemma": "Schnitt"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "schneiden"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "Frisur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Friseur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schere"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kamm"
     }
   ],
   "fehlschreibungen": [

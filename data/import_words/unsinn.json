@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Sinn"
+    "sinn"
   ],
   "bild_datei": "Unsinn.webp",
   "audio_datei": "Unsinn.mp3",
@@ -61,20 +61,20 @@
       "target_lemma": "unsinnig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Blödsinn"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Quatsch"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Dummheit"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Albernheit"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Blödsinn"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Quatsch"
     }
   ],
   "fehlschreibungen": [

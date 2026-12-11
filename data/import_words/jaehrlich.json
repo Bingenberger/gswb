@@ -10,7 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Jahr"
+    "jahr"
   ],
   "bild_datei": "jährlich.webp",
   "audio_datei": "jährlich.mp3",
@@ -42,10 +42,6 @@
       "target_lemma": "Jahrestag"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "alljährlich"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "monatlich"
     },
@@ -56,6 +52,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "täglich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "alljährlich"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Muster"
+    "muster"
   ],
   "bild_datei": "Muster.webp",
   "audio_datei": "Muster.mp3",
@@ -43,18 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Vorlage"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Farbe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stoff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeichnung"
     }
   ],
   "grammatische_formen": {

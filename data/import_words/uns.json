@@ -8,9 +8,7 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [
-    "wir"
-  ],
+  "wortfamilie_basen": [],
   "bild_datei": "uns.webp",
   "audio_datei": "uns.mp3",
   "uebersetzungen": [
@@ -31,20 +29,7 @@
       "translation": "نحن / لنا"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "wir"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ihr"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {},
   "fehlschreibungen": [
     "unns",

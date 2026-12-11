@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schraub",
-    "Stock"
+    "schraub",
+    "stock"
   ],
   "bild_datei": "Schraubstock.webp",
   "audio_datei": "Schraubstock.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stock"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkbank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zange"
     }
   ],
   "fehlschreibungen": [

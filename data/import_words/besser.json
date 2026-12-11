@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "gut"
+    "besser"
   ],
   "bild_datei": "besser.webp",
   "audio_datei": "besser.mp3",
@@ -34,27 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "gut"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "verbessern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "vorzüglicher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gut"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "toll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schlechter"
     }
   ],
   "grammatische_formen": {

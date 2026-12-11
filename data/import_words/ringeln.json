@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Ring",
-    "ringel"
+    "ring"
   ],
   "bild_datei": "ringeln.webp",
   "audio_datei": "ringeln.mp3",
@@ -42,18 +41,6 @@
       "target_lemma": "Ringel"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "geringelt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "kringeln"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "winden"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "schlängeln"
     },
@@ -64,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "locken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "kringeln"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "winden"
     }
   ],
   "grammatische_formen": {

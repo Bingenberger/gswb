@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "balkon"
+  ],
   "bild_datei": "Balkon.webp",
   "audio_datei": "Balkon.mp3",
   "uebersetzungen": [
@@ -33,14 +35,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Terrasse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fenster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
     }
   ],
   "grammatische_formen": {

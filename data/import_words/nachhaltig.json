@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "halten",
-    "Halt"
+    "halt"
   ],
   "bild_datei": "nachhaltig.webp",
   "audio_datei": "nachhaltig.mp3",
@@ -45,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "umweltfreundlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Natur"
     },
     {
       "relation_type": "synonym",

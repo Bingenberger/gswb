@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "scheiden"
+    "scheide"
   ],
   "bild_datei": "Scheide.webp",
   "audio_datei": "Scheide.mp3",
@@ -31,28 +31,7 @@
       "translation": "غمد"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "scheiden"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Abschied"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schwert"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rüstung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dolch"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Scheide",

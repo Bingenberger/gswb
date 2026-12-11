@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Jahr"
+    "jahr"
   ],
   "beziehungen": [
     {
@@ -38,18 +38,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Jahrgang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Monat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Woche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tag"
     }
   ],
   "fehlschreibungen": [

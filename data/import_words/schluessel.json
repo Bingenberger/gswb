@@ -9,7 +9,6 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Schlüssel",
     "schließ"
   ],
   "bild_datei": "Schlüssel.webp",
@@ -39,14 +38,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Schloss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tür"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Schloss"
     }
   ],

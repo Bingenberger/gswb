@@ -10,7 +10,6 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "brennen",
     "brenn"
   ],
   "bild_datei": "unbrennbar.webp",
@@ -50,10 +49,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "feuerfest"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuer"
     },
     {
       "relation_type": "synonym",

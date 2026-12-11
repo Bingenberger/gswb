@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "trink",
-    "tränk"
+    "trink"
   ],
   "bild_datei": "Getränk.webp",
   "audio_datei": "Getränk.mp3",
@@ -60,22 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "tränken"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Trunk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasser"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Saft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Milch"
     }
   ],
   "fehlschreibungen": [

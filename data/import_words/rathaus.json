@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Rat",
-    "Haus"
+    "rat",
+    "haus"
   ],
   "bild_datei": "Rathaus.webp",
   "audio_datei": "Rathaus.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Haus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bürgermeister"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Marktplatz"
     }
   ],
   "grammatische_formen": {

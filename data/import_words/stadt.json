@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Stadt"
+    "stadt"
   ],
   "bild_datei": "Stadt.webp",
   "audio_datei": "Stadt.mp3",
@@ -45,7 +45,7 @@
       "target_lemma": "Stadtmitte"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Ort"
     },
     {
@@ -53,12 +53,8 @@
       "target_lemma": "Dorf"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Marktplatz"
+      "relation_type": "synonym",
+      "target_lemma": "Ort"
     }
   ],
   "grammatische_formen": {

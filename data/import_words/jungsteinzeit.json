@@ -9,8 +9,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stein",
-    "Zeit"
+    "jung",
+    "stein",
+    "zeit"
   ],
   "bild_datei": "Jungsteinzeit.webp",
   "audio_datei": "Jungsteinzeit.mp3",
@@ -38,16 +39,8 @@
       "target_lemma": "Steinzeit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Altsteinzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vorgeschichte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschichte"
+      "relation_type": "word_family",
+      "target_lemma": "jung"
     }
   ],
   "grammatische_formen": {

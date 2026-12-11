@@ -9,8 +9,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Toilette",
-    "gehen"
+    "toilette",
+    "geh"
   ],
   "bild_datei": "auf die Toilette gehen.webp",
   "audio_datei": "auf die Toilette gehen.mp3",
@@ -34,12 +34,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Toilette"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Badezimmer"
+      "relation_type": "word_family",
+      "target_lemma": "gehen"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Schlange"
+    "schlange"
   ],
   "bild_datei": "schlängeln.webp",
   "audio_datei": "schlängeln.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "schlängelnd"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "kriechen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "winden"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "kurven"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kriechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "mäandern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schlingern"
     }
   ],
   "grammatische_formen": {

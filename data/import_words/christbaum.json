@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Baum",
-    "Christ"
+    "christ",
+    "baum"
   ],
   "bild_datei": "Christbaum.webp",
   "audio_datei": "Christbaum.mp3",
@@ -38,20 +38,12 @@
       "target_lemma": "Baum"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "Christ"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Weihnachtsbaum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weihnachten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schmuck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tanne"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kauz"
+    "kauz"
   ],
   "bild_datei": "Kauz.webp",
   "audio_datei": "Kauz.mp3",
@@ -35,18 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "kauzig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Eule"
     }
   ],
   "grammatische_formen": {

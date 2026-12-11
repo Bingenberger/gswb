@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Klasse",
-    "lehren"
+    "klasse",
+    "lehr"
   ],
   "bild_datei": "Klassenlehrer.webp",
   "audio_datei": "Klassenlehrer.mp3",
@@ -61,14 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Klassenlehrerin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unterricht"
     },
     {
       "relation_type": "synonym",

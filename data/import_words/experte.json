@@ -9,7 +9,7 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Expert"
+    "experte"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -60,23 +60,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Expertise"
+      "target_lemma": "Expertin"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Expertin"
+      "target_lemma": "Expertise"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Fachmann"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Fachmann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wissenschaftler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spezialist"
     }
   ]
 }

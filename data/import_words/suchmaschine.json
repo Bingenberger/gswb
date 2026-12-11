@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "such",
-    "Maschine"
+    "maschine"
   ],
   "bild_datei": "Suchmaschine.webp",
   "audio_datei": "Suchmaschine.mp3",
@@ -61,16 +61,8 @@
       "target_lemma": "Suche"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Internet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Webseite"
+      "relation_type": "word_family",
+      "target_lemma": "Maschine"
     }
   ],
   "fehlschreibungen": [

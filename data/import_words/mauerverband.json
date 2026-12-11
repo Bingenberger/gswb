@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Mauer",
-    "Band"
+    "mauer",
+    "bind"
   ],
   "bild_datei": "Mauerverband.webp",
   "audio_datei": "Mauerverband.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Verband"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ziegel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mauer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauwerk"
     }
   ],
   "fehlschreibungen": [

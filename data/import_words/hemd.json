@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hemd"
+    "hemd"
   ],
   "bild_datei": "Hemd.webp",
   "audio_datei": "Hemd.mp3",
@@ -34,23 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Hemden"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Hemdchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jacke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bluse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "T-Shirt"
     }
   ],
   "grammatische_formen": {

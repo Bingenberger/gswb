@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "setz",
-    "satz"
+    "setz"
   ],
   "bild_datei": "Einsatz.webp",
   "audio_datei": "Einsatz.mp3",
@@ -59,23 +58,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Satz"
+      "target_lemma": "setzen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Bemühung"
+      "relation_type": "word_family",
+      "target_lemma": "Satz"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Anstrengung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Leistung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Engagement"
+      "relation_type": "synonym",
+      "target_lemma": "Bemühung"
     }
   ],
   "fehlschreibungen": [

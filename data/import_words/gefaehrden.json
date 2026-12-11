@@ -10,8 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Gefahr",
-    "gefähr-"
+    "gefahr"
   ],
   "bild_datei": "gefährden.webp",
   "audio_datei": "gefährden.mp3",
@@ -43,16 +42,16 @@
       "target_lemma": "gefährlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "bedrohen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "schützen"
+      "target_lemma": "riskieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "riskieren"
+      "relation_type": "synonym",
+      "target_lemma": "bedrohen"
     }
   ],
   "grammatische_formen": {

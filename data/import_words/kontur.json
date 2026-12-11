@@ -31,24 +31,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Umriss"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Umrisslinie"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Linie"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Silhouette"
+      "relation_type": "synonym",
+      "target_lemma": "Umriss"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Skizze"
+      "relation_type": "synonym",
+      "target_lemma": "Umrisslinie"
     }
   ],
   "grammatische_formen": {

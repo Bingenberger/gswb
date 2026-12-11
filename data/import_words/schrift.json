@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "schreib",
-    "schrift"
+    "schreib"
   ],
   "bild_datei": "Schrift.webp",
   "audio_datei": "Schrift.mp3",
@@ -44,22 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Aufschrift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Buchstabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Text"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wort"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Text"
     }
   ],
   "grammatische_formen": {

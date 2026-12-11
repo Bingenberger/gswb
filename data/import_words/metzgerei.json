@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Metzger"
+    "metzger"
   ],
   "bild_datei": "Metzgerei.webp",
   "audio_datei": "Metzgerei.mp3",
@@ -63,18 +63,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Fleischerei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bäckerei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fleisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wurst"
     }
   ],
   "fehlschreibungen": [

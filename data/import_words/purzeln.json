@@ -64,12 +64,8 @@
       "target_lemma": "Purzelbaum"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "fallen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "rollen"
     },
     {
       "relation_type": "word_field",
@@ -80,8 +76,8 @@
       "target_lemma": "hinfallen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "überschlagen"
+      "relation_type": "synonym",
+      "target_lemma": "fallen"
     }
   ],
   "fehlschreibungen": [

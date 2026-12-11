@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "tragen"
+    "trag"
   ],
   "bild_datei": "vertragen.webp",
   "audio_datei": "vertragen.mp3",
@@ -41,20 +41,12 @@
       "target_lemma": "Vertrag"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "versöhnen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "streiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frieden"
+      "relation_type": "synonym",
+      "target_lemma": "versöhnen"
     }
   ],
   "grammatische_formen": {

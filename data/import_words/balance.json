@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "balanc"
+    "balance"
   ],
   "bild_datei": "Balance.webp",
   "audio_datei": "Balance.mp3",
@@ -37,20 +37,12 @@
       "target_lemma": "balancieren"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Gleichgewicht"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Gleichgewicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gleichgewicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Turnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Koordination"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stunde",
-    "zeigen"
+    "stunde",
+    "zeig"
   ],
   "bild_datei": "Stundenzeiger.webp",
   "audio_datei": "Stundenzeiger.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "zeigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Minutenzeiger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Uhr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zifferblatt"
     }
   ],
   "grammatische_formen": {

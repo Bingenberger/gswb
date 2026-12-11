@@ -11,7 +11,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "fund",
+    "find",
     "stell"
   ],
   "bild_datei": "Fundstelle.webp",
@@ -46,14 +46,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausgrabung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entdeckung"
     },
     {
       "relation_type": "synonym",

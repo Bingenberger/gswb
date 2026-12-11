@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Amphibium",
-    "Amphibien"
+    "amphibium"
   ],
   "bild_datei": "Amphibium.webp",
   "audio_datei": "Amphibium.mp3",
@@ -51,20 +50,7 @@
       "translation": "برمائي"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frosch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Molch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kröte"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Ampfibium",
     "Anfibium",

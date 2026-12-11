@@ -11,9 +11,9 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Fuß",
-    "gehen",
-    "Zone"
+    "fuß",
+    "geh",
+    "zone"
   ],
   "bild_datei": "Fußgängerzone.webp",
   "audio_datei": "Fußgängerzone.mp3",
@@ -61,19 +61,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "zu Fuß gehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Marktplatz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einkaufsstraße"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Einkaufszone"
+      "target_lemma": "Zone"
     }
   ],
   "fehlschreibungen": [

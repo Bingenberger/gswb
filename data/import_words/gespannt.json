@@ -42,24 +42,20 @@
       "target_lemma": "Spannung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "neugierig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufgeregt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "aufgeregt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "neugierig"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "erwartungsvoll"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "neugierig"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "tragen"
+    "trag"
   ],
   "bild_datei": "Tracht.webp",
   "audio_datei": "Tracht.mp3",
@@ -39,10 +39,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Kostüm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kleidung"
     },
     {
       "relation_type": "synonym",

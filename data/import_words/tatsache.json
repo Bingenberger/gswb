@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Tat",
-    "Sache"
+    "tu",
+    "sache"
   ],
   "bild_datei": "Tatsache.webp",
   "audio_datei": "Tatsache.mp3",
@@ -61,16 +61,12 @@
       "target_lemma": "Sache"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Wahrheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beweis"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Wirklichkeit"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Wahrheit"
     }
   ],
   "fehlschreibungen": [

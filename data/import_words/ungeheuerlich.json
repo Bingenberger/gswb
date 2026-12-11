@@ -9,7 +9,6 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ungeheuer",
     "geheuer"
   ],
   "grammatische_formen": {
@@ -54,20 +53,16 @@
       "target_lemma": "geheuer"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schrecklich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "schrecklich"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "furchtbar"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erschreckend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "grausam"
     }
   ]
 }

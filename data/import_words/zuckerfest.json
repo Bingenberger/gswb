@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zucker",
-    "Fest"
+    "zucker",
+    "fest"
   ],
   "bild_datei": "Zuckerfest.webp",
   "audio_datei": "Zuckerfest.mp3",
@@ -59,18 +59,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Fest"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ramadan"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feiertag"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Fest"
     }
   ],

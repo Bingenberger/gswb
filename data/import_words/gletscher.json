@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "gleit"
+    "gletscher"
   ],
   "bild_datei": "Gletscher.webp",
   "audio_datei": "Gletscher.mp3",
@@ -31,24 +31,7 @@
       "translation": "نهر جليدي"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "gleiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eisberg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schnee"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebirge"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Gletscher",

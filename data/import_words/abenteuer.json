@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Abenteuer"
+    "abenteuer"
   ],
   "bild_datei": "Abenteuer.webp",
   "audio_datei": "Abenteuer.mp3",
@@ -39,10 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Abenteurer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entdeckung"
     },
     {
       "relation_type": "word_field",

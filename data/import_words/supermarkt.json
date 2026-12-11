@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Markt"
+    "super",
+    "markt"
   ],
   "bild_datei": "Supermarkt.webp",
   "audio_datei": "Supermarkt.mp3",
@@ -38,11 +39,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Einkaufen"
+      "target_lemma": "Laden"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Laden"
+      "target_lemma": "Geschäft"
     },
     {
       "relation_type": "synonym",

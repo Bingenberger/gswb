@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "knicken",
-    "Knick"
+    "knick"
   ],
   "bild_datei": "einknicken.webp",
   "audio_datei": "einknicken.mp3",
@@ -43,15 +42,7 @@
       "target_lemma": "Knick"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "umknicken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "biegen"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
       "target_lemma": "umknicken"
     }
   ],

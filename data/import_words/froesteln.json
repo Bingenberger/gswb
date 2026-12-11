@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Frost",
-    "fröst"
+    "frier"
   ],
   "bild_datei": "frösteln.webp",
   "audio_datei": "frösteln.mp3",
@@ -66,27 +65,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "frostig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zittern"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "frieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schaudern"
+      "relation_type": "word_family",
+      "target_lemma": "frostig"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "kalt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winter"
+      "target_lemma": "zittern"
     }
   ],
   "fehlschreibungen": [

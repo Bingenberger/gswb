@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Planet"
+    "planet"
   ],
   "bild_datei": "Planet.webp",
   "audio_datei": "Planet.mp3",
@@ -35,18 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Planetensystem"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mond"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonne"
     }
   ],
   "grammatische_formen": {

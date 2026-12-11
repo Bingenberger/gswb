@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wind",
-    "Rose"
+    "wind",
+    "rose"
   ],
   "bild_datei": "Windrose.webp",
   "audio_datei": "Windrose.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Rose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kompass"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Himmelsrichtung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Landkarte"
     }
   ],
   "grammatische_formen": {

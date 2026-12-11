@@ -37,24 +37,16 @@
       "target_lemma": "Geschmack"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "lecker"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "kosten"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "essen"
+      "target_lemma": "probieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "riechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zunge"
+      "relation_type": "synonym",
+      "target_lemma": "kosten"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Dampf"
+    "dampf"
   ],
   "bild_datei": "verdampfen.webp",
   "audio_datei": "verdampfen.mp3",
@@ -41,20 +41,12 @@
       "target_lemma": "dampfen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verdunsten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "kochen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schmelzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erhitzen"
+      "relation_type": "synonym",
+      "target_lemma": "verdunsten"
     }
   ],
   "grammatische_formen": {

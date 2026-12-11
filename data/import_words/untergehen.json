@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "gehen",
-    "unter"
+    "geh"
   ],
   "bild_datei": "untergehen.webp",
   "audio_datei": "untergehen.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Untergang"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "sinken"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "versinken"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "versinken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "sinken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonnenuntergang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
     }
   ],
   "grammatische_formen": {

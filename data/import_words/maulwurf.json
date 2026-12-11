@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Maul",
-    "Wurf"
+    "maulwurf"
   ],
   "bild_datei": "Maulwurf.webp",
   "audio_datei": "Maulwurf.mp3",
@@ -35,23 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Maul"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Wurf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Igel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erdmännchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
+      "target_lemma": "Maulwurfshügel"
     }
   ],
   "grammatische_formen": {

@@ -69,12 +69,8 @@
       "target_lemma": "stellen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "zeigen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "spielen"
     },
     {
       "relation_type": "word_field",
@@ -82,11 +78,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "aufführen"
+      "target_lemma": "abbilden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "zeichnen"
+      "relation_type": "synonym",
+      "target_lemma": "zeigen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "spielen"
     }
   ],
   "fehlschreibungen": [

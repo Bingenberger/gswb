@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Tennis",
-    "Ball"
+    "tennis",
+    "ball"
   ],
   "bild_datei": "Tennisball.webp",
   "audio_datei": "Tennisball.mp3",
@@ -35,16 +35,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schläger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Netz"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Tennis"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ball"
     }
   ],
   "grammatische_formen": {

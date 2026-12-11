@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wurm",
-    "Regen"
+    "wurm",
+    "regen"
   ],
   "bild_datei": "Regenwurm.webp",
   "audio_datei": "Regenwurm.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Regen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schnecke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Boden"
     }
   ],
   "grammatische_formen": {

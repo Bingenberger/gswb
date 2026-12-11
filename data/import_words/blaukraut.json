@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kraut"
+    "blau",
+    "kraut"
   ],
   "bild_datei": "Blaukraut.webp",
   "audio_datei": "Blaukraut.mp3",
@@ -53,23 +54,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "blau"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Kraut"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
       "target_lemma": "Rotkohl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kohl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemüse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weißkohl"
     }
   ],
   "fehlschreibungen": [

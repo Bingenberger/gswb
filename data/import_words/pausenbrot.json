@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Pause",
-    "Brot"
+    "pause",
+    "brot"
   ],
   "bild_datei": "Pausenbrot.webp",
   "audio_datei": "Pausenbrot.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Brot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulranzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brotdose"
     },
     {
       "relation_type": "synonym",

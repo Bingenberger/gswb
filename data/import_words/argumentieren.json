@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Argument"
+    "argument"
   ],
   "bild_datei": "argumentieren.webp",
   "audio_datei": "argumentieren.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "Argumentation"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "begründen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "überzeugen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "diskutieren"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "debattieren"
+      "target_lemma": "erklären"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
+      "relation_type": "synonym",
+      "target_lemma": "begründen"
     }
   ],
   "grammatische_formen": {

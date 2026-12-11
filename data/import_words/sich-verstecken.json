@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "steck",
-    "Versteck"
+    "steck"
   ],
   "bild_datei": "sich verstecken.webp",
   "audio_datei": "sich verstecken.mp3",
@@ -66,23 +65,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "versteckt"
+      "target_lemma": "stecken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "sich verbergen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Versteckspiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "suchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "finden"
     }
   ],
   "fehlschreibungen": [

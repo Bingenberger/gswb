@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Trick"
+    "trick"
   ],
   "bild_datei": "Trick.webp",
   "audio_datei": "Trick.mp3",
@@ -41,24 +41,12 @@
       "target_lemma": "Trickkiste"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Kniff"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kunstgriff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zauber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Magie"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Kunststück"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Kniff"
     }
   ],
   "grammatische_formen": {

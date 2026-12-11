@@ -28,13 +28,9 @@
     }
   },
   "wortfamilie_basen": [
-    "Lamm"
+    "lamm"
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Lämmer"
-    },
     {
       "relation_type": "word_family",
       "target_lemma": "Lammfleisch"
@@ -42,18 +38,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Lammwolle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schaf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wolle"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Schäfchen"
     }
   ],
   "uebersetzungen": [

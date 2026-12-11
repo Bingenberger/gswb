@@ -10,9 +10,9 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hand",
-    "Stand",
-    "stehen"
+    "hand",
+    "steh",
+    "üb"
   ],
   "bild_datei": "Handstand üben.webp",
   "audio_datei": "Handstand üben.mp3",
@@ -44,12 +44,8 @@
       "target_lemma": "stehen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Turnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
+      "relation_type": "word_family",
+      "target_lemma": "üben"
     },
     {
       "relation_type": "synonym",

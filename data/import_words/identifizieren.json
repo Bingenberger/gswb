@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Identität",
-    "identisch"
+    "ident"
   ],
   "bild_datei": "identifizieren.webp",
   "audio_datei": "identifizieren.mp3",
@@ -42,16 +41,12 @@
       "target_lemma": "identisch"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "erkennen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "untersuchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bestimmen"
+      "relation_type": "synonym",
+      "target_lemma": "erkennen"
     }
   ],
   "grammatische_formen": {

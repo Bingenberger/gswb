@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "wasch",
-    "sort"
+    "sortier"
   ],
   "bild_datei": "Wäsche sortieren.webp",
   "audio_datei": "Wäsche sortieren.mp3",
@@ -60,22 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "sortieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wäsche waschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wäsche falten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hausarbeit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Wäsche ordnen"
     }
   ],
   "fehlschreibungen": [

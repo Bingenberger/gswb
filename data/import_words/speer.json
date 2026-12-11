@@ -9,7 +9,7 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Speer"
+    "speer"
   ],
   "bild_datei": "Speer.webp",
   "audio_datei": "Speer.mp3",
@@ -34,19 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "speeren"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Speerwerfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfeil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bogen"
     },
     {
       "relation_type": "synonym",

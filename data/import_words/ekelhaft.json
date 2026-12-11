@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ekel"
+    "ekel"
   ],
   "bild_datei": "ekelhaft.webp",
   "audio_datei": "ekelhaft.mp3",
@@ -46,20 +46,20 @@
       "target_lemma": "ekeln"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "eklig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "widerlich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "widerlich"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "grässlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stinkend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schmutzig"
     }
   ],
   "fehlschreibungen": [

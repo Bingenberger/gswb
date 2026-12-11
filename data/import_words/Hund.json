@@ -9,22 +9,37 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hund"
+    "hund"
   ],
   "bild_datei": "Hund.webp",
   "audio_datei": "Hund.mp3",
   "uebersetzungen": [
-    { "language_code": "en", "translation": "dog" },
-    { "language_code": "fr", "translation": "chien" },
-    { "language_code": "tr", "translation": "köpek" },
-    { "language_code": "ar", "translation": "كلب" }
+    {
+      "language_code": "en",
+      "translation": "dog"
+    },
+    {
+      "language_code": "fr",
+      "translation": "chien"
+    },
+    {
+      "language_code": "tr",
+      "translation": "köpek"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كلب"
+    }
   ],
   "beziehungen": [
-    { "relation_type": "word_family", "target_lemma": "Hündin" },
-    { "relation_type": "word_family", "target_lemma": "Hundehütte" },
-    { "relation_type": "synonym",     "target_lemma": "Vierbeiner" },
-    { "relation_type": "word_field",  "target_lemma": "Katze" },
-    { "relation_type": "word_field",  "target_lemma": "Haustier" }
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Hündin"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Hundehütte"
+    }
   ],
   "grammatische_formen": {
     "artikel": "der",

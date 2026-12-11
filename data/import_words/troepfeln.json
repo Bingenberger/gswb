@@ -9,7 +9,6 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Tropfen",
     "tropf"
   ],
   "bild_datei": "tröpfeln.webp",
@@ -65,24 +64,16 @@
       "target_lemma": "Tropfen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "tropfen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "träufeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "regnen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "rinnen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "fließen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "träufeln"
     }
   ],
   "fehlschreibungen": [

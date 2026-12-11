@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Wald",
-    "Weg"
+    "wald",
+    "weg"
   ],
   "bild_datei": "Waldweg.webp",
   "audio_datei": "Waldweg.mp3",
@@ -44,11 +44,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Wanderweg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baum"
+      "target_lemma": "Pfad"
     },
     {
       "relation_type": "synonym",

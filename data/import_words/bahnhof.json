@@ -10,8 +10,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Bahn",
-    "Hof"
+    "bahn",
+    "hof"
   ],
   "bild_datei": "Bahnhof.webp",
   "audio_datei": "Bahnhof.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gleis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrkarte"
     }
   ],
   "fehlschreibungen": [

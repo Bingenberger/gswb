@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Busch"
+    "busch"
   ],
   "bild_datei": "Busch.webp",
   "audio_datei": "Busch.mp3",
@@ -37,20 +37,20 @@
       "target_lemma": "Gebüsch"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Strauch"
+      "relation_type": "word_family",
+      "target_lemma": "buschig"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Baum"
+      "target_lemma": "Strauch"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Hecke"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
+      "relation_type": "synonym",
+      "target_lemma": "Strauch"
     }
   ],
   "grammatische_formen": {

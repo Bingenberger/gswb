@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "sehen",
-    "Sicht"
+    "seh"
   ],
   "bild_datei": "Ansicht.webp",
   "audio_datei": "Ansicht.mp3",
@@ -62,20 +61,16 @@
       "target_lemma": "Sicht"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Blick"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Meinung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Aussicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blick"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Perspektive"
     }
   ],
   "fehlschreibungen": [

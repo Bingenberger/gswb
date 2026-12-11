@@ -9,8 +9,7 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "außen",
-    "drauß"
+    "außen"
   ],
   "bild_datei": "draußen.webp",
   "audio_datei": "draußen.mp3",
@@ -38,16 +37,12 @@
       "target_lemma": "außen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "im Freien"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "drinnen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "außerhalb"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "im Freien"
     }
   ],
   "grammatische_formen": {},

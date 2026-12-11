@@ -38,20 +38,12 @@
       "target_lemma": "essen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "genießbar"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Nahrung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pilz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "giftig"
+      "relation_type": "synonym",
+      "target_lemma": "genießbar"
     }
   ],
   "grammatische_formen": {

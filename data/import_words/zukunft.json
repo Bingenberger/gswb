@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "künftig"
+    "zukunft"
   ],
   "bild_datei": "Zukunft.webp",
   "audio_datei": "Zukunft.mp3",
@@ -34,15 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "zukünftig"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "künftig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vergangenheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gegenwart"
     }
   ],
   "grammatische_formen": {

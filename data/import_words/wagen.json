@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Wagen"
+    "wagen"
   ],
   "bild_datei": "Wagen.webp",
   "audio_datei": "Wagen.mp3",
@@ -37,16 +37,12 @@
       "target_lemma": "Lastwagen"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Straßenbahn"
+      "relation_type": "word_field",
+      "target_lemma": "Fahrzeug"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Auto"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
     },
     {
       "relation_type": "synonym",

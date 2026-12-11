@@ -34,19 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "wahr"
+      "target_lemma": "bewahren"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "bewahren"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "schützen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "bewahren"
+      "target_lemma": "Wahrung"
     },
     {
       "relation_type": "word_field",
@@ -59,6 +51,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "hüten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schützen"
     }
   ],
   "grammatische_formen": {

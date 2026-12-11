@@ -45,24 +45,20 @@
       "target_lemma": "auswählen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Abstimmung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Entscheidung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Entscheidung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Abstimmung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stimme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abstimmung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klassensprecher"
     }
   ],
   "grammatische_formen": {

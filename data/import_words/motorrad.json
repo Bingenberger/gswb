@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Rad",
-    "Motor"
+    "motor",
+    "rad"
   ],
   "bild_datei": "Motorrad.webp",
   "audio_datei": "Motorrad.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Motor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrrad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Auto"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Helm"
     }
   ],
   "grammatische_formen": {

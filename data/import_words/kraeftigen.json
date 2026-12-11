@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Kraft",
-    "kräftig"
+    "kraft"
   ],
   "bild_datei": "kräftigen.webp",
   "audio_datei": "kräftigen.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "kräftig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "stärken"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "trainieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "üben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
+      "relation_type": "synonym",
+      "target_lemma": "stärken"
     }
   ],
   "grammatische_formen": {

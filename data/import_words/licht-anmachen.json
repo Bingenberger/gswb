@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Licht",
-    "machen"
+    "licht",
+    "mach"
   ],
   "bild_datei": "Licht anmachen.webp",
   "audio_datei": "Licht anmachen.mp3",
@@ -34,32 +34,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "Licht einschalten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Lampe anschalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Licht ausmachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lampe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hell"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "Licht"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "machen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Licht einschalten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Lampe anschalten"
     }
   ],
   "grammatische_formen": {

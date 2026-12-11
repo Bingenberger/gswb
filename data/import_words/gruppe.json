@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Gruppe",
-    "grupp"
+    "gruppe"
   ],
   "bild_datei": "Gruppe.webp",
   "audio_datei": "Gruppe.mp3",
@@ -61,24 +60,20 @@
       "target_lemma": "Gruppierung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Team"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Mannschaft"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Klasse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verein"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Gemeinschaft"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Team"
     }
   ],
   "fehlschreibungen": [

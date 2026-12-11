@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Nest"
+    "nist"
   ],
   "bild_datei": "Nestchen.webp",
   "audio_datei": "Nestchen.mp3",
@@ -58,18 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "nisten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ei"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Nistplatz"
     }
   ],
   "fehlschreibungen": [

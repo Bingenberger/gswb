@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kranz"
+    "kranz"
   ],
   "bild_datei": "Kranz.webp",
   "audio_datei": "Kranz.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Girlande"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blumenstrauß"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Ring"
     }
   ],
   "grammatische_formen": {

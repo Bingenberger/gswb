@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Tag"
+    "tag"
   ],
   "bild_datei": "Tag.webp",
   "audio_datei": "Tag.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tagebuch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nacht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Woche"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Werktag"
     }
   ],
   "grammatische_formen": {

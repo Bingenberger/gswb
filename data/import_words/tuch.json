@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Tuch"
+    "tuch"
   ],
   "beziehungen": [
     {
@@ -44,20 +44,16 @@
       "target_lemma": "Handtuch"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Tüchlein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schal"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Stoff"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Decke"
+      "target_lemma": "Lappen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Tüchlein"
     }
   ],
   "uebersetzungen": [

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "leben",
-    "schneiden"
+    "leb",
+    "schneid"
   ],
   "bild_datei": "Lebensabschnitt.webp",
   "audio_datei": "Lebensabschnitt.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "schneiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kindheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jugend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulzeit"
     },
     {
       "relation_type": "synonym",

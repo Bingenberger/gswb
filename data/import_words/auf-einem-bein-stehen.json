@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "steh",
-    "Bein"
+    "bein"
   ],
   "bild_datei": "auf einem Bein stehen.webp",
   "audio_datei": "auf einem Bein stehen.mp3",
@@ -42,19 +42,11 @@
       "target_lemma": "Bein"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "balancieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "hüpfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "turnen"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "balancieren"
     }
   ],

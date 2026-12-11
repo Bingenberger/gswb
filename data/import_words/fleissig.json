@@ -11,7 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Fleiß"
+    "fleiß"
   ],
   "bild_datei": "fleißig.webp",
   "audio_datei": "fleißig.mp3",
@@ -43,24 +43,20 @@
       "target_lemma": "Fleißarbeit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "eifrig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "tüchtig"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "arbeitsam"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
+      "relation_type": "synonym",
+      "target_lemma": "eifrig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
+      "relation_type": "synonym",
+      "target_lemma": "tüchtig"
     }
   ],
   "grammatische_formen": {

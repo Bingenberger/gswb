@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "ziehen"
+    "zieh"
   ],
   "bild_datei": "anziehen.webp",
   "audio_datei": "anziehen.mp3",
@@ -46,20 +46,12 @@
       "target_lemma": "umziehen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "ankleiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ausziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "anprobieren"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "kleiden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "ankleiden"
     }
   ],
   "grammatische_formen": {

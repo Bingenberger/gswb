@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Last"
+    "last"
   ],
   "bild_datei": "belasten.webp",
   "audio_datei": "belasten.mp3",
@@ -72,24 +72,16 @@
       "target_lemma": "entlasten"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "drücken"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "beschweren"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "bedrücken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tragen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "anstrengen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "drücken"
     }
   ],
   "fehlschreibungen": [

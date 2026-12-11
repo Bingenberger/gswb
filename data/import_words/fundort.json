@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "fund",
+    "find",
     "ort"
   ],
   "bild_datei": "Fundort.webp",
@@ -36,19 +36,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Fund"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "finden"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Ort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausgrabung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schatz"
     },
     {
       "relation_type": "synonym",

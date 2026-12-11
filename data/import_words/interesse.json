@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "interessant",
-    "interessieren"
+    "interesse"
   ],
   "bild_datei": "Interesse.webp",
   "audio_datei": "Interesse.mp3",
@@ -61,7 +60,7 @@
       "target_lemma": "interessant"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Neugier"
     },
     {
@@ -69,12 +68,8 @@
       "target_lemma": "Begeisterung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Hobby"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Leidenschaft"
+      "relation_type": "synonym",
+      "target_lemma": "Neugier"
     }
   ],
   "fehlschreibungen": [

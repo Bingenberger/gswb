@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Mikrofon"
+    "mikrofon"
   ],
   "bild_datei": "Mikrofon.webp",
   "audio_datei": "Mikrofon.mp3",
@@ -35,18 +35,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Mikro"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lautsprecher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufnahme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bühne"
     }
   ],
   "grammatische_formen": {

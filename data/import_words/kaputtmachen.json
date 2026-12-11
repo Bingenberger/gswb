@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "kaputt",
-    "machen"
+    "mach"
   ],
   "bild_datei": "kaputtmachen.webp",
   "audio_datei": "kaputtmachen.mp3",
@@ -43,11 +43,7 @@
       "target_lemma": "machen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "zerbrechen"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "zerstören"
     },
     {
@@ -55,8 +51,12 @@
       "target_lemma": "beschädigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "reparieren"
+      "relation_type": "synonym",
+      "target_lemma": "zerbrechen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "zerstören"
     }
   ],
   "grammatische_formen": {

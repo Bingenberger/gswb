@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Zorn"
+    "zorn"
   ],
   "bild_datei": "zornig.webp",
   "audio_datei": "zornig.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "erzürnen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "wütend"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "ärgerlich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "wütend"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "ärgerlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "traurig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ängstlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fröhlich"
     }
   ],
   "grammatische_formen": {

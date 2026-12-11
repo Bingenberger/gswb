@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "acht",
-    "Beobachtung"
+    "acht"
   ],
   "bild_datei": "beobachten.webp",
   "audio_datei": "beobachten.mp3",
@@ -42,12 +41,8 @@
       "target_lemma": "Beobachter"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "beäugen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "betrachten"
+      "relation_type": "word_field",
+      "target_lemma": "sehen"
     },
     {
       "relation_type": "word_field",
@@ -55,11 +50,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "untersuchen"
+      "target_lemma": "betrachten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "entdecken"
+      "relation_type": "synonym",
+      "target_lemma": "betrachten"
     }
   ],
   "grammatische_formen": {

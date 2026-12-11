@@ -12,7 +12,7 @@
   "wortfamilie_basen": [
     "hoch",
     "schwind",
-    "Zug"
+    "zieh"
   ],
   "bild_datei": "Hochgeschwindigkeitszug.webp",
   "audio_datei": "Hochgeschwindigkeitszug.mp3",
@@ -65,18 +65,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Schnellzug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eisenbahn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lokomotive"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bahnhof"
     }
   ],
   "fehlschreibungen": [

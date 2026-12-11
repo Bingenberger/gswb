@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Punkt"
+    "punkt"
   ],
   "bild_datei": "pünktlich.webp",
   "audio_datei": "pünktlich.mp3",
@@ -42,16 +42,12 @@
       "target_lemma": "Pünktlichkeit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "rechtzeitig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Zeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zuverlässigkeit"
+      "relation_type": "synonym",
+      "target_lemma": "rechtzeitig"
     }
   ],
   "grammatische_formen": {

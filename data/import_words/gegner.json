@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "gegn"
+    "gegen"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -60,31 +60,23 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "gegnen"
+      "target_lemma": "gegen"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Gegnerin"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Widersacher"
+      "relation_type": "word_field",
+      "target_lemma": "Feind"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Rivale"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Rivale"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mannschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Turnier"
     }
   ]
 }

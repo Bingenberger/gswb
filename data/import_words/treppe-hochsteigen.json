@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "steig",
-    "Treppe"
+    "treppe"
   ],
   "bild_datei": "Treppe hochsteigen.webp",
   "audio_datei": "Treppe hochsteigen.mp3",
@@ -43,12 +43,16 @@
       "target_lemma": "Aufstieg"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Treppe hinuntergehen"
+      "relation_type": "word_family",
+      "target_lemma": "Treppe"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "klettern"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "hochgehen"
     },
     {
       "relation_type": "synonym",

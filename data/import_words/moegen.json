@@ -36,8 +36,7 @@
     }
   },
   "wortfamilie_basen": [
-    "mög",
-    "mag"
+    "mög"
   ],
   "fehlschreibungen": [
     "mœgen",
@@ -71,27 +70,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Zuneigung"
+      "target_lemma": "möchten"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "lieben"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "gernhaben"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "lieben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lieben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wollen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gefallen"
+      "target_lemma": "gernhaben"
     }
   ]
 }

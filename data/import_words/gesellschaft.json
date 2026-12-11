@@ -35,35 +35,27 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "gesellen"
+      "target_lemma": "gesellig"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Geselle"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "gesellig"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gemeinschaft"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Gruppe"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Familie"
+      "target_lemma": "Gruppe"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Verein"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
+      "relation_type": "synonym",
+      "target_lemma": "Gemeinschaft"
     }
   ],
   "grammatische_formen": {

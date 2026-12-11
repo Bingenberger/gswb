@@ -11,7 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Katze"
+    "katze"
   ],
   "bild_datei": "Kätzchen.webp",
   "audio_datei": "Kätzchen.mp3",
@@ -60,14 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kater"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hündchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
     },
     {
       "relation_type": "synonym",

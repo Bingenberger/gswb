@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Reh",
-    "Kitz"
+    "reh",
+    "kitz"
   ],
   "bild_datei": "Rehkitz.webp",
   "audio_datei": "Rehkitz.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kitz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hirsch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
     }
   ],
   "fehlschreibungen": [

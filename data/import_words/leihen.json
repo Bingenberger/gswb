@@ -34,31 +34,27 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Leihe"
+      "target_lemma": "ausleihen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "verleihen"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Ausleihe"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Verleiher"
+      "relation_type": "word_field",
+      "target_lemma": "geben"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "borgen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "borgen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schenken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zurückgeben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tauschen"
     }
   ],
   "grammatische_formen": {

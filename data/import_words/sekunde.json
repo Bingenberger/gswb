@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Sekunde"
+    "sekunde"
   ],
   "fehlschreibungen": [
     "Zekunde",
@@ -68,10 +68,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Stunde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Uhr"
     }
   ]
 }

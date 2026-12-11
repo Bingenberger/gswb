@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Fleisch",
-    "fressen"
+    "fleisch",
+    "fress"
   ],
   "bild_datei": "Fleischfresser.webp",
   "audio_datei": "Fleischfresser.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "fressen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Raubtier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflanzenfresser"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Allesfresser"
     },
     {
       "relation_type": "synonym",

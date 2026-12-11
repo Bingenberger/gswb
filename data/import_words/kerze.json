@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kerz"
+    "kerze"
   ],
   "bild_datei": "Kerze.webp",
   "audio_datei": "Kerze.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kerzenlicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flamme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Docht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Laterne"
     }
   ],
   "grammatische_formen": {

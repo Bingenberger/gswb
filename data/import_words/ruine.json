@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Ruin"
+    "ruine"
   ],
   "bild_datei": "Ruine.webp",
   "audio_datei": "Ruine.mp3",
@@ -35,14 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "ruinieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Burg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schloss"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Ort"
+    "ort"
   ],
   "bild_datei": "örtlich.webp",
   "audio_datei": "örtlich.mp3",
@@ -41,16 +41,12 @@
       "target_lemma": "Ortschaft"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "lokal"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "regional"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gegend"
+      "relation_type": "synonym",
+      "target_lemma": "lokal"
     }
   ],
   "grammatische_formen": {

@@ -34,11 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "weichen"
+      "target_lemma": "Weichheit"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Weichheit"
+      "target_lemma": "aufweichen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "flauschig"
     },
     {
       "relation_type": "synonym",
@@ -47,14 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "zart"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hart"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "flauschig"
     }
   ],
   "grammatische_formen": {

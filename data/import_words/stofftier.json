@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stoff",
-    "Tier"
+    "stoff",
+    "tier"
   ],
   "bild_datei": "Stofftier.webp",
   "audio_datei": "Stofftier.mp3",
@@ -62,20 +62,16 @@
       "target_lemma": "Tier"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Kuscheltier"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Spielzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Puppe"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Teddybär"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Kuscheltier"
     }
   ],
   "fehlschreibungen": [

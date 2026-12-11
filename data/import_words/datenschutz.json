@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Daten",
-    "Schutz"
+    "daten",
+    "schutz"
   ],
   "bild_datei": "Datenschutz.webp",
   "audio_datei": "Datenschutz.mp3",
@@ -36,23 +36,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Daten"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Schutz"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Daten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Privatsphäre"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Internet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Passwort"
+      "target_lemma": "schützen"
     }
   ],
   "grammatische_formen": {

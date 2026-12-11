@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Berg",
-    "Land"
+    "berg",
+    "land"
   ],
   "bild_datei": "Bergland.webp",
   "audio_datei": "Bergland.mp3",
@@ -45,18 +45,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Gebirge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hügel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tal"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Hügelland"
     }
   ],
   "grammatische_formen": {

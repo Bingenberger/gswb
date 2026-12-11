@@ -9,8 +9,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "wahren",
-    "Wahr"
+    "bewahr"
   ],
   "bild_datei": "bewahrt.webp",
   "audio_datei": "bewahrt.mp3",
@@ -42,14 +41,6 @@
       "target_lemma": "Bewahrung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "schützt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "hütet"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "aufbewahren"
     },
@@ -60,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "pflegen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schützt"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "hütet"
     }
   ],
   "grammatische_formen": {

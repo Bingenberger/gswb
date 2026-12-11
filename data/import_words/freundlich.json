@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Freund"
+    "freund"
   ],
   "bild_datei": "freundlich.webp",
   "audio_datei": "freundlich.mp3",
@@ -42,12 +42,8 @@
       "target_lemma": "Freundschaft"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "nett"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "lieb"
     },
     {
       "relation_type": "word_field",
@@ -58,8 +54,12 @@
       "target_lemma": "hilfsbereit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "fürsorglich"
+      "relation_type": "synonym",
+      "target_lemma": "nett"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "lieb"
     }
   ],
   "grammatische_formen": {

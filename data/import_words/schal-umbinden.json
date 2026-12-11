@@ -9,6 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
+    "schal",
     "bind"
   ],
   "bild_datei": "Schal umbinden.webp",
@@ -43,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "anziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schal"
     },
     {
       "relation_type": "synonym",

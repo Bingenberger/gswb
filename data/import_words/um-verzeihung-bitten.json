@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "verzeihen",
-    "bitten"
+    "verzeih",
+    "bitt"
   ],
   "bild_datei": "um Verzeihung bitten.webp",
   "audio_datei": "um Verzeihung bitten.mp3",
@@ -45,22 +45,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "sich entschuldigen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sorry sagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entschuldigung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Streit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vergeben"
     }
   ],
   "grammatische_formen": {

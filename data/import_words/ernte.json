@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "ernten"
+    "ernt"
   ],
   "bild_datei": "Ernte.webp",
   "audio_datei": "Ernte.mp3",
@@ -39,22 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Erntezeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Getreide"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Ergebnis"
     }
   ],
   "grammatische_formen": {

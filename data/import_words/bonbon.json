@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "bonbon"
+  ],
   "bild_datei": "Bonbon.webp",
   "audio_datei": "Bonbon.mp3",
   "uebersetzungen": [
@@ -31,20 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Süßigkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lutscher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schokolade"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Süßigkeit"
+      "relation_type": "word_family",
+      "target_lemma": "Bonbons"
     }
   ],
   "grammatische_formen": {

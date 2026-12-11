@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "beluga"
+  ],
   "bild_datei": "Beluga.webp",
   "audio_datei": "Beluga.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "حوت البيلوغا"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Delfin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arktis"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Beluga",

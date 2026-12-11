@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "tun",
-    "tat"
+    "tu"
   ],
   "bild_datei": "Tat.webp",
   "audio_datei": "Tat.mp3",
@@ -46,24 +45,16 @@
       "target_lemma": "Täter"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Handlung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Handlung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Werk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Held"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strafe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mut"
     }
   ],
   "grammatische_formen": {

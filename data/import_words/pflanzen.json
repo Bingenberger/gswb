@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Pflanz"
+    "pflanz"
   ],
   "bild_datei": "pflanzen.webp",
   "audio_datei": "pflanzen.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Bepflanzung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "säen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "einpflanzen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "einpflanzen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "setzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gießen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ernten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "säen"
     }
   ],
   "grammatische_formen": {

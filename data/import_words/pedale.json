@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Pedal"
+    "pedal"
   ],
   "bild_datei": "Pedale.webp",
   "audio_datei": "Pedale.mp3",
@@ -35,14 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Pedal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrrad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klavier"
     }
   ],
   "grammatische_formen": {

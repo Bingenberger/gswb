@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bilden",
-    "Bild"
+    "bild"
   ],
   "bild_datei": "Ausbildung.webp",
   "audio_datei": "Ausbildung.mp3",
@@ -63,18 +62,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Lehre"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beruf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lehrling"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Obst"
+    "obst"
   ],
   "bild_datei": "Obst.webp",
   "audio_datei": "Obst.mp3",
@@ -58,14 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Obstsaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemüse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frucht"
     },
     {
       "relation_type": "synonym",

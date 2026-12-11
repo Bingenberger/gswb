@@ -41,11 +41,7 @@
       "target_lemma": "modernisieren"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "zeitgemäß"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "neu"
     },
     {
@@ -53,12 +49,12 @@
       "target_lemma": "aktuell"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "fortschrittlich"
+      "relation_type": "synonym",
+      "target_lemma": "zeitgemäß"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "technisch"
+      "relation_type": "synonym",
+      "target_lemma": "neu"
     }
   ],
   "grammatische_formen": {

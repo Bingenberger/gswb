@@ -11,8 +11,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Vogel",
-    "Käfig"
+    "vogel",
+    "käfig"
   ],
   "bild_datei": "Vogelkäfig.webp",
   "audio_datei": "Vogelkäfig.mp3",
@@ -61,22 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Käfig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Papagei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tiergehege"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Vogelhaus"
     }
   ],
   "fehlschreibungen": [

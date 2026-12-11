@@ -58,7 +58,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Knüpfer"
+      "target_lemma": "verknüpfen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Verbindung"
     },
     {
       "relation_type": "synonym",
@@ -67,18 +71,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Zusammenhang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Netzwerk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verbindung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brücke"
     }
   ],
   "fehlschreibungen": [

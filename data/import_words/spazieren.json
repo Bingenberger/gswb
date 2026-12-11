@@ -68,12 +68,8 @@
       "target_lemma": "Spaziergänger"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "schlendern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "bummeln"
+      "relation_type": "word_field",
+      "target_lemma": "gehen"
     },
     {
       "relation_type": "word_field",
@@ -81,11 +77,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "laufen"
+      "target_lemma": "bummeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "joggen"
+      "relation_type": "synonym",
+      "target_lemma": "schlendern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "bummeln"
     }
   ],
   "fehlschreibungen": [

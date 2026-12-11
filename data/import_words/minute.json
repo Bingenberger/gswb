@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Minut-"
+    "minute"
   ],
   "bild_datei": "Minute.webp",
   "audio_datei": "Minute.mp3",
@@ -54,18 +54,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Minutenzeiger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sekunde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stunde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Uhr"
     }
   ],
   "fehlschreibungen": [

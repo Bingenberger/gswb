@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Raum"
+    "raum"
   ],
   "bild_datei": "Raum.webp",
   "audio_datei": "Raum.mp3",
@@ -45,20 +45,12 @@
       "target_lemma": "geräumig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Zimmer"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gebäude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weltall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wohnung"
+      "relation_type": "synonym",
+      "target_lemma": "Zimmer"
     }
   ],
   "grammatische_formen": {

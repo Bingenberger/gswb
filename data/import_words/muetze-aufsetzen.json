@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Mütze",
-    "setzen"
+    "mütze",
+    "setz"
   ],
   "bild_datei": "Mütze aufsetzen.webp",
   "audio_datei": "Mütze aufsetzen.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "setzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handschuhe"
     },
     {
       "relation_type": "synonym",

@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "giraffe"
+  ],
   "bild_datei": "Giraffe.webp",
   "audio_datei": "Giraffe.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "زرافة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zebra"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Elefant"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Löwe"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Giraffe",

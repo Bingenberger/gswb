@@ -33,20 +33,20 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "dumm"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "blöd"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "dumm"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "blöd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "langweilig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ärgerlich"
     }
   ],
   "grammatische_formen": {

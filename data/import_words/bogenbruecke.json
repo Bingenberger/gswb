@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Bogen",
-    "Brücke"
+    "bieg",
+    "brücke"
   ],
   "bild_datei": "Bogenbrücke.webp",
   "audio_datei": "Bogenbrücke.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "Brücke"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Hängebrücke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brückenpfeiler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fluss"
+      "relation_type": "word_family",
+      "target_lemma": "biegen"
     }
   ],
   "grammatische_formen": {

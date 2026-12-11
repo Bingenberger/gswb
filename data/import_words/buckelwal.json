@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wal",
-    "Buckel"
+    "buckel",
+    "wal"
   ],
   "bild_datei": "Buckelwal.webp",
   "audio_datei": "Buckelwal.mp3",
@@ -58,16 +58,8 @@
       "target_lemma": "Wal"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Blauwal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Delfin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ozean"
+      "relation_type": "word_family",
+      "target_lemma": "Buckel"
     }
   ],
   "fehlschreibungen": [

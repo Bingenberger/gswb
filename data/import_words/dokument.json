@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Dokument"
+    "dokument"
   ],
   "bild_datei": "Dokument.webp",
   "audio_datei": "Dokument.mp3",
@@ -42,14 +42,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Akte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausweis"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Schriftstück"
     }
   ],

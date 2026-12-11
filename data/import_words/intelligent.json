@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Intelligenz"
+    "intelligent"
   ],
   "bild_datei": "intelligent.webp",
   "audio_datei": "intelligent.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "Intelligenz"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "klug"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schlau"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "klug"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "schlau"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "begabt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "neugierig"
     }
   ],
   "fehlschreibungen": [

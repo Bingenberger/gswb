@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Darm"
+    "darm"
   ],
   "bild_datei": "Darm.webp",
   "audio_datei": "Darm.mp3",
@@ -34,27 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Darmflora"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Dickdarm"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Dünndarm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Magen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verdauung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauch"
     }
   ],
   "grammatische_formen": {

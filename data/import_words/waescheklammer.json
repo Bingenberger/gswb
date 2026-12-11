@@ -11,8 +11,8 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Wäsche",
-    "Klammer"
+    "wasch",
+    "klammer"
   ],
   "bild_datei": "Wäscheklammer.webp",
   "audio_datei": "Wäscheklammer.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Klammer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wäscheleine"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Waschmaschine"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kluppe"
     }
   ],
   "grammatische_formen": {

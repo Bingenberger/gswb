@@ -37,8 +37,12 @@
       "target_lemma": "distanzieren"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "distanziert"
+      "relation_type": "word_field",
+      "target_lemma": "Entfernung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Strecke"
     },
     {
       "relation_type": "synonym",
@@ -47,18 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Entfernung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strecke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Länge"
     }
   ],
   "grammatische_formen": {

@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "wohn",
-    "Gebiet"
+    "gebiet"
   ],
   "bild_datei": "Wohngebiet.webp",
   "audio_datei": "Wohngebiet.mp3",
@@ -62,10 +62,6 @@
       "target_lemma": "Wohnung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Wohngegend"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Stadtviertel"
     },
@@ -76,6 +72,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Nachbarschaft"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Wohngegend"
     }
   ],
   "fehlschreibungen": [

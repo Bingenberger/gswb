@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "leucht",
-    "Licht"
+    "leucht"
   ],
   "bild_datei": "leuchten.webp",
   "audio_datei": "leuchten.mp3",
@@ -42,24 +41,28 @@
       "target_lemma": "Leuchte"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "leuchtend"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "scheinen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "strahlen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "glänzen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "strahlen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "glänzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lampe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stern"
     }
   ],
   "grammatische_formen": {

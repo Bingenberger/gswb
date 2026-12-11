@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Dunst"
+    "dunst"
   ],
   "bild_datei": "verdunsten.webp",
   "audio_datei": "verdunsten.mp3",
@@ -44,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "verdampfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasserkreislauf"
     },
     {
       "relation_type": "synonym",

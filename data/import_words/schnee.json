@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Schnee"
+    "schnee"
   ],
   "beziehungen": [
     {
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schneemann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frost"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winter"
     }
   ],
   "fehlschreibungen": [

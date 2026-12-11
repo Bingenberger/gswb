@@ -10,8 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "fahren",
-    "Erfahrung"
+    "fahr"
   ],
   "bild_datei": "erfahren.webp",
   "audio_datei": "erfahren.mp3",
@@ -43,20 +42,8 @@
       "target_lemma": "fahren"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "herausfinden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "lernen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wissen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entdecken"
     }
   ],
   "grammatische_formen": {

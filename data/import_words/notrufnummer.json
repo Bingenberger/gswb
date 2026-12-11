@@ -10,9 +10,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Not",
-    "Ruf",
-    "Nummer"
+    "not",
+    "ruf",
+    "nummer"
   ],
   "bild_datei": "Notrufnummer.webp",
   "audio_datei": "Notrufnummer.mp3",
@@ -56,27 +56,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Notfall"
+      "target_lemma": "Notruf"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Notruf"
+      "target_lemma": "rufen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenwagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Polizei"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Notruf"
+      "relation_type": "word_family",
+      "target_lemma": "Nummer"
     }
   ],
   "fehlschreibungen": [

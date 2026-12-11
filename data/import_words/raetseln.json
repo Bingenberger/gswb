@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Rätsel"
+    "rat"
   ],
   "bild_datei": "rätseln.webp",
   "audio_datei": "rätseln.mp3",
@@ -38,7 +38,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "rätselhaft"
+      "target_lemma": "raten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "nachdenken"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "knobeln"
     },
     {
       "relation_type": "synonym",
@@ -47,18 +55,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "nachdenken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "knobeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lösen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erraten"
     }
   ],
   "grammatische_formen": {

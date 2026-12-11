@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Katalog"
+    "katalog"
   ],
   "bild_datei": "Katalog.webp",
   "audio_datei": "Katalog.mp3",
@@ -33,19 +33,11 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "katalogisieren"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Liste"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Heft"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Verzeichnis"
     }
   ],

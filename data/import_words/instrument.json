@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Instrument"
+    "instrument"
   ],
   "bild_datei": "Instrument.webp",
   "audio_datei": "Instrument.mp3",
@@ -32,22 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "instrumentieren"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Instrumentierung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Musik"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Melodie"
-    },
     {
       "relation_type": "synonym",
       "target_lemma": "Musikinstrument"

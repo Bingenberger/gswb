@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kran"
+    "kran"
   ],
   "bild_datei": "Kran.webp",
   "audio_datei": "Kran.mp3",
@@ -34,23 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Kräne"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Kranführer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bagger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baustelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lastwagen"
     }
   ],
   "grammatische_formen": {

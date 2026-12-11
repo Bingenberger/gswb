@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hase",
-    "Feld"
+    "feld",
+    "hase"
   ],
   "bild_datei": "Feldhase.webp",
   "audio_datei": "Feldhase.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Feld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fuchs"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wiese"
     }
   ],
   "fehlschreibungen": [

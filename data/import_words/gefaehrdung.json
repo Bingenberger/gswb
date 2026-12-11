@@ -11,8 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Gefahr",
-    "gefährden"
+    "gefahr"
   ],
   "bild_datei": "Gefährdung.webp",
   "audio_datei": "Gefährdung.mp3",
@@ -48,24 +47,20 @@
       "target_lemma": "gefährlich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Bedrohung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Risiko"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Bedrohung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Risiko"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefahr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sicherheit"
     }
   ],
   "grammatische_formen": {

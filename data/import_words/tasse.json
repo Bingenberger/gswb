@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Tasse"
+    "tasse"
   ],
   "bild_datei": "Tasse.webp",
   "audio_datei": "Tasse.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Becher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kanne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teller"
     }
   ],
   "grammatische_formen": {

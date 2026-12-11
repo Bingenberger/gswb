@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Star"
+    "star"
   ],
   "bild_datei": "Star.webp",
   "audio_datei": "Star.mp3",
@@ -39,10 +39,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Berühmtheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sänger"
     },
     {
       "relation_type": "synonym",

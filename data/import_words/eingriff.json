@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "greifen",
-    "Griff"
+    "greif"
   ],
   "bild_datei": "Eingriff.webp",
   "audio_datei": "Eingriff.mp3",
@@ -68,18 +67,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Operation"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Behandlung"
     }
   ],
   "fehlschreibungen": [

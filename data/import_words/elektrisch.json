@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Elektro",
-    "Elektrizität"
+    "elektr"
   ],
   "bild_datei": "elektrisch.webp",
   "audio_datei": "elektrisch.mp3",
@@ -39,15 +38,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Elektro"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Batterie"
+      "target_lemma": "Elektriker"
     }
   ],
   "grammatische_formen": {

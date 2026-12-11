@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stimm",
-    "Bruch"
+    "stimm",
+    "brech"
   ],
   "bild_datei": "Stimmbruch.webp",
   "audio_datei": "Stimmbruch.mp3",
@@ -44,15 +44,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Pubertät"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stimme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wachstum"
+      "target_lemma": "Stimmwechsel"
     }
   ],
   "grammatische_formen": {

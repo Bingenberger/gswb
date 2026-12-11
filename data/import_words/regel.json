@@ -46,24 +46,16 @@
       "target_lemma": "regelmäßig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Vorschrift"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Gesetz"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "Gesetz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesetz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ordnung"
+      "target_lemma": "Vorschrift"
     }
   ],
   "uebersetzungen": [

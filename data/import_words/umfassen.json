@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fassen"
+    "fass"
   ],
   "bild_datei": "umfassen.webp",
   "audio_datei": "umfassen.mp3",
@@ -69,14 +69,6 @@
       "target_lemma": "erfassen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "greifen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "enthalten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "halten"
     },
@@ -87,6 +79,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "umgreifen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "enthalten"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "glanz",
-    "glänz"
+    "glanz"
   ],
   "bild_datei": "Glanz.webp",
   "audio_datei": "Glanz.mp3",
@@ -42,28 +41,16 @@
       "target_lemma": "glänzend"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Glanzstück"
+      "relation_type": "word_field",
+      "target_lemma": "Schimmer"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Leuchten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Schimmer"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Leuchten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Licht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Helligkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spiegel"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "heben",
-    "Eisen"
+    "heb",
+    "eisen"
   ],
   "bild_datei": "Hebeisen.webp",
   "audio_datei": "Hebeisen.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Eisen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brecheisen"
     },
     {
       "relation_type": "synonym",

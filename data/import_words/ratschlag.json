@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Rat",
-    "schlagen"
+    "rat",
+    "schlag"
   ],
   "bild_datei": "Ratschlag.webp",
   "audio_datei": "Ratschlag.mp3",
@@ -43,24 +43,20 @@
       "target_lemma": "raten"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Tipp"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hinweis"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Tipp"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Hinweis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hilfe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gespräch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unterstützung"
     }
   ],
   "grammatische_formen": {

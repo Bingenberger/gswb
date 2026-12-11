@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Klingel",
     "kling"
   ],
   "bild_datei": "klingeln.webp",
@@ -42,10 +41,6 @@
       "target_lemma": "Klingelton"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "läuten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "läuten"
     },
@@ -54,8 +49,8 @@
       "target_lemma": "schellen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Glocke"
+      "relation_type": "synonym",
+      "target_lemma": "läuten"
     }
   ],
   "grammatische_formen": {

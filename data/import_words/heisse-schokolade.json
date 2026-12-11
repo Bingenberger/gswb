@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "heiß",
-    "Schokolade"
+    "schokolade"
   ],
   "bild_datei": "Heiße Schokolade.webp",
   "audio_datei": "Heiße Schokolade.mp3",
@@ -44,18 +44,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Kakao"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tee"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Milch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Getränk"
     }
   ],
   "grammatische_formen": {

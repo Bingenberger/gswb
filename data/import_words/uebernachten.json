@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Nacht"
+    "nacht"
   ],
   "bild_datei": "übernachten.webp",
   "audio_datei": "übernachten.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "schlafen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zelt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "pennen"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Grenze",
-    "grenzen"
+    "grenz"
   ],
   "bild_datei": "angrenzen.webp",
   "audio_datei": "angrenzen.mp3",
@@ -48,18 +47,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "benachbart sein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachbar"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nebeneinanderliegen"
     }
   ],
   "grammatische_formen": {

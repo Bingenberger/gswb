@@ -9,7 +9,7 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Wachs"
+    "wachs"
   ],
   "bild_datei": "Wachs.webp",
   "audio_datei": "Wachs.mp3",
@@ -34,19 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "wachsen"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Wachskerze"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Kerze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Honig"
+      "relation_type": "word_family",
+      "target_lemma": "Wachsmaler"
     }
   ],
   "grammatische_formen": {

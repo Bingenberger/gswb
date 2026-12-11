@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "kleben"
+    "kleb"
   ],
   "bild_datei": "ankleben.webp",
   "audio_datei": "ankleben.mp3",
@@ -45,24 +45,12 @@
       "target_lemma": "Kleber"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "aufkleben"
+      "relation_type": "word_field",
+      "target_lemma": "befestigen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "befestigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klebstoff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kleben"
     }
   ],
   "grammatische_formen": {

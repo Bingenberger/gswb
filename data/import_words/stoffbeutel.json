@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stoff",
-    "Beutel"
+    "stoff",
+    "beutel"
   ],
   "bild_datei": "Stoffbeutel.webp",
   "audio_datei": "Stoffbeutel.mp3",
@@ -45,10 +45,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Tasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einkauf"
     },
     {
       "relation_type": "synonym",

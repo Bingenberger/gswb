@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Reklame",
-    "Film"
+    "reklame",
+    "film"
   ],
   "bild_datei": "Reklamefilm.webp",
   "audio_datei": "Reklamefilm.mp3",
@@ -44,18 +44,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Werbefilm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werbung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fernsehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kino"
     }
   ],
   "grammatische_formen": {

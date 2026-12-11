@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Gift"
+    "gift"
   ],
   "bild_datei": "giftig.webp",
   "audio_datei": "giftig.mp3",
@@ -47,20 +47,12 @@
       "target_lemma": "vergiften"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "gefährlich"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Schlange"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pilz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Warnung"
+      "target_lemma": "tödlich"
     }
   ],
   "fehlschreibungen": [

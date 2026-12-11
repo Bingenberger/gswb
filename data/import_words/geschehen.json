@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "scheh",
-    "Geschehnis"
+    "gescheh"
   ],
   "bild_datei": "geschehen.webp",
   "audio_datei": "geschehen.mp3",
@@ -65,20 +64,24 @@
       "target_lemma": "Geschehnis"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "Geschichte"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "passieren"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "ereignen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "passieren"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "stattfinden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erleben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ereignen"
     }
   ],
   "fehlschreibungen": [

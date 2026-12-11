@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "stech",
-    "stich"
+    "stech"
   ],
   "bild_datei": "Stich.webp",
   "audio_datei": "Stich.mp3",
@@ -44,14 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "anstechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wunde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schmerz"
     },
     {
       "relation_type": "synonym",

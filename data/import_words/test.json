@@ -60,20 +60,16 @@
       "target_lemma": "Tester"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Prüfung"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
+      "target_lemma": "Prüfung"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Klassenarbeit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
+      "relation_type": "synonym",
+      "target_lemma": "Prüfung"
     }
   ],
   "fehlschreibungen": [

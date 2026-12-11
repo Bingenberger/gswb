@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "stech",
-    "durch"
+    "stech"
   ],
   "bild_datei": "durchstechen.webp",
   "audio_datei": "durchstechen.mp3",
@@ -40,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bohren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lochen"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Geud"
+    "vergeud"
   ],
   "grammatische_formen": {
     "infinitiv": "vergeuden",
@@ -66,24 +66,16 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "verschwenden"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "verschwenden"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "verprassen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sparen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verschwenden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "haushalten"
     }
   ]
 }

@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Respekt"
+    "respekt"
   ],
   "bild_datei": "respektieren.webp",
   "audio_datei": "respektieren.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "respektvoll"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "achten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "achten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "wertschätzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zuhören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "helfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "höflich"
     }
   ],
   "grammatische_formen": {

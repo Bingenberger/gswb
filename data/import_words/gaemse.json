@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Gämse"
+    "gämse"
   ],
   "bild_datei": "Gämse.webp",
   "audio_datei": "Gämse.mp3",
@@ -33,16 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Steinbock"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bergziege"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Alpentier"
+      "relation_type": "word_family",
+      "target_lemma": "Gams"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "sitz",
-    "besitz"
+    "sitz"
   ],
   "bild_datei": "besitzen.webp",
   "audio_datei": "besitzen.mp3",
@@ -42,24 +41,12 @@
       "target_lemma": "Besitzer"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "haben"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "gehören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kaufen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "gehören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verschenken"
     }
   ],
   "grammatische_formen": {

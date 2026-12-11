@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Team"
+    "team"
   ],
   "bild_datei": "Teamwork.webp",
   "audio_datei": "Teamwork.mp3",
@@ -39,10 +39,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Zusammenarbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gruppe"
     },
     {
       "relation_type": "synonym",

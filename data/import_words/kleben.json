@@ -45,24 +45,16 @@
       "target_lemma": "klebrig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "befestigen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "heften"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "ankleben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schneiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "malen"
     }
   ],
   "grammatische_formen": {

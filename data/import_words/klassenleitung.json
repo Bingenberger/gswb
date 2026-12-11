@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Klasse",
-    "leiten"
+    "klasse",
+    "leit"
   ],
   "bild_datei": "Klassenleitung.webp",
   "audio_datei": "Klassenleitung.mp3",
@@ -60,26 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "leiten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Klassenlehrerin"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Klassenlehrer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lehrerin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unterricht"
     }
   ],
   "fehlschreibungen": [

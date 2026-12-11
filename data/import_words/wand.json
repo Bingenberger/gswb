@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Wand"
+    "wand"
   ],
   "bild_datei": "Wand.webp",
   "audio_datei": "Wand.mp3",
@@ -46,15 +46,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Decke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Boden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fenster"
+      "target_lemma": "Mauer"
     },
     {
       "relation_type": "synonym",

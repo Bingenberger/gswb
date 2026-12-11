@@ -41,24 +41,20 @@
       "target_lemma": "lärmend"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Krach"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Radau"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Geräusch"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Lautstärke"
+      "relation_type": "synonym",
+      "target_lemma": "Krach"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Stille"
+      "relation_type": "synonym",
+      "target_lemma": "Radau"
     }
   ],
   "grammatische_formen": {

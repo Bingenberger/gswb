@@ -10,8 +10,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Mär",
-    "Märchen"
+    "märchen"
   ],
   "bild_datei": "Märchen.webp",
   "audio_datei": "Märchen.mp3",
@@ -49,10 +48,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Sage"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Geschichte"
     }
   ],
   "grammatische_formen": {

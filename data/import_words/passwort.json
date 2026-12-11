@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Pass",
-    "Wort"
+    "pass",
+    "wort"
   ],
   "bild_datei": "Passwort.webp",
   "audio_datei": "Passwort.mp3",
@@ -64,18 +64,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Kennwort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Benutzername"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Internet"
     }
   ],
   "fehlschreibungen": [

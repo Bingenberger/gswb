@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Natur",
-    "Schutz"
+    "natur",
+    "schutz"
   ],
   "bild_datei": "Naturschutz.webp",
   "audio_datei": "Naturschutz.mp3",
@@ -45,14 +45,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Umweltschutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tierschutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachhaltigkeit"
     }
   ],
   "grammatische_formen": {

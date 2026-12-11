@@ -11,8 +11,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Früh",
-    "Stück"
+    "früh",
+    "stück"
   ],
   "bild_datei": "Frühstück machen.webp",
   "audio_datei": "Frühstück machen.mp3",
@@ -44,20 +44,12 @@
       "target_lemma": "frühstücken"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "frühstücken"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "kochen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "essen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Morgen"
+      "target_lemma": "zubereiten"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "fehl",
-    "Befehl"
+    "befehl"
   ],
   "bild_datei": "befehlen.webp",
   "audio_datei": "befehlen.mp3",
@@ -42,20 +41,16 @@
       "target_lemma": "Befehlshaber"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "anordnen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "anordnen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "bestimmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "führen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "regieren"
     }
   ],
   "grammatische_formen": {

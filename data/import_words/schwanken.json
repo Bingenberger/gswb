@@ -70,18 +70,6 @@
       "target_lemma": "Schwankung"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "schwankend"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wackeln"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "schaukeln"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "zittern"
     },
@@ -92,6 +80,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "taumeln"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "wackeln"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schaukeln"
     }
   ]
 }

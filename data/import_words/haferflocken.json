@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Hafer",
-    "Flocke"
+    "hafer",
+    "flocke"
   ],
   "bild_datei": "Haferflocken.webp",
   "audio_datei": "Haferflocken.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Flocke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Müsli"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Getreide"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frühstück"
     }
   ],
   "grammatische_formen": {

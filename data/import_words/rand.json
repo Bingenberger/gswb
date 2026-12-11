@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Rand"
+    "rand"
   ],
   "bild_datei": "Rand.webp",
   "audio_datei": "Rand.mp3",
@@ -37,24 +37,16 @@
       "target_lemma": "Randstreifen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Kante"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Saum"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Grenze"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ecke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mitte"
+      "relation_type": "synonym",
+      "target_lemma": "Kante"
     }
   ],
   "grammatische_formen": {

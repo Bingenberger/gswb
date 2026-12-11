@@ -45,20 +45,20 @@
       "target_lemma": "Begleitung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "mitgehen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "mitkommen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "führen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schützen"
+      "relation_type": "synonym",
+      "target_lemma": "mitgehen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "mitkommen"
     }
   ],
   "grammatische_formen": {

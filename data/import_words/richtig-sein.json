@@ -10,9 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "richtig",
-    "Richtigkeit",
-    "richten"
+    "richt"
   ],
   "bild_datei": "richtig sein.webp",
   "audio_datei": "richtig sein.mp3",
@@ -37,23 +35,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "richten"
+      "target_lemma": "richtig"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Richtigkeit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "stimmen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "korrekt sein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "falsch sein"
     },
     {
       "relation_type": "word_field",
@@ -62,6 +48,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "passen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "stimmen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "korrekt sein"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "munter",
-    "machen"
+    "mach"
   ],
   "bild_datei": "munter machen.webp",
   "audio_datei": "munter machen.mp3",
@@ -39,15 +39,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Munterkeit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufwecken"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufheitern"
+      "target_lemma": "machen"
     },
     {
       "relation_type": "word_field",
@@ -58,8 +50,12 @@
       "target_lemma": "aufmuntern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "ermutigen"
+      "relation_type": "synonym",
+      "target_lemma": "aufwecken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "aufheitern"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "deutlich",
-    "deuten"
+    "deut"
   ],
   "bild_datei": "verdeutlichen.webp",
   "audio_datei": "verdeutlichen.mp3",
@@ -43,20 +42,20 @@
       "target_lemma": "deuten"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "erklären"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zeigen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "beschreiben"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "veranschaulichen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "erklären"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "zeigen"
     }
   ],
   "grammatische_formen": {

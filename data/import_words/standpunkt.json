@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "stand",
+    "steh",
     "punkt"
   ],
   "bild_datei": "Standpunkt.webp",
@@ -43,24 +43,20 @@
       "target_lemma": "Punkt"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Meinung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ansicht"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Meinung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Ansicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Argument"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Diskussion"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Überzeugung"
     }
   ],
   "grammatische_formen": {

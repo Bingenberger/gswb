@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Streifen"
+    "streif"
   ],
   "bild_datei": "streifig.webp",
   "audio_datei": "streifig.mp3",
@@ -38,20 +38,12 @@
       "target_lemma": "Streifen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "gestreift"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "gemustert"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "gefleckt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kariert"
+      "relation_type": "synonym",
+      "target_lemma": "gestreift"
     }
   ],
   "grammatische_formen": {

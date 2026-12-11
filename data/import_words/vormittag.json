@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Tag",
-    "vor"
+    "mitte",
+    "tag"
   ],
   "bild_datei": "Vormittag.webp",
   "audio_datei": "Vormittag.mp3",
@@ -56,27 +56,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Tag"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "täglich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Morgen"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Mittag"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Nachmittag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abend"
+      "relation_type": "word_family",
+      "target_lemma": "Tag"
     }
   ],
   "fehlschreibungen": [

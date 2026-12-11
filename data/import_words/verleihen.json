@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "leihen"
+    "leih"
   ],
   "bild_datei": "verleihen.webp",
   "audio_datei": "verleihen.mp3",
@@ -39,27 +39,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Leihe"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "ausleihen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "borgen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schenken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "teilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zurückgeben"
     }
   ],
   "grammatische_formen": {

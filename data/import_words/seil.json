@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Seil"
+    "seil"
   ],
   "bild_datei": "Seil.webp",
   "audio_datei": "Seil.mp3",
@@ -51,10 +51,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "seilen"
-    },
     {
       "relation_type": "word_family",
       "target_lemma": "Seilbahn"

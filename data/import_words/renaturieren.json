@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Natur"
+    "natur"
   ],
   "bild_datei": "renaturieren.webp",
   "audio_datei": "renaturieren.mp3",
@@ -44,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "begrünen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schützen"
     },
     {
       "relation_type": "synonym",

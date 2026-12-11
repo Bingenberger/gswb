@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "last",
-    "lasten"
+    "last"
   ],
   "bild_datei": "Belastung.webp",
   "audio_datei": "Belastung.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "belasten"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Anstrengung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Stress"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Druck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erschöpfung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Anstrengung"
     }
   ],
   "grammatische_formen": {

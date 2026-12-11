@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Meise"
+    "meise"
   ],
   "bild_datei": "Meise.webp",
   "audio_datei": "Meise.mp3",
@@ -31,20 +31,7 @@
       "translation": "قُرَّة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spatz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rotkehlchen"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Meise",

@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Brot"
+    "brot"
   ],
   "bild_datei": "Brötchen.webp",
   "audio_datei": "Brötchen.mp3",
@@ -59,14 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Brotkorb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bäckerei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frühstück"
     },
     {
       "relation_type": "synonym",

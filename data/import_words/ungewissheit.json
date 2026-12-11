@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "gewiss",
-    "wissen"
+    "wiss"
   ],
   "bild_datei": "Ungewissheit.webp",
   "audio_datei": "Ungewissheit.mp3",
@@ -62,20 +61,16 @@
       "target_lemma": "wissen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Unsicherheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Angst"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Zweifel"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Hoffnung"
+      "target_lemma": "Unsicherheit"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Unsicherheit"
     }
   ],
   "fehlschreibungen": [

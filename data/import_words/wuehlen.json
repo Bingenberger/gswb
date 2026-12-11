@@ -61,11 +61,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Wühler"
+      "target_lemma": "durchwühlen"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "durchwühlen"
+      "target_lemma": "Wühlmaus"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "graben"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "buddeln"
     },
     {
       "relation_type": "synonym",
@@ -74,18 +82,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "stöbern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "buddeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "scharren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "suchen"
     }
   ],
   "fehlschreibungen": [

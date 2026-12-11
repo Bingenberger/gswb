@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Eis",
-    "Würfel"
+    "eis",
+    "würfel"
   ],
   "bild_datei": "Eiswürfel.webp",
   "audio_datei": "Eiswürfel.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Würfel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Getränk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kühlschrank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frost"
     }
   ],
   "grammatische_formen": {

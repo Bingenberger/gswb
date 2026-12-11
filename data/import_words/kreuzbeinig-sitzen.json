@@ -10,9 +10,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kreuz",
-    "Bein",
-    "sitzen"
+    "kreuz",
+    "bein",
+    "sitz"
   ],
   "bild_datei": "kreuzbeinig sitzen.webp",
   "audio_datei": "kreuzbeinig sitzen.mp3",
@@ -41,19 +41,15 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "Bein"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "sitzen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "im Schneidersitz sitzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Yoga"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Morgenkreis"
     }
   ],
   "grammatische_formen": {},

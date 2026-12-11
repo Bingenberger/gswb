@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Signal"
+    "signal"
   ],
   "bild_datei": "Signal.webp",
   "audio_datei": "Signal.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Zeichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ampel"
     },
     {
       "relation_type": "synonym",

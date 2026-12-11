@@ -64,8 +64,12 @@
       "target_lemma": "Schwebeflug"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "schwebend"
+      "relation_type": "word_field",
+      "target_lemma": "fliegen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gleiten"
     },
     {
       "relation_type": "synonym",
@@ -74,18 +78,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "treiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fliegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "steigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sinken"
     }
   ],
   "fehlschreibungen": [

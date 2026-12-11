@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "bio",
-    "top"
+    "bio"
   ],
   "bild_datei": "Biotop.webp",
   "audio_datei": "Biotop.mp3",
@@ -44,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Lebensraum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ökosystem"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Naturschutzgebiet"
     },
     {
       "relation_type": "synonym",

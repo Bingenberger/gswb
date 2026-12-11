@@ -68,20 +68,16 @@
       "target_lemma": "Sessel"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "hocken"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "stehen"
+      "target_lemma": "kauern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "liegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "knien"
+      "relation_type": "synonym",
+      "target_lemma": "hocken"
     }
   ],
   "fehlschreibungen": [

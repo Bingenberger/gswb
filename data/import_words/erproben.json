@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Probe",
-    "prob"
+    "probe"
   ],
   "bild_datei": "erproben.webp",
   "audio_datei": "erproben.mp3",
@@ -42,20 +41,20 @@
       "target_lemma": "probieren"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "testen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "prüfen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ausprobieren"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "testen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "untersuchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "forschen"
     }
   ],
   "grammatische_formen": {

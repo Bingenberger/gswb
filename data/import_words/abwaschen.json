@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "waschen",
-    "Wäsche"
+    "wasch"
   ],
   "bild_datei": "abwaschen.webp",
   "audio_datei": "abwaschen.mp3",
@@ -42,20 +41,16 @@
       "target_lemma": "Wäsche"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "abspülen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufräumen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "putzen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "sauber machen"
+      "target_lemma": "spülen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "abspülen"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Schnauze",
-    "schnauzen"
+    "schnauze"
   ],
   "bild_datei": "schnäuzen.webp",
   "audio_datei": "schnäuzen.mp3",
@@ -38,16 +37,8 @@
       "target_lemma": "Schnauze"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "niesen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "husten"
-    },
-    {
       "relation_type": "synonym",
-      "target_lemma": "die Nase putzen"
+      "target_lemma": "Nase putzen"
     }
   ],
   "grammatische_formen": {

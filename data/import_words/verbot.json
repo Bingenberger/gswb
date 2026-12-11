@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "biet",
-    "bot"
+    "biet"
   ],
   "bild_datei": "Verbot.webp",
   "audio_datei": "Verbot.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "Gebot"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Untersagung"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Regel"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Gesetz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strafe"
     }
   ],
   "grammatische_formen": {

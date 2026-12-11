@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "farb"
+    "farbe"
   ],
   "bild_datei": "Farbe.webp",
   "audio_datei": "Farbe.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "farbig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pinsel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Malen"
     },
     {
       "relation_type": "synonym",

@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Maß",
-    "Band"
+    "mess",
+    "band"
   ],
   "bild_datei": "Maßband.webp",
   "audio_datei": "Maßband.mp3",
@@ -61,14 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Band"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lineal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zollstock"
     },
     {
       "relation_type": "synonym",

@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "reiß",
-    "Kalender"
+    "kalender"
   ],
   "bild_datei": "Abreißkalender.webp",
   "audio_datei": "Abreißkalender.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kalender"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wandkalender"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Datum"
     },
     {
       "relation_type": "synonym",

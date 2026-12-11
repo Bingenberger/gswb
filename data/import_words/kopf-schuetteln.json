@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schüttel",
-    "Kopf"
+    "kopf",
+    "schüttel"
   ],
   "bild_datei": "Kopf schütteln.webp",
   "audio_datei": "Kopf schütteln.mp3",
@@ -45,18 +45,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "verneinen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nicken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zeigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "winken"
     }
   ],
   "grammatische_formen": {

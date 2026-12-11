@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Keller"
+    "kellner"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -60,20 +60,12 @@
       "target_lemma": "Kellnerin"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "kellnern"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Ober"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Restaurant"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Speisekarte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bestellung"
     }
   ],
   "bild_datei": "Kellner.webp",

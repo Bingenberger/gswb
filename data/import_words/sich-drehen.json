@@ -38,15 +38,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "die Drehung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sich wenden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sich kreisen"
+      "target_lemma": "Drehung"
     },
     {
       "relation_type": "word_field",
@@ -59,6 +51,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "schwingen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sich wenden"
     }
   ],
   "grammatische_formen": {

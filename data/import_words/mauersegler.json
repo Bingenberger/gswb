@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Mauer",
-    "segeln"
+    "mauer",
+    "segel"
   ],
   "bild_datei": "Mauersegler.webp",
   "audio_datei": "Mauersegler.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "segeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schwalbe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zugvogel"
     }
   ],
   "grammatische_formen": {

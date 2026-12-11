@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Weg",
-    "weisen"
+    "weg",
+    "weis"
   ],
   "bild_datei": "Wegweiser.webp",
   "audio_datei": "Wegweiser.mp3",
@@ -61,20 +61,8 @@
       "target_lemma": "weisen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Karte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfeil"
     }
   ],
   "fehlschreibungen": [

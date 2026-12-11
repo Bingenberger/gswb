@@ -10,7 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Tier"
+    "tier"
   ],
   "bild_datei": "Rentier.webp",
   "audio_datei": "Rentier.mp3",
@@ -36,14 +36,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Elch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hirsch"
     }
   ],
   "grammatische_formen": {

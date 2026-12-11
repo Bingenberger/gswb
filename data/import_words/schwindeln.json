@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schwindel"
+    "schwindel"
   ],
   "bild_datei": "schwindeln.webp",
   "audio_datei": "schwindeln.mp3",
@@ -41,12 +41,8 @@
       "target_lemma": "Schwindler"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "lügen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "mogeln"
     },
     {
       "relation_type": "word_field",
@@ -55,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "betrügen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "lügen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "mogeln"
     }
   ],
   "grammatische_formen": {

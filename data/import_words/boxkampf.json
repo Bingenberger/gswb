@@ -10,8 +10,8 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Box",
-    "Kampf"
+    "box",
+    "kampf"
   ],
   "bild_datei": "Boxkampf.webp",
   "audio_datei": "Boxkampf.mp3",
@@ -55,27 +55,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Box"
+      "target_lemma": "boxen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Boxer"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Kampf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Boxring"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Boxer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Boxmatch"
     }
   ],
   "fehlschreibungen": [

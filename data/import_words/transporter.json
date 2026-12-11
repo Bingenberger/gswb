@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Transport",
-    "transportieren"
+    "transport"
   ],
   "bild_datei": "Transporter.webp",
   "audio_datei": "Transporter.mp3",
@@ -61,20 +60,16 @@
       "target_lemma": "transportieren"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Lieferwagen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Lastwagen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
+      "target_lemma": "Lieferwagen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Lieferung"
+      "relation_type": "synonym",
+      "target_lemma": "Lieferwagen"
     }
   ],
   "fehlschreibungen": [

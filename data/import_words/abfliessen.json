@@ -11,8 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fließ",
-    "Fluss"
+    "fließ"
   ],
   "bild_datei": "abfließen.webp",
   "audio_datei": "abfließen.mp3",
@@ -46,10 +45,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "rinnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entwässern"
     },
     {
       "relation_type": "synonym",

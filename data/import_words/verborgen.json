@@ -10,8 +10,7 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "berg",
-    "bergen"
+    "berg"
   ],
   "bild_datei": "verborgen.webp",
   "audio_datei": "verborgen.mp3",
@@ -43,20 +42,20 @@
       "target_lemma": "verbergen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "versteckt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "geheim"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "unsichtbar"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "geheimnisvoll"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "versteckt"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "geheim"
     }
   ],
   "grammatische_formen": {

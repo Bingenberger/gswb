@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schicht",
-    "Arbeit"
+    "schicht",
+    "arbeit"
   ],
   "bild_datei": "Schichtarbeit.webp",
   "audio_datei": "Schichtarbeit.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Arbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachtschicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beruf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arbeitszeit"
     }
   ],
   "grammatische_formen": {

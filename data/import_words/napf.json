@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Napf"
+    "napf"
   ],
   "bild_datei": "Napf.webp",
   "audio_datei": "Napf.mp3",
@@ -37,12 +37,12 @@
       "target_lemma": "Näpfchen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schüssel"
+      "relation_type": "word_family",
+      "target_lemma": "Fressnapf"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Fressnapf"
+      "target_lemma": "Schüssel"
     },
     {
       "relation_type": "synonym",

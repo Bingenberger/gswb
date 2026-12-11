@@ -10,8 +10,8 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Fuchs",
-    "polar"
+    "polar",
+    "fuchs"
   ],
   "bild_datei": "Polarfuchs.webp",
   "audio_datei": "Polarfuchs.mp3",
@@ -37,18 +37,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Fuchs"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eisbär"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schneeeule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rentier"
     }
   ],
   "grammatische_formen": {

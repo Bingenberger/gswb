@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Post",
-    "Amt"
+    "post",
+    "amt"
   ],
   "bild_datei": "Postamt.webp",
   "audio_datei": "Postamt.mp3",
@@ -63,18 +63,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Poststelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Paket"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Briefkasten"
     }
   ],
   "fehlschreibungen": [

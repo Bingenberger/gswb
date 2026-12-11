@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Klasse",
-    "Rat"
+    "klasse",
+    "rat"
   ],
   "bild_datei": "Klassenrat.webp",
   "audio_datei": "Klassenrat.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Rat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulversammlung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klassensprecher"
     },
     {
       "relation_type": "synonym",

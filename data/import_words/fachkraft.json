@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Fach",
-    "Kraft"
+    "fach",
+    "kraft"
   ],
   "bild_datei": "Fachkraft.webp",
   "audio_datei": "Fachkraft.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kraft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beruf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausbildung"
     },
     {
       "relation_type": "synonym",

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Hund",
-    "Hütte"
+    "hund",
+    "hütte"
   ],
   "bild_datei": "Hundehütte.webp",
   "audio_datei": "Hundehütte.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hütte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hundekorb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zwinger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Leine"
     }
   ],
   "fehlschreibungen": [

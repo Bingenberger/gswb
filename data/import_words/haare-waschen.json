@@ -9,7 +9,7 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Haar",
+    "haar",
     "wasch"
   ],
   "bild_datei": "Haare waschen.webp",
@@ -67,18 +67,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Haar"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "duschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Shampoo"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Haare shampoonieren"
     }
   ],
   "fehlschreibungen": [

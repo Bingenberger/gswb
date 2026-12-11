@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "gebär",
-    "gebur"
+    "gebär"
   ],
   "bild_datei": "Geburt.webp",
   "audio_datei": "Geburt.mp3",
@@ -40,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Geburtstag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baby"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Ankunft"
     }
   ],
   "grammatische_formen": {

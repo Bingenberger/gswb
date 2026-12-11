@@ -14,7 +14,7 @@
     "superlativ": "am fiktivsten"
   },
   "wortfamilie_basen": [
-    "Fiktion"
+    "fiktion"
   ],
   "bild_datei": "fiktiv.webp",
   "audio_datei": "fiktiv.mp3",
@@ -42,16 +42,16 @@
       "target_lemma": "Fiktion"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "erfunden"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Fantasie"
+      "target_lemma": "ausgedacht"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Geschichte"
+      "relation_type": "synonym",
+      "target_lemma": "erfunden"
     }
   ],
   "fehlschreibungen": [

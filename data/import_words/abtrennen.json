@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "trennen",
-    "Trenn"
+    "trenn"
   ],
   "bild_datei": "abtrennen.webp",
   "audio_datei": "abtrennen.mp3",
@@ -43,24 +42,20 @@
       "target_lemma": "Trennung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schneiden"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "teilen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "abschneiden"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "lösen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ausschneiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zerteilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "abschneiden"
     }
   ],
   "grammatische_formen": {

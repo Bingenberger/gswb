@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Pappe",
-    "Karton"
+    "papp",
+    "karton"
   ],
   "bild_datei": "Pappkarton.webp",
   "audio_datei": "Pappkarton.mp3",
@@ -40,23 +40,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Pappschachtel"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Karton"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schachtel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verpackung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kiste"
     }
   ],
   "grammatische_formen": {

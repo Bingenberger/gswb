@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Welt",
+    "welt",
     "all"
   ],
   "bild_datei": "Weltall.webp",
@@ -37,18 +37,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Welt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Planet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rakete"
     },
     {
       "relation_type": "synonym",

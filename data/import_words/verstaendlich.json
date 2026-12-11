@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "versteh",
-    "verstand"
+    "steh"
   ],
   "bild_datei": "verständlich.webp",
   "audio_datei": "verständlich.mp3",
@@ -43,20 +42,16 @@
       "target_lemma": "Verständnis"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "einfach"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "klar"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "deutlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "einfach"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
     }
   ],
   "grammatische_formen": {

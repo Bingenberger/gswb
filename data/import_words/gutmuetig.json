@@ -12,7 +12,7 @@
   ],
   "wortfamilie_basen": [
     "gut",
-    "Mut"
+    "mut"
   ],
   "bild_datei": "gutmütig.webp",
   "audio_datei": "gutmütig.mp3",
@@ -44,24 +44,20 @@
       "target_lemma": "Mut"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "freundlich"
+      "relation_type": "word_field",
+      "target_lemma": "nett"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "sanftmütig"
+      "relation_type": "word_field",
+      "target_lemma": "freundlich"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "geduldig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "hilfsbereit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nett"
+      "relation_type": "synonym",
+      "target_lemma": "lieb"
     }
   ],
   "grammatische_formen": {

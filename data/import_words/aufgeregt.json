@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "regen",
-    "Aufregung"
+    "reg"
   ],
   "bild_datei": "aufgeregt.webp",
   "audio_datei": "aufgeregt.mp3",
@@ -43,24 +42,20 @@
       "target_lemma": "Aufregung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "nervös"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "unruhig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "nervös"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "gespannt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fröhlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ängstlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "glücklich"
     }
   ],
   "grammatische_formen": {

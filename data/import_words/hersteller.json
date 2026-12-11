@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stellen",
-    "herstellen"
+    "stell"
   ],
   "bild_datei": "Hersteller.webp",
   "audio_datei": "Hersteller.mp3",
@@ -45,18 +44,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Produzent"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fabrik"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Produkt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Firma"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Speise",
-    "Pilz"
+    "speis",
+    "pilz"
   ],
   "bild_datei": "Speisepilz.webp",
   "audio_datei": "Speisepilz.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Pilz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Champignon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfifferling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Giftpilz"
     }
   ],
   "grammatische_formen": {

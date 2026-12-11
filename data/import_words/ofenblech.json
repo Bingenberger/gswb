@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ofen",
-    "Blech"
+    "ofen",
+    "blech"
   ],
   "bild_datei": "Ofenblech.webp",
   "audio_datei": "Ofenblech.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Blech"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Backofen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Backform"
     },
     {
       "relation_type": "synonym",

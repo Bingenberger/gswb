@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fang",
-    "fangen"
+    "fang"
   ],
   "bild_datei": "anfangen.webp",
   "audio_datei": "anfangen.mp3",
@@ -42,19 +41,15 @@
       "target_lemma": "Anfang"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "beginnen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "aufhören"
+      "target_lemma": "beginnen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "starten"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "beginnen"
     }
   ],

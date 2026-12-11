@@ -11,7 +11,7 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "Netz"
+    "netz"
   ],
   "bild_datei": "vernetzt.webp",
   "audio_datei": "vernetzt.mp3",
@@ -74,20 +74,12 @@
       "target_lemma": "Vernetzung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verbunden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Internet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verbinden"
+      "relation_type": "synonym",
+      "target_lemma": "verbunden"
     }
   ],
   "fehlschreibungen": [

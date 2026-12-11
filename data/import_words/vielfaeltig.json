@@ -12,7 +12,7 @@
   ],
   "wortfamilie_basen": [
     "viel",
-    "Falt"
+    "falt"
   ],
   "bild_datei": "vielfältig.webp",
   "audio_datei": "vielfältig.mp3",
@@ -49,20 +49,20 @@
       "target_lemma": "vielfach"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "abwechslungsreich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verschieden"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "bunt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "unterschiedlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "abwechslungsreich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verschieden"
     }
   ],
   "fehlschreibungen": [

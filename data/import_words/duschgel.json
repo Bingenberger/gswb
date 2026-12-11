@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Dusch",
-    "Gel"
+    "dusch",
+    "gel"
   ],
   "bild_datei": "Duschgel.webp",
   "audio_datei": "Duschgel.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "duschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Shampoo"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Seife"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Badewanne"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "attraktiv",
-    "Attraktion"
+    "attraktiv"
   ],
   "bild_datei": "Attraktion.webp",
   "audio_datei": "Attraktion.mp3",
@@ -57,20 +56,8 @@
       "target_lemma": "attraktiv"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Highlight"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jahrmarkt"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Sehenswürdigkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vergnügungspark"
     }
   ],
   "fehlschreibungen": [

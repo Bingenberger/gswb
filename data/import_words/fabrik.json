@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Fabrik"
+    "fabrik"
   ],
   "bild_datei": "Fabrik.webp",
   "audio_datei": "Fabrik.mp3",
@@ -42,11 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Werkstatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Maschine"
+      "target_lemma": "Werk"
     },
     {
       "relation_type": "synonym",

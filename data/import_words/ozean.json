@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Ozean"
+    "ozean"
   ],
   "bild_datei": "Ozean.webp",
   "audio_datei": "Ozean.mp3",
@@ -39,10 +39,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Meer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Welle"
     },
     {
       "relation_type": "synonym",

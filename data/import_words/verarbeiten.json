@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "arbeiten",
-    "Arbeit"
+    "arbeit"
   ],
   "bild_datei": "verarbeiten.webp",
   "audio_datei": "verarbeiten.mp3",
@@ -42,14 +41,6 @@
       "target_lemma": "Arbeit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "bearbeiten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "umwandeln"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "herstellen"
     },
@@ -60,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "fertigen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "bearbeiten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "umwandeln"
     }
   ],
   "grammatische_formen": {

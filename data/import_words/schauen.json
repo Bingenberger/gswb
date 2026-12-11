@@ -41,11 +41,7 @@
       "target_lemma": "Zuschauer"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "gucken"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "sehen"
     },
     {
@@ -55,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "blicken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "gucken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sehen"
     }
   ],
   "grammatische_formen": {

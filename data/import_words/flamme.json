@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "flamm"
+    "flamme"
   ],
   "bild_datei": "Flamme.webp",
   "audio_datei": "Flamme.mp3",
@@ -69,15 +69,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Kerze"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Glut"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Feuer"
     }
   ],
   "fehlschreibungen": [

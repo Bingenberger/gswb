@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Zeit"
+    "zeit"
   ],
   "bild_datei": "Zeit.webp",
   "audio_datei": "Zeit.mp3",
@@ -43,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zeitpunkt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Uhr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stunde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Minute"
     },
     {
       "relation_type": "synonym",

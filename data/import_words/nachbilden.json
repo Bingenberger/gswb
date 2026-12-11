@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bild",
-    "bilden"
+    "bild"
   ],
   "bild_datei": "nachbilden.webp",
   "audio_datei": "nachbilden.mp3",
@@ -39,11 +38,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "das Bild"
+      "target_lemma": "Bild"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "die Nachbildung"
+      "target_lemma": "Nachbildung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "nachmachen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "kopieren"
     },
     {
       "relation_type": "synonym",
@@ -52,18 +59,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "kopieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gestalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zeichnen"
     }
   ],
   "grammatische_formen": {

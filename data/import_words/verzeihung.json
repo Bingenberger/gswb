@@ -10,7 +10,7 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "verzeihen"
+    "verzeih"
   ],
   "bild_datei": "Verzeihung.webp",
   "audio_datei": "Verzeihung.mp3",
@@ -61,24 +61,20 @@
       "target_lemma": "verzeihlich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Entschuldigung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Versöhnung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Entschuldigung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Pardon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entschuldigung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Streit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Versöhnung"
     }
   ],
   "fehlschreibungen": [

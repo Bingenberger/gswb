@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schlaf"
+    "schlaf"
   ],
   "bild_datei": "schläfrig.webp",
   "audio_datei": "schläfrig.mp3",
@@ -47,24 +47,20 @@
       "target_lemma": "schlafen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "müde"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verschlafen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "erschöpft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "gähnen"
+      "relation_type": "synonym",
+      "target_lemma": "müde"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "träumen"
+      "relation_type": "synonym",
+      "target_lemma": "verschlafen"
     }
   ],
   "fehlschreibungen": [

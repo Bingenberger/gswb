@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kanne"
+    "kanne"
   ],
   "bild_datei": "Kanne.webp",
   "audio_datei": "Kanne.mp3",
@@ -38,14 +38,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Tasse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Topf"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Krug"
     }
   ],

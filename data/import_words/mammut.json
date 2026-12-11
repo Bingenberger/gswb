@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Mammut"
+    "mammut"
   ],
   "bild_datei": "Mammut.webp",
   "audio_datei": "Mammut.mp3",
@@ -50,20 +50,7 @@
       "translation": "ماموث"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Elefant"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eiszeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dinosaurier"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Mamut",
     "Mammuth",

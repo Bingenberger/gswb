@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "vereinbar",
-    "baren"
+    "ein"
   ],
   "bild_datei": "Vereinbarung.webp",
   "audio_datei": "Vereinbarung.mp3",
@@ -38,8 +37,12 @@
       "target_lemma": "vereinbaren"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Absprache"
+      "relation_type": "word_field",
+      "target_lemma": "Vertrag"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Versprechen"
     },
     {
       "relation_type": "synonym",
@@ -48,18 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Absprache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vertrag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Versprechen"
     }
   ],
   "grammatische_formen": {

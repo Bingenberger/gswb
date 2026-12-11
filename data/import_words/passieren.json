@@ -10,7 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "pass"
+    "passier"
   ],
   "bild_datei": "passieren.webp",
   "audio_datei": "passieren.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "unpassierbar"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "geschehen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "geschehen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "vorkommen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ereignen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erleben"
     }
   ],
   "grammatische_formen": {

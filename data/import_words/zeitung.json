@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zeit"
+    "zeit"
   ],
   "bild_datei": "Zeitung.webp",
   "audio_datei": "Zeitung.mp3",
@@ -38,15 +38,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Nachricht"
+      "target_lemma": "Zeitschrift"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Magazin"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Tageszeitung"
     }
   ],
   "grammatische_formen": {

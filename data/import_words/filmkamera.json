@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Film",
-    "Kamera"
+    "film",
+    "kamera"
   ],
   "bild_datei": "Filmkamera.webp",
   "audio_datei": "Filmkamera.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kamera"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fotokamera"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mikrofon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stativ"
     }
   ],
   "grammatische_formen": {

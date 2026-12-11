@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "turn",
-    "Schuh"
+    "schuh"
   ],
   "bild_datei": "Turnschuhe.webp",
   "audio_datei": "Turnschuhe.mp3",
@@ -43,11 +43,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Sportkleidung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sportsachen"
+      "target_lemma": "Sportschuhe"
     },
     {
       "relation_type": "synonym",

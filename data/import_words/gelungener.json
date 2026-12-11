@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "gelingen"
+    "geling"
   ],
   "bild_datei": "gelungener.webp",
   "audio_datei": "gelungener.mp3",
@@ -41,20 +41,12 @@
       "target_lemma": "gelungen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wunderbar"
+      "relation_type": "word_field",
+      "target_lemma": "gut"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "toll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erfolgreich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schön"
     }
   ],
   "grammatische_formen": {

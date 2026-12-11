@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Transport"
+    "transport"
   ],
   "bild_datei": "transportieren.webp",
   "audio_datei": "transportieren.mp3",
@@ -68,12 +68,8 @@
       "target_lemma": "Transporter"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "befördern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "tragen"
+      "relation_type": "word_field",
+      "target_lemma": "bringen"
     },
     {
       "relation_type": "word_field",
@@ -84,8 +80,12 @@
       "target_lemma": "fahren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "laden"
+      "relation_type": "synonym",
+      "target_lemma": "befördern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "tragen"
     }
   ],
   "fehlschreibungen": [

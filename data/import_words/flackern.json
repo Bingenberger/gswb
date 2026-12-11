@@ -41,24 +41,20 @@
       "target_lemma": "Flackerlicht"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "leuchten"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "flimmern"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "glühen"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "zittern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kerze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flamme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "leuchten"
+      "target_lemma": "flimmern"
     }
   ],
   "grammatische_formen": {

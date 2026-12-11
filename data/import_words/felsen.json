@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Fels"
+    "fels"
   ],
   "bild_datei": "Felsen.webp",
   "audio_datei": "Felsen.mp3",
@@ -41,20 +41,8 @@
       "target_lemma": "felsig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Fels"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Berg"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Stein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Höhle"
     }
   ],
   "grammatische_formen": {

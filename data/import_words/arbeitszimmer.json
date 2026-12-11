@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Arbeit",
-    "Zimmer"
+    "arbeit",
+    "zimmer"
   ],
   "bild_datei": "Arbeitszimmer.webp",
   "audio_datei": "Arbeitszimmer.mp3",
@@ -64,18 +64,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Büro"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schreibtisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wohnzimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kinderzimmer"
     }
   ],
   "fehlschreibungen": [

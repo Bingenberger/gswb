@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Werk",
-    "Hand"
+    "hand",
+    "werk"
   ],
   "bild_datei": "Handwerkerin / der Handwerker.webp",
   "audio_datei": "Handwerkerin / der Handwerker.mp3",
@@ -40,19 +40,11 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "Handwerker"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tischler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klempner"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Elektriker"
     }
   ],
   "grammatische_formen": {

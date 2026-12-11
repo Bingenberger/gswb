@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "flechten"
+    "flecht"
   ],
   "bild_datei": "verflechten.webp",
   "audio_datei": "verflechten.mp3",
@@ -41,14 +41,6 @@
       "target_lemma": "Geflecht"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "verweben"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "flechten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "knüpfen"
     },
@@ -59,6 +51,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "binden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verweben"
     }
   ],
   "grammatische_formen": {

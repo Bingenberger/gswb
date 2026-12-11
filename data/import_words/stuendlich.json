@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Stunde"
+    "stunde"
   ],
   "bild_datei": "stündlich.webp",
   "audio_datei": "stündlich.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "stundenlang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "täglich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wöchentlich"
     },
     {
       "relation_type": "synonym",

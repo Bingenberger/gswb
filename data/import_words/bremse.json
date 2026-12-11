@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "bremsen",
-    "Brems-"
+    "brems"
   ],
   "bild_datei": "Bremse.webp",
   "audio_datei": "Bremse.mp3",
@@ -40,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bremsweg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrrad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lenker"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Stopper"
     }
   ],
   "grammatische_formen": {

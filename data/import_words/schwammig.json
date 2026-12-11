@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schwamm"
+    "schwamm"
   ],
   "bild_datei": "schwammig.webp",
   "audio_datei": "schwammig.mp3",
@@ -43,14 +43,6 @@
       "target_lemma": "schwammartig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "weich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "matschig"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "weich"
     },
@@ -61,6 +53,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "nachgiebig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "weich"
     }
   ],
   "grammatische_formen": {

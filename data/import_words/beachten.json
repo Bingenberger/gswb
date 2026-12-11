@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "acht",
-    "achten"
+    "acht"
   ],
   "bild_datei": "beachten.webp",
   "audio_datei": "beachten.mp3",
@@ -69,14 +68,6 @@
       "target_lemma": "Beachtung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "berücksichtigen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "achten auf"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "befolgen"
     },
@@ -87,6 +78,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "einhalten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "berücksichtigen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "achten auf"
     }
   ],
   "fehlschreibungen": [

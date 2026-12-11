@@ -9,7 +9,7 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "Strauß"
+    "strauß"
   ],
   "bild_datei": "Strauß.webp",
   "audio_datei": "Strauß.mp3",
@@ -33,16 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Blumenstrauß"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
       "relation_type": "synonym",
-      "target_lemma": "Bukett"
+      "target_lemma": "Blumenstrauß"
     }
   ],
   "grammatische_formen": {

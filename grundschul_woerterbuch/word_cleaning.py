@@ -9,7 +9,9 @@ dieselben Fehler nicht wieder in die Daten gelangen:
 - weiche Trennstriche und unsichtbare Zeichen werden entfernt;
 - Fehlschreibungen, die das Wort selbst oder ein anderes Wort des
   Woerterbuchs sind, sowie doppelte Fehlschreibungen werden entfernt;
-- Beziehungen auf das Wort selbst und doppelte Beziehungen werden entfernt.
+- Beziehungen auf das Wort selbst, doppelte Beziehungen und Wortfeld-/Synonym-Ziele,
+  die schon in der Wortfamilie stehen, werden entfernt;
+- Wortfamilien-Basen werden kleingeschrieben (Konvention: Wortstamm, z. B. fahr).
 """
 
 import re
@@ -115,18 +117,27 @@ def clean_payload(payload, known_lemmas=None):
             continue
         seen_rel.add(key)
         relations.append({**relation, "target_lemma": target})
+    # Ein Wort der eigenen Wortfamilie gehoert nicht zusaetzlich ins Wortfeld/zu den Synonymen.
+    family = {r["target_lemma"].casefold() for r in relations if r.get("relation_type") == "word_family"}
+    kept = []
+    for relation in relations:
+        if relation.get("relation_type") in {"word_field", "synonym"} and relation["target_lemma"].casefold() in family:
+            changes.append(f"Beziehung entfernt, Ziel steht schon in der Wortfamilie ({relation.get('relation_type')}: {relation['target_lemma']})")
+            continue
+        kept.append(relation)
+    relations = kept
     if "beziehungen" in payload:
         payload["beziehungen"] = relations
 
     bases, seen_bases = [], set()
     for base in payload.get("wortfamilie_basen") or []:
-        base = str(base).strip()
+        # Konvention: Wortstamm in Kleinschreibung (fahr, hand, gesund)
+        base = re.sub(r"\s+", " ", str(base).strip()).lower()
         if base and base.casefold() not in seen_bases:
             seen_bases.add(base.casefold())
             bases.append(base)
-    if "wortfamilie_basen" in payload and bases != original.get("wortfamilie_basen"):
-        if len(bases) != len(original.get("wortfamilie_basen") or []):
-            changes.append("doppelte/leere Wortfamilien-Basis entfernt")
+    if "wortfamilie_basen" in payload and bases != payload.get("wortfamilie_basen"):
+        changes.append("Wortfamilien-Basis vereinheitlicht (klein, ohne Dubletten)")
         payload["wortfamilie_basen"] = bases
 
     categories = list(dict.fromkeys(payload.get("rechtschreibkategorien") or []))

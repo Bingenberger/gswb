@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wal"
+    "schwert",
+    "wal"
   ],
   "bild_datei": "Schwertwal.webp",
   "audio_datei": "Schwertwal.mp3",
@@ -34,19 +35,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Schwert"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Wal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Delfin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hai"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ozean"
     }
   ],
   "grammatische_formen": {

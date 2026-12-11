@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Hai",
-    "Hammer"
+    "hammer",
+    "hai"
   ],
   "bild_datei": "Hammerhai.webp",
   "audio_datei": "Hammerhai.mp3",
@@ -39,16 +39,8 @@
       "target_lemma": "Hai"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Haifisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ozean"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meeresbewohner"
+      "relation_type": "word_family",
+      "target_lemma": "Hammer"
     }
   ],
   "grammatische_formen": {

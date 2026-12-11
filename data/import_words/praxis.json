@@ -9,7 +9,7 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Praxis"
+    "praxis"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -57,18 +57,5 @@
       "translation": "عيادة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Arztbüro"
-    }
-  ]
+  "beziehungen": []
 }

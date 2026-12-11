@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schneiden"
+    "schneid"
   ],
   "bild_datei": "zerschneiden.webp",
   "audio_datei": "zerschneiden.mp3",
@@ -42,15 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "schneiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reißen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufschneiden"
+      "target_lemma": "zerteilen"
     }
   ],
   "grammatische_formen": {

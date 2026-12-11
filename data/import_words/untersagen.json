@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sagen",
-    "Sag"
+    "sag"
   ],
   "bild_datei": "untersagen.webp",
   "audio_datei": "untersagen.mp3",
@@ -42,24 +41,12 @@
       "target_lemma": "Untersagung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verbieten"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "verweigern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verbot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erlauben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regel"
+      "target_lemma": "verbieten"
     }
   ],
   "grammatische_formen": {

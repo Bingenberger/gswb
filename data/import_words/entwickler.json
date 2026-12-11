@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "wickeln",
-    "entwickeln"
+    "wickel"
   ],
   "bild_datei": "Entwickler.webp",
   "audio_datei": "Entwickler.mp3",
@@ -60,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Entwicklung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Programmierer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Programmierer"
     }
   ],
   "fehlschreibungen": [

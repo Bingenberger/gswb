@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Winter",
-    "Fell"
+    "winter",
+    "fell"
   ],
   "bild_datei": "Winterfell.webp",
   "audio_datei": "Winterfell.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Winter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sommerfell"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tierfell"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "dikt"
+    "diktier"
   ],
   "bild_datei": "diktieren.webp",
   "audio_datei": "diktieren.mp3",
@@ -37,16 +37,12 @@
       "target_lemma": "Diktat"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Diktator"
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "schreiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vorlesen"
+      "target_lemma": "vorsagen"
     },
     {
       "relation_type": "synonym",

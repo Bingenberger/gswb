@@ -10,7 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Platz",
+    "platz",
     "nehm"
   ],
   "bild_datei": "Platz nehmen.webp",
@@ -35,12 +35,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "sich setzen"
+      "relation_type": "word_family",
+      "target_lemma": "Platz"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "sich hinsetzen"
+      "relation_type": "word_family",
+      "target_lemma": "nehmen"
     },
     {
       "relation_type": "word_field",
@@ -48,11 +48,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "aufstehen"
+      "target_lemma": "setzen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "warten"
+      "relation_type": "synonym",
+      "target_lemma": "sich setzen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sich hinsetzen"
     }
   ],
   "grammatische_formen": {

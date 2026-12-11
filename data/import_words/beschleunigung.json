@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schleunig",
-    "beschleunigen"
+    "schleunig"
   ],
   "bild_datei": "Beschleunigung.webp",
   "audio_datei": "Beschleunigung.mp3",
@@ -59,22 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "schleunig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Temposteigerung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschwindigkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bewegung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bremsung"
     }
   ],
   "fehlschreibungen": [

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stern",
-    "Schnuppe"
+    "stern",
+    "schnuppe"
   ],
   "bild_datei": "Sternschnuppe.webp",
   "audio_datei": "Sternschnuppe.mp3",
@@ -60,14 +60,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Meteor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Komet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachthimmel"
     }
   ],
   "fehlschreibungen": [

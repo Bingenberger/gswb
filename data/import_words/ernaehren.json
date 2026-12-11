@@ -11,8 +11,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "nähr",
-    "Nahrung"
+    "nähr"
   ],
   "bild_datei": "ernähren.webp",
   "audio_datei": "ernähren.mp3",
@@ -75,24 +74,20 @@
       "target_lemma": "nahrhaft"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "füttern"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "versorgen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "versorgen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "füttern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kochen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "essen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "pflegen"
     }
   ],
   "fehlschreibungen": [

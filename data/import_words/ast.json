@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Ast"
+    "ast"
   ],
   "bild_datei": "Ast.webp",
   "audio_datei": "Ast.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Zweig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baum"
     },
     {
       "relation_type": "synonym",

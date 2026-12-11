@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Angst"
+    "angst"
   ],
   "bild_datei": "Angst.webp",
   "audio_datei": "Angst.mp3",
@@ -41,12 +41,8 @@
       "target_lemma": "ängstigen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Furcht"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Schreck"
+      "target_lemma": "Furcht"
     },
     {
       "relation_type": "word_field",
@@ -54,7 +50,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Mut"
+      "target_lemma": "Schreck"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Furcht"
     }
   ],
   "grammatische_formen": {

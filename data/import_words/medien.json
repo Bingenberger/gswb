@@ -28,8 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Medium",
-    "Medien"
+    "medium"
   ],
   "fehlschreibungen": [
     "Meedien",
@@ -65,18 +64,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Massenmedium"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeitung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fernsehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Internet"
     }
   ]
 }

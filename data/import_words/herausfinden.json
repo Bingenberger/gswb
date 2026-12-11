@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "finden"
+    "find"
   ],
   "bild_datei": "herausfinden.webp",
   "audio_datei": "herausfinden.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "Fund"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "entdecken"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "entdecken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "ermitteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "untersuchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "forschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lösen"
     }
   ],
   "grammatische_formen": {

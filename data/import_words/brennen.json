@@ -72,24 +72,16 @@
       "target_lemma": "Brenner"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "lodern"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "glühen"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "flammen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flamme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rauch"
+      "target_lemma": "lodern"
     }
   ],
   "fehlschreibungen": [

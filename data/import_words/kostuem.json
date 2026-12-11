@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kostüm"
+    "kostüm"
   ],
   "bild_datei": "Kostüm.webp",
   "audio_datei": "Kostüm.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Verkleidung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Karneval"
     },
     {
       "relation_type": "synonym",

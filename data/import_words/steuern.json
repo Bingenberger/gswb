@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Steuer"
+    "steuer"
   ],
   "bild_datei": "steuern.webp",
   "audio_datei": "steuern.mp3",
@@ -41,7 +41,7 @@
       "target_lemma": "Steuerung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "lenken"
     },
     {
@@ -49,8 +49,8 @@
       "target_lemma": "fahren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "navigieren"
+      "relation_type": "synonym",
+      "target_lemma": "lenken"
     }
   ],
   "grammatische_formen": {

@@ -11,7 +11,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Widerstand",
+    "wider",
+    "steh",
     "fähig"
   ],
   "bild_datei": "widerstandsfähig.webp",
@@ -44,20 +45,20 @@
       "target_lemma": "fähig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "robust"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "stark"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "ausdauernd"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "belastbar"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "robust"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "stark"
     }
   ],
   "grammatische_formen": {

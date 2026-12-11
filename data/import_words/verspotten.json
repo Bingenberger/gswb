@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Spott"
+    "spott"
   ],
   "bild_datei": "verspotten.webp",
   "audio_datei": "verspotten.mp3",
@@ -69,20 +69,20 @@
       "target_lemma": "spotten"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "auslachen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verhöhnen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "mobben"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "beleidigen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "auslachen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verhöhnen"
     }
   ],
   "fehlschreibungen": [

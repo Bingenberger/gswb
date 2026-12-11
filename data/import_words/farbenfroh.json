@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Farbe",
+    "farbe",
     "froh"
   ],
   "bild_datei": "farbenfroh.webp",
@@ -42,10 +42,6 @@
       "target_lemma": "froh"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "bunt"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "bunt"
     },
@@ -54,8 +50,8 @@
       "target_lemma": "leuchtend"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "fröhlich"
+      "relation_type": "synonym",
+      "target_lemma": "bunt"
     }
   ],
   "grammatische_formen": {

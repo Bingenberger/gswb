@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "bild",
-    "ab"
+    "bild"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -66,14 +65,6 @@
       "target_lemma": "abbilden"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Bild"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Darstellung"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Foto"
     },
@@ -82,8 +73,8 @@
       "target_lemma": "Gemälde"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Zeichnung"
+      "relation_type": "synonym",
+      "target_lemma": "Darstellung"
     }
   ],
   "bild_datei": "Abbild.webp",

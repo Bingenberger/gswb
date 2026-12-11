@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tempo"
+    "tempo"
   ],
   "bild_datei": "Tempo.webp",
   "audio_datei": "Tempo.mp3",
@@ -57,7 +57,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "temporeiche"
+      "target_lemma": "temporeich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Geschwindigkeit"
     },
     {
       "relation_type": "synonym",
@@ -66,18 +70,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Schnelligkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rhythmus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Takt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rekord"
     }
   ],
   "fehlschreibungen": [

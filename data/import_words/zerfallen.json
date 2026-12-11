@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fall",
-    "fallen"
+    "fall"
   ],
   "bild_datei": "zerfallen.webp",
   "audio_datei": "zerfallen.mp3",
@@ -45,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "verfallen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zerstören"
     },
     {
       "relation_type": "synonym",

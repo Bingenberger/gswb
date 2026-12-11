@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Tag"
+    "tag"
   ],
   "bild_datei": "Samstag.webp",
   "audio_datei": "Samstag.mp3",
@@ -38,16 +38,8 @@
       "target_lemma": "Tag"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wochenende"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freitag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonntag"
+      "relation_type": "synonym",
+      "target_lemma": "Sonnabend"
     }
   ],
   "grammatische_formen": {

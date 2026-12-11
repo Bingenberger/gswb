@@ -11,8 +11,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Sonne",
-    "Strahl"
+    "sonne",
+    "strahl"
   ],
   "bild_datei": "Sonnenstrahl.webp",
   "audio_datei": "Sonnenstrahl.mp3",
@@ -63,20 +63,16 @@
       "target_lemma": "Strahl"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Lichtstrahl"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Sonnenschein"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Wärme"
+      "target_lemma": "Licht"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Licht"
+      "relation_type": "synonym",
+      "target_lemma": "Lichtstrahl"
     }
   ],
   "fehlschreibungen": [

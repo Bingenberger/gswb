@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stück"
+    "stück"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -66,16 +66,12 @@
       "target_lemma": "Stückwerk"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Häppchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Scheibe"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Bissen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Häppchen"
     }
   ],
   "bild_datei": "Stückchen.webp",

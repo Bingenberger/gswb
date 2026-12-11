@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "heben",
+    "heb",
     "hoch"
   ],
   "bild_datei": "hochheben.webp",
@@ -39,19 +39,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Hebung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "hochholen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "hochtragen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tragen"
+      "target_lemma": "anheben"
     },
     {
       "relation_type": "word_field",
@@ -59,6 +47,10 @@
     },
     {
       "relation_type": "word_field",
+      "target_lemma": "aufheben"
+    },
+    {
+      "relation_type": "synonym",
       "target_lemma": "aufheben"
     }
   ],

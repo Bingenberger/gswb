@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "purzeln",
-    "Purzel"
+    "purzel",
+    "baum"
   ],
   "bild_datei": "Purzelbaum.webp",
   "audio_datei": "Purzelbaum.mp3",
@@ -59,10 +59,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Rolle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rad"
     }
   ],
   "fehlschreibungen": [

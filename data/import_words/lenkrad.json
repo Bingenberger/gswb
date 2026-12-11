@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "lenk",
-    "Rad"
+    "rad"
   ],
   "bild_datei": "Lenkrad.webp",
   "audio_datei": "Lenkrad.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "Rad"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Steuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Auto"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
     }
   ],
   "grammatische_formen": {

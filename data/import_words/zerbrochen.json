@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "brechen"
+    "brech"
   ],
   "bild_datei": "zerbrochen.webp",
   "audio_datei": "zerbrochen.mp3",
@@ -41,20 +41,16 @@
       "target_lemma": "Bruch"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "zerstört"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "kaputt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "fallen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zerstören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Scherbe"
+      "relation_type": "synonym",
+      "target_lemma": "kaputt"
     }
   ],
   "grammatische_formen": {

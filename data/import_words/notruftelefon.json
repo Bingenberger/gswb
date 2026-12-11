@@ -9,9 +9,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Not",
-    "Ruf",
-    "Telefon"
+    "not",
+    "ruf",
+    "telefon"
   ],
   "bild_datei": "Notruftelefon.webp",
   "audio_datei": "Notruftelefon.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "Notruf"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rettungsdienst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Polizei"
+      "relation_type": "word_family",
+      "target_lemma": "Telefon"
     }
   ],
   "grammatische_formen": {

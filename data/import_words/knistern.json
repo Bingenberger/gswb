@@ -33,28 +33,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "knisternd"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "rascheln"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "knacken"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Geräusch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuer"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "rauschen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "rascheln"
     }
   ],
   "grammatische_formen": {

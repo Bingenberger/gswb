@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Lager",
-    "Feuer"
+    "lager",
+    "feuer"
   ],
   "bild_datei": "Lagerfeuer.webp",
   "audio_datei": "Lagerfeuer.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Feuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zelt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Camping"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flamme"
     }
   ],
   "fehlschreibungen": [

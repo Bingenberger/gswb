@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schild",
-    "schildern"
+    "schilder"
   ],
   "bild_datei": "schildern.webp",
   "audio_datei": "schildern.mp3",
@@ -38,8 +37,12 @@
       "target_lemma": "Schilderung"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "geschildert"
+      "relation_type": "word_field",
+      "target_lemma": "erzählen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "berichten"
     },
     {
       "relation_type": "synonym",
@@ -48,18 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "erzählen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "berichten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vorlesen"
     }
   ],
   "grammatische_formen": {

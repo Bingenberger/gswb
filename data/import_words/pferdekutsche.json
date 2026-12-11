@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Pferd",
-    "Kutsche"
+    "pferd",
+    "kutsche"
   ],
   "bild_datei": "Pferdekutsche.webp",
   "audio_datei": "Pferdekutsche.mp3",
@@ -39,18 +39,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Kutsche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kutschbock"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kutschpferd"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Kutsche"
     }
   ],

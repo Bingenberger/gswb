@@ -68,20 +68,12 @@
       "target_lemma": "Tauwetter"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schmelzen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schnee"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frühling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eis"
+      "relation_type": "synonym",
+      "target_lemma": "schmelzen"
     }
   ],
   "fehlschreibungen": [

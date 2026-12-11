@@ -10,8 +10,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Löwe",
-    "Zahn"
+    "löwe",
+    "zahn"
   ],
   "bild_datei": "Löwenzahn.webp",
   "audio_datei": "Löwenzahn.mp3",
@@ -43,15 +43,7 @@
       "target_lemma": "Zahn"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Blume"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wiese"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Pusteblume"
     }
   ],

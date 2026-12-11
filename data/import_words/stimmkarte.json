@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stimm",
-    "Kart"
+    "stimm",
+    "karte"
   ],
   "bild_datei": "Stimmkarte.webp",
   "audio_datei": "Stimmkarte.mp3",
@@ -44,11 +44,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Abstimmung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wahl"
+      "target_lemma": "Stimmzettel"
     }
   ],
   "grammatische_formen": {

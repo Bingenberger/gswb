@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schild"
+    "schild"
   ],
   "bild_datei": "Schild.webp",
   "audio_datei": "Schild.mp3",
@@ -45,24 +45,16 @@
       "target_lemma": "Schilderwald"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Tafel"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Hinweisschild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkehrszeichen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Wegweiser"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Tafel"
     }
   ],
   "grammatische_formen": {

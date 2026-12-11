@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zeit",
-    "Reise"
+    "zeit",
+    "reise"
   ],
   "bild_datei": "Zeitreise.webp",
   "audio_datei": "Zeitreise.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Reise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zukunft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vergangenheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
     }
   ],
   "grammatische_formen": {

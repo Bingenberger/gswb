@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Zeit"
+    "zeit"
   ],
   "bild_datei": "zeitig.webp",
   "audio_datei": "zeitig.mp3",
@@ -42,23 +42,15 @@
       "target_lemma": "rechtzeitig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "früh"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "rechtzeitig"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "pünktlich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "morgens"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "früh"
     }
   ],

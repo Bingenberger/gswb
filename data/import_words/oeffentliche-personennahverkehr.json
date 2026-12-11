@@ -11,10 +11,10 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "öffentlich",
-    "Person",
+    "offen",
+    "person",
     "nah",
-    "Verkehr"
+    "verkehr"
   ],
   "bild_datei": "Öffentliche Personennahverkehr.webp",
   "audio_datei": "Öffentliche Personennahverkehr.mp3",
@@ -36,24 +36,7 @@
       "translation": "وسائل النقل العام"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "synonym",
-      "target_lemma": "ÖPNV"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straßenbahn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "U-Bahn"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der öffentliche Personennahverkehr",

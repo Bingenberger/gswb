@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schnee",
-    "schnei"
+    "schnee"
   ],
   "bild_datei": "schneien.webp",
   "audio_datei": "schneien.mp3",
@@ -75,10 +74,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "hageln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winter"
     }
   ],
   "fehlschreibungen": [

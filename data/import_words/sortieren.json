@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "sort"
+    "sorte"
   ],
   "bild_datei": "sortieren.webp",
   "audio_datei": "sortieren.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Sortierung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "ordnen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "einteilen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ordnen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "einteilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ordnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stapeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufräumen"
     }
   ],
   "grammatische_formen": {

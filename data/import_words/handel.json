@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "handel",
-    "händl"
+    "handel"
   ],
   "bild_datei": "Handel.webp",
   "audio_datei": "Handel.mp3",
@@ -46,20 +45,12 @@
       "target_lemma": "Handlung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Tausch"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Markt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kaufmann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ware"
+      "target_lemma": "Verkauf"
     }
   ],
   "grammatische_formen": {

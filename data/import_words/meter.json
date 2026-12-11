@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Meter"
+    "meter"
   ],
   "bild_datei": "Meter.webp",
   "audio_datei": "Meter.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zentimeter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Länge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Maßband"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lineal"
     }
   ],
   "grammatische_formen": {

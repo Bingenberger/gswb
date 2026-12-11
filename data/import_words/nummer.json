@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Nummer"
+    "nummer"
   ],
   "bild_datei": "Nummer.webp",
   "audio_datei": "Nummer.mp3",
@@ -60,7 +60,7 @@
       "target_lemma": "Nummerierung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Zahl"
     },
     {
@@ -68,12 +68,8 @@
       "target_lemma": "Ziffer"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Adresse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Telefonnummer"
+      "relation_type": "synonym",
+      "target_lemma": "Zahl"
     }
   ],
   "fehlschreibungen": [

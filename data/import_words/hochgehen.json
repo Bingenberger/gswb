@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "hoch",
-    "gehen"
+    "geh"
   ],
   "bild_datei": "hochgehen.webp",
   "audio_datei": "hochgehen.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "gehen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "aufsteigen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "hinaufgehen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "herunterkommen"
+      "target_lemma": "steigen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "klettern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "steigen"
+      "relation_type": "synonym",
+      "target_lemma": "aufsteigen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "hinaufgehen"
     }
   ],
   "grammatische_formen": {

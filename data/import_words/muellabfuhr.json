@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Müll",
-    "Fuhr"
+    "müll",
+    "fahr"
   ],
   "bild_datei": "Müllabfuhr.webp",
   "audio_datei": "Müllabfuhr.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Abfuhr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mülltonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Müllwagen"
     },
     {
       "relation_type": "synonym",

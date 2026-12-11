@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Esel"
+    "esel"
   ],
   "bild_datei": "Esel.webp",
   "audio_datei": "Esel.mp3",
@@ -34,23 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Eselei"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Eselsbrücke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pferd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Grautier"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Prinzip"
+    "prinzip"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -55,18 +55,5 @@
       "translation": "مبدأ EVA (الإدخال، المعالجة، الإخراج)"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eingabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausgabe"
-    }
-  ]
+  "beziehungen": []
 }

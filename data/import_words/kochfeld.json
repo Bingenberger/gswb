@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Koch",
-    "Feld"
+    "koch",
+    "feld"
   ],
   "bild_datei": "Kochfeld.webp",
   "audio_datei": "Kochfeld.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Feld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Topf"
     }
   ],
   "grammatische_formen": {

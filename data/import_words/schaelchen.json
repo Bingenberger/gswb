@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schale"
+    "schale"
   ],
   "bild_datei": "Schälchen.webp",
   "audio_datei": "Schälchen.mp3",
@@ -57,16 +57,8 @@
       "target_lemma": "Schale"
     },
     {
-      "relation_type": "word_family",
+      "relation_type": "word_field",
       "target_lemma": "Schüssel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teller"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tasse"
     },
     {
       "relation_type": "synonym",

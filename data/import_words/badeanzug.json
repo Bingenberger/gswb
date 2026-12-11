@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "bad",
-    "anzug"
+    "zieh"
   ],
   "bild_datei": "Badeanzug.webp",
   "audio_datei": "Badeanzug.mp3",
@@ -36,7 +36,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "bad"
+      "target_lemma": "Bad"
     },
     {
       "relation_type": "word_family",
@@ -49,10 +49,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Badehose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schwimmbad"
     }
   ],
   "grammatische_formen": {

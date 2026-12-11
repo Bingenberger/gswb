@@ -8,10 +8,7 @@
   "rechtschreibkategorien": [
     "Merkwort mit Dehnungs-h"
   ],
-  "wortfamilie_basen": [
-    "sie",
-    "ihr"
-  ],
+  "wortfamilie_basen": [],
   "bild_datei": "ihre.webp",
   "audio_datei": "ihre.mp3",
   "uebersetzungen": [
@@ -34,20 +31,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "ihr"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "sie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sein"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "meine"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "seine"
     }
   ],
   "grammatische_formen": {},

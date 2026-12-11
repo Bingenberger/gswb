@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stellen",
-    "stücken"
+    "stell",
+    "stück"
   ],
   "bild_datei": "Ausstellungsstück.webp",
   "audio_datei": "Ausstellungsstück.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stück"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Museum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vitrine"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Exponat"
     }
   ],
   "fehlschreibungen": [

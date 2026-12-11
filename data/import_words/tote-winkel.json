@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "tot",
-    "Winkel"
+    "winkel"
   ],
   "bild_datei": "Tote Winkel.webp",
   "audio_datei": "Tote Winkel.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Winkel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sicherheit"
     },
     {
       "relation_type": "synonym",

@@ -10,8 +10,8 @@
   ],
   "wortfamilie_basen": [
     "alt",
-    "Stein",
-    "Zeit"
+    "stein",
+    "zeit"
   ],
   "bild_datei": "Altsteinzeit.webp",
   "audio_datei": "Altsteinzeit.mp3",
@@ -35,16 +35,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Steinzeit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Urgeschichte"
+      "relation_type": "word_family",
+      "target_lemma": "alt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Höhlenmensch"
+      "relation_type": "word_family",
+      "target_lemma": "Zeit"
     }
   ],
   "grammatische_formen": {

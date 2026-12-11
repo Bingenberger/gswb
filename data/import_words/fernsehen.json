@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "fern",
-    "sehen"
+    "seh"
   ],
   "bild_datei": "Fernsehen.webp",
   "audio_datei": "Fernsehen.mp3",
@@ -42,12 +42,8 @@
       "target_lemma": "sehen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fernbedienung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sendung"
+      "relation_type": "word_family",
+      "target_lemma": "Fernseher"
     },
     {
       "relation_type": "synonym",

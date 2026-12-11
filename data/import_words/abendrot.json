@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Abend",
+    "abend",
     "rot"
   ],
   "bild_datei": "Abendrot.webp",
@@ -44,14 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Sonnenuntergang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Himmel"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Abendglut"
     }
   ],
   "grammatische_formen": {

@@ -34,31 +34,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "hol"
+      "target_lemma": "abholen"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Abholung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "bringen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "nehmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tragen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bringen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "suchen"
     }
   ],
   "grammatische_formen": {

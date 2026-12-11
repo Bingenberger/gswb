@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Stund"
+    "stunde"
   ],
   "bild_datei": "Stunde.webp",
   "audio_datei": "Stunde.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schulstunde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Minute"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Uhr"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tour"
+    "tour"
   ],
   "bild_datei": "Tourismus.webp",
   "audio_datei": "Tourismus.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tour"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Urlaub"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
     },
     {
       "relation_type": "synonym",

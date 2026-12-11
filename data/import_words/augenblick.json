@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Auge",
-    "Blick"
+    "auge",
+    "blick"
   ],
   "bild_datei": "Augenblick.webp",
   "audio_datei": "Augenblick.mp3",
@@ -43,24 +43,12 @@
       "target_lemma": "Blick"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Moment"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Sekunde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeit"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Moment"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Pause"
+      "relation_type": "synonym",
+      "target_lemma": "Moment"
     }
   ],
   "grammatische_formen": {

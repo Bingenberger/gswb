@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Stachel"
+    "stachel"
   ],
   "bild_datei": "Stachel.webp",
   "audio_datei": "Stachel.mp3",
@@ -42,11 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Biene"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Igel"
+      "target_lemma": "Dorn"
     },
     {
       "relation_type": "synonym",

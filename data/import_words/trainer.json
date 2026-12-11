@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "trainieren",
-    "Training"
+    "train"
   ],
   "bild_datei": "Trainer.webp",
   "audio_datei": "Trainer.mp3",
@@ -63,18 +62,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Coach"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mannschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
     }
   ],
   "fehlschreibungen": [

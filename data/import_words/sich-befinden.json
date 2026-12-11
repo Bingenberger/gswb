@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "finden"
+    "find"
   ],
   "bild_datei": "sich befinden.webp",
   "audio_datei": "sich befinden.mp3",
@@ -41,11 +41,11 @@
       "target_lemma": "befinden"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "sein"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "liegen"
     },
     {
@@ -53,8 +53,8 @@
       "target_lemma": "stehen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "hängen"
+      "relation_type": "synonym",
+      "target_lemma": "sein"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kiste"
+    "kiste"
   ],
   "bild_datei": "Kiste.webp",
   "audio_datei": "Kiste.mp3",
@@ -60,12 +60,8 @@
       "target_lemma": "Obstkiste"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Kasten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Box"
     },
     {
       "relation_type": "word_field",
@@ -73,11 +69,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Behälter"
+      "target_lemma": "Truhe"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Truhe"
+      "relation_type": "synonym",
+      "target_lemma": "Kasten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Box"
     }
   ],
   "fehlschreibungen": [

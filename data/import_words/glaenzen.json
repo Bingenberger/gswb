@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Glanz"
+    "glanz"
   ],
   "bild_datei": "glänzen.webp",
   "audio_datei": "glänzen.mp3",
@@ -41,12 +41,8 @@
       "target_lemma": "glänzend"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "leuchten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "strahlen"
     },
     {
       "relation_type": "word_field",
@@ -57,8 +53,12 @@
       "target_lemma": "schimmern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "blitzen"
+      "relation_type": "synonym",
+      "target_lemma": "strahlen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schimmern"
     }
   ],
   "grammatische_formen": {

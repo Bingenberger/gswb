@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Fink"
+    "fink"
   ],
   "bild_datei": "Fink.webp",
   "audio_datei": "Fink.mp3",
@@ -35,22 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Buchfink"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Gimpel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Singvogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spatz"
     }
   ],
   "grammatische_formen": {

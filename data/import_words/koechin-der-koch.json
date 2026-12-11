@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Koch",
-    "köch"
+    "koch"
   ],
   "bild_datei": "Köchin / der Koch.webp",
   "audio_datei": "Köchin / der Koch.mp3",
@@ -42,16 +41,8 @@
       "target_lemma": "Küche"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Restaurant"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rezept"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mahlzeit"
+      "relation_type": "word_family",
+      "target_lemma": "Koch"
     }
   ],
   "grammatische_formen": {

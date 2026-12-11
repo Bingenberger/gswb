@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Bescheid",
-    "sagen"
+    "scheid",
+    "sag"
   ],
   "bild_datei": "Bescheid sagen.webp",
   "audio_datei": "Bescheid sagen.mp3",
@@ -35,24 +35,28 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "mitteilen"
+      "relation_type": "word_family",
+      "target_lemma": "Bescheid"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "informieren"
+      "relation_type": "word_family",
+      "target_lemma": "sagen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "erklären"
+      "target_lemma": "melden"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "berichten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "fragen"
+      "relation_type": "synonym",
+      "target_lemma": "mitteilen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "informieren"
     }
   ],
   "grammatische_formen": {

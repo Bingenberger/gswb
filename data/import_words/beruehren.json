@@ -41,24 +41,20 @@
       "target_lemma": "Berührung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "anfassen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "antasten"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "fühlen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "greifen"
+      "target_lemma": "tasten"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "streicheln"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "anfassen"
     }
   ],
   "grammatische_formen": {

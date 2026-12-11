@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "trüg",
-    "Trug"
+    "trüg"
   ],
   "bild_datei": "Betrüger.webp",
   "audio_datei": "Betrüger.mp3",
@@ -61,24 +60,12 @@
       "target_lemma": "Betrug"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Schwindler"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Lügner"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Dieb"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Strafe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lüge"
+      "relation_type": "synonym",
+      "target_lemma": "Schwindler"
     }
   ],
   "fehlschreibungen": [

@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "kaputt",
-    "gehen"
+    "geh"
   ],
   "bild_datei": "kaputtgehen.webp",
   "audio_datei": "kaputtgehen.mp3",
@@ -43,20 +43,12 @@
       "target_lemma": "gehen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "zerbrechen"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "sich verabschieden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reparieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beschädigen"
+      "target_lemma": "zerbrechen"
     }
   ],
   "grammatische_formen": {

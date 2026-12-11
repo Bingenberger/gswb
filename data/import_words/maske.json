@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Mask-"
+    "maske"
   ],
   "bild_datei": "Maske.webp",
   "audio_datei": "Maske.mp3",
@@ -65,15 +65,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Kostüm"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Verkleidung"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Karneval"
+      "target_lemma": "Kostüm"
     },
     {
       "relation_type": "synonym",

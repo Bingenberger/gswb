@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stufe",
+    "stufe",
     "weise"
   ],
   "bild_datei": "stufenweise.webp",
@@ -42,20 +42,20 @@
       "target_lemma": "stufenlos"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "allmählich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schrittweise"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "schrittweise"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "allmählich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "langsam"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nacheinander"
     }
   ],
   "grammatische_formen": {},

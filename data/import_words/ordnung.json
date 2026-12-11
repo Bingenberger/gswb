@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "ordnen",
-    "Ord"
+    "ordn"
   ],
   "bild_datei": "Ordnung.webp",
   "audio_datei": "Ordnung.mp3",
@@ -59,22 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "ordentlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Sauberkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufräumen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sauberkeit"
     }
   ],
   "fehlschreibungen": [

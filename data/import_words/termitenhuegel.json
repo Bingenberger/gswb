@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Termite",
-    "Hügel"
+    "termite",
+    "hügel"
   ],
   "bild_datei": "Termitenhügel.webp",
   "audio_datei": "Termitenhügel.mp3",
@@ -48,10 +48,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Nest"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
     }
   ],
   "grammatische_formen": {

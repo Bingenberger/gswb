@@ -36,7 +36,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Regen"
+    "regen"
   ],
   "beziehungen": [
     {
@@ -54,10 +54,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "hageln"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "prasseln"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Behagen"
+    "behag"
   ],
   "bild_datei": "behaglich.webp",
   "audio_datei": "behaglich.mp3",
@@ -42,24 +42,16 @@
       "target_lemma": "Behagen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "gemütlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wohl"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "gemütlich"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "geborgen"
+      "target_lemma": "angenehm"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "entspannt"
+      "relation_type": "synonym",
+      "target_lemma": "gemütlich"
     }
   ],
   "fehlschreibungen": [

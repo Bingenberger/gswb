@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "richten"
+    "richt"
   ],
   "bild_datei": "errichten.webp",
   "audio_datei": "errichten.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "Errichtung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "bauen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "bauen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "aufbauen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebäude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baustelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "konstruieren"
     }
   ],
   "grammatische_formen": {

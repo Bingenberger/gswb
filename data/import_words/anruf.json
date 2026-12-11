@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "ruf",
-    "rufen"
+    "ruf"
   ],
   "bild_datei": "Anruf.webp",
   "audio_datei": "Anruf.mp3",
@@ -62,20 +61,12 @@
       "target_lemma": "Ruf"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Telefonanruf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Telefon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachricht"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Gespräch"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Telefonanruf"
     }
   ],
   "fehlschreibungen": [

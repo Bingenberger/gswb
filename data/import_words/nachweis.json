@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "weis",
-    "nach"
+    "weis"
   ],
   "bild_datei": "Nachweis.webp",
   "audio_datei": "Nachweis.mp3",
@@ -42,24 +41,12 @@
       "target_lemma": "Beweis"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Beweis"
+      "relation_type": "word_field",
+      "target_lemma": "Beleg"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Beleg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeugnis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Urkunde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dokument"
     }
   ],
   "grammatische_formen": {

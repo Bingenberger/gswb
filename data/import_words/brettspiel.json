@@ -11,8 +11,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Brett",
-    "Spiel"
+    "brett",
+    "spiel"
   ],
   "bild_datei": "Brettspiel.webp",
   "audio_datei": "Brettspiel.mp3",
@@ -61,14 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Brett"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Würfelspiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kartenspiel"
     },
     {
       "relation_type": "synonym",

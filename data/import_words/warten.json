@@ -75,16 +75,12 @@
       "target_lemma": "Wartezimmer"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "abwarten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "stehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ausharren"
+      "relation_type": "synonym",
+      "target_lemma": "abwarten"
     }
   ]
 }

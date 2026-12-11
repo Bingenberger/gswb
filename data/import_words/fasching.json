@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "fasching"
+  ],
   "bild_datei": "Fasching.webp",
   "audio_datei": "Fasching.mp3",
   "uebersetzungen": [
@@ -31,24 +33,20 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "Fest"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Feier"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Karneval"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Fastnacht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kostüm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkleidung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umzug"
     }
   ],
   "grammatische_formen": {

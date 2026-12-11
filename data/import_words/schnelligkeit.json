@@ -61,24 +61,20 @@
       "target_lemma": "schnellen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Tempo"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Geschwindigkeit"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Tempo"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Flinkheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kraft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausdauer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
     }
   ],
   "fehlschreibungen": [

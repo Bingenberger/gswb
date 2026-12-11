@@ -10,7 +10,6 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Mitteil",
     "mittel"
   ],
   "bild_datei": "übermitteln.webp",
@@ -36,11 +35,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "mitteilen"
+      "target_lemma": "vermitteln"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Mitteilung"
+      "relation_type": "word_field",
+      "target_lemma": "schicken"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "senden"
     },
     {
       "relation_type": "synonym",
@@ -49,18 +52,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "weiterleiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachricht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schicken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kommunizieren"
     }
   ],
   "grammatische_formen": {

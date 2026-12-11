@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "räum"
+    "raum"
   ],
   "bild_datei": "aufgeräumt.webp",
   "audio_datei": "aufgeräumt.mp3",
@@ -53,24 +53,12 @@
       "target_lemma": "Raum"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ordentlich"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "sauber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "putzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ordnung"
+      "target_lemma": "ordentlich"
     }
   ]
 }

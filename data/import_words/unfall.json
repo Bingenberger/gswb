@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "fall",
-    "fallen"
+    "fall"
   ],
   "bild_datei": "Unfall.webp",
   "audio_datei": "Unfall.mp3",
@@ -62,20 +61,16 @@
       "target_lemma": "Zufall"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "Unglück"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "Missgeschick"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Verletzung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenwagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erste Hilfe"
+      "relation_type": "synonym",
+      "target_lemma": "Missgeschick"
     }
   ],
   "fehlschreibungen": [

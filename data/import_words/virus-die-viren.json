@@ -28,22 +28,9 @@
     }
   },
   "wortfamilie_basen": [
-    "vir"
+    "virus"
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bakterium"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Infektion"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Firus",
     "Wirous",

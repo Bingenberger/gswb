@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "leit"
+    "leiter"
   ],
   "bild_datei": "Leiter.webp",
   "audio_datei": "Leiter.mp3",
@@ -31,28 +31,7 @@
       "translation": "سُلَّم"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "leiten"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Leiterin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sprosse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Treppe"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Stufenleiter"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Leiter",

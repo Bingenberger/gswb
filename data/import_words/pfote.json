@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Pfote"
+    "pfote"
   ],
   "bild_datei": "Pfote.webp",
   "audio_datei": "Pfote.mp3",
@@ -33,16 +33,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Kralle"
+      "relation_type": "word_family",
+      "target_lemma": "Pfötchen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fell"
+      "relation_type": "word_family",
+      "target_lemma": "Pfotenabdruck"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schnauze"
+      "relation_type": "synonym",
+      "target_lemma": "Tatze"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Raum",
-    "räum"
+    "raum"
   ],
   "bild_datei": "einräumen.webp",
   "audio_datei": "einräumen.mp3",
@@ -47,12 +46,8 @@
       "target_lemma": "aufräumen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "verstauen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufräumen"
+      "relation_type": "word_field",
+      "target_lemma": "ordnen"
     },
     {
       "relation_type": "word_field",
@@ -60,11 +55,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "ordnen"
+      "target_lemma": "wegräumen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "wegräumen"
+      "relation_type": "synonym",
+      "target_lemma": "verstauen"
     }
   ],
   "grammatische_formen": {

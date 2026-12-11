@@ -41,24 +41,20 @@
       "target_lemma": "gemeint"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "denken"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "glauben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "denken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "glauben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fragen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "antworten"
     }
   ],
   "grammatische_formen": {

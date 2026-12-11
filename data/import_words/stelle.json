@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stell",
-    "Stelle"
+    "stell"
   ],
   "bild_datei": "Stelle.webp",
   "audio_datei": "Stelle.mp3",
@@ -46,24 +45,20 @@
       "target_lemma": "verstellen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Ort"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Platz"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Ort"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Platz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Punkt"
     }
   ],
   "grammatische_formen": {

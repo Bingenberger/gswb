@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "vergessen",
-    "Vergesslichkeit"
+    "vergess"
   ],
   "bild_datei": "vergessen.webp",
   "audio_datei": "vergessen.mp3",
@@ -41,22 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Vergesslichkeit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "nicht mehr wissen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erinnern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "merken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verlieren"
     }
   ],
   "grammatische_formen": {

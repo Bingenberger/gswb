@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "treffen",
-    "Punkt"
+    "treff",
+    "punkt"
   ],
   "bild_datei": "Treffpunkt.webp",
   "audio_datei": "Treffpunkt.mp3",
@@ -64,18 +64,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Verabredungsort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verabredung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zusammenkunft"
     }
   ],
   "fehlschreibungen": [

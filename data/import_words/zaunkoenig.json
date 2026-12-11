@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "König",
-    "Zaun"
+    "zaun",
+    "könig"
   ],
   "bild_datei": "Zaunkönig.webp",
   "audio_datei": "Zaunkönig.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zaun"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Singvogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rotkehlchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meise"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Strom",
-    "Fall"
+    "strom",
+    "fall"
   ],
   "bild_datei": "Stromausfall.webp",
   "audio_datei": "Stromausfall.mp3",
@@ -60,14 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Fall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Steckdose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kerze"
     },
     {
       "relation_type": "synonym",

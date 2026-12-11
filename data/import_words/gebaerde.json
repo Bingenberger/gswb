@@ -10,7 +10,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "gebärd"
+    "gebärde"
   ],
   "bild_datei": "Gebärde.webp",
   "audio_datei": "Gebärde.mp3",
@@ -61,7 +61,7 @@
       "target_lemma": "Gebärdensprache"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Geste"
     },
     {
@@ -69,12 +69,8 @@
       "target_lemma": "Zeichen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Mimik"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sprache"
+      "relation_type": "synonym",
+      "target_lemma": "Geste"
     }
   ],
   "fehlschreibungen": [

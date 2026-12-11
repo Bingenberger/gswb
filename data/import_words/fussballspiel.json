@@ -12,9 +12,9 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Fuß",
-    "Ball",
-    "Spiel"
+    "fuß",
+    "ball",
+    "spiel"
   ],
   "bild_datei": "Fußballspiel.webp",
   "audio_datei": "Fußballspiel.mp3",
@@ -48,18 +48,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Spiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mannschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stadion"
     },
     {
       "relation_type": "synonym",

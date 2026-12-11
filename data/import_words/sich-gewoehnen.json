@@ -9,7 +9,6 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "wohn",
     "gewohn"
   ],
   "bild_datei": "sich gewöhnen.webp",
@@ -35,15 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "die Gewohnheit"
+      "target_lemma": "Gewohnheit"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "gewohnt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sich eingewöhnen"
     },
     {
       "relation_type": "word_field",
@@ -52,6 +47,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "vertraut werden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sich eingewöhnen"
     }
   ],
   "grammatische_formen": {

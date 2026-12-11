@@ -31,24 +31,20 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "da"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "drüben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "da"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "drüben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nah"
     }
   ],
   "grammatische_formen": {},

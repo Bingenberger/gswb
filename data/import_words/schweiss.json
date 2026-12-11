@@ -9,8 +9,7 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "schwitz",
-    "schweiß"
+    "schwitz"
   ],
   "bild_datei": "Schweiß.webp",
   "audio_datei": "Schweiß.mp3",
@@ -40,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "verschwitzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Körper"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Transpiration"
     }
   ],
   "grammatische_formen": {

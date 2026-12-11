@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "schlaf",
-    "schläf"
+    "schlaf"
   ],
   "bild_datei": "Schläfer.webp",
   "audio_datei": "Schläfer.mp3",
@@ -40,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schlaf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bett"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nacht"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Langschläfer"
     }
   ],
   "grammatische_formen": {

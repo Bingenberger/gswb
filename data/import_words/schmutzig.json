@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schmutz"
+    "schmutz"
   ],
   "bild_datei": "schmutzig.webp",
   "audio_datei": "schmutzig.mp3",
@@ -48,24 +48,16 @@
       "target_lemma": "verschmutzen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "dreckig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "dreckig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "verdreckt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sauber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "waschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fleck"
     }
   ],
   "fehlschreibungen": [

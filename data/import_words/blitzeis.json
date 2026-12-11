@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Blitz",
-    "Eis"
+    "blitz",
+    "eis"
   ],
   "bild_datei": "Blitzeis.webp",
   "audio_datei": "Blitzeis.mp3",
@@ -62,16 +62,8 @@
       "target_lemma": "Eis"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Glatteis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frost"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winterglätte"
     }
   ],
   "fehlschreibungen": [

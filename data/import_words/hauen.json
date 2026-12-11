@@ -33,32 +33,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Hau"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Hauerei"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schlagen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "boxen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "kämpfen"
+      "target_lemma": "boxen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "treffen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "stoßen"
+      "relation_type": "synonym",
+      "target_lemma": "schlagen"
     }
   ],
   "grammatische_formen": {

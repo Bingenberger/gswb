@@ -41,24 +41,16 @@
       "target_lemma": "ärgerlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Wut"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Zorn"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "Verdruss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefühl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Streit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trauer"
+      "target_lemma": "Wut"
     }
   ],
   "grammatische_formen": {

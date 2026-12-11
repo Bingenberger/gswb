@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Defekt"
+    "defekt"
   ],
   "bild_datei": "defekt.webp",
   "audio_datei": "defekt.mp3",
@@ -33,16 +33,12 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "kaputt"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "kaputt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kaputt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reparieren"
     }
   ],
   "grammatische_formen": {

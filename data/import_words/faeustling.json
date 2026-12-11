@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Faust"
+    "faust"
   ],
   "bild_datei": "Fäustling.webp",
   "audio_datei": "Fäustling.mp3",
@@ -36,22 +36,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Faust"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Fäuste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handschuh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mütze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schal"
     },
     {
       "relation_type": "synonym",

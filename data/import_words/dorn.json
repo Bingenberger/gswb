@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Dorn"
+    "dorn"
   ],
   "bild_datei": "Dorn.webp",
   "audio_datei": "Dorn.mp3",
@@ -39,10 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Dornenbusch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rose"
     },
     {
       "relation_type": "word_field",

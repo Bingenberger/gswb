@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Herz"
+    "herz"
   ],
   "bild_datei": "herzlich.webp",
   "audio_datei": "herzlich.mp3",
@@ -42,12 +42,8 @@
       "target_lemma": "herzlos"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "freundlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "warmherzig"
     },
     {
       "relation_type": "word_field",
@@ -58,8 +54,12 @@
       "target_lemma": "nett"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "offen"
+      "relation_type": "synonym",
+      "target_lemma": "freundlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "warmherzig"
     }
   ],
   "grammatische_formen": {

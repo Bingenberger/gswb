@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "klappen",
-    "zusammen"
+    "klapp"
   ],
   "bild_datei": "zusammenklappen.webp",
   "audio_datei": "zusammenklappen.mp3",
@@ -43,24 +42,20 @@
       "target_lemma": "aufklappen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "falten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schließen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "falten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "einfalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "falten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufklappen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schließen"
     }
   ],
   "grammatische_formen": {

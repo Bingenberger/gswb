@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kompost"
+    "kompost"
   ],
   "bild_datei": "Kompost.webp",
   "audio_datei": "Kompost.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Komposthaufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dünger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Dünger"
     }
   ],
   "grammatische_formen": {

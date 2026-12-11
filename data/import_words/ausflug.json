@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "fliegen",
-    "Flug"
+    "flieg"
   ],
   "bild_datei": "Ausflug.webp",
   "audio_datei": "Ausflug.mp3",
@@ -62,24 +61,16 @@
       "target_lemma": "Flug"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Ausfahrt"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Reise"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Klassenfahrt"
+      "target_lemma": "Fahrt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Urlaub"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
+      "relation_type": "synonym",
+      "target_lemma": "Reise"
     }
   ],
   "fehlschreibungen": [

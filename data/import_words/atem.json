@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "atem"
+    "atm"
   ],
   "bild_datei": "Atem.webp",
   "audio_datei": "Atem.mp3",
@@ -38,18 +38,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Atemzug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lunge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Luft"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Atemzug"
     }
   ],

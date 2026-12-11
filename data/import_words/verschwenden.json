@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Verschwendung",
-    "Verschwender"
+    "verschwend"
   ],
   "bild_datei": "verschwenden.webp",
   "audio_datei": "verschwenden.mp3",
@@ -42,16 +41,16 @@
       "target_lemma": "Verschwender"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "vergeuden"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "sparen"
+      "target_lemma": "verbrauchen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "verbrauchen"
+      "relation_type": "synonym",
+      "target_lemma": "vergeuden"
     }
   ],
   "grammatische_formen": {

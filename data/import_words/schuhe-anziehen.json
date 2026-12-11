@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "zieh",
-    "Schuh"
+    "schuh",
+    "zieh"
   ],
   "bild_datei": "Schuhe anziehen.webp",
   "audio_datei": "Schuhe anziehen.mp3",
@@ -43,20 +43,12 @@
       "target_lemma": "Schuh"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Schuhe anlegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jacke anziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schuhe ausziehen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "ankleiden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Schuhe anlegen"
     }
   ],
   "grammatische_formen": {

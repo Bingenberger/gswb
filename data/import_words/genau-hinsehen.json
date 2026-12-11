@@ -9,9 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "seh",
-    "sicht",
-    "schau"
+    "genau",
+    "seh"
   ],
   "bild_datei": "genau hinsehen.webp",
   "audio_datei": "genau hinsehen.mp3",
@@ -40,7 +39,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "hinsehen"
+      "target_lemma": "genau"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "beobachten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "prüfen"
     },
     {
       "relation_type": "synonym",
@@ -49,18 +56,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "beobachten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "untersuchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entdecken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "prüfen"
     }
   ],
   "grammatische_formen": {

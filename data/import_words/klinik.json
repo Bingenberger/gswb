@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Klinik"
+    "klinik"
   ],
   "bild_datei": "Klinik.webp",
   "audio_datei": "Klinik.mp3",
@@ -32,18 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Notaufnahme"
-    },
     {
       "relation_type": "synonym",
       "target_lemma": "Krankenhaus"

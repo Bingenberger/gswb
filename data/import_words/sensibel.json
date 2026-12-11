@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Sensibilität",
     "sensibel"
   ],
   "bild_datei": "sensibel.webp",
@@ -34,12 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "empfindlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "feinfühlig"
+      "relation_type": "word_family",
+      "target_lemma": "Sensibilität"
     },
     {
       "relation_type": "word_field",
@@ -50,8 +45,12 @@
       "target_lemma": "mitfühlend"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Sensibilität"
+      "relation_type": "synonym",
+      "target_lemma": "empfindlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "feinfühlig"
     }
   ],
   "grammatische_formen": {

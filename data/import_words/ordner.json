@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "ordnen",
-    "Ordnung"
+    "ordn"
   ],
   "bild_datei": "Ordner.webp",
   "audio_datei": "Ordner.mp3",
@@ -48,10 +47,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Hefter"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Hefter"
     }
   ],

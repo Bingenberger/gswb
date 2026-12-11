@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Gier",
-    "neu"
+    "neu",
+    "gier"
   ],
   "bild_datei": "neugierig.webp",
   "audio_datei": "neugierig.mp3",
@@ -44,16 +44,16 @@
       "target_lemma": "Neugierde"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wissbegierig"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "aufmerksam"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "interessiert"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "wissbegierig"
     }
   ],
   "grammatische_formen": {

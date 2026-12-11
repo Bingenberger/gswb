@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "schnupp"
+    "schnupper"
   ],
   "bild_datei": "schnuppern.webp",
   "audio_datei": "schnuppern.mp3",
@@ -60,8 +60,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Schnupper"
+      "relation_type": "word_field",
+      "target_lemma": "riechen"
     },
     {
       "relation_type": "synonym",
@@ -70,18 +70,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "schnüffeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nase"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geruch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hund"
     }
   ],
   "fehlschreibungen": [

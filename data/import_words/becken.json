@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "becken"
+  ],
   "bild_datei": "Becken.webp",
   "audio_datei": "Becken.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "حوض"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schwimmbad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Waschbecken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pool"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Becken",

@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Merkwort mit doppeltem Vokal"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "püree"
+  ],
   "bild_datei": "Püree.webp",
   "audio_datei": "Püree.mp3",
   "uebersetzungen": [
@@ -31,8 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Kartoffeln"
+      "relation_type": "word_family",
+      "target_lemma": "pürieren"
     },
     {
       "relation_type": "word_field",

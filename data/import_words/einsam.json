@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Einsamkeit",
-    "sam"
+    "ein"
   ],
   "bild_datei": "einsam.webp",
   "audio_datei": "einsam.mp3",
@@ -38,16 +37,16 @@
       "target_lemma": "Einsamkeit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "allein"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "traurig"
+      "target_lemma": "verlassen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "verlassen"
+      "relation_type": "synonym",
+      "target_lemma": "allein"
     }
   ],
   "grammatische_formen": {

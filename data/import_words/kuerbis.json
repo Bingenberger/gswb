@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kürbis"
+    "kürbis"
   ],
   "bild_datei": "Kürbis.webp",
   "audio_datei": "Kürbis.mp3",
@@ -31,20 +31,7 @@
       "translation": "قرع"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemüse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herbst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Laterne"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Kürbis",

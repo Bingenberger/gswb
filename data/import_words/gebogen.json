@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "biegen"
+    "bieg"
   ],
   "bild_datei": "gebogen.webp",
   "audio_datei": "gebogen.mp3",
@@ -41,16 +41,12 @@
       "target_lemma": "Bogen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "krümmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "falten"
+      "relation_type": "synonym",
+      "target_lemma": "gekrümmt"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "gekrümmt"
+      "target_lemma": "krumm"
     }
   ],
   "grammatische_formen": {

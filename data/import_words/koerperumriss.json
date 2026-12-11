@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Körper",
-    "Riss"
+    "körper",
+    "reiß"
   ],
   "bild_datei": "Körperumriss.webp",
   "audio_datei": "Körperumriss.mp3",
@@ -40,19 +40,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Riss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Silhouette"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Umriss"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Körpersilhouette"
     }
   ],
   "grammatische_formen": {

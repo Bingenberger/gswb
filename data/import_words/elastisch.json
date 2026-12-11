@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Elastik"
+    "elastik"
   ],
   "bild_datei": "elastisch.webp",
   "audio_datei": "elastisch.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Elastizität"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "dehnbar"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "biegsam"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "dehnbar"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "biegsam"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gummiband"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "flexibel"
     }
   ],
   "grammatische_formen": {

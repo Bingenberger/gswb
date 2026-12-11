@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Tücht"
+    "tüchtig"
   ],
   "bild_datei": "tüchtig.webp",
   "audio_datei": "tüchtig.mp3",
@@ -43,20 +43,16 @@
       "target_lemma": "Tüchtigkeit"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "fleißig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "fleißig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "geschickt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ordentlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zuverlässig"
     }
   ],
   "fehlschreibungen": [

@@ -41,14 +41,6 @@
       "target_lemma": "Verbindung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "verknüpft"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zusammengehängt"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "verknoten"
     },
@@ -57,8 +49,12 @@
       "target_lemma": "zusammenfügen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "verbinden"
+      "relation_type": "synonym",
+      "target_lemma": "verknüpft"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "zusammengehängt"
     }
   ],
   "grammatische_formen": {

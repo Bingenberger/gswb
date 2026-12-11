@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Risiko"
+    "riskier"
   ],
   "bild_datei": "riskieren.webp",
   "audio_datei": "riskieren.mp3",
@@ -68,24 +68,16 @@
       "target_lemma": "riskant"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "wagen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "wagen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "aufs Spiel setzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefahr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mut"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
     }
   ],
   "fehlschreibungen": [

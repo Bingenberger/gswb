@@ -41,16 +41,16 @@
       "target_lemma": "erneuern"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "modern"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "frisch"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "alt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "modern"
+      "relation_type": "synonym",
+      "target_lemma": "frisch"
     }
   ],
   "grammatische_formen": {

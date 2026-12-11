@@ -8,10 +8,7 @@
   "rechtschreibkategorien": [
     "Merkwort mit Dehnungs-h"
   ],
-  "wortfamilie_basen": [
-    "sie",
-    "ihr"
-  ],
+  "wortfamilie_basen": [],
   "bild_datei": "ihnen.webp",
   "audio_datei": "ihnen.mp3",
   "uebersetzungen": [
@@ -32,24 +29,7 @@
       "translation": "لهم / لكم (رسمي)"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "sie"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "ihr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "du"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wir"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {},
   "fehlschreibungen": [
     "inen",

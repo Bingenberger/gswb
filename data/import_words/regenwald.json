@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Wald",
-    "Regen"
+    "wald",
+    "regen"
   ],
   "bild_datei": "Regenwald.webp",
   "audio_datei": "Regenwald.mp3",
@@ -63,15 +63,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Dschungel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baum"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Urwald"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Dschungel"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Rauch"
+    "rauch"
   ],
   "bild_datei": "rauchen.webp",
   "audio_datei": "rauchen.mp3",
@@ -42,11 +42,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "brennen"
+      "target_lemma": "qualmen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "qualmen"
+      "target_lemma": "dampfen"
     },
     {
       "relation_type": "synonym",

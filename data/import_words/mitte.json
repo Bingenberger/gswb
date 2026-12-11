@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "mitt"
+    "mitte"
   ],
   "beziehungen": [
     {
@@ -37,27 +37,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "mittelmäßig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Zentrum"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Mittelpunkt"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Rand"
+      "target_lemma": "Zentrum"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ecke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hälfte"
+      "relation_type": "synonym",
+      "target_lemma": "Zentrum"
     }
   ],
   "fehlschreibungen": [

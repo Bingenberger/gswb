@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Glück"
+    "glück"
   ],
   "bild_datei": "Unglück.webp",
   "audio_datei": "Unglück.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "unglücklich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Missgeschick"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Pech"
+      "relation_type": "word_field",
+      "target_lemma": "Unfall"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Katastrophe"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gefahr"
+      "relation_type": "synonym",
+      "target_lemma": "Missgeschick"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Unfall"
+      "relation_type": "synonym",
+      "target_lemma": "Pech"
     }
   ],
   "grammatische_formen": {

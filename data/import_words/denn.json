@@ -31,20 +31,12 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "weil"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "weil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "und"
     }
   ],
   "grammatische_formen": {},

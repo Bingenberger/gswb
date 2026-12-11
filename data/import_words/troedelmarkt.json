@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Trödel",
-    "Markt"
+    "trödel",
+    "markt"
   ],
   "bild_datei": "Trödelmarkt.webp",
   "audio_datei": "Trödelmarkt.mp3",
@@ -61,10 +61,6 @@
       "target_lemma": "Markt"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Flohmarkt"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Flohmarkt"
     },
@@ -75,6 +71,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Basar"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Flohmarkt"
     }
   ],
   "fehlschreibungen": [

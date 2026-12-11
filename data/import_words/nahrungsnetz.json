@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Nahrung",
-    "Netz"
+    "nähr",
+    "netz"
   ],
   "bild_datei": "Nahrungsnetz.webp",
   "audio_datei": "Nahrungsnetz.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Netz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nahrungskette"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ökosystem"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lebewesen"
     }
   ],
   "grammatische_formen": {

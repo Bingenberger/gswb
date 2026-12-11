@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "handeln",
-    "Hand"
+    "handel"
   ],
   "bild_datei": "Handlung.webp",
   "audio_datei": "Handlung.mp3",
@@ -62,20 +61,16 @@
       "target_lemma": "Händler"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Tat"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Geschichte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Ereignis"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Tat"
     }
   ],
   "fehlschreibungen": [

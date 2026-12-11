@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hof",
-    "Hund"
+    "hof",
+    "hund"
   ],
   "bild_datei": "Hofhund.webp",
   "audio_datei": "Hofhund.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wachhund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
     },
     {
       "relation_type": "synonym",

@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Boot",
-    "Mann"
+    "boot",
+    "mann"
   ],
   "bild_datei": "Bootsmann.webp",
   "audio_datei": "Bootsmann.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Matrose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kapitän"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiff"
     }
   ],
   "fehlschreibungen": [

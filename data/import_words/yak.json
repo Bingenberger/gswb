@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "yak"
+  ],
   "bild_datei": "Yak.webp",
   "audio_datei": "Yak.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "ياك"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Büffel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tibet"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Yak",

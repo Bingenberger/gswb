@@ -11,8 +11,8 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "fahrt",
-    "Straße"
+    "fahr",
+    "straße"
   ],
   "bild_datei": "Vorfahrtstraße.webp",
   "audio_datei": "Vorfahrtstraße.mp3",
@@ -37,23 +37,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "fahrt"
+      "target_lemma": "Vorfahrt"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkehrszeichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kreuzung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nebenstraße"
     }
   ],
   "grammatische_formen": {

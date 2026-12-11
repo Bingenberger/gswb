@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "trag",
-    "träg"
+    "trag"
   ],
   "bild_datei": "Auftrag.webp",
   "audio_datei": "Auftrag.mp3",
@@ -47,24 +46,20 @@
       "target_lemma": "beauftragen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Aufgabe"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Befehl"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Aufgabe"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Anweisung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hausaufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Projekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Befehl"
     }
   ],
   "grammatische_formen": {

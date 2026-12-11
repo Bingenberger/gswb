@@ -60,24 +60,20 @@
       "target_lemma": "Informatik"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Nachricht"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Auskunft"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Auskunft"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Nachricht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wissen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachricht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erklärung"
     }
   ],
   "fehlschreibungen": [

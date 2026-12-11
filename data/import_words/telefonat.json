@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Telefon"
+    "telefon"
   ],
   "beziehungen": [
     {
@@ -40,20 +40,16 @@
       "target_lemma": "telefonieren"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Gespräch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handy"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Anruf"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Nachricht"
+      "target_lemma": "Gespräch"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Gespräch"
     }
   ],
   "fehlschreibungen": [

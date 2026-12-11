@@ -39,15 +39,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Passung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "geeignet"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "richtig"
+      "target_lemma": "anpassen"
     },
     {
       "relation_type": "word_field",
@@ -56,6 +48,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "stimmig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "geeignet"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "richtig"
     }
   ],
   "grammatische_formen": {

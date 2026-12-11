@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "geh",
-    "Bett"
+    "bett"
   ],
   "bild_datei": "ins Bett gehen.webp",
   "audio_datei": "ins Bett gehen.mp3",
@@ -42,24 +42,16 @@
       "target_lemma": "Bett"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schlafen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "schlafen gehen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "sich hinlegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schlafen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufwachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "träumen"
     }
   ],
   "grammatische_formen": {

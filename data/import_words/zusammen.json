@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "zusammen",
-    "sam"
+    "zusammen"
   ],
   "bild_datei": "zusammen.webp",
   "audio_datei": "zusammen.mp3",
@@ -35,10 +34,6 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "gemeinsam"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "Zusammenhalt"
     },
@@ -48,6 +43,10 @@
     },
     {
       "relation_type": "word_field",
+      "target_lemma": "gemeinsam"
+    },
+    {
+      "relation_type": "synonym",
       "target_lemma": "gemeinsam"
     }
   ],

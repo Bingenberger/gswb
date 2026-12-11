@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Weide",
-    "Land"
+    "weid",
+    "land"
   ],
   "bild_datei": "Weideland.webp",
   "audio_datei": "Weideland.mp3",
@@ -62,24 +62,12 @@
       "target_lemma": "Land"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Weide"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Wiese"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Wiese"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Tier"
+      "relation_type": "synonym",
+      "target_lemma": "Wiese"
     }
   ],
   "fehlschreibungen": [

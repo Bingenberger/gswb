@@ -10,8 +10,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "gebärden",
-    "Sprache"
+    "gebärde",
+    "sprech"
   ],
   "bild_datei": "Gebärdensprache.webp",
   "audio_datei": "Gebärdensprache.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "Sprache"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Zeichensprache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kommunikation"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Taubheit"
     }
   ],
   "grammatische_formen": {

@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "gnu"
+  ],
   "bild_datei": "Gnu.webp",
   "audio_datei": "Gnu.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "نو"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Savanne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zebra"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Büffel"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Gnu",

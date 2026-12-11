@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schule",
-    "Bus"
+    "schule",
+    "bus"
   ],
   "bild_datei": "Schulbus.webp",
   "audio_datei": "Schulbus.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haltestelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
     }
   ],
   "grammatische_formen": {

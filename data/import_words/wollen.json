@@ -34,19 +34,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Wunsch"
+      "target_lemma": "Wille"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "möchten"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "brauchen"
+      "target_lemma": "wünschen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "können"
+      "relation_type": "synonym",
+      "target_lemma": "möchten"
     }
   ],
   "grammatische_formen": {

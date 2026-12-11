@@ -9,7 +9,7 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Lachs"
+    "lachs"
   ],
   "bild_datei": "Lachs.webp",
   "audio_datei": "Lachs.mp3",
@@ -31,20 +31,7 @@
       "translation": "سلمون"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Forelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Lachs",

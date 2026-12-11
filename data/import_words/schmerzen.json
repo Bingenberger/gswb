@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schmerz"
+    "schmerz"
   ],
   "grammatische_formen": {
     "infinitiv": "schmerzen",
@@ -74,24 +74,12 @@
       "target_lemma": "schmerzlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "wehtun"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "brennen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verletzung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wunde"
+      "target_lemma": "wehtun"
     }
   ]
 }

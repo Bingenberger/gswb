@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Grund",
-    "gründen"
+    "grund"
   ],
   "bild_datei": "begründen.webp",
   "audio_datei": "begründen.mp3",
@@ -46,24 +45,20 @@
       "target_lemma": "grundlos"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "argumentieren"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "beweisen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "erklären"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "rechtfertigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "argumentieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "überzeugen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beweisen"
     }
   ],
   "grammatische_formen": {

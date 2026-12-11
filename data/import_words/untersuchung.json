@@ -60,20 +60,12 @@
       "target_lemma": "untersuchen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Prüfung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesundheit"
+      "relation_type": "synonym",
+      "target_lemma": "Prüfung"
     }
   ],
   "fehlschreibungen": [

@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "spannen",
-    "Spannung"
+    "spann"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -67,24 +66,20 @@
       "target_lemma": "Spannung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Stress"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Aufregung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Nervosität"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Aufregung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stress"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Angst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entspannung"
     }
   ],
   "bild_datei": "Anspannung.webp",

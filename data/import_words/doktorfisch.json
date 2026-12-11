@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Fisch"
+    "doktor",
+    "fisch"
   ],
   "bild_datei": "Doktorfisch.webp",
   "audio_datei": "Doktorfisch.mp3",
@@ -34,19 +35,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Doktor"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Fisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Korallenriff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meeresfisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Clownfisch"
     }
   ],
   "grammatische_formen": {

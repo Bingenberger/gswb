@@ -46,24 +46,16 @@
       "target_lemma": "Nutzer"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Gebrauch"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Verwendung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Gebrauch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erlaubnis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verbrauch"
     }
   ],
   "grammatische_formen": {

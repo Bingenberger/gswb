@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "ling",
-    "gelung"
+    "geling"
   ],
   "bild_datei": "gelingen.webp",
   "audio_datei": "gelingen.mp3",
@@ -38,24 +37,20 @@
       "target_lemma": "gelungen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "misslingen"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "klappen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schaffen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "versuchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "üben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erreichen"
+      "relation_type": "synonym",
+      "target_lemma": "klappen"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "setzen",
-    "sitzen"
+    "setz"
   ],
   "bild_datei": "sich hinsetzen.webp",
   "audio_datei": "sich hinsetzen.mp3",
@@ -39,24 +38,8 @@
       "target_lemma": "setzen"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "sitzen"
-    },
-    {
       "relation_type": "synonym",
       "target_lemma": "sich niederlassen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufstehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sich hinlegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stehen"
     }
   ],
   "grammatische_formen": {

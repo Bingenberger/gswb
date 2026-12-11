@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Wasser"
+    "wasser"
   ],
   "bild_datei": "Gewässer.webp",
   "audio_datei": "Gewässer.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "wässrig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "See"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fluss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bach"
     }
   ],
   "grammatische_formen": {

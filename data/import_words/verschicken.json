@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schick",
-    "schicken"
+    "schick"
   ],
   "bild_datei": "verschicken.webp",
   "audio_datei": "verschicken.mp3",
@@ -40,27 +39,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Schickung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "senden"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "abschicken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Paket"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Post"
     }
   ],
   "grammatische_formen": {

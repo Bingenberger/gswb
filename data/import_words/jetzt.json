@@ -33,20 +33,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "nun"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "sofort"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "heute"
+      "target_lemma": "gleich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "gleich"
+      "relation_type": "synonym",
+      "target_lemma": "nun"
     }
   ],
   "grammatische_formen": {},

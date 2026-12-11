@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Bot"
+    "bote"
   ],
   "bild_datei": "Botschaft.webp",
   "audio_datei": "Botschaft.mp3",
@@ -61,24 +61,20 @@
       "target_lemma": "Botin"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "Botschafter"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Nachricht"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Nachricht"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Meldung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Telegramm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesandtschaft"
     }
   ],
   "fehlschreibungen": [

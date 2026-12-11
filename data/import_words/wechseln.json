@@ -68,20 +68,20 @@
       "target_lemma": "Wechselgeld"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "tauschen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "austauschen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "ändern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "umziehen"
+      "relation_type": "synonym",
+      "target_lemma": "tauschen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "austauschen"
     }
   ],
   "fehlschreibungen": [

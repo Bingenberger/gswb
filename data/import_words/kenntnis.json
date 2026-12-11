@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "kennen",
-    "Kenn"
+    "kenn"
   ],
   "bild_datei": "Kenntnis.webp",
   "audio_datei": "Kenntnis.mp3",
@@ -62,16 +61,16 @@
       "target_lemma": "erkennen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Wissen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Fähigkeit"
+      "target_lemma": "Erfahrung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Erfahrung"
+      "relation_type": "synonym",
+      "target_lemma": "Wissen"
     }
   ],
   "fehlschreibungen": [

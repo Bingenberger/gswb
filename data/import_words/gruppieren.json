@@ -10,7 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Gruppe"
+    "gruppe"
   ],
   "bild_datei": "gruppieren.webp",
   "audio_datei": "gruppieren.mp3",
@@ -69,24 +69,24 @@
       "target_lemma": "Gruppierung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "ordnen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "sortieren"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "einteilen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "sortieren"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "einteilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ordnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zusammenstellen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zuordnen"
     }
   ],
   "fehlschreibungen": [

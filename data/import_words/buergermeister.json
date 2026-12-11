@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Bürger",
-    "Meister"
+    "bürger",
+    "meister"
   ],
   "bild_datei": "Bürgermeister.webp",
   "audio_datei": "Bürgermeister.mp3",
@@ -59,14 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Meister"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rathaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinde"
     },
     {
       "relation_type": "synonym",

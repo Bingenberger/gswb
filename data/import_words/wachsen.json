@@ -36,8 +36,7 @@
     }
   },
   "wortfamilie_basen": [
-    "wachs",
-    "wuchs"
+    "wachs"
   ],
   "fehlschreibungen": [
     "waxen",
@@ -80,20 +79,12 @@
       "target_lemma": "gewachsen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "gedeihen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "blühen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "keimen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reifen"
+      "relation_type": "synonym",
+      "target_lemma": "gedeihen"
     }
   ]
 }

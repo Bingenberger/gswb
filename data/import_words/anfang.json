@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fang",
-    "fangen"
+    "fang"
   ],
   "bild_datei": "Anfang.webp",
   "audio_datei": "Anfang.mp3",
@@ -48,14 +47,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Start"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ende"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mitte"
     }
   ],
   "grammatische_formen": {

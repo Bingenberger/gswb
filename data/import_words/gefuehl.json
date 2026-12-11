@@ -64,20 +64,12 @@
       "target_lemma": "gefühlvoll"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Empfindung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Freude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trauer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Angst"
+      "relation_type": "synonym",
+      "target_lemma": "Empfindung"
     }
   ],
   "bild_datei": "Gefühl.webp",

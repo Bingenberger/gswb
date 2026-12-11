@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "biss",
-    "beißen"
+    "beiß"
   ],
   "bild_datei": "Imbiss.webp",
   "audio_datei": "Imbiss.mp3",
@@ -59,14 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Biss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Restaurant"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pommes"
     },
     {
       "relation_type": "synonym",

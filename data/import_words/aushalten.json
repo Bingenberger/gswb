@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "halt",
-    "halten"
+    "halt"
   ],
   "bild_datei": "aushalten.webp",
   "audio_datei": "aushalten.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "Halt"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "erdulden"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ertragen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "durchhalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erdulden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "standhaft sein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tapfer sein"
     }
   ],
   "grammatische_formen": {

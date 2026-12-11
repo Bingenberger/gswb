@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "wi-fi"
+  ],
   "bild_datei": "Wi-Fi.webp",
   "audio_datei": "Wi-Fi.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "واي فاي"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Internet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Router"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Netzwerk"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Wi-Fi",

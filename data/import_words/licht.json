@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "licht",
-    "leucht"
+    "licht"
   ],
   "bild_datei": "Licht.webp",
   "audio_datei": "Licht.mp3",
@@ -62,7 +61,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Beleuchtung"
+      "target_lemma": "Lichtung"
     },
     {
       "relation_type": "synonym",
@@ -71,18 +70,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Helligkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lampe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kerze"
     }
   ],
   "fehlschreibungen": []

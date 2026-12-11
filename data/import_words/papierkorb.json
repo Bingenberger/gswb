@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Papier",
-    "Korb"
+    "papier",
+    "korb"
   ],
   "bild_datei": "Papierkorb.webp",
   "audio_datei": "Papierkorb.mp3",
@@ -42,14 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Korb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mülleimer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schreibtisch"
     },
     {
       "relation_type": "synonym",

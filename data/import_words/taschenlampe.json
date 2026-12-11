@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Lampe",
-    "Tasche"
+    "tasche",
+    "lampe"
   ],
   "bild_datei": "Taschenlampe.webp",
   "audio_datei": "Taschenlampe.mp3",
@@ -63,14 +63,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Laterne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kerze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Licht"
     }
   ],
   "fehlschreibungen": [

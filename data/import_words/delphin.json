@@ -28,24 +28,16 @@
     }
   },
   "wortfamilie_basen": [
-    "Delphin"
+    "delfin"
   ],
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Delfin"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Delphinarium"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hai"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
     }
   ],
   "fehlschreibungen": [

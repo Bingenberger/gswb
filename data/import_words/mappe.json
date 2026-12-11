@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Mappe"
+    "mappe"
   ],
   "bild_datei": "Mappe.webp",
   "audio_datei": "Mappe.mp3",
@@ -61,15 +61,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Heft"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Ordner"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Hülle"
     }
   ],
   "fehlschreibungen": [

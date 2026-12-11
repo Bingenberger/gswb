@@ -41,20 +41,20 @@
       "target_lemma": "fehlen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "fehlerfrei"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "Irrtum"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
+      "target_lemma": "Versehen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schularbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Korrektur"
+      "relation_type": "synonym",
+      "target_lemma": "Irrtum"
     }
   ],
   "grammatische_formen": {

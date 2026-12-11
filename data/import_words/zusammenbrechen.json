@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "brechen",
-    "zusammen"
+    "brech"
   ],
   "bild_datei": "zusammenbrechen.webp",
   "audio_datei": "zusammenbrechen.mp3",
@@ -43,24 +42,20 @@
       "target_lemma": "Zusammenbruch"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "einstürzen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "umfallen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "einstürzen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "kollabieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fallen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erschöpfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "einstürzen"
     }
   ],
   "grammatische_formen": {

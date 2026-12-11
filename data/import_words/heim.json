@@ -45,24 +45,20 @@
       "target_lemma": "heimkehren"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Zuhause"
+      "relation_type": "word_field",
+      "target_lemma": "Haus"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Wohnung"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Familie"
+      "target_lemma": "Zuhause"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wohnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haus"
+      "relation_type": "synonym",
+      "target_lemma": "Zuhause"
     }
   ],
   "grammatische_formen": {

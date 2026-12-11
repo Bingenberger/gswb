@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Burg",
-    "Herr"
+    "burg",
+    "herr"
   ],
   "bild_datei": "Burgherr.webp",
   "audio_datei": "Burgherr.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Herr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ritter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Burg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mittelalter"
     }
   ],
   "grammatische_formen": {

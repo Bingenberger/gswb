@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fall",
-    "fäll"
+    "fall"
   ],
   "bild_datei": "umfallen.webp",
   "audio_datei": "umfallen.mp3",
@@ -67,19 +66,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "der Fall"
+      "target_lemma": "Fall"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "hinfallen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "umkippen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hinfallen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stolpern"
     }
   ],
   "fehlschreibungen": [

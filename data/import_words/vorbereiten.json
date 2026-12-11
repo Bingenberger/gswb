@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bereit",
-    "vor"
+    "bereit"
   ],
   "bild_datei": "vorbereiten.webp",
   "audio_datei": "vorbereiten.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Vorbereitung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "planen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "einrichten"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "üben"
+      "target_lemma": "planen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "organisieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "lernen"
+      "relation_type": "synonym",
+      "target_lemma": "planen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "einrichten"
     }
   ],
   "grammatische_formen": {

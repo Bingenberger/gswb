@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "reichen",
-    "Reich"
+    "reich"
   ],
   "bild_datei": "erreichen.webp",
   "audio_datei": "erreichen.mp3",
@@ -42,20 +41,20 @@
       "target_lemma": "erreichbar"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "ankommen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schaffen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ankommen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "schaffen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ziel"
     }
   ],
   "grammatische_formen": {

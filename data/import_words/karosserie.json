@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Karosserie"
+    "karosserie"
   ],
   "bild_datei": "Karosserie.webp",
   "audio_datei": "Karosserie.mp3",
@@ -36,18 +36,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Karosseriebauer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Motor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kotflügel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stoßstange"
     }
   ],
   "grammatische_formen": {

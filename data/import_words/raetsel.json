@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Rätsel"
+    "rat"
   ],
   "bild_datei": "Rätsel.webp",
   "audio_datei": "Rätsel.mp3",
@@ -38,23 +38,23 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "raten"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "rätselhaft"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Denkaufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rätselspiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geheimnis"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Quiz"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Denkaufgabe"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Denkaufgabe"
     }
   ],
   "grammatische_formen": {

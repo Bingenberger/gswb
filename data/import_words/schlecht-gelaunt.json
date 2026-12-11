@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Laune",
-    "schlecht"
+    "schlecht",
+    "laune"
   ],
   "bild_datei": "schlecht gelaunt.webp",
   "audio_datei": "schlecht gelaunt.mp3",
@@ -35,16 +35,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "missmutig"
+      "relation_type": "word_family",
+      "target_lemma": "Laune"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "gereizt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gut gelaunt"
+      "relation_type": "word_family",
+      "target_lemma": "schlecht"
     },
     {
       "relation_type": "word_field",
@@ -53,6 +49,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "wütend"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "missmutig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "gereizt"
     }
   ],
   "grammatische_formen": {

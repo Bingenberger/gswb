@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Haus",
-    "Tür"
+    "haus",
+    "tür"
   ],
   "bild_datei": "Haustür.webp",
   "audio_datei": "Haustür.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tür"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fenster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klingel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlüssel"
     },
     {
       "relation_type": "synonym",

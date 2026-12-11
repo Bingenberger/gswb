@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Robbe"
+    "robbe"
   ],
   "bild_datei": "robben.webp",
   "audio_datei": "robben.mp3",
@@ -64,7 +64,7 @@
       "target_lemma": "Robbe"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "kriechen"
     },
     {
@@ -72,8 +72,8 @@
       "target_lemma": "krabbeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schleichen"
+      "relation_type": "synonym",
+      "target_lemma": "kriechen"
     }
   ],
   "fehlschreibungen": [

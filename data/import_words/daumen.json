@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Daumen"
+    "daumen"
   ],
   "bild_datei": "Daumen.webp",
   "audio_datei": "Daumen.mp3",
@@ -34,23 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "daumengroß"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Daumennagel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Finger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Faust"
     }
   ],
   "grammatische_formen": {

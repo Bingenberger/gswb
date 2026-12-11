@@ -41,20 +41,16 @@
       "target_lemma": "verdunkeln"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "finster"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Nacht"
+      "target_lemma": "düster"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schatten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hell"
+      "relation_type": "synonym",
+      "target_lemma": "finster"
     }
   ],
   "grammatische_formen": {

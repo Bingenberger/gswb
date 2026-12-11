@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "leben"
+    "leb"
   ],
   "bild_datei": "belebt.webp",
   "audio_datei": "belebt.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "beleben"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "voll"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "lebhaft"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "lebendig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "geschäftig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "laut"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "voll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "trubelig"
     }
   ],
   "grammatische_formen": {

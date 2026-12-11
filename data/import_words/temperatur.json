@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "tempera",
-    "temper"
+    "temperatur"
   ],
   "bild_datei": "Temperatur.webp",
   "audio_datei": "Temperatur.mp3",
@@ -40,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Temperaturanstieg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Thermometer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wetter"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Wärmegrad"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Eukalyptus",
-    "Baum"
+    "eukalyptus",
+    "baum"
   ],
   "bild_datei": "Eukalyptusbaum.webp",
   "audio_datei": "Eukalyptusbaum.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Baum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Koala"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenwald"
     }
   ],
   "grammatische_formen": {

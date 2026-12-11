@@ -33,12 +33,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Bravheit"
+      "relation_type": "word_field",
+      "target_lemma": "lieb"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "bravArtig"
+      "relation_type": "word_field",
+      "target_lemma": "artig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gehorsam"
     },
     {
       "relation_type": "synonym",
@@ -47,18 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "folgsam"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gehorsam"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lieb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "höflich"
     }
   ],
   "grammatische_formen": {

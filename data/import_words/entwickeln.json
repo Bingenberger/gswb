@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Entwicklung",
-    "entwickeln"
+    "wickel"
   ],
   "bild_datei": "entwickeln.webp",
   "audio_datei": "entwickeln.mp3",
@@ -36,6 +35,10 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "wickeln"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Entwicklung"
     },
     {
@@ -43,24 +46,12 @@
       "target_lemma": "Entwickler"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wachsen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verändern"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "lernen"
+      "target_lemma": "verändern"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "wachsen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verändern"
     }
   ],
   "grammatische_formen": {

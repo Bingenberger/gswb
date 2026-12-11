@@ -12,8 +12,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Eck",
-    "recht"
+    "recht",
+    "ecke"
   ],
   "bild_datei": "rechteckig.webp",
   "audio_datei": "rechteckig.mp3",
@@ -51,10 +51,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "rund"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "länglich"
     }
   ],
   "grammatische_formen": {

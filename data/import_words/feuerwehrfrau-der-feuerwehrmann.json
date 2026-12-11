@@ -11,8 +11,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Feuer",
-    "Wehr"
+    "feuer",
+    "wehr",
+    "frau"
   ],
   "bild_datei": "Feuerwehrfrau / der Feuerwehrmann.webp",
   "audio_datei": "Feuerwehrfrau / der Feuerwehrmann.mp3",
@@ -44,16 +45,8 @@
       "target_lemma": "Feuer"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Polizistin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sanitäterin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehrauto"
+      "relation_type": "word_family",
+      "target_lemma": "Feuerwehrmann"
     }
   ],
   "grammatische_formen": {

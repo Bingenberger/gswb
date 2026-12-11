@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "begegnen",
-    "Begegnung"
+    "begegn"
   ],
   "bild_datei": "begegnen.webp",
   "audio_datei": "begegnen.mp3",
@@ -40,14 +39,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "treffen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "grüßen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kennenlernen"
     }
   ],
   "grammatische_formen": {

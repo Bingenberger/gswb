@@ -11,8 +11,9 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Weg",
-    "Flasche"
+    "mehr",
+    "weg",
+    "flasche"
   ],
   "bild_datei": "Mehrwegflasche.webp",
   "audio_datei": "Mehrwegflasche.mp3",
@@ -37,23 +38,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "mehr"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Weg"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Flasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einwegflasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltschutz"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "retten",
-    "Wagen"
+    "rett",
+    "wagen"
   ],
   "bild_datei": "Rettungswagen.webp",
   "audio_datei": "Rettungswagen.mp3",
@@ -64,14 +64,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Krankenwagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sanitäter"
     },
     {
       "relation_type": "synonym",

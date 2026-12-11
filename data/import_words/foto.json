@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Foto"
+    "foto"
   ],
   "beziehungen": [
     {
@@ -40,20 +40,16 @@
       "target_lemma": "Fotograf"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Bild"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Kamera"
+      "target_lemma": "Aufnahme"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Album"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handy"
+      "relation_type": "synonym",
+      "target_lemma": "Bild"
     }
   ],
   "fehlschreibungen": [

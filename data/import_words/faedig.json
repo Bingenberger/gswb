@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Faden"
+    "faden"
   ],
   "bild_datei": "fädig.webp",
   "audio_datei": "fädig.mp3",
@@ -41,10 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "fädeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zäh"
     },
     {
       "relation_type": "word_field",

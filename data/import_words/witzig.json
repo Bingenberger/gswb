@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Witz"
+    "witz"
   ],
   "bild_datei": "witzig.webp",
   "audio_datei": "witzig.mp3",
@@ -43,24 +43,20 @@
       "target_lemma": "Witz"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "lustig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "spaßig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "lustig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "komisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lachhaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "albern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "spaßig"
     }
   ],
   "fehlschreibungen": [

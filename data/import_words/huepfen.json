@@ -37,8 +37,12 @@
       "target_lemma": "Hüpfer"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "hüpfend"
+      "relation_type": "word_field",
+      "target_lemma": "springen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "hopsen"
     },
     {
       "relation_type": "synonym",
@@ -47,18 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "hopsen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tanzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "toben"
     }
   ],
   "grammatische_formen": {

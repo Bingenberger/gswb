@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "halten",
-    "zusammen"
+    "halt"
   ],
   "bild_datei": "zusammenhalten.webp",
   "audio_datei": "zusammenhalten.mp3",
@@ -43,24 +42,16 @@
       "target_lemma": "Zusammenhalt"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "zusammenstehen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "füreinander da sein"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "helfen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
+      "target_lemma": "unterstützen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "unterstützen"
+      "relation_type": "synonym",
+      "target_lemma": "zusammenstehen"
     }
   ],
   "grammatische_formen": {

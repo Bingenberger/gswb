@@ -39,23 +39,19 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "vertragen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Abkommen"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "Vereinbarung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Vereinbarung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unterschrift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesetz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abkommen"
     }
   ],
   "grammatische_formen": {

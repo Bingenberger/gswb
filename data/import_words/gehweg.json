@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "gehen",
-    "Weg"
+    "geh",
+    "weg"
   ],
   "bild_datei": "Gehweg.webp",
   "audio_datei": "Gehweg.mp3",
@@ -52,7 +52,24 @@
       "translation": "رصيف"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "gehen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Weg"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fußweg"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Bürgersteig"
+    }
+  ],
   "fehlschreibungen": [
     "Gehweeg",
     "Geehweg",

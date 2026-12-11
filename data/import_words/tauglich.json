@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "taugen"
+    "taug"
   ],
   "bild_datei": "tauglich.webp",
   "audio_datei": "tauglich.mp3",
@@ -42,20 +42,20 @@
       "target_lemma": "Tauglichkeit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "geeignet"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "passend"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "brauchbar"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "nützlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "geeignet"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "passend"
     }
   ],
   "grammatische_formen": {

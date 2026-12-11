@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Futter"
+    "futter"
   ],
   "bild_datei": "füttern.webp",
   "audio_datei": "füttern.mp3",
@@ -74,20 +74,8 @@
       "target_lemma": "Fütterung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ernähren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nahrung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "pflegen"
     }
   ]
 }

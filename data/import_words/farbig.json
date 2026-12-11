@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Farbe"
+    "farbe"
   ],
   "bild_datei": "farbig.webp",
   "audio_datei": "farbig.mp3",
@@ -42,20 +42,12 @@
       "target_lemma": "färben"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "bunt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Malen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenbogen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Buntstift"
+      "relation_type": "synonym",
+      "target_lemma": "bunt"
     }
   ],
   "grammatische_formen": {

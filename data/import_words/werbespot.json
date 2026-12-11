@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "werb",
-    "Werbung"
+    "spot"
   ],
   "bild_datei": "Werbespot.webp",
   "audio_datei": "Werbespot.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "werben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reklame"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fernsehen"
     },
     {
       "relation_type": "synonym",

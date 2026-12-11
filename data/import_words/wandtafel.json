@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Wand",
-    "Tafel"
+    "wand",
+    "tafel"
   ],
   "bild_datei": "Wandtafel.webp",
   "audio_datei": "Wandtafel.mp3",
@@ -41,22 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tafel"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Tafel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kreide"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klassenzimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schwamm"
     }
   ],
   "grammatische_formen": {

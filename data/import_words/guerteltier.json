@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Gürtel",
-    "Tier"
+    "gürtel",
+    "tier"
   ],
   "bild_datei": "Gürteltier.webp",
   "audio_datei": "Gürteltier.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Panzer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schildkröte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Säugetier"
     }
   ],
   "fehlschreibungen": [

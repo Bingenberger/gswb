@@ -11,8 +11,8 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Erde",
-    "Beere"
+    "erde",
+    "beere"
   ],
   "bild_datei": "Erdbeere.webp",
   "audio_datei": "Erdbeere.mp3",
@@ -63,16 +63,8 @@
       "target_lemma": "Beere"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Himbeere"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blaubeere"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Obst"
     }
   ],
   "fehlschreibungen": [

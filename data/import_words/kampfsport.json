@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kampf",
-    "Sport"
+    "kampf",
+    "sport"
   ],
   "bild_datei": "Kampfsport.webp",
   "audio_datei": "Kampfsport.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Sport"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Karate"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Judo"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Training"
     }
   ],
   "fehlschreibungen": [

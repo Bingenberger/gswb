@@ -34,11 +34,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Blödheit"
+      "target_lemma": "Blödsinn"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "blödeln"
+      "relation_type": "word_field",
+      "target_lemma": "dumm"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "doof"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "albern"
     },
     {
       "relation_type": "synonym",
@@ -47,14 +55,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "doof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "albern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "töricht"
     }
   ],
   "grammatische_formen": {

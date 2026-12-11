@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Elektro",
-    "Auto"
+    "elektro",
+    "auto"
   ],
   "bild_datei": "E-Auto.webp",
   "audio_datei": "E-Auto.mp3",
@@ -35,23 +35,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Elektro"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Auto"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Elektrobus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ladesäule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Batterie"
     }
   ],
   "grammatische_formen": {

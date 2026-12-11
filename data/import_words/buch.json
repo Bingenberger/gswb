@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Buch"
+    "buch"
   ],
   "bild_datei": "Buch.webp",
   "audio_datei": "Buch.mp3",
@@ -34,31 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "buchen"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Bücherei"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Bücherregal"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Werk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bibliothek"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Seite"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lesen"
     }
   ],
   "grammatische_formen": {

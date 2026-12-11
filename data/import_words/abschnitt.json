@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schnitt",
-    "schneiden"
+    "schneid"
   ],
   "bild_datei": "Abschnitt.webp",
   "audio_datei": "Abschnitt.mp3",
@@ -62,24 +61,16 @@
       "target_lemma": "Schnitt"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Teil"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Teil"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Stück"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Text"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kapitel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Absatz"
     }
   ],
   "fehlschreibungen": [

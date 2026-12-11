@@ -10,7 +10,8 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "näh"
+    "näh",
+    "maschine"
   ],
   "bild_datei": "Nähmaschine.webp",
   "audio_datei": "Nähmaschine.mp3",
@@ -61,16 +62,8 @@
       "target_lemma": "Nähnadel"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Faden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stoff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nadel"
+      "relation_type": "word_family",
+      "target_lemma": "Maschine"
     }
   ],
   "fehlschreibungen": [

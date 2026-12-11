@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Rück",
-    "Seite"
+    "rück",
+    "seite"
   ],
   "bild_datei": "Rückseite.webp",
   "audio_datei": "Rückseite.mp3",
@@ -40,23 +40,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "rück"
+      "target_lemma": "Rücken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Kehrseite"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vorderseite"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Seite"
     }
   ],
   "grammatische_formen": {

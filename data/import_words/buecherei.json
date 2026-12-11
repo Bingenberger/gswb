@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Buch"
+    "buch"
   ],
   "bild_datei": "Bücherei.webp",
   "audio_datei": "Bücherei.mp3",
@@ -57,23 +57,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Bücher"
+      "target_lemma": "Bücherregal"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Bibliothek"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Buch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lesen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausleihe"
     }
   ],
   "fehlschreibungen": [

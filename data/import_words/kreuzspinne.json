@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kreuz",
-    "Spinn"
+    "kreuz",
+    "spinn"
   ],
   "bild_datei": "Kreuzspinne.webp",
   "audio_datei": "Kreuzspinne.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kreuz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spinnennetz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
     }
   ],
   "fehlschreibungen": [

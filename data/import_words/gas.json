@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Gas"
+    "gas"
   ],
   "bild_datei": "Gas.webp",
   "audio_datei": "Gas.mp3",
@@ -42,15 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Luft"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Dampf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rauch"
     }
   ],
   "grammatische_formen": {

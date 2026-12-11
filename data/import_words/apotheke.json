@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Apotheke"
+    "apotheke"
   ],
   "bild_datei": "Apotheke.webp",
   "audio_datei": "Apotheke.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Apothekerin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Medikament"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
     }
   ],
   "grammatische_formen": {

@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "yoga"
+  ],
   "bild_datei": "Yoga.webp",
   "audio_datei": "Yoga.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "يوغا"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meditation"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entspannung"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Yoga",

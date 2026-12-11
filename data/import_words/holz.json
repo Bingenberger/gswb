@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Holz"
+    "holz"
   ],
   "bild_datei": "Holz.webp",
   "audio_datei": "Holz.mp3",
@@ -43,22 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Holzkohle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ast"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Holzwerk"
     }
   ],
   "grammatische_formen": {

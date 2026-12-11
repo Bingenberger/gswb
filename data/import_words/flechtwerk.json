@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "flechten",
-    "Werk"
+    "flecht",
+    "werk"
   ],
   "bild_datei": "Flechtwerk.webp",
   "audio_datei": "Flechtwerk.mp3",
@@ -42,16 +42,8 @@
       "target_lemma": "Geflecht"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Korb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zaun"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Geflecht"
+      "relation_type": "word_family",
+      "target_lemma": "Werk"
     }
   ],
   "grammatische_formen": {

@@ -60,20 +60,12 @@
       "target_lemma": "Raub"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Dieb"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Burg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ritter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Märchen"
+      "relation_type": "synonym",
+      "target_lemma": "Dieb"
     }
   ],
   "fehlschreibungen": [

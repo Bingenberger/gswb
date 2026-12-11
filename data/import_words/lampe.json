@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "lamp"
+    "lampe"
   ],
   "bild_datei": "Lampe.webp",
   "audio_datei": "Lampe.mp3",
@@ -34,23 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Laterne"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Lampenschirm"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Licht"
+      "relation_type": "word_family",
+      "target_lemma": "Lämpchen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Kerze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schalter"
+      "target_lemma": "Leuchte"
     },
     {
       "relation_type": "synonym",

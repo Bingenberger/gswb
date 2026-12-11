@@ -34,19 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Freude"
+      "target_lemma": "fröhlich"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "fröhlich"
+      "target_lemma": "Frohsinn"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "glücklich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "fröhlich"
+      "relation_type": "word_family",
+      "target_lemma": "Fröhlichkeit"
     },
     {
       "relation_type": "word_field",
@@ -54,11 +50,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "traurig"
+      "target_lemma": "glücklich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "zufrieden"
+      "relation_type": "synonym",
+      "target_lemma": "glücklich"
     }
   ],
   "grammatische_formen": {

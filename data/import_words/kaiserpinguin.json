@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Pinguin",
-    "Kaiser"
+    "kaiser",
+    "pinguin"
   ],
   "bild_datei": "Kaiserpinguin.webp",
   "audio_datei": "Kaiserpinguin.mp3",
@@ -38,16 +38,8 @@
       "target_lemma": "Pinguin"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Antarktis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eisbär"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Seevogel"
+      "relation_type": "word_family",
+      "target_lemma": "Kaiser"
     }
   ],
   "grammatische_formen": {

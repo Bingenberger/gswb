@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Zigarette"
+    "zigarette"
   ],
   "bild_datei": "Zigarette.webp",
   "audio_datei": "Zigarette.mp3",
@@ -31,20 +31,7 @@
       "translation": "سيجارة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tabak"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rauchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zigarillo"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Zigarette",

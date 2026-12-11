@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zauber"
+    "zauber"
   ],
   "bild_datei": "zauberhaft.webp",
   "audio_datei": "zauberhaft.mp3",
@@ -41,20 +41,16 @@
       "target_lemma": "zaubern"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schön"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "wunderschön"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "märchenhaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Magie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Märchen"
     }
   ],
   "grammatische_formen": {

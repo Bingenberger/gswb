@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Grund",
-    "legen"
+    "grund",
+    "leg"
   ],
   "bild_datei": "Grundlage.webp",
   "audio_datei": "Grundlage.mp3",
@@ -43,7 +43,7 @@
       "target_lemma": "legen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Basis"
     },
     {
@@ -51,8 +51,8 @@
       "target_lemma": "Fundament"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Anfang"
+      "relation_type": "synonym",
+      "target_lemma": "Basis"
     }
   ],
   "grammatische_formen": {

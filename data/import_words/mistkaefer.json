@@ -10,8 +10,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Mist",
-    "Käfer"
+    "mist",
+    "käfer"
   ],
   "bild_datei": "Mistkäfer.webp",
   "audio_datei": "Mistkäfer.mp3",
@@ -36,19 +36,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Mist"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Käfer"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Dungkäfer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Käfer"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sprech",
-    "sprach"
+    "sprech"
   ],
   "bild_datei": "aussprechen.webp",
   "audio_datei": "aussprechen.mp3",
@@ -73,24 +72,12 @@
       "target_lemma": "besprechen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "sagen"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "betonen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vorlesen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "flüstern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rufen"
+      "target_lemma": "sagen"
     }
   ],
   "fehlschreibungen": [

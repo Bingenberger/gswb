@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Reiher",
-    "grau"
+    "grau",
+    "reiher"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -52,19 +52,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "grau"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Reiher"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Storch"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Fischreiher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kormoran"
     }
   ],
   "fehlschreibungen": [

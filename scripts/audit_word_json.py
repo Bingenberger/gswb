@@ -38,6 +38,10 @@ VOWELS = "aeiouäöüy"
 CHECK_DESCRIPTIONS = {
     # technisch
     "datei_lemma_abweichung": "Dateiname passt nicht zum Lemma (weder exakt noch als Slug)",
+    "word_field_wortart": "Wortfeld-Ziel hat eine andere Wortart (Wortfeld = gleiche Wortart, aehnliche Bedeutung)",
+    "synonym_wortart": "Synonym hat eine andere Wortart",
+    "wortfeld_und_familie": "Ziel steht zugleich in Wortfeld und Wortfamilie",
+    "basis_nicht_klein": "Wortfamilien-Basis nicht kleingeschrieben (Konvention: Wortstamm klein)",
     "fremdzeichen": "Kyrillische/griechische Doppelgaenger, weiche Trennstriche oder unsichtbare Zeichen",
     "strategie_behauptet_h": "Strategie spricht von (stummem/Dehnungs-)h, das Wort hat aber kein Vokal+h",
     "strategie_behauptet_doppelvokal": "Strategie spricht von doppeltem Vokal, das Wort hat aber kein aa/ee/oo",
@@ -408,6 +412,33 @@ def main():
                 results["fehlschreibung_nur_umschrift"].append(
                     {"datei": path.name, "lemma": payload.get("lemma"), "detail": str(m)}
                 )
+    pos_index = {
+        norm(payload.get("lemma", "")): payload.get("wortart")
+        for _, payload, error in entries
+        if not error
+    }
+    for path, payload, error in entries:
+        if error:
+            continue
+        own_pos = payload.get("wortart")
+        family_targets = set()
+        for rel in payload.get("beziehungen") or []:
+            target = rel.get("target_lemma", "")
+            target_pos = pos_index.get(norm(target))
+            if rel.get("relation_type") == "word_family":
+                family_targets.add(norm(target))
+            if rel.get("relation_type") in {"word_field", "synonym"} and target_pos and target_pos != own_pos:
+                results[f"{rel['relation_type']}_wortart"].append(
+                    {"datei": path.name, "lemma": payload.get("lemma"), "detail": f"{target} ({target_pos} statt {own_pos})"}
+                )
+        for rel in payload.get("beziehungen") or []:
+            if rel.get("relation_type") == "word_field" and norm(rel.get("target_lemma", "")) in family_targets:
+                results["wortfeld_und_familie"].append(
+                    {"datei": path.name, "lemma": payload.get("lemma"), "detail": rel.get("target_lemma")}
+                )
+        for base in payload.get("wortfamilie_basen") or []:
+            if base != base.lower():
+                results["basis_nicht_klein"].append({"datei": path.name, "lemma": payload.get("lemma"), "detail": base})
     for lemma, files in lemma_index.items():
         if len(files) > 1:
             results["lemma_doppelt"].append({"lemma": lemma, "detail": ", ".join(files)})

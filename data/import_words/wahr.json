@@ -41,24 +41,20 @@
       "target_lemma": "wahrhaftig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "richtig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "korrekt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "ehrlich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "falsch"
+      "relation_type": "synonym",
+      "target_lemma": "richtig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Lüge"
+      "relation_type": "synonym",
+      "target_lemma": "korrekt"
     }
   ],
   "grammatische_formen": {

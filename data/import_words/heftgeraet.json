@@ -10,8 +10,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Heft",
-    "Gerät"
+    "heft",
+    "gerät"
   ],
   "bild_datei": "Heftgerät.webp",
   "audio_datei": "Heftgerät.mp3",
@@ -62,20 +62,12 @@
       "target_lemma": "Heftklammer"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "Gerät"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Tacker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Locher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schere"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klebeband"
     }
   ],
   "fehlschreibungen": [

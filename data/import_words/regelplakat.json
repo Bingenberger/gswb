@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Regel",
-    "Plakat"
+    "regel",
+    "plakat"
   ],
   "bild_datei": "Regelplakat.webp",
   "audio_datei": "Regelplakat.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Plakat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klassenregeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aushang"
     },
     {
       "relation_type": "synonym",

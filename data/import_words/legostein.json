@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stein"
+    "lego",
+    "stein"
   ],
   "bild_datei": "Legostein.webp",
   "audio_datei": "Legostein.mp3",
@@ -56,16 +57,12 @@
       "target_lemma": "Stein"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
+      "target_lemma": "Lego"
+    },
+    {
+      "relation_type": "synonym",
       "target_lemma": "Baustein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spielzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bausatz"
     }
   ],
   "fehlschreibungen": [

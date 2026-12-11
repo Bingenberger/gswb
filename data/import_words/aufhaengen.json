@@ -10,9 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "hängen",
-    "Hänger",
-    "Aufhängung"
+    "häng"
   ],
   "bild_datei": "aufhängen.webp",
   "audio_datei": "aufhängen.mp3",
@@ -44,20 +42,12 @@
       "target_lemma": "Aufhängung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "einhängen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "befestigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "aufhaken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufstellen"
+      "relation_type": "synonym",
+      "target_lemma": "einhängen"
     }
   ],
   "grammatische_formen": {

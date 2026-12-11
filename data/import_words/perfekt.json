@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Perfekt"
+    "perfekt"
   ],
   "bild_datei": "perfekt.webp",
   "audio_datei": "perfekt.mp3",
@@ -33,20 +33,16 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "toll"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "fehlerfrei"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "makellos"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "toll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "super"
     }
   ],
   "grammatische_formen": {

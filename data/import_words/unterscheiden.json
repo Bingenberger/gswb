@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "scheid",
-    "schied"
+    "scheid"
   ],
   "bild_datei": "unterscheiden.webp",
   "audio_datei": "unterscheiden.mp3",
@@ -42,16 +41,16 @@
       "target_lemma": "verschieden"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "auseinanderhalten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "vergleichen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "erkennen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "auseinanderhalten"
     }
   ],
   "grammatische_formen": {

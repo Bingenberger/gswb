@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Arbeit",
-    "Tisch"
+    "arbeit",
+    "tisch"
   ],
   "bild_datei": "Arbeitstisch.webp",
   "audio_datei": "Arbeitstisch.mp3",
@@ -44,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Schreibtisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
     },
     {
       "relation_type": "synonym",

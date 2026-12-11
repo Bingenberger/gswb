@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "agieren",
-    "Aktion"
+    "reagier"
   ],
   "bild_datei": "Reaktion.webp",
   "audio_datei": "Reaktion.mp3",
@@ -44,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Antwort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefühl"
     },
     {
       "relation_type": "synonym",

@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Gas",
-    "Form"
+    "gas",
+    "form"
   ],
   "bild_datei": "gasförmig.webp",
   "audio_datei": "gasförmig.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "Form"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "flüssig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fest"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dampf"
+      "relation_type": "synonym",
+      "target_lemma": "gasartig"
     }
   ],
   "grammatische_formen": {

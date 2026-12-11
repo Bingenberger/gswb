@@ -38,11 +38,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "geübt"
+      "target_lemma": "Übungsaufgabe"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Übungsaufgabe"
+      "relation_type": "word_field",
+      "target_lemma": "lernen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "trainieren"
     },
     {
       "relation_type": "synonym",
@@ -51,18 +55,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "wiederholen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lernen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
     }
   ],
   "grammatische_formen": {

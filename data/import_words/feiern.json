@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Feier"
+    "feier"
   ],
   "bild_datei": "feiern.webp",
   "audio_datei": "feiern.mp3",
@@ -41,16 +41,8 @@
       "target_lemma": "Feiertag"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "einladen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fest"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "festen"
+      "relation_type": "word_family",
+      "target_lemma": "Feierabend"
     }
   ],
   "grammatische_formen": {

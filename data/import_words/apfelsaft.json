@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Apfel",
-    "Saft"
+    "apfel",
+    "saft"
   ],
   "bild_datei": "Apfelsaft.webp",
   "audio_datei": "Apfelsaft.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Saft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Orangensaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Getränk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Traubensaft"
     }
   ],
   "fehlschreibungen": [

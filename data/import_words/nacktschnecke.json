@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "nackt",
-    "Schnecke"
+    "schnecke"
   ],
   "bild_datei": "Nacktschnecke.webp",
   "audio_datei": "Nacktschnecke.mp3",
@@ -36,14 +36,10 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Schnecke"
+      "target_lemma": "nackt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Regenwurm"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Schnecke"
     }
   ],

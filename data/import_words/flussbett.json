@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Fluss",
-    "Bett"
+    "fließ",
+    "bett"
   ],
   "bild_datei": "Flussbett.webp",
   "audio_datei": "Flussbett.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bett"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ufer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bach"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strömung"
     }
   ],
   "fehlschreibungen": [

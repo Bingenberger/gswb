@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fang",
-    "empfang"
+    "fang"
   ],
   "bild_datei": "Empfang.webp",
   "audio_datei": "Empfang.mp3",
@@ -46,12 +45,8 @@
       "target_lemma": "Begrüßung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Einladung"
-    },
-    {
       "relation_type": "synonym",
-      "target_lemma": "Willkommen"
+      "target_lemma": "Begrüßung"
     }
   ],
   "grammatische_formen": {

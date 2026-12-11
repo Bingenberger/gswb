@@ -72,14 +72,6 @@
       "target_lemma": "Spülmittel"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "abwaschen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "auswaschen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "waschen"
     },
@@ -88,8 +80,12 @@
       "target_lemma": "reinigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Geschirr"
+      "relation_type": "synonym",
+      "target_lemma": "abwaschen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "auswaschen"
     }
   ],
   "fehlschreibungen": [

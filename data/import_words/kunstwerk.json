@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kunst",
-    "Werk"
+    "kunst",
+    "werk"
   ],
   "bild_datei": "Kunstwerk.webp",
   "audio_datei": "Kunstwerk.mp3",
@@ -59,22 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Werk"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Meisterwerk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemälde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Skulptur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Museum"
     }
   ],
   "fehlschreibungen": [

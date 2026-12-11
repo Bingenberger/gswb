@@ -34,23 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "wend"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Wende"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Wendung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "umdrehen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "drehen"
     },
     {
       "relation_type": "word_field",
@@ -61,8 +49,12 @@
       "target_lemma": "umkehren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "kippen"
+      "relation_type": "synonym",
+      "target_lemma": "umdrehen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "drehen"
     }
   ],
   "grammatische_formen": {

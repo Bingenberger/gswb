@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "horch",
-    "hör"
+    "horch"
   ],
   "bild_datei": "gehorchen.webp",
   "audio_datei": "gehorchen.mp3",
@@ -69,20 +68,12 @@
       "target_lemma": "Gehorsam"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "folgen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "gehorsamkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gehorsam"
+      "relation_type": "synonym",
+      "target_lemma": "folgen"
     }
   ],
   "fehlschreibungen": [

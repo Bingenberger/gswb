@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "halten"
+    "halt"
   ],
   "bild_datei": "erhalten.webp",
   "audio_datei": "erhalten.mp3",
@@ -41,20 +41,20 @@
       "target_lemma": "Erhalt"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "bekommen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "empfangen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "bekommen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "kriegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schenken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "empfangen"
     }
   ],
   "grammatische_formen": {

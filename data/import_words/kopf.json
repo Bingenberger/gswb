@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kopf"
+    "kopf"
   ],
   "bild_datei": "Kopf.webp",
   "audio_datei": "Kopf.mp3",
@@ -43,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "kopflos"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haar"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Haupt"
     }
   ],
   "grammatische_formen": {

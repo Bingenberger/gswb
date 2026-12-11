@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "schrank",
-    "Schranke"
+    "schranke"
   ],
   "bild_datei": "Schranke.webp",
   "audio_datei": "Schranke.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Einschränkung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Barriere"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Absperrung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Barriere"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Absperrung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bahnübergang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Grenze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tor"
     }
   ],
   "grammatische_formen": {

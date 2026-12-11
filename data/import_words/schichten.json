@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Schicht"
+    "schicht"
   ],
   "bild_datei": "schichten.webp",
   "audio_datei": "schichten.mp3",
@@ -64,8 +64,8 @@
       "target_lemma": "Schicht"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "geschichtet"
+      "relation_type": "word_field",
+      "target_lemma": "stapeln"
     },
     {
       "relation_type": "synonym",
@@ -74,18 +74,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "übereinanderlegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sortieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufbauen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ordnen"
     }
   ],
   "fehlschreibungen": [

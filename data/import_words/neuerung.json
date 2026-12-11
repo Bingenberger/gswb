@@ -60,14 +60,6 @@
       "target_lemma": "erneuern"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Neuigkeit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Veränderung"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Erfindung"
     },
@@ -78,6 +70,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Fortschritt"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Veränderung"
     }
   ],
   "fehlschreibungen": [

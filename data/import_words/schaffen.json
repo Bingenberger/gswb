@@ -34,23 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Schaffung"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "geschafft"
+      "target_lemma": "erschaffen"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Schaffner"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "gelingen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "meistern"
     },
     {
       "relation_type": "word_field",
@@ -61,8 +49,12 @@
       "target_lemma": "leisten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "erschaffen"
+      "relation_type": "synonym",
+      "target_lemma": "gelingen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "meistern"
     }
   ],
   "grammatische_formen": {

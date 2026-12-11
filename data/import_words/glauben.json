@@ -68,11 +68,11 @@
       "target_lemma": "gläubig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "meinen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "denken"
     },
     {
@@ -80,12 +80,12 @@
       "target_lemma": "vertrauen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "hoffen"
+      "relation_type": "synonym",
+      "target_lemma": "meinen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "zweifeln"
+      "relation_type": "synonym",
+      "target_lemma": "denken"
     }
   ],
   "fehlschreibungen": [

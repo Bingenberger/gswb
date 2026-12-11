@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "frei",
-    "Barriere"
+    "barriere",
+    "frei"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -61,19 +61,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Barriere"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "frei"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Freiheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Inklusion"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rollstuhlrampe"
     },
     {
       "relation_type": "synonym",

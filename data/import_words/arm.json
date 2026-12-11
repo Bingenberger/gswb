@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Arm"
+    "arm"
   ],
   "bild_datei": "Arm.webp",
   "audio_datei": "Arm.mp3",
@@ -43,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Armband"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Körper"
     }
   ],
   "grammatische_formen": {

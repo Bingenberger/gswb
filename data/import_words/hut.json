@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "hut",
-    "hüt"
+    "hut"
   ],
   "bild_datei": "Hut.webp",
   "audio_datei": "Hut.mp3",
@@ -35,10 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Hüte"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Hutkrempe"
     },
     {
@@ -52,10 +47,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Kappe"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kopfbedeckung"
     }
   ],
   "grammatische_formen": {

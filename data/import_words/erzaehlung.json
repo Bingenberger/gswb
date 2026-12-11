@@ -11,7 +11,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "zähl"
+    "zahl"
   ],
   "bild_datei": "Erzählung.webp",
   "audio_datei": "Erzählung.mp3",
@@ -62,7 +62,7 @@
       "target_lemma": "Erzähler"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Geschichte"
     },
     {
@@ -70,12 +70,8 @@
       "target_lemma": "Märchen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Roman"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gedicht"
+      "relation_type": "synonym",
+      "target_lemma": "Geschichte"
     }
   ],
   "fehlschreibungen": [

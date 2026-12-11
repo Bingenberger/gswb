@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Streifen"
+    "zebra",
+    "streif"
   ],
   "bild_datei": "Zebrastreifen.webp",
   "audio_datei": "Zebrastreifen.mp3",
@@ -35,14 +36,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Streifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fußgängerweg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ampel"
     },
     {
       "relation_type": "synonym",

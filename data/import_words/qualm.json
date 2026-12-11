@@ -41,20 +41,16 @@
       "target_lemma": "qualmig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Rauch"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Feuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brand"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Dampf"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Rauch"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Nachbar"
+    "nachbar"
   ],
   "bild_datei": "Nachbar.webp",
   "audio_datei": "Nachbar.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "nachbarlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haus"
     },
     {
       "relation_type": "synonym",

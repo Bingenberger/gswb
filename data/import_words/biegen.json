@@ -38,27 +38,23 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "verbeugen"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "abbiegen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "krümmen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "falten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "drücken"
+      "target_lemma": "beugen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "formen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "krümmen"
     }
   ],
   "grammatische_formen": {

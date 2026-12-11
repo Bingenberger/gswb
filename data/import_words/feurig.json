@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Feuer"
+    "feuer"
   ],
   "bild_datei": "feurig.webp",
   "audio_datei": "feurig.mp3",
@@ -42,24 +42,24 @@
       "target_lemma": "feuern"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "heiß"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "glühend"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "brennend"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "glühend"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "brennend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "heiß"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flamme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lodernd"
     }
   ],
   "grammatische_formen": {

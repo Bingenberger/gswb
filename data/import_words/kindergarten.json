@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kind",
-    "Garten"
+    "kind",
+    "garten"
   ],
   "bild_datei": "Kindergarten.webp",
   "audio_datei": "Kindergarten.mp3",
@@ -59,14 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Garten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erzieherin"
     },
     {
       "relation_type": "synonym",

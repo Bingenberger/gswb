@@ -10,8 +10,8 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Haar",
-    "Bürste"
+    "haar",
+    "bürste"
   ],
   "bild_datei": "Haarbürste.webp",
   "audio_datei": "Haarbürste.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bürste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kamm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zahnbürste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spiegel"
     }
   ],
   "grammatische_formen": {

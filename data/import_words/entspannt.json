@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "spannen",
-    "Spannung"
+    "spann"
   ],
   "grammatische_formen": {
     "positiv": "entspannt",
@@ -55,24 +54,28 @@
       "target_lemma": "Spannung"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "entspannen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "ruhig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gelassen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "locker"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ruhig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "locker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "müde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zufrieden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gelassen"
     }
   ]
 }

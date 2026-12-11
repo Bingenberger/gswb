@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Riegel"
+    "riegel"
   ],
   "bild_datei": "riegeln.webp",
   "audio_datei": "riegeln.mp3",
@@ -45,14 +45,6 @@
       "target_lemma": "verriegeln"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "verriegeln"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verschließen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "sperren"
     },
@@ -63,6 +55,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "sichern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verschließen"
     }
   ],
   "grammatische_formen": {

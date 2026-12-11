@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "siedeln",
-    "Siedlung"
+    "siedel"
   ],
   "bild_datei": "ansiedeln.webp",
   "audio_datei": "ansiedeln.mp3",
@@ -70,20 +69,12 @@
       "target_lemma": "Siedlung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "niederlassen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ziehen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "wohnen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "einziehen"
+      "relation_type": "synonym",
+      "target_lemma": "niederlassen"
     }
   ],
   "fehlschreibungen": [

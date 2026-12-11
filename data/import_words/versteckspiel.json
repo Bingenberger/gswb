@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "versteck",
+    "steck",
     "spiel"
   ],
   "grammatische_formen": {
@@ -60,19 +60,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "versteck"
+      "target_lemma": "Versteck"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "spiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fangspiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pausenspiel"
+      "target_lemma": "Spiel"
     },
     {
       "relation_type": "synonym",

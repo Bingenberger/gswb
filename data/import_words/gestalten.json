@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Gestalt"
+    "gestalt"
   ],
   "bild_datei": "gestalten.webp",
   "audio_datei": "gestalten.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Gestaltung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "formen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "entwerfen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "entwerfen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "erschaffen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "malen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bauen"
     }
   ],
   "grammatische_formen": {

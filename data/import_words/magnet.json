@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Magnet"
+    "magnet"
   ],
   "beziehungen": [
     {
@@ -38,18 +38,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "magnetisieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eisen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kompass"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Metall"
     }
   ],
   "fehlschreibungen": [

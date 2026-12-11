@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Fuß",
-    "Druck"
+    "fuß",
+    "druck"
   ],
   "bild_datei": "Fußabdruck.webp",
   "audio_datei": "Fußabdruck.mp3",
@@ -65,14 +65,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Spur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abdruck"
     },
     {
       "relation_type": "synonym",

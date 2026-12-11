@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Apfel",
-    "Baum"
+    "apfel",
+    "baum"
   ],
   "bild_datei": "Apfelbaum.webp",
   "audio_datei": "Apfelbaum.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Baum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Obstbaum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Birnenbaum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kirschbaum"
     }
   ],
   "fehlschreibungen": [

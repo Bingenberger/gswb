@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Beutel",
-    "Tier"
+    "beutel",
+    "tier"
   ],
   "bild_datei": "Beuteltier.webp",
   "audio_datei": "Beuteltier.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Känguru"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Koala"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Säugetier"
     }
   ],
   "fehlschreibungen": [

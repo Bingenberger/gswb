@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "notier",
-    "Notiz"
+    "notier"
   ],
   "bild_datei": "notieren.webp",
   "audio_datei": "notieren.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Notizblock"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schreiben"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "aufschreiben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "aufschreiben"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "aufzeichnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schreiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "merken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "festhalten"
     }
   ],
   "grammatische_formen": {

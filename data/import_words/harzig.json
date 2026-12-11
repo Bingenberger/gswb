@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Harz"
+    "harz"
   ],
   "bild_datei": "harzig.webp",
   "audio_datei": "harzig.mp3",
@@ -43,14 +43,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "klebrig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nadelbaum"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "klebrig"
     }
   ],

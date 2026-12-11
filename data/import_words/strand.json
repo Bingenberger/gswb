@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Strand"
+    "strand"
   ],
   "beziehungen": [
     {
@@ -41,15 +41,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Meer"
+      "target_lemma": "Küste"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Sand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Welle"
+      "target_lemma": "Ufer"
     },
     {
       "relation_type": "synonym",

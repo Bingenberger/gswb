@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Kugel"
+    "kugel"
   ],
   "beziehungen": [
     {
@@ -41,14 +41,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Ball"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kreis"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Ball"
     }
   ],

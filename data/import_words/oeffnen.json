@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "offen",
-    "öffnen"
+    "offen"
   ],
   "bild_datei": "öffnen.webp",
   "audio_datei": "öffnen.mp3",
@@ -42,16 +41,16 @@
       "target_lemma": "Öffnung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "aufmachen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "schließen"
+      "target_lemma": "aufschließen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "aufschließen"
+      "relation_type": "synonym",
+      "target_lemma": "aufmachen"
     }
   ],
   "grammatische_formen": {

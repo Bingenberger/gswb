@@ -41,24 +41,20 @@
       "target_lemma": "Redner"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "sprechen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "erzählen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "flüstern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fragen"
+      "relation_type": "synonym",
+      "target_lemma": "sprechen"
     }
   ],
   "grammatische_formen": {

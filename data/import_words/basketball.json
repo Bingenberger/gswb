@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Ball"
+    "ball"
   ],
   "bild_datei": "Basketball.webp",
   "audio_datei": "Basketball.mp3",
@@ -36,18 +36,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Ball"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fußball"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Volleyball"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
     }
   ],
   "grammatische_formen": {

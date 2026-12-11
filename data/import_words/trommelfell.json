@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Trommel",
-    "Fell"
+    "trommel",
+    "fell"
   ],
   "bild_datei": "Trommelfell.webp",
   "audio_datei": "Trommelfell.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "trommeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ohr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gehör"
+      "relation_type": "word_family",
+      "target_lemma": "Fell"
     }
   ],
   "grammatische_formen": {

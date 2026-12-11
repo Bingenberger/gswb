@@ -10,8 +10,9 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Verkehr",
-    "nehmen"
+    "kehr",
+    "teil",
+    "nehm"
   ],
   "bild_datei": "Verkehrsteilnehmer.webp",
   "audio_datei": "Verkehrsteilnehmer.mp3",
@@ -60,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "nehmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fußgänger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Radfahrer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straßenverkehr"
     }
   ],
   "fehlschreibungen": [

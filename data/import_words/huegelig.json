@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hügel"
+    "hügel"
   ],
   "bild_datei": "hügelig.webp",
   "audio_datei": "hügelig.mp3",
@@ -42,20 +42,12 @@
       "target_lemma": "Hügellandschaft"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wellig"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "bergig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "flach"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Landschaft"
+      "relation_type": "synonym",
+      "target_lemma": "wellig"
     }
   ],
   "grammatische_formen": {

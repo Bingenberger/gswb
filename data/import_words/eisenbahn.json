@@ -10,8 +10,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Bahn",
-    "Eisen"
+    "eisen",
+    "bahn"
   ],
   "bild_datei": "Eisenbahn.webp",
   "audio_datei": "Eisenbahn.mp3",
@@ -36,19 +36,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Bahn"
+      "target_lemma": "Eisen"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Bahnhof"
+      "target_lemma": "Bahn"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Zug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lokomotive"
     },
     {
       "relation_type": "synonym",

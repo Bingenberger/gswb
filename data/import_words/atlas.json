@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "atlas"
+  ],
   "bild_datei": "Atlas.webp",
   "audio_datei": "Atlas.mp3",
   "uebersetzungen": [
@@ -33,14 +35,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Landkarte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Globus"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kartenwerk"
     }
   ],
   "grammatische_formen": {

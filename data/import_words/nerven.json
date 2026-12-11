@@ -10,7 +10,7 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "Nerv"
+    "nerv"
   ],
   "bild_datei": "nerven.webp",
   "audio_datei": "nerven.mp3",
@@ -42,20 +42,20 @@
       "target_lemma": "nervös"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "ärgern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "stören"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "aufregen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "belästigen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "ärgern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "stören"
     }
   ],
   "grammatische_formen": {

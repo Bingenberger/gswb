@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wanze"
+    "feuer",
+    "wanze"
   ],
   "bild_datei": "Feuerwanze.webp",
   "audio_datei": "Feuerwanze.mp3",
@@ -34,15 +35,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Feuer"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Wanze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Käfer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
     }
   ],
   "grammatische_formen": {

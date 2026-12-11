@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "stand",
-    "stehen"
+    "gegen",
+    "steh"
   ],
   "bild_datei": "Gegenstand.webp",
   "audio_datei": "Gegenstand.mp3",
@@ -58,24 +58,24 @@
       "target_lemma": "stehen"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "gegen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ding"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Sache"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Ding"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Sache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spielzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Möbel"
     }
   ],
   "fehlschreibungen": [

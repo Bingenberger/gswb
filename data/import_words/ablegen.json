@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "legen",
-    "Lage"
+    "leg"
   ],
   "bild_datei": "ablegen.webp",
   "audio_datei": "ablegen.mp3",
@@ -69,24 +68,16 @@
       "target_lemma": "Ablage"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "stellen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "hinlegen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "ausziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufhängen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufräumen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hinstellen"
     }
   ],
   "fehlschreibungen": [

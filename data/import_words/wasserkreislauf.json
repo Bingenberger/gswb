@@ -10,9 +10,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
-    "Kreis",
-    "laufen"
+    "wasser",
+    "kreis",
+    "lauf"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -68,18 +68,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kreislauf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verdunstung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Niederschlag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wolke"
     }
   ]
 }

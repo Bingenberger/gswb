@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hals",
-    "Band"
+    "hals",
+    "band"
   ],
   "bild_datei": "Halsband.webp",
   "audio_datei": "Halsband.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Band"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Leine"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hundehütte"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kragen"
     }
   ],
   "grammatische_formen": {

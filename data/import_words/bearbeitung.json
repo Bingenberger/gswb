@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Arbeit",
-    "arbeiten"
+    "arbeit"
   ],
   "bild_datei": "Bearbeitung.webp",
   "audio_datei": "Bearbeitung.mp3",
@@ -48,18 +47,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Überarbeitung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Text"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verbesserung"
     }
   ],
   "grammatische_formen": {

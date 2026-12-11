@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Wurm"
+    "wurm"
   ],
   "bild_datei": "Wurm.webp",
   "audio_datei": "Wurm.mp3",
@@ -38,19 +38,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Wurmloch"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Regenwurm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Raupe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schnecke"
     }
   ],
   "grammatische_formen": {

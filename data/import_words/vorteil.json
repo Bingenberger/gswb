@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "vor",
-    "Teil"
+    "teil"
   ],
   "bild_datei": "Vorteil.webp",
   "audio_datei": "Vorteil.mp3",
@@ -58,16 +57,12 @@
       "target_lemma": "vorteilhaft"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Nutzen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Pluspunkt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachteil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gewinn"
     }
   ],
   "fehlschreibungen": [

@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zoll",
-    "Stock"
+    "zoll",
+    "stock"
   ],
   "bild_datei": "Zollstock.webp",
   "audio_datei": "Zollstock.mp3",
@@ -58,8 +58,8 @@
       "target_lemma": "Zoll"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Gliedermaßstab"
+      "relation_type": "word_family",
+      "target_lemma": "Stock"
     },
     {
       "relation_type": "word_field",
@@ -68,10 +68,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Lineal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Messgerät"
     }
   ],
   "fehlschreibungen": [

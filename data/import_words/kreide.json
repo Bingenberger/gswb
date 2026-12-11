@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kreide"
+    "kreide"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -59,23 +59,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "kreiden"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "kreidig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Tafel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schwamm"
+      "relation_type": "word_family",
+      "target_lemma": "Kreidetafel"
     }
   ]
 }

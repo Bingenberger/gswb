@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kompost",
-    "Haufen"
+    "kompost",
+    "haufen"
   ],
   "bild_datei": "Komposthaufen.webp",
   "audio_datei": "Komposthaufen.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Haufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dünger"
     }
   ],
   "grammatische_formen": {

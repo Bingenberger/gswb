@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Riese"
+    "riese"
   ],
   "bild_datei": "riesig.webp",
   "audio_datei": "riesig.mp3",
@@ -39,24 +39,20 @@
       "target_lemma": "Riese"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "groß"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gewaltig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "riesengroß"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "gewaltig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "groß"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "winzig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gigantisch"
     }
   ],
   "grammatische_formen": {

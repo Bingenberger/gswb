@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Spargel"
+    "spargel"
   ],
   "bild_datei": "Spargel.webp",
   "audio_datei": "Spargel.mp3",
@@ -31,20 +31,7 @@
       "translation": "هليون"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemüse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Möhre"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brokkoli"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Spargel",

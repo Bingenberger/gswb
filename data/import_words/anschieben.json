@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schieben"
+    "schieb"
   ],
   "bild_datei": "anschieben.webp",
   "audio_datei": "anschieben.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "Schub"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "stoßen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "anstoßen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "anschubsen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fahren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bewegen"
     }
   ],
   "grammatische_formen": {

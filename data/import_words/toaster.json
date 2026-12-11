@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Toast"
+    "toast"
   ],
   "bild_datei": "Toaster.webp",
   "audio_datei": "Toaster.mp3",
@@ -54,18 +54,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Toast"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frühstück"
     }
   ],
   "fehlschreibungen": [

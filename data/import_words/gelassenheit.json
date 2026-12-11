@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "lassen",
-    "gelassen"
+    "lass"
   ],
   "bild_datei": "Gelassenheit.webp",
   "audio_datei": "Gelassenheit.mp3",
@@ -62,24 +61,16 @@
       "target_lemma": "gelassen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Ruhe"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Besonnenheit"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Geduld"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ausgeglichenheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stille"
+      "relation_type": "synonym",
+      "target_lemma": "Ruhe"
     }
   ],
   "fehlschreibungen": [

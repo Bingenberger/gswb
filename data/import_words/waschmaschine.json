@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "wasch",
-    "Maschine"
+    "maschine"
   ],
   "bild_datei": "Waschmaschine.webp",
   "audio_datei": "Waschmaschine.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wäsche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trockner"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Waschmittel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Waschbecken"
     }
   ],
   "fehlschreibungen": [

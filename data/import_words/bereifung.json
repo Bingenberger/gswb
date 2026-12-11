@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Reifen"
+    "reifen"
   ],
   "bild_datei": "Bereifung.webp",
   "audio_datei": "Bereifung.mp3",
@@ -58,18 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "bereifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rad"
     },
     {
       "relation_type": "synonym",

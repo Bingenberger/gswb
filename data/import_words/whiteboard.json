@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Bausteinwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "whiteboard"
+  ],
   "bild_datei": "Whiteboard.webp",
   "audio_datei": "Whiteboard.mp3",
   "uebersetzungen": [
@@ -33,14 +35,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Tafel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stift"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Weißwandtafel"
     }
   ],
   "grammatische_formen": {

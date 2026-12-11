@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "erledigen"
+    "erledig"
   ],
   "bild_datei": "erledigt.webp",
   "audio_datei": "erledigt.mp3",
@@ -35,31 +35,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "erledigen"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Erledigung"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "unerledigt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "fertigmachen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "abschließen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "arbeiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schaffen"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Trauer"
+    "trauer"
   ],
   "bild_datei": "trauern.webp",
   "audio_datei": "trauern.mp3",
@@ -41,24 +41,12 @@
       "target_lemma": "traurig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "weinen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "vermissen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "weinen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "vermissen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abschied"
+      "target_lemma": "klagen"
     }
   ],
   "grammatische_formen": {

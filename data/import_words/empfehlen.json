@@ -9,7 +9,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "fehl"
+    "empfehl"
   ],
   "bild_datei": "empfehlen.webp",
   "audio_datei": "empfehlen.mp3",
@@ -41,24 +41,24 @@
       "target_lemma": "empfehlenswert"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "raten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "vorschlagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "beraten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "raten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "vorschlagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "loben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hinweisen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beraten"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kleid"
+    "kleid"
   ],
   "bild_datei": "kleiden.webp",
   "audio_datei": "kleiden.mp3",
@@ -41,20 +41,12 @@
       "target_lemma": "Kleidung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "anziehen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "ankleiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verkleiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ausziehen"
+      "relation_type": "synonym",
+      "target_lemma": "anziehen"
     }
   ],
   "grammatische_formen": {

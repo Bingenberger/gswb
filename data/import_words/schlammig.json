@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schlamm"
+    "schlamm"
   ],
   "bild_datei": "schlammig.webp",
   "audio_datei": "schlammig.mp3",
@@ -43,24 +43,20 @@
       "target_lemma": "verschlammen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "matschig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "dreckig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "matschig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "dreckig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfütze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Matsch"
     }
   ],
   "grammatische_formen": {

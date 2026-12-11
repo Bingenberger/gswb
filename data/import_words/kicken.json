@@ -41,24 +41,20 @@
       "target_lemma": "Kicker"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schießen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "treten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "schießen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "treten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fußball"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "spielen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ball"
     }
   ],
   "grammatische_formen": {

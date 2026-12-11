@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "albatros"
+  ],
   "bild_datei": "Albatros.webp",
   "audio_datei": "Albatros.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "البتروس"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Möwe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Seevogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pinguin"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Albatros",

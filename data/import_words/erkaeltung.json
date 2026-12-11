@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "kalt",
-    "kält"
+    "kalt"
   ],
   "bild_datei": "Erkältung.webp",
   "audio_datei": "Erkältung.mp3",
@@ -62,20 +61,12 @@
       "target_lemma": "erkälten"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schnupfen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fieber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Husten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
+      "relation_type": "synonym",
+      "target_lemma": "Schnupfen"
     }
   ],
   "fehlschreibungen": [

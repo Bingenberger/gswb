@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Maschine"
+    "maschine"
   ],
   "bild_datei": "Maschine.webp",
   "audio_datei": "Maschine.mp3",
@@ -42,11 +42,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Motor"
+      "target_lemma": "Gerät"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Gerät"
+      "target_lemma": "Apparat"
     },
     {
       "relation_type": "synonym",

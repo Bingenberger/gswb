@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Platz",
-    "Regen"
+    "platz",
+    "regen"
   ],
   "bild_datei": "Platzregen.webp",
   "audio_datei": "Platzregen.mp3",
@@ -55,11 +55,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Platz"
+      "target_lemma": "platzen"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Regen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Wolkenbruch"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Regenschauer"
     },
     {
       "relation_type": "synonym",
@@ -68,18 +76,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Regenschauer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gewitter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wolkenbruch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wetter"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Schlamm"
+    "schlamm"
   ],
   "bild_datei": "Schlamm.webp",
   "audio_datei": "Schlamm.mp3",
@@ -60,20 +60,16 @@
       "target_lemma": "Schlammpfütze"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Matsch"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Erde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfütze"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Morast"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Matsch"
     }
   ],
   "fehlschreibungen": [

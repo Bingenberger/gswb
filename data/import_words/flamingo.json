@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "flamingo"
+  ],
   "bild_datei": "Flamingo.webp",
   "audio_datei": "Flamingo.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "فلامينغو"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "See"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feder"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Flamingo",

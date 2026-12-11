@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Verlängerungswort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "winzig"
+  ],
   "bild_datei": "winzig.webp",
   "audio_datei": "winzig.mp3",
   "uebersetzungen": [
@@ -31,20 +33,16 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "klein"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "klein"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "mickrig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "groß"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "winzig klein"
     }
   ],
   "grammatische_formen": {

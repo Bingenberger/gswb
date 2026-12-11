@@ -10,8 +10,8 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Wäsche",
-    "stand"
+    "wasch",
+    "steh"
   ],
   "bild_datei": "Wäscheständer.webp",
   "audio_datei": "Wäscheständer.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Ständer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Waschmaschine"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wäscheleine"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Trockengestell"
     }
   ],
   "grammatische_formen": {

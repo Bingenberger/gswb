@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Woche",
-    "Tag"
+    "woche",
+    "tag"
   ],
   "bild_datei": "Wochentag.webp",
   "audio_datei": "Wochentag.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kalender"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wochenende"
     }
   ],
   "grammatische_formen": {

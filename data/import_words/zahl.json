@@ -45,20 +45,16 @@
       "target_lemma": "Anzahl"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Nummer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rechnen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Ziffer"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Mathematik"
+      "target_lemma": "Nummer"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Nummer"
     }
   ],
   "grammatische_formen": {

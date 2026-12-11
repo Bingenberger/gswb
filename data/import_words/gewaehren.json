@@ -11,7 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "währ"
+    "gewähr"
   ],
   "bild_datei": "gewähren.webp",
   "audio_datei": "gewähren.mp3",
@@ -39,28 +39,16 @@
       "target_lemma": "Gewährung"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "bewähren"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "erlauben"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "geben"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "erlauben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schenken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zustimmen"
     }
   ],
   "grammatische_formen": {

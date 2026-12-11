@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "können"
+    "könn"
   ],
   "bild_datei": "Könner.webp",
   "audio_datei": "Könner.mp3",
@@ -37,20 +37,20 @@
       "target_lemma": "können"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Meister"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Profi"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Meister"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Experte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Talent"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fähigkeit"
     }
   ],
   "grammatische_formen": {

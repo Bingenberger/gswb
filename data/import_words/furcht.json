@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "furcht",
-    "fürcht"
+    "furcht"
   ],
   "bild_datei": "Furcht.webp",
   "audio_datei": "Furcht.mp3",
@@ -46,24 +45,20 @@
       "target_lemma": "furchtsam"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Angst"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schrecken"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Gefühl"
+      "target_lemma": "Sorge"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gefahr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mut"
+      "relation_type": "synonym",
+      "target_lemma": "Angst"
     }
   ],
   "grammatische_formen": {

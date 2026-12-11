@@ -39,27 +39,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "gesunden"
+      "target_lemma": "ungesund"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Gesundheitspflege"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Wohlbefinden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ernährung"
     }
   ],
   "grammatische_formen": {

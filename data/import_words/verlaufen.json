@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "laufen"
+    "lauf"
   ],
   "bild_datei": "verlaufen.webp",
   "audio_datei": "verlaufen.mp3",
@@ -41,20 +41,16 @@
       "target_lemma": "Läufer"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verirren"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Weg"
+      "target_lemma": "verfahren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "suchen"
+      "relation_type": "synonym",
+      "target_lemma": "verirren"
     }
   ],
   "grammatische_formen": {

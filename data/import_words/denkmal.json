@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "denk",
-    "Mal"
+    "mal"
   ],
   "bild_datei": "Denkmal.webp",
   "audio_datei": "Denkmal.mp3",
@@ -39,15 +39,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Mahnmal"
+      "target_lemma": "Mal"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gedenkstätte"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Statue"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gedenkstätte"
     },
     {
       "relation_type": "synonym",

@@ -37,24 +37,24 @@
       "target_lemma": "Knobelaufgabe"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "rätseln"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "grübeln"
+      "relation_type": "word_field",
+      "target_lemma": "nachdenken"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "würfeln"
+      "target_lemma": "rätseln"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "raten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "nachdenken"
+      "relation_type": "synonym",
+      "target_lemma": "rätseln"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "grübeln"
     }
   ],
   "grammatische_formen": {

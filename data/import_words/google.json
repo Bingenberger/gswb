@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Merkwort mit doppeltem Vokal"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "google"
+  ],
   "bild_datei": "Google.webp",
   "audio_datei": "Google.mp3",
   "uebersetzungen": [
@@ -31,16 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Internet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Suchmaschine"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
+      "relation_type": "word_family",
+      "target_lemma": "googeln"
     }
   ],
   "grammatische_formen": {

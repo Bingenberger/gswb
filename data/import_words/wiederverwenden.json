@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "wenden",
-    "wend"
+    "wend",
+    "wieder"
   ],
   "bild_datei": "wiederverwenden.webp",
   "audio_datei": "wiederverwenden.mp3",
@@ -42,20 +42,12 @@
       "target_lemma": "Wiederverwendung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wiederverwerten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "recyceln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltschutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sparen"
+      "relation_type": "synonym",
+      "target_lemma": "wiederverwerten"
     }
   ],
   "grammatische_formen": {

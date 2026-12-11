@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "retten"
+    "rett"
   ],
   "bild_datei": "Retter.webp",
   "audio_datei": "Retter.mp3",
@@ -61,20 +61,12 @@
       "target_lemma": "Rettung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Helfer"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Held"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Notarzt"
+      "relation_type": "synonym",
+      "target_lemma": "Helfer"
     }
   ],
   "fehlschreibungen": [

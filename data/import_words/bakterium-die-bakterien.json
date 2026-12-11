@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Bakterium"
+    "bakterium"
   ],
   "bild_datei": "Bakterium / die Bakterien.webp",
   "audio_datei": "Bakterium / die Bakterien.mp3",
@@ -31,20 +31,7 @@
       "translation": "بكتيريا"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Virus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mikrobe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankheitserreger"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Bakterium",

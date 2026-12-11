@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Gas",
-    "artig"
+    "gas",
+    "art"
   ],
   "bild_datei": "gasartig.webp",
   "audio_datei": "gasartig.mp3",
@@ -39,12 +39,16 @@
       "target_lemma": "Gas"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "flüssig"
+      "relation_type": "word_family",
+      "target_lemma": "Art"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "fest"
+      "target_lemma": "gasförmig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "gasförmig"
     }
   ],
   "grammatische_formen": {

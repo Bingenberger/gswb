@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sprech",
-    "sprach"
+    "sprech"
   ],
   "bild_datei": "Aussprache.webp",
   "audio_datei": "Aussprache.mp3",
@@ -44,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Betonung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Laut"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Lautung"
     }
   ],
   "grammatische_formen": {

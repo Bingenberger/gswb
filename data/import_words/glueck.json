@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Glück"
+    "glück"
   ],
   "bild_datei": "Glück.webp",
   "audio_datei": "Glück.mp3",
@@ -38,19 +38,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "beglückwünschen"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Glückwunsch"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Freude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erfolg"
+      "relation_type": "word_family",
+      "target_lemma": "beglückwünschen"
     },
     {
       "relation_type": "word_field",

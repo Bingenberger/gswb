@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Auge",
-    "Zeuge"
+    "auge",
+    "zeuge"
   ],
   "bild_datei": "Augenzeuge.webp",
   "audio_datei": "Augenzeuge.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Auge"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Zeuge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unfall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Polizei"
     }
   ],
   "grammatische_formen": {

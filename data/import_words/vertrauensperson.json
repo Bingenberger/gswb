@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "trauen",
-    "Vertrauen"
+    "trau",
+    "person"
   ],
   "bild_datei": "Vertrauensperson.webp",
   "audio_datei": "Vertrauensperson.mp3",
@@ -36,18 +36,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Vertrauen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Vertrauensmensch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Helfer"
     },
     {
       "relation_type": "word_field",

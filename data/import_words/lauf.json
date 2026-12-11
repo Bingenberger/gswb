@@ -45,20 +45,12 @@
       "target_lemma": "Auflauf"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Rennen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Sprint"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bewegung"
+      "relation_type": "synonym",
+      "target_lemma": "Rennen"
     }
   ],
   "grammatische_formen": {

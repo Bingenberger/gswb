@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "eigen",
-    "eign"
+    "eigen"
   ],
   "bild_datei": "Eignung.webp",
   "audio_datei": "Eignung.mp3",
@@ -61,20 +60,16 @@
       "target_lemma": "geeignet"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Tauglichkeit"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Fähigkeit"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Talent"
+      "target_lemma": "Begabung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Begabung"
+      "relation_type": "synonym",
+      "target_lemma": "Tauglichkeit"
     }
   ],
   "fehlschreibungen": [

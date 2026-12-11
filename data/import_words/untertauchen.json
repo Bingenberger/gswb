@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "tauchen",
-    "Tauch"
+    "tauch"
   ],
   "bild_datei": "untertauchen.webp",
   "audio_datei": "untertauchen.mp3",
@@ -48,18 +47,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "eintauchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schwimmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasser"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verschwinden"
     }
   ],
   "grammatische_formen": {

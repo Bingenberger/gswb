@@ -9,8 +9,8 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "bind",
-    "Schleife"
+    "schleife",
+    "bind"
   ],
   "bild_datei": "Schleife binden.webp",
   "audio_datei": "Schleife binden.mp3",
@@ -44,18 +44,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Schleife knüpfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schuhe binden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Knoten machen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschenk einpacken"
     }
   ],
   "grammatische_formen": {

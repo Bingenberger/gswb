@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Zauber"
+    "zauber"
   ],
   "bild_datei": "Zauberer.webp",
   "audio_datei": "Zauberer.mp3",
@@ -47,18 +47,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Magier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hexe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zauberstab"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Märchen"
     }
   ],
   "grammatische_formen": {

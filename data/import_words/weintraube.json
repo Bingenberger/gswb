@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wein",
-    "Traube"
+    "wein",
+    "traube"
   ],
   "bild_datei": "Weintraube.webp",
   "audio_datei": "Weintraube.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Traube"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Obst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weinstock"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sprechen"
+    "sprech"
   ],
   "bild_datei": "absprechen.webp",
   "audio_datei": "absprechen.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "besprechen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "abmachen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "vereinbaren"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "verabreden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "planen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "einigen"
     }
   ],
   "grammatische_formen": {

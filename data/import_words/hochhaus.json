@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "hoch",
-    "Haus"
+    "haus"
   ],
   "bild_datei": "Hochhaus.webp",
   "audio_datei": "Hochhaus.mp3",
@@ -44,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Gebäude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wohnblock"
     },
     {
       "relation_type": "synonym",

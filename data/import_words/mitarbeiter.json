@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "arbeit",
-    "mit"
+    "arbeit"
   ],
   "bild_datei": "Mitarbeiter.webp",
   "audio_datei": "Mitarbeiter.mp3",
@@ -44,18 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Kollege"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beruf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Firma"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Chef"
     }
   ],
   "grammatische_formen": {

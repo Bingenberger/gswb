@@ -10,8 +10,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Sack",
-    "setzen"
+    "ruck",
+    "sack",
+    "setz"
   ],
   "bild_datei": "Rucksack aufsetzen.webp",
   "audio_datei": "Rucksack aufsetzen.mp3",
@@ -40,15 +41,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "absetzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulranzen tragen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schultasche packen"
+      "target_lemma": "setzen"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "finden"
+    "find"
   ],
   "bild_datei": "Abfindung.webp",
   "audio_datei": "Abfindung.mp3",
@@ -62,10 +62,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Entschädigung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gehalt"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Grad"
+    "grad"
   ],
   "bild_datei": "Grad.webp",
   "audio_datei": "Grad.mp3",
@@ -31,20 +31,7 @@
       "translation": "درجة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Temperatur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winkel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Thermometer"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Grad",

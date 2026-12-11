@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "skizz"
+    "skizze"
   ],
   "bild_datei": "Skizze.webp",
   "audio_datei": "Skizze.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "skizzenhaft"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Zeichnung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bild"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Zeichnung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Entwurf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeichnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bleistift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Malerei"
     }
   ],
   "grammatische_formen": {

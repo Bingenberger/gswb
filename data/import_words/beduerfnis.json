@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "dürfen",
-    "bedürfen"
+    "dürf"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -46,24 +45,16 @@
       "target_lemma": "bedürftig"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Wunsch"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Wunsch"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Verlangen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefühl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wunsch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hunger"
     }
   ],
   "uebersetzungen": [

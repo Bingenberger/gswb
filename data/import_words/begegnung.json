@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "begegnen",
-    "Gegner"
+    "begegn"
   ],
   "bild_datei": "Begegnung.webp",
   "audio_datei": "Begegnung.mp3",
@@ -38,28 +37,12 @@
       "target_lemma": "begegnen"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "entgegnen"
-    },
-    {
       "relation_type": "synonym",
       "target_lemma": "Treffen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Zusammentreffen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gruß"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kennenlernen"
     }
   ],
   "grammatische_formen": {

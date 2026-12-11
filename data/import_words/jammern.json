@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Jammer"
+    "jammer"
   ],
   "bild_datei": "jammern.webp",
   "audio_datei": "jammern.mp3",
@@ -68,24 +68,16 @@
       "target_lemma": "jämmerlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "klagen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "weinen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schluchzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schreien"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "meckern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "klagen"
     }
   ],
   "fehlschreibungen": [

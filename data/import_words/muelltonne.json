@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Müll",
-    "Tonne"
+    "müll",
+    "tonne"
   ],
   "bild_datei": "Mülltonne.webp",
   "audio_datei": "Mülltonne.mp3",
@@ -40,18 +40,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Mülleimer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abfall"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Mülleimer"
     }
   ],

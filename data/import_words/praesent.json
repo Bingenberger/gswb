@@ -9,7 +9,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "präsentieren"
+    "präsent"
   ],
   "bild_datei": "Präsent.webp",
   "audio_datei": "Präsent.mp3",
@@ -33,20 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "Geschenk"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "präsentieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Geburtstag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feier"
+      "relation_type": "synonym",
+      "target_lemma": "Geschenk"
     }
   ],
   "grammatische_formen": {

@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "gemüse"
+  ],
   "bild_datei": "Gemüse.webp",
   "audio_datei": "Gemüse.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "خضروات"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Obst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Karotte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Salat"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Gemüse",

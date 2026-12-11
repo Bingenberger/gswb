@@ -171,3 +171,59 @@ Was `audit_word_json.py` jetzt noch meldet, sind überwiegend Heuristik-Treffer 
 3. `python3 scripts/apply_strategy_review.py --dry-run`, dann ohne `--dry-run`, dann `python3 scripts/import_words.py --rebuild`.
 4. Technische Fehler (Fehlschreibungen, Fremdzeichen, Dubletten, Selbstbeziehungen) automatisch bereinigen – das ist eindeutig und kann ohne Einzelprüfung geschehen.
 5. Der Prompt der Generatorskripte enthält jetzt die Regeln aus „Prüfgrundlage“ (erledigt). `audit_word_json.py` vor jedem Import laufen lassen, damit neue Wörter nicht dieselben Fehler bekommen.
+
+## Wortfamilien und Wortfelder (11.12.2026)
+
+### Festlegungen der Schule
+
+- **Wortfeld** = Wörter **gleicher Wortart mit ähnlicher Bedeutung** (gehen → laufen, schlendern). Thematische Sammlungen (Hund → Katze, Haustier) und Oberbegriffe sind kein Wortfeld und wurden entfernt.
+- **Synonym** = gleiche Wortart, (fast) gleiche Bedeutung.
+- **Wortfamilie** = Wörter mit demselben Wortstamm. Ein Wort der eigenen Familie steht nicht zusätzlich im Wortfeld oder bei den Synonymen.
+- **Wortfamilien-Basis** = Wortstamm in Kleinschreibung:
+  - Verb-Familien behalten den Verbstamm (`fahr`, `back`, `helf`).
+  - Ist das Verb von einem Nomen/Adjektiv abgeleitet, ist das Grundwort die Basis; Nomen auf -e behalten das e (`farbe`, `ecke`, `kette`, `schule`, `traum`, `krumm`).
+  - Trennbare Partikeln (vor, zu, weg, zurück, zusammen, fort, weiter) sind keine eigene Basis: vorlesen gehört nur zu `les`. Ausnahme: Nomen von *Weg* (Radweg, Wegweiser) behalten `weg`.
+  - Gleich geschriebene Stämme mit verschiedener Bedeutung werden getrennt: `reis`/`reise`, `zeug` (Werkzeug)/`zeuge` (Zeugnis), `wein`/`weinen`, `grau`/`grauen`.
+
+### Ergebnis
+
+5.520 der 5.808 Einträge wurden geändert (hoch 1.520, mittel 3.773, niedrig 227). Gefundene Probleme (ein Eintrag kann mehrere haben):
+
+| Problem | Anzahl |
+|---|---:|
+| Wortfeld thematisch statt bedeutungsähnlich | 3.477 |
+| Basis nicht in Stammform/Kleinschreibung | 3.317 |
+| Wortfeld-Ziel falsch | 1.356 |
+| Synonym falsch | 1.046 |
+| Wortfamilien-Ziel falsch (anderer Stamm) | 482 |
+| Basis falsch (anderer Stamm) | 370 |
+| Wortfeld-Ziel andere Wortart | 368 |
+| Wortfamilie fehlte | 95 |
+
+Zusätzlich wurden 300 Wortfeld-/Synonym-Einträge entfernt, die schon in der Wortfamilie standen (abholen → holen).
+
+Audit vorher → nachher:
+
+| Prüfung | vorher | nachher |
+|---|---:|---:|
+| Wortfeld-Ziel andere Wortart | 1.353 | 100 |
+| Synonym andere Wortart | 143 | 101 |
+| Ziel zugleich in Wortfeld und Wortfamilie | 149 | 0 |
+| Basis nicht klein | 3.555 | 0 |
+| Beziehungen auf nicht vorhandene Wörter | 8.585 | 5.810 |
+
+Die restlichen Wortart-Treffer sind überwiegend keine Fehler im Wortfeld. Sie entstehen, weil das Wörterbuch pro Schreibung nur einen Eintrag kennt: Es gibt *Grüßen*, *Anschauen* und *Rennen* als Nomen, aber kein Verb *grüßen*. Dazu kommen Grenzfälle Adjektiv/Adverb (einsam – allein).
+
+Die Liste aller Änderungen steht in `wortfamilien_wortfelder_aenderungen.csv`.
+
+### Technische Absicherung
+
+- `word_cleaning.clean_payload` schreibt Basen klein und entfernt Wortfeld-/Synonym-Ziele, die schon in der Wortfamilie stehen. Das gilt beim Import und bei neu erzeugten Wörtern.
+- `audit_word_json.py` prüft zusätzlich `word_field_wortart`, `synonym_wortart`, `wortfeld_und_familie` und `basis_nicht_klein`.
+- Die Prompts der Generatoren (Gemini/Claude) und von `enrich_word_family_bases.py` enthalten die Regeln oben.
+
+### Bekannte Grenzen und offene Punkte
+
+- **Homographen in einer Basis:** *fest* (Adjektiv) und *Fest* (Feier) teilen die Basis `fest`.
+- **Gebeugte Formen als eigene Einträge:** schaffte, sind, riesiger, schlechter, fester, bewahrt, geladen, geschützt, Stank sowie Pluralformen wie Räder, Rinder, Blätter, Berge, Scheren, Schienen, Bausteine, Abgase, Bonbons, Vereinbarungen. Zu den meisten gibt es auch die Grundform als Eintrag.
+- **Nominalisierte Infinitive statt Verben:** Grüßen, Anschauen, Abmelden und Zaubern sind als Nomen bzw. großgeschrieben angelegt.

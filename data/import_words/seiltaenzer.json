@@ -10,8 +10,8 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Seil",
-    "Tanz"
+    "seil",
+    "tanz"
   ],
   "bild_datei": "Seiltänzer.webp",
   "audio_datei": "Seiltänzer.mp3",
@@ -63,14 +63,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Zirkus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Akrobat"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Akrobat"
     }
   ],

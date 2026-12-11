@@ -11,8 +11,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Laub",
-    "sägen"
+    "laub",
+    "säg"
   ],
   "bild_datei": "Laubsäge.webp",
   "audio_datei": "Laubsäge.mp3",
@@ -44,16 +44,8 @@
       "target_lemma": "Säge"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Hammer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feile"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
+      "relation_type": "word_family",
+      "target_lemma": "Laub"
     }
   ],
   "grammatische_formen": {

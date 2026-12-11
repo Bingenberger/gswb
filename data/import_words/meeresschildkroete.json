@@ -10,9 +10,9 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Meer",
-    "Schild",
-    "Kröte"
+    "meer",
+    "schild",
+    "kröte"
   ],
   "bild_datei": "Meeresschildkröte.webp",
   "audio_datei": "Meeresschildkröte.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schildkröte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hai"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Delfin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Koralle"
     }
   ],
   "grammatische_formen": {

@@ -42,24 +42,20 @@
       "target_lemma": "Gesundheit"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "heilen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "sich erholen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "sich erholen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "genesen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "krank sein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Medizin"
     }
   ],
   "grammatische_formen": {

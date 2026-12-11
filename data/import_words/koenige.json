@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "König"
+    "könig"
   ],
   "bild_datei": "Könige.webp",
   "audio_datei": "Könige.mp3",
@@ -46,14 +46,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Schloss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krone"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Herrscher"
     }
   ],

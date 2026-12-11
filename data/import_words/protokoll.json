@@ -28,16 +28,12 @@
     }
   },
   "wortfamilie_basen": [
-    "Protokoll"
+    "protokoll"
   ],
   "beziehungen": [
     {
       "relation_type": "word_family",
       "target_lemma": "protokollieren"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Aufzeichnung"
     },
     {
       "relation_type": "word_field",
@@ -48,8 +44,8 @@
       "target_lemma": "Notiz"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Versammlung"
+      "relation_type": "synonym",
+      "target_lemma": "Aufzeichnung"
     }
   ],
   "fehlschreibungen": [

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Pfanne",
-    "Kuchen"
+    "pfanne",
+    "kuchen"
   ],
   "bild_datei": "Pfannkuchen.webp",
   "audio_datei": "Pfannkuchen.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kuchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Waffel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Crêpe"
     },
     {
       "relation_type": "synonym",

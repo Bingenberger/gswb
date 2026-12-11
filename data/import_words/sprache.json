@@ -9,9 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "sprech",
-    "sprich",
-    "sprach"
+    "sprech"
   ],
   "bild_datei": "Sprache.webp",
   "audio_datei": "Sprache.mp3",
@@ -45,22 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "sprachlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Mundart"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Satz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schrift"
     }
   ],
   "grammatische_formen": {

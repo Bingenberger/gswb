@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
-    "Fläche"
+    "wasser",
+    "fläche"
   ],
   "bild_datei": "Wasserfläche.webp",
   "audio_datei": "Wasserfläche.mp3",
@@ -42,14 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Fläche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "See"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teich"
     },
     {
       "relation_type": "synonym",

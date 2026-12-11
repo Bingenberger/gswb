@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "binden",
-    "verbinden"
+    "bind"
   ],
   "bild_datei": "Verbundenheit.webp",
   "audio_datei": "Verbundenheit.mp3",
@@ -62,20 +61,16 @@
       "target_lemma": "Verbindung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Zusammengehörigkeit"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Freundschaft"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Vertrauen"
+      "target_lemma": "Gemeinschaft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinschaft"
+      "relation_type": "synonym",
+      "target_lemma": "Zusammengehörigkeit"
     }
   ],
   "fehlschreibungen": [

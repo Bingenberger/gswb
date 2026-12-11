@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "brechen"
+    "brech"
   ],
   "bild_datei": "unterbrechen.webp",
   "audio_datei": "unterbrechen.mp3",
@@ -41,16 +41,12 @@
       "target_lemma": "Unterbrechung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "stören"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "dazwischenreden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sprechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zuhören"
     }
   ],
   "grammatische_formen": {

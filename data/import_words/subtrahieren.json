@@ -9,7 +9,6 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Subtraktion",
     "subtrahier"
   ],
   "bild_datei": "subtrahieren.webp",
@@ -38,24 +37,12 @@
       "target_lemma": "Subtraktion"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Subtrahend"
+      "relation_type": "word_field",
+      "target_lemma": "abziehen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "abziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "addieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "multiplizieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "dividieren"
     }
   ],
   "grammatische_formen": {

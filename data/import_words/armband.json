@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Arm",
-    "Band"
+    "arm",
+    "band"
   ],
   "bild_datei": "Armband.webp",
   "audio_datei": "Armband.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Band"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Halskette"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ring"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Reif"
     }
   ],
   "grammatische_formen": {

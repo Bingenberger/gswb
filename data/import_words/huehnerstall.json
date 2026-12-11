@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Huhn",
-    "Stall"
+    "huhn",
+    "stall"
   ],
   "bild_datei": "Hühnerstall.webp",
   "audio_datei": "Hühnerstall.mp3",
@@ -42,14 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Scheune"
     }
   ],
   "grammatische_formen": {

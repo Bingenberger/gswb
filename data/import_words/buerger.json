@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Bürger"
+    "bürger"
   ],
   "bild_datei": "Bürger.webp",
   "audio_datei": "Bürger.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bürgermeister"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Staat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinde"
     },
     {
       "relation_type": "synonym",

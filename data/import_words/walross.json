@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wal",
-    "Ross"
+    "wal",
+    "ross"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -58,18 +58,5 @@
       "translation": "الفظ"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Robbe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eisbär"
-    }
-  ]
+  "beziehungen": []
 }

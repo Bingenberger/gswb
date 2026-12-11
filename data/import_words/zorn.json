@@ -41,14 +41,6 @@
       "target_lemma": "erzürnen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Wut"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Ärger"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Wut"
     },
@@ -57,8 +49,12 @@
       "target_lemma": "Ärger"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gefühl"
+      "relation_type": "synonym",
+      "target_lemma": "Wut"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Ärger"
     }
   ],
   "grammatische_formen": {

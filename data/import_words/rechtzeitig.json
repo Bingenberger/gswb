@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "recht",
-    "Zeit"
+    "zeit"
   ],
   "bild_datei": "rechtzeitig.webp",
   "audio_datei": "rechtzeitig.mp3",
@@ -43,10 +43,6 @@
       "target_lemma": "zeitig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "pünktlich"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "pünktlich"
     },
@@ -55,8 +51,8 @@
       "target_lemma": "früh"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "spät"
+      "relation_type": "synonym",
+      "target_lemma": "pünktlich"
     }
   ],
   "grammatische_formen": {

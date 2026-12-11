@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "eigen",
-    "eign"
+    "ereign"
   ],
   "bild_datei": "Ereignis.webp",
   "audio_datei": "Ereignis.mp3",
@@ -35,31 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "eignen"
+      "target_lemma": "ereignen"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "aneignen"
+      "relation_type": "word_field",
+      "target_lemma": "Erlebnis"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Vorfall"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Geschehnis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fest"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Überraschung"
     }
   ],
   "grammatische_formen": {

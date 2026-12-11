@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Muse",
-    "Museum"
+    "museum"
   ],
   "bild_datei": "Museum.webp",
   "audio_datei": "Museum.mp3",
@@ -62,15 +61,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Ausstellung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kunsthalle"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Galerie"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ausstellung"
     }
   ],
   "fehlschreibungen": [

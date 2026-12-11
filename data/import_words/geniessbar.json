@@ -11,7 +11,7 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "genießen"
+    "genieß"
   ],
   "bild_datei": "genießbar.webp",
   "audio_datei": "genießbar.mp3",
@@ -43,16 +43,12 @@
       "target_lemma": "Genuss"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "essbar"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Lebensmittel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschmack"
+      "relation_type": "synonym",
+      "target_lemma": "essbar"
     }
   ],
   "grammatische_formen": {

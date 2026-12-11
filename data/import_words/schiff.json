@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Schiff"
+    "schiff"
   ],
   "fehlschreibungen": [
     "Schif",
@@ -66,20 +66,12 @@
       "target_lemma": "Schiffskapitän"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Boot"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Hafen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kapitän"
+      "relation_type": "synonym",
+      "target_lemma": "Boot"
     }
   ]
 }

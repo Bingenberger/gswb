@@ -34,15 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "lieg"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Lage"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "ruhen"
+      "relation_type": "word_family",
+      "target_lemma": "Liege"
     },
     {
       "relation_type": "word_field",
@@ -53,8 +49,8 @@
       "target_lemma": "stehen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schlafen"
+      "relation_type": "synonym",
+      "target_lemma": "ruhen"
     }
   ],
   "grammatische_formen": {

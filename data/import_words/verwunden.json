@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Wunde"
+    "wunde"
   ],
   "bild_datei": "verwunden.webp",
   "audio_datei": "verwunden.mp3",
@@ -42,20 +42,12 @@
       "target_lemma": "Verwundung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verletzen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "bluten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "heilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schmerz"
+      "relation_type": "synonym",
+      "target_lemma": "verletzen"
     }
   ],
   "grammatische_formen": {

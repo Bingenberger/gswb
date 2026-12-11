@@ -34,15 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "link"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "linke"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "linkerhand"
     },
     {
       "relation_type": "word_field",
@@ -55,6 +47,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "oben"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "linkerhand"
     }
   ],
   "grammatische_formen": {},

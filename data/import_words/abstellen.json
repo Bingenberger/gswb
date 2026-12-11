@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stellen"
+    "stell"
   ],
   "bild_datei": "abstellen.webp",
   "audio_datei": "abstellen.mp3",
@@ -43,15 +43,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "ausschalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hinlegen"
+      "target_lemma": "hinstellen"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "hinsetzen"
+      "target_lemma": "hinstellen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "ausschalten"
     }
   ],
   "grammatische_formen": {

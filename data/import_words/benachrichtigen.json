@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Nachricht"
+    "nachricht"
   ],
   "bild_datei": "benachrichtigen.webp",
   "audio_datei": "benachrichtigen.mp3",
@@ -68,24 +68,20 @@
       "target_lemma": "Benachrichtigung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "melden"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "informieren"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "mitteilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "anrufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schreiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "melden"
     }
   ],
   "fehlschreibungen": [

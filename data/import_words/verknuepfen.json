@@ -38,15 +38,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Knüpfung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verbinden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verknoten"
+      "target_lemma": "Verknüpfung"
     },
     {
       "relation_type": "word_field",
@@ -55,6 +47,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "zusammenfügen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verbinden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verknoten"
     }
   ],
   "grammatische_formen": {

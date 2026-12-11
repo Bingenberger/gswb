@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Auge",
-    "machen"
+    "auge",
+    "mach"
   ],
   "bild_datei": "Augen zumachen.webp",
   "audio_datei": "Augen zumachen.mp3",
@@ -34,20 +34,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "Augen schließen"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "Auge"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schlafen"
+      "relation_type": "word_family",
+      "target_lemma": "machen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "träumen"
+      "relation_type": "synonym",
+      "target_lemma": "Augen schließen"
     }
   ],
   "grammatische_formen": {

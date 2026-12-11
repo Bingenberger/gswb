@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Krug"
+    "krug"
   ],
   "bild_datei": "Krug.webp",
   "audio_datei": "Krug.mp3",
@@ -38,14 +38,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Kanne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flasche"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Kanne"
     }
   ],

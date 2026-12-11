@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "laub"
+    "urlaub"
   ],
   "bild_datei": "Urlaub.webp",
   "audio_datei": "Urlaub.mp3",
@@ -41,7 +41,7 @@
       "target_lemma": "Urlauber"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Ferien"
     },
     {
@@ -49,12 +49,8 @@
       "target_lemma": "Reise"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Erholung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Koffer"
+      "relation_type": "synonym",
+      "target_lemma": "Ferien"
     }
   ],
   "grammatische_formen": {

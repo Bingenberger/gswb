@@ -37,24 +37,24 @@
       "target_lemma": "laut"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "still"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "leise"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "ruhig"
+      "target_lemma": "still"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "geräuschlos"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "stumm"
+      "relation_type": "synonym",
+      "target_lemma": "still"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "leise"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Schatten"
+    "schatten"
   ],
   "bild_datei": "Schatten.webp",
   "audio_datei": "Schatten.mp3",
@@ -61,19 +61,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Licht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonne"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Dunkelheit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Dunkel"
     }
   ],
   "fehlschreibungen": [

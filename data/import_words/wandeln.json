@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "wandel",
-    "wand"
+    "wandel"
   ],
   "bild_datei": "wandeln.webp",
   "audio_datei": "wandeln.mp3",
@@ -46,24 +45,16 @@
       "target_lemma": "Wandlung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verändern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verwandeln"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "wechseln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "entwickeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "spazieren"
+      "relation_type": "synonym",
+      "target_lemma": "verändern"
     }
   ],
   "grammatische_formen": {

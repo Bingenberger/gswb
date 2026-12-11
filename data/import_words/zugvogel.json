@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zug",
-    "Vogel"
+    "zieh",
+    "vogel"
   ],
   "bild_datei": "Zugvogel.webp",
   "audio_datei": "Zugvogel.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Storch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schwalbe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogelzug"
     }
   ],
   "grammatische_formen": {

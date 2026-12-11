@@ -38,12 +38,8 @@
       "target_lemma": "nehmen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schön"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wohltuend"
     },
     {
       "relation_type": "word_field",
@@ -51,11 +47,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "entspannend"
+      "target_lemma": "behaglich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "behaglich"
+      "relation_type": "synonym",
+      "target_lemma": "schön"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "wohltuend"
     }
   ],
   "grammatische_formen": {

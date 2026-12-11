@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Zahn",
-    "setzen"
+    "zahn",
+    "setz"
   ],
   "bild_datei": "zahnbesetzt.webp",
   "audio_datei": "zahnbesetzt.mp3",
@@ -45,10 +45,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "gezackt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "scharf"
     },
     {
       "relation_type": "synonym",

@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "König",
-    "Reich"
+    "könig",
+    "reich"
   ],
   "bild_datei": "Königreich.webp",
   "audio_datei": "Königreich.mp3",
@@ -59,22 +59,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Reich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schloss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krone"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ritter"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Reich"
     }
   ],

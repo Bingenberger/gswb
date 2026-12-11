@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "will"
+    "wille"
   ],
   "bild_datei": "Wille.webp",
   "audio_datei": "Wille.mp3",
@@ -45,20 +45,12 @@
       "target_lemma": "Willenskraft"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Entschlossenheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mut"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ziel"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Wunsch"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Entschlossenheit"
     }
   ],
   "grammatische_formen": {

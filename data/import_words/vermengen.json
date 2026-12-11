@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "meng"
+    "menge"
   ],
   "bild_datei": "vermengen.webp",
   "audio_datei": "vermengen.mp3",
@@ -34,11 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Menge"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "mischen"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Menge"
+      "relation_type": "word_field",
+      "target_lemma": "rühren"
     },
     {
       "relation_type": "synonym",
@@ -47,18 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "verrühren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "backen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kochen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rühren"
     }
   ],
   "grammatische_formen": {

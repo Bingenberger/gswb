@@ -41,20 +41,12 @@
       "target_lemma": "Rohkost"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ungekocht"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "frisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gekocht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reif"
+      "relation_type": "synonym",
+      "target_lemma": "ungekocht"
     }
   ],
   "grammatische_formen": {

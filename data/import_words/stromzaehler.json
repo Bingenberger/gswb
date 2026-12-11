@@ -11,8 +11,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "zähl",
-    "Strom"
+    "strom",
+    "zahl"
   ],
   "bild_datei": "Stromzähler.webp",
   "audio_datei": "Stromzähler.mp3",
@@ -63,16 +63,8 @@
       "target_lemma": "Zähler"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Strom"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stromrechnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Steckdose"
     }
   ],
   "fehlschreibungen": [

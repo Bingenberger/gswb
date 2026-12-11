@@ -11,8 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "schlag",
-    "vor"
+    "schlag"
   ],
   "bild_datei": "Vorschlag.webp",
   "audio_datei": "Vorschlag.mp3",
@@ -41,7 +40,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Schlag"
+      "target_lemma": "schlagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Idee"
     },
     {
       "relation_type": "synonym",
@@ -50,14 +53,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Tipp"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meinung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entscheidung"
     }
   ],
   "grammatische_formen": {

@@ -10,6 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
+    "inliner",
     "fahr"
   ],
   "bild_datei": "Inliner fahren.webp",
@@ -69,10 +70,6 @@
       "target_lemma": "Fahrt"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "skaten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Skateboard fahren"
     },
@@ -83,6 +80,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Schlittschuh laufen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "skaten"
     }
   ],
   "fehlschreibungen": [

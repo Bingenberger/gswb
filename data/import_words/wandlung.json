@@ -11,8 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "wandel",
-    "wand"
+    "wandel"
   ],
   "bild_datei": "Wandlung.webp",
   "audio_datei": "Wandlung.mp3",
@@ -63,14 +62,6 @@
       "target_lemma": "Wandel"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Veränderung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Verwandlung"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Entwicklung"
     },
@@ -81,6 +72,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Veränderung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Veränderung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Verwandlung"
     }
   ],
   "fehlschreibungen": [

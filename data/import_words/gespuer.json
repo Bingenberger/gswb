@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "spür"
+    "spur"
   ],
   "bild_datei": "Gespür.webp",
   "audio_datei": "Gespür.mp3",
@@ -41,20 +41,20 @@
       "target_lemma": "Spürsinn"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gefühl"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Instinkt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Ahnung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wahrnehmung"
+      "relation_type": "synonym",
+      "target_lemma": "Gefühl"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Instinkt"
     }
   ],
   "grammatische_formen": {

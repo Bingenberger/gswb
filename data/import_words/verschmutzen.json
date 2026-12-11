@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schmutz"
+    "schmutz"
   ],
   "bild_datei": "verschmutzen.webp",
   "audio_datei": "verschmutzen.mp3",
@@ -42,20 +42,12 @@
       "target_lemma": "schmutzig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "verdrecken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reinigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verschütten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "beschmieren"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verdrecken"
     }
   ],
   "grammatische_formen": {

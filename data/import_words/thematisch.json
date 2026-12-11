@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Thema"
+    "thema"
   ],
   "bild_datei": "thematisch.webp",
   "audio_datei": "thematisch.mp3",
@@ -35,10 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Thema"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Themen"
     },
     {
       "relation_type": "word_field",

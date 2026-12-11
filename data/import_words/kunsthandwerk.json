@@ -9,9 +9,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kunst",
-    "Hand",
-    "Werk"
+    "kunst",
+    "hand",
+    "werk"
   ],
   "bild_datei": "Kunsthandwerk.webp",
   "audio_datei": "Kunsthandwerk.mp3",
@@ -48,14 +48,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Töpferei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bastelei"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Handwerk"
     }
   ],

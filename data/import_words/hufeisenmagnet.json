@@ -9,9 +9,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Magnet",
-    "Eisen",
-    "Huf"
+    "huf",
+    "eisen",
+    "magnet"
   ],
   "bild_datei": "Hufeisenmagnet.webp",
   "audio_datei": "Hufeisenmagnet.mp3",
@@ -45,14 +45,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Stabmagnet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Magnetnadel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kompass"
     }
   ],
   "grammatische_formen": {

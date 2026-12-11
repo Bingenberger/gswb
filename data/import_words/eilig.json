@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Eile"
+    "eil"
   ],
   "bild_datei": "eilig.webp",
   "audio_datei": "eilig.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "eilen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schnell"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "dringend"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "hastig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "rechtzeitig"
+      "relation_type": "synonym",
+      "target_lemma": "schnell"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "langsam"
+      "relation_type": "synonym",
+      "target_lemma": "dringend"
     }
   ],
   "grammatische_formen": {

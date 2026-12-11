@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Zweig"
+    "zweig"
   ],
   "bild_datei": "Zweig.webp",
   "audio_datei": "Zweig.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Ast"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blatt"
     },
     {
       "relation_type": "synonym",

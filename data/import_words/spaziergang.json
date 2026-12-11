@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "spazier",
-    "gang"
+    "geh"
   ],
   "bild_datei": "Spaziergang.webp",
   "audio_datei": "Spaziergang.mp3",
@@ -62,24 +62,20 @@
       "target_lemma": "Spazierweg"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Ausflug"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Wanderung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Ausflug"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Bummel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Park"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Natur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bewegung"
     }
   ],
   "fehlschreibungen": [

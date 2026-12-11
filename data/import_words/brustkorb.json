@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Brust",
-    "Korb"
+    "brust",
+    "korb"
   ],
   "bild_datei": "Brustkorb.webp",
   "audio_datei": "Brustkorb.mp3",
@@ -39,16 +39,8 @@
       "target_lemma": "Brust"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Rippe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lunge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herz"
+      "relation_type": "word_family",
+      "target_lemma": "Korb"
     }
   ],
   "grammatische_formen": {

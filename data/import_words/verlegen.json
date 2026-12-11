@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "legen",
-    "Lage"
+    "leg"
   ],
   "bild_datei": "verlegen.webp",
   "audio_datei": "verlegen.mp3",
@@ -36,22 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "legen"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Verlag"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verlieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "suchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vergessen"
     }
   ],
   "grammatische_formen": {

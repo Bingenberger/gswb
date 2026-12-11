@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Urteil"
+    "urteil"
   ],
   "bild_datei": "urteilen.webp",
   "audio_datei": "urteilen.mp3",
@@ -45,24 +45,16 @@
       "target_lemma": "Verurteilung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "bewerten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "bewerten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "einschätzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Richter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gericht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesetz"
     }
   ],
   "grammatische_formen": {

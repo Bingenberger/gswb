@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Frucht"
+    "frucht"
   ],
   "bild_datei": "Früchte.webp",
   "audio_datei": "Früchte.mp3",
@@ -58,10 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "fruchtig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemüse"
     },
     {
       "relation_type": "word_field",

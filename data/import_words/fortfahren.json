@@ -10,8 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "fahr",
-    "fort"
+    "fahr"
   ],
   "bild_datei": "fortfahren.webp",
   "audio_datei": "fortfahren.mp3",
@@ -70,24 +69,24 @@
       "target_lemma": "Fahrt"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "fort"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "weitermachen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "abfahren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "weitermachen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "weiterfahren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufhören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reisen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "abfahren"
     }
   ],
   "fehlschreibungen": [

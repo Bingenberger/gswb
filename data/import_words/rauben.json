@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Raub"
+    "raub"
   ],
   "bild_datei": "rauben.webp",
   "audio_datei": "rauben.mp3",
@@ -41,7 +41,7 @@
       "target_lemma": "Räuber"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "stehlen"
     },
     {
@@ -50,11 +50,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "entwenden"
+      "target_lemma": "wegnehmen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "wegnehmen"
+      "relation_type": "synonym",
+      "target_lemma": "stehlen"
     }
   ],
   "grammatische_formen": {

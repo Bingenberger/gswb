@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stimm",
-    "bestimm"
+    "stimm"
   ],
   "bild_datei": "Mitbestimmung.webp",
   "audio_datei": "Mitbestimmung.mp3",
@@ -66,20 +65,12 @@
       "target_lemma": "stimmen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Mitsprache"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Abstimmung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Demokratie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klassenrat"
+      "relation_type": "synonym",
+      "target_lemma": "Mitsprache"
     }
   ],
   "fehlschreibungen": [

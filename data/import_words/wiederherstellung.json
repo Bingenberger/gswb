@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stellen",
+    "stell",
     "wieder",
     "her"
   ],
@@ -44,24 +44,16 @@
       "target_lemma": "herstellen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Reparatur"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Erneuerung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Reparatur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reparatur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflege"
     }
   ],
   "grammatische_formen": {

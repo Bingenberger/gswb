@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kopf",
-    "Salat"
+    "kopf",
+    "salat"
   ],
   "bild_datei": "Kopfsalat.webp",
   "audio_datei": "Kopfsalat.mp3",
@@ -58,22 +58,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Salat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemüse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feldsalat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gurke"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Salat"
     }
   ],

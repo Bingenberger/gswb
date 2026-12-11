@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Wunder"
+    "wunder"
   ],
   "bild_datei": "wundern.webp",
   "audio_datei": "wundern.mp3",
@@ -72,24 +72,16 @@
       "target_lemma": "wunderlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "staunen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sich wundern"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "überraschen"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "staunen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erstaunt sein"
     }
   ],
   "fehlschreibungen": [

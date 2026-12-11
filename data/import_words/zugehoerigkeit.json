@@ -10,7 +10,6 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "gehör",
     "hör"
   ],
   "bild_datei": "Zugehörigkeit.webp",
@@ -43,7 +42,7 @@
       "target_lemma": "zugehörig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Verbundenheit"
     },
     {
@@ -51,12 +50,8 @@
       "target_lemma": "Gemeinschaft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
+      "relation_type": "synonym",
+      "target_lemma": "Verbundenheit"
     }
   ],
   "grammatische_formen": {

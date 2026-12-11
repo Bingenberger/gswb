@@ -10,8 +10,7 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "reiß",
-    "reiß/riss"
+    "reiß"
   ],
   "bild_datei": "zerreißen.webp",
   "audio_datei": "zerreißen.mp3",
@@ -40,23 +39,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "der Riss"
+      "target_lemma": "Riss"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "zerstören"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "kaputtmachen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "durchreißen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schneiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kaputt machen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "brechen"
     }
   ],
   "grammatische_formen": {

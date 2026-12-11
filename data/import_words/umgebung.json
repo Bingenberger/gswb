@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "geben",
-    "umgeben"
+    "geb"
   ],
   "bild_datei": "Umgebung.webp",
   "audio_datei": "Umgebung.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "geben"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gegend"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Natur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Landschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ort"
+      "relation_type": "synonym",
+      "target_lemma": "Gegend"
     }
   ],
   "grammatische_formen": {

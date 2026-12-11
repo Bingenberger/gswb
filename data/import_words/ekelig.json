@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Ekel"
+    "ekel"
   ],
   "bild_datei": "ekelig.webp",
   "audio_datei": "ekelig.mp3",
@@ -42,20 +42,20 @@
       "target_lemma": "ekeln"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "widerlich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "ekelhaft"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "widerlich"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "grässlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stinkend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schmutzig"
     }
   ],
   "grammatische_formen": {

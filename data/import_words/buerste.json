@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "bürst"
+    "bürste"
   ],
   "bild_datei": "Bürste.webp",
   "audio_datei": "Bürste.mp3",
@@ -41,16 +41,8 @@
       "target_lemma": "Haarbürste"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Kamm"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Zahnbürste"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Besen"
     }
   ],
   "grammatische_formen": {

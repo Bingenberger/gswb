@@ -40,24 +40,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Erlaubnis"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "können"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "müssen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "sollen"
+      "target_lemma": "können"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "wollen"
+      "target_lemma": "sollen"
     }
   ],
   "bild_datei": "dürfen.webp",

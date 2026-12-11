@@ -41,24 +41,20 @@
       "target_lemma": "Nennung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "aufzählen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "bezeichnen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "sagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beschreiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vorstellen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufzählen"
     }
   ],
   "grammatische_formen": {

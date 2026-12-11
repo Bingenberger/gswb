@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "gang",
     "geh"
   ],
   "grammatische_formen": {
@@ -70,24 +69,16 @@
       "target_lemma": "Eingang"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Flur"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Korridor"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Flur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Treppe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tür"
     }
   ],
   "bild_datei": "Gang.webp",

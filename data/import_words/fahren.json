@@ -72,20 +72,12 @@
       "target_lemma": "Fahrzeug"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "reisen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Auto"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrrad"
+      "target_lemma": "rollen"
     }
   ],
   "fehlschreibungen": [

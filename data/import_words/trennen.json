@@ -68,24 +68,20 @@
       "target_lemma": "Trennwand"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "teilen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "aufteilen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "teilen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "auseinandernehmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schneiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sortieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufteilen"
     }
   ],
   "fehlschreibungen": [

@@ -65,20 +65,16 @@
       "target_lemma": "irrtümlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Fehler"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Missverständnis"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Versehen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Verwechslung"
+      "relation_type": "synonym",
+      "target_lemma": "Fehler"
     }
   ],
   "bild_datei": "Irrtum.webp",

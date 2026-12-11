@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Pfad"
+    "pfad"
   ],
   "fehlschreibungen": [
     "Fad",
@@ -59,20 +59,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Weg"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wanderung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
+      "relation_type": "synonym",
+      "target_lemma": "Weg"
     }
   ]
 }

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "sagen"
+    "sag"
   ],
   "bild_datei": "Sage.webp",
   "audio_datei": "Sage.mp3",
@@ -56,20 +56,16 @@
       "target_lemma": "sagen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Legende"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Märchen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Mythos"
+      "target_lemma": "Legende"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Geschichte"
+      "relation_type": "synonym",
+      "target_lemma": "Legende"
     }
   ],
   "fehlschreibungen": [

@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Wappen"
+    "wappen"
   ],
   "fehlschreibungen": [
     "Wapen",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wappenschild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flagge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Symbol"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abzeichen"
     }
   ],
   "bild_datei": "Wappen.webp",

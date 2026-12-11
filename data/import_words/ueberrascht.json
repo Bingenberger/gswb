@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Überraschung",
-    "überraschen"
+    "rasch"
   ],
   "bild_datei": "überrascht.webp",
   "audio_datei": "überrascht.mp3",
@@ -69,24 +68,20 @@
       "target_lemma": "Überraschung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "erstaunt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verblüfft"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "erschrocken"
+      "target_lemma": "erstaunt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "verwundert"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "begeistert"
+      "relation_type": "synonym",
+      "target_lemma": "erstaunt"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verblüfft"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schmeid"
+    "geschmeidig"
   ],
   "bild_datei": "geschmeidig.webp",
   "audio_datei": "geschmeidig.mp3",
@@ -33,24 +33,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "biegsam"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "weich"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "glatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "elastisch"
+      "target_lemma": "biegsam"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "beweglich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "biegsam"
     }
   ],
   "grammatische_formen": {

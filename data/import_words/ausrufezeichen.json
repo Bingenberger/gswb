@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "rufen",
-    "Zeichen"
+    "ruf",
+    "zeichen"
   ],
   "bild_datei": "Ausrufezeichen.webp",
   "audio_datei": "Ausrufezeichen.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zeichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fragezeichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Punkt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Satzzeichen"
     }
   ],
   "grammatische_formen": {

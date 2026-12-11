@@ -41,24 +41,20 @@
       "target_lemma": "spätestens"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "nachher"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "bald"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "danach"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "hinterher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "früher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "jetzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bald"
     }
   ],
   "grammatische_formen": {},

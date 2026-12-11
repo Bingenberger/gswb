@@ -9,7 +9,9 @@
     "Merkwort mit V",
     "Verlängerungswort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "verb"
+  ],
   "bild_datei": "Verb.webp",
   "audio_datei": "Verb.mp3",
   "uebersetzungen": [
@@ -30,20 +32,7 @@
       "translation": "فعل"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nomen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Adjektiv"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wortart"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Verb",

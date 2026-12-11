@@ -9,8 +9,9 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Nacht",
-    "sagen"
+    "gut",
+    "nacht",
+    "sag"
   ],
   "bild_datei": "Gute Nacht sagen.webp",
   "audio_datei": "Gute Nacht sagen.mp3",
@@ -42,20 +43,8 @@
       "target_lemma": "Nacht"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "sich verabschieden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schlafen gehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Guten Morgen sagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Auf Wiedersehen sagen"
+      "relation_type": "word_family",
+      "target_lemma": "gut"
     }
   ],
   "grammatische_formen": {

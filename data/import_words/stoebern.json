@@ -37,24 +37,20 @@
       "target_lemma": "Stöberer"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "suchen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "kramen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "wühlen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "entdecken"
+      "relation_type": "synonym",
+      "target_lemma": "suchen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "durchsuchen"
+      "relation_type": "synonym",
+      "target_lemma": "kramen"
     }
   ],
   "grammatische_formen": {

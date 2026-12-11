@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "werfen",
-    "weg"
+    "werf"
   ],
   "bild_datei": "wegwerfen.webp",
   "audio_datei": "wegwerfen.mp3",
@@ -34,24 +33,16 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_family",
+      "target_lemma": "werfen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "wegschmeißen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "entsorgen"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "werfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Müll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mülleimer"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Kamerad"
+    "kamerad"
   ],
   "bild_datei": "Kamerad.webp",
   "audio_datei": "Kamerad.mp3",
@@ -60,24 +60,20 @@
       "target_lemma": "kameradschaftlich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Freund"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gefährte"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Freund"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Gefährte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gruppe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vertrauen"
     }
   ],
   "fehlschreibungen": [

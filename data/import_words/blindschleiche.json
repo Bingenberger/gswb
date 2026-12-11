@@ -10,6 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
+    "blind",
     "schleich"
   ],
   "bild_datei": "Blindschleiche.webp",
@@ -35,23 +36,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "schleichen"
+      "target_lemma": "blind"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Schleiche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eidechse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlange"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reptil"
+      "target_lemma": "schleichen"
     }
   ],
   "grammatische_formen": {

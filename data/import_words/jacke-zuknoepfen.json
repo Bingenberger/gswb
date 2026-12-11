@@ -11,8 +11,8 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "knöpf",
-    "Knopf"
+    "knopf",
+    "jacke"
   ],
   "bild_datei": "Jacke zuknöpfen.webp",
   "audio_datei": "Jacke zuknöpfen.mp3",
@@ -44,12 +44,12 @@
       "target_lemma": "knöpfen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "anziehen"
+      "relation_type": "word_family",
+      "target_lemma": "Jacke"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Jacke"
+      "target_lemma": "zumachen"
     },
     {
       "relation_type": "synonym",

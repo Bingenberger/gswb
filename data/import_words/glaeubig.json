@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Glaube"
+    "glaub"
   ],
   "bild_datei": "gläubig.webp",
   "audio_datei": "gläubig.mp3",
@@ -42,16 +42,12 @@
       "target_lemma": "glauben"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "fromm"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Religion"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kirche"
+      "relation_type": "synonym",
+      "target_lemma": "fromm"
     }
   ],
   "grammatische_formen": {

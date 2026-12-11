@@ -34,25 +34,13 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Stank"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "stinkig"
+      "target_lemma": "Gestank"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Stinktier"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "müffeln"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "riechen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "riechen"
     },
@@ -61,8 +49,8 @@
       "target_lemma": "müffeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "duften"
+      "relation_type": "synonym",
+      "target_lemma": "müffeln"
     }
   ],
   "grammatische_formen": {

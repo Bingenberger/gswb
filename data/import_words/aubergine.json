@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "aubergine"
+  ],
   "bild_datei": "Aubergine.webp",
   "audio_datei": "Aubergine.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "باذنجان"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemüse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zucchini"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Paprika"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Aubergine",

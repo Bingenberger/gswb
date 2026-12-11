@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Balken",
-    "Brücke"
+    "balken",
+    "brücke"
   ],
   "bild_datei": "Balkenbrücke.webp",
   "audio_datei": "Balkenbrücke.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Brücke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hängebrücke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bogenbrücke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brückenpfeiler"
     }
   ],
   "fehlschreibungen": [

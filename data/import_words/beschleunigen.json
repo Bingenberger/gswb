@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "schleuning",
-    "schnell"
+    "schleunig"
   ],
   "bild_datei": "beschleunigen.webp",
   "audio_datei": "beschleunigen.mp3",
@@ -38,24 +37,8 @@
       "target_lemma": "Beschleunigung"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "schnell"
-    },
-    {
       "relation_type": "synonym",
       "target_lemma": "schneller werden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fahren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rasen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bremsen"
     }
   ],
   "grammatische_formen": {

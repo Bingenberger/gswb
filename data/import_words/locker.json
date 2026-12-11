@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "lock"
+    "locker"
   ],
   "bild_datei": "locker.webp",
   "audio_datei": "locker.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Lockerheit"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "lose"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "wackelig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "lose"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "entspannt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fest"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schlaff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "straff"
     }
   ],
   "grammatische_formen": {

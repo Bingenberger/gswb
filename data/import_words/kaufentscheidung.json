@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "kauf",
-    "entscheid"
+    "scheid"
   ],
   "bild_datei": "Kaufentscheidung.webp",
   "audio_datei": "Kaufentscheidung.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "entscheiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einkauf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Preis"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kaufwahl"
     }
   ],
   "fehlschreibungen": [

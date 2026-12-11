@@ -10,8 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Frieden",
-    "Fried"
+    "fried"
   ],
   "bild_datei": "friedlich.webp",
   "audio_datei": "friedlich.mp3",
@@ -43,20 +42,16 @@
       "target_lemma": "friedvoll"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ruhig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sanft"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "harmonisch"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "freundlich"
+      "relation_type": "synonym",
+      "target_lemma": "ruhig"
     }
   ],
   "grammatische_formen": {

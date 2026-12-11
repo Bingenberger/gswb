@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "teil",
-    "mit"
+    "teil"
   ],
   "bild_datei": "Mitteilung.webp",
   "audio_datei": "Mitteilung.mp3",
@@ -61,24 +60,20 @@
       "target_lemma": "Anteil"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Nachricht"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Meldung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Nachricht"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Botschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ankündigung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meldung"
     }
   ],
   "fehlschreibungen": [

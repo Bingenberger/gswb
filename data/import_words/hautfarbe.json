@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Haut",
-    "Farbe"
+    "haut",
+    "farbe"
   ],
   "bild_datei": "Hautfarbe.webp",
   "audio_datei": "Hautfarbe.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Farbe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vielfalt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aussehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mensch"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Käfer"
+    "käfer"
   ],
   "bild_datei": "Käfer.webp",
   "audio_datei": "Käfer.mp3",
@@ -31,20 +31,7 @@
       "translation": "خنفساء"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schmetterling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ameise"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Käfer",

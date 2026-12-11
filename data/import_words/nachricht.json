@@ -41,24 +41,16 @@
       "target_lemma": "berichten"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Mitteilung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Meldung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Botschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Telefon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "E-Mail"
     }
   ],
   "grammatische_formen": {

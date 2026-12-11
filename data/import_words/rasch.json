@@ -33,20 +33,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schnell"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "flink"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "eilig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "behände"
+      "relation_type": "synonym",
+      "target_lemma": "schnell"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "flink"
     }
   ],
   "grammatische_formen": {

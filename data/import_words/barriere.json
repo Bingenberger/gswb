@@ -9,7 +9,9 @@
     "Wort mit Kürzezeichen",
     "Merkwort mit ie"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "barriere"
+  ],
   "bild_datei": "Barriere.webp",
   "audio_datei": "Barriere.mp3",
   "uebersetzungen": [
@@ -32,20 +34,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "Hindernis"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Absperrung"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Zaun"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Schranke"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Hindernis"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Absperrung"
     }
   ],
   "grammatische_formen": {

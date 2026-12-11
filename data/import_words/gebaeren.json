@@ -10,8 +10,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "gebär",
-    "geburt"
+    "gebär"
   ],
   "bild_datei": "gebären.webp",
   "audio_datei": "gebären.mp3",
@@ -41,22 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "geboren"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Geburtstagsind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baby"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mutter"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zur Welt bringen"
     }
   ],
   "grammatische_formen": {

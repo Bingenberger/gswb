@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Mutter"
+    "mutter"
   ],
   "beziehungen": [
     {
@@ -42,18 +42,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Mama"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vater"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kind"
     }
   ],
   "fehlschreibungen": [

@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Öl",
-    "Erde"
+    "erde",
+    "öl"
   ],
   "bild_datei": "Erdöl / das Öl.webp",
   "audio_datei": "Erdöl / das Öl.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Erde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Benzin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Energie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rohstoff"
     }
   ],
   "fehlschreibungen": [

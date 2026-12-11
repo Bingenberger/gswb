@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "tragen",
-    "Übertragung"
+    "trag"
   ],
   "bild_datei": "übertragbar.webp",
   "audio_datei": "übertragbar.mp3",
@@ -43,16 +42,12 @@
       "target_lemma": "Übertragung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ansteckend"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Krankheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Infektion"
+      "relation_type": "synonym",
+      "target_lemma": "ansteckend"
     }
   ],
   "grammatische_formen": {

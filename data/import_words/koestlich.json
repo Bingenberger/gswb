@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Köstlichkeit"
+    "kost"
   ],
   "bild_datei": "köstlich.webp",
   "audio_datei": "köstlich.mp3",
@@ -34,26 +34,22 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "kosten"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Köstlichkeit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "lecker"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wunderbar"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "schmackhaft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "herrlich"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "lecker"
     }
   ],

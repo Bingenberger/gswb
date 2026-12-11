@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Licht",
-    "machen"
+    "licht",
+    "mach"
   ],
   "bild_datei": "Licht ausmachen.webp",
   "audio_datei": "Licht ausmachen.mp3",
@@ -34,24 +34,20 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_family",
+      "target_lemma": "Licht"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "machen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Licht ausschalten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Licht löschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Licht anmachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "dimmen"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "machen"
     }
   ],
   "grammatische_formen": {

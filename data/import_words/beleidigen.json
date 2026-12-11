@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "leid",
-    "Beleidigung"
+    "leid"
   ],
   "bild_datei": "beleidigen.webp",
   "audio_datei": "beleidigen.mp3",
@@ -42,20 +41,16 @@
       "target_lemma": "beleidigend"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "ärgern"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "kränken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "verletzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "streiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ärgern"
     }
   ],
   "grammatische_formen": {

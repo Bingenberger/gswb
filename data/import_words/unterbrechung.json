@@ -60,14 +60,6 @@
       "target_lemma": "Abbruch"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Pause"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Stopp"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Störung"
     },
@@ -76,8 +68,8 @@
       "target_lemma": "Pause"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Abbruch"
+      "relation_type": "synonym",
+      "target_lemma": "Pause"
     }
   ],
   "fehlschreibungen": [

@@ -60,20 +60,12 @@
       "target_lemma": "Forschung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Wissenschaftler"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Experiment"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Labor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entdeckung"
+      "relation_type": "synonym",
+      "target_lemma": "Wissenschaftler"
     }
   ],
   "fehlschreibungen": [

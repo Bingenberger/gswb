@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "tragen"
+    "trag"
   ],
   "bild_datei": "übertragen.webp",
   "audio_datei": "übertragen.mp3",
@@ -41,14 +41,6 @@
       "target_lemma": "Übertragung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "abschreiben"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "kopieren"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "weitergeben"
     },
@@ -59,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "senden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "abschreiben"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "kopieren"
     }
   ],
   "grammatische_formen": {

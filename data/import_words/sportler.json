@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Sport"
+    "sport"
   ],
   "bild_datei": "Sportler.webp",
   "audio_datei": "Sportler.mp3",
@@ -62,18 +62,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Athlet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Training"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mannschaft"
     }
   ],
   "fehlschreibungen": [

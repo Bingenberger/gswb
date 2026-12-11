@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Frau"
+    "frau"
   ],
   "bild_datei": "Frauchen.webp",
   "audio_datei": "Frauchen.mp3",
@@ -35,22 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Frau"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Herrchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herrchen"
     }
   ],
   "grammatische_formen": {

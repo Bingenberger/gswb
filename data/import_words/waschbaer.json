@@ -10,8 +10,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "waschen",
-    "Bär"
+    "wasch",
+    "bär"
   ],
   "bild_datei": "Waschbär.webp",
   "audio_datei": "Waschbär.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bär"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fuchs"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Igel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dachs"
     }
   ],
   "grammatische_formen": {

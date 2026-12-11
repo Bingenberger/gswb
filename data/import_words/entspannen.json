@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "spann",
-    "Spannung"
+    "spann"
   ],
   "bild_datei": "entspannen.webp",
   "audio_datei": "entspannen.mp3",
@@ -43,23 +42,19 @@
       "target_lemma": "Entspannung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "ausruhen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "erholen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ausruhen"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "erholen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schlafen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "träumen"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "erholen"
     }
   ],

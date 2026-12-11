@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wunsch",
-    "Zettel"
+    "wünsch",
+    "zettel"
   ],
   "bild_datei": "Wunschzettel.webp",
   "audio_datei": "Wunschzettel.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zettel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschenk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weihnachten"
     },
     {
       "relation_type": "synonym",

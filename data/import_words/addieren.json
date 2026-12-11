@@ -10,7 +10,6 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Addition",
     "addier"
   ],
   "bild_datei": "addieren.webp",
@@ -43,20 +42,12 @@
       "target_lemma": "Additionszeichen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "zusammenzählen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "subtrahieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "multiplizieren"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "rechnen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "zusammenzählen"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Sinn"
+    "sinn"
   ],
   "bild_datei": "Sinne.webp",
   "audio_datei": "Sinne.mp3",
@@ -42,15 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Sehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Riechen"
+      "target_lemma": "Wahrnehmung"
     }
   ],
   "grammatische_formen": {

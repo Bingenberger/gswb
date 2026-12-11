@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Form"
+    "form"
   ],
   "bild_datei": "formen.webp",
   "audio_datei": "formen.mp3",
@@ -41,11 +41,11 @@
       "target_lemma": "umformen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "gestalten"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "kneten"
     },
     {
@@ -53,12 +53,8 @@
       "target_lemma": "modellieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bauen"
+      "relation_type": "synonym",
+      "target_lemma": "gestalten"
     }
   ],
   "grammatische_formen": {

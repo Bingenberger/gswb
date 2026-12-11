@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hand",
-    "Werk"
+    "hand",
+    "werk"
   ],
   "bild_datei": "Handwerker.webp",
   "audio_datei": "Handwerker.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "handwerklich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baustelle"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Fachmann"
     }
   ],
   "grammatische_formen": {

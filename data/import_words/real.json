@@ -41,11 +41,7 @@
       "target_lemma": "realistisch"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wirklich"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "echt"
     },
     {
@@ -53,8 +49,12 @@
       "target_lemma": "wahr"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "vorgestellt"
+      "relation_type": "synonym",
+      "target_lemma": "wirklich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "echt"
     }
   ],
   "grammatische_formen": {

@@ -42,20 +42,16 @@
       "target_lemma": "Zähmung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "dressieren"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "bändigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dompteur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "dressieren"
+      "relation_type": "synonym",
+      "target_lemma": "bändigen"
     }
   ],
   "grammatische_formen": {

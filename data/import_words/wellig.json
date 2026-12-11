@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Welle"
+    "welle"
   ],
   "bild_datei": "wellig.webp",
   "audio_datei": "wellig.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "wellen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "gewellt"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "glatt"
+      "target_lemma": "lockig"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "kraus"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "lockig"
+      "relation_type": "synonym",
+      "target_lemma": "gewellt"
     }
   ],
   "grammatische_formen": {

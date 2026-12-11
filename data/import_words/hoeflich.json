@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Hof"
+    "hof"
   ],
   "bild_datei": "höflich.webp",
   "audio_datei": "höflich.mp3",
@@ -34,11 +34,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Hof"
+      "target_lemma": "Höflichkeit"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Höflichkeit"
+      "target_lemma": "unhöflich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "freundlich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "nett"
     },
     {
       "relation_type": "synonym",
@@ -47,14 +55,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "respektvoll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nett"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "artig"
     }
   ],
   "grammatische_formen": {

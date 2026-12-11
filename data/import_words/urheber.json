@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "heben",
-    "Urheber"
+    "heb"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -66,24 +65,20 @@
       "target_lemma": "Urheberrecht"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Schöpfer"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Erfinder"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Erfinder"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Schöpfer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Autor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Künstler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werk"
     }
   ],
   "bild_datei": "Urheber.webp",

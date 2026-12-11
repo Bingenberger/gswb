@@ -61,10 +61,10 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Buddelei"
+      "target_lemma": "Buddelkasten"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "graben"
     },
     {
@@ -72,12 +72,8 @@
       "target_lemma": "schaufeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Sandkasten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erde"
+      "relation_type": "synonym",
+      "target_lemma": "graben"
     }
   ],
   "fehlschreibungen": [

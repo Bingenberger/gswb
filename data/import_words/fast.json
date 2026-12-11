@@ -31,20 +31,16 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "ungefähr"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "beinahe"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "nahezu"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kaum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ungefähr"
     }
   ],
   "grammatische_formen": {},

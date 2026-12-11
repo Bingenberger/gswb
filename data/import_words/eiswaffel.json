@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Eis",
-    "Waffel"
+    "eis",
+    "waffel"
   ],
   "bild_datei": "Eiswaffel.webp",
   "audio_datei": "Eiswaffel.mp3",
@@ -60,14 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Waffel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Speiseeis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eistüte"
     },
     {
       "relation_type": "synonym",

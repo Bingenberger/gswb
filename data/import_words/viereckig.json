@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Eck",
-    "vier"
+    "vier",
+    "ecke"
   ],
   "bild_datei": "viereckig.webp",
   "audio_datei": "viereckig.mp3",
@@ -42,22 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Eck"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "rechteckig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "dreieckig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Form"
     }
   ],
   "grammatische_formen": {

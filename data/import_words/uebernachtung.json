@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Nacht",
-    "übernachten"
+    "nacht"
   ],
   "bild_datei": "Übernachtung.webp",
   "audio_datei": "Übernachtung.mp3",
@@ -44,18 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Schlafplatz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hotel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlafsack"
     }
   ],
   "grammatische_formen": {

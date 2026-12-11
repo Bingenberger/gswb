@@ -15,7 +15,7 @@
     "superlativ": "am blutigsten"
   },
   "wortfamilie_basen": [
-    "Blut"
+    "blut"
   ],
   "bild_datei": "blutig.webp",
   "audio_datei": "blutig.mp3",
@@ -45,14 +45,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "bluten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wunde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verletzung"
     },
     {
       "relation_type": "synonym",

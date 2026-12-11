@@ -33,12 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "eben"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "soeben"
+      "relation_type": "word_family",
+      "target_lemma": "geradeaus"
     },
     {
       "relation_type": "word_field",
@@ -46,7 +42,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "genau"
+      "target_lemma": "eben"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "eben"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "soeben"
     }
   ],
   "grammatische_formen": {},

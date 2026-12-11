@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "brechen"
+    "brech"
   ],
   "bild_datei": "aufbrechen.webp",
   "audio_datei": "aufbrechen.mp3",
@@ -41,20 +41,20 @@
       "target_lemma": "Aufbruch"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "weggehen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "abfahren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "losgehen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "starten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reisen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ankommen"
     }
   ],
   "grammatische_formen": {

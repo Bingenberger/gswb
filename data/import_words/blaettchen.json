@@ -11,7 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Blatt"
+    "blatt"
   ],
   "bild_datei": "Blättchen.webp",
   "audio_datei": "Blättchen.mp3",
@@ -56,18 +56,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Blatt"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Blätter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflanze"
     },
     {
       "relation_type": "synonym",

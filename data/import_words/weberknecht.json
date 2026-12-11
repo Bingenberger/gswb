@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "weben",
-    "Knecht"
+    "web",
+    "knecht"
   ],
   "bild_datei": "Weberknecht.webp",
   "audio_datei": "Weberknecht.mp3",
@@ -53,16 +53,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Spinne"
+      "relation_type": "word_family",
+      "target_lemma": "Weber"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Käfer"
+      "relation_type": "word_family",
+      "target_lemma": "weben"
     }
   ],
   "fehlschreibungen": [

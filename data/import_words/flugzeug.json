@@ -11,7 +11,6 @@
   ],
   "wortfamilie_basen": [
     "flieg",
-    "flug",
     "zeug"
   ],
   "bild_datei": "Flugzeug.webp",
@@ -46,14 +45,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Flügel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hubschrauber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flughafen"
     },
     {
       "relation_type": "synonym",

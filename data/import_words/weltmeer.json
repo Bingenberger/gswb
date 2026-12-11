@@ -10,8 +10,8 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Welt",
-    "Meer"
+    "welt",
+    "meer"
   ],
   "bild_datei": "Weltmeer.webp",
   "audio_datei": "Weltmeer.mp3",
@@ -43,20 +43,12 @@
       "target_lemma": "Welt"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Ozean"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Ozean"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ozean"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Welle"
     }
   ],
   "grammatische_formen": {

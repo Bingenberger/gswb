@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Merkwort mit V"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "vitrine"
+  ],
   "bild_datei": "Vitrine.webp",
   "audio_datei": "Vitrine.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "خزانة عرض"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Museum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schaufenster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausstellung"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Vitrine",

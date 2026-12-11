@@ -64,20 +64,12 @@
       "target_lemma": "Formular"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gestalt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Kreis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dreieck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Viereck"
+      "relation_type": "synonym",
+      "target_lemma": "Gestalt"
     }
   ],
   "fehlschreibungen": [

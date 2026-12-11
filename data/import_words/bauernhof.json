@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Bauer",
-    "Hof"
+    "bau",
+    "hof"
   ],
   "bild_datei": "Bauernhof.webp",
   "audio_datei": "Bauernhof.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Scheune"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Traktor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tier"
     }
   ],
   "grammatische_formen": {

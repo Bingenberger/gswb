@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Orange"
+    "orange"
   ],
   "bild_datei": "orange.webp",
   "audio_datei": "orange.mp3",
@@ -32,14 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gelb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rot"
-    },
     {
       "relation_type": "synonym",
       "target_lemma": "orangefarben"

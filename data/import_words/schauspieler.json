@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Spiel",
-    "Schau"
+    "schau",
+    "spiel"
   ],
   "bild_datei": "Schauspieler.webp",
   "audio_datei": "Schauspieler.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schauspiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bühne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Theater"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rolle"
     },
     {
       "relation_type": "synonym",

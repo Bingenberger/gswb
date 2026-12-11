@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Häufung",
-    "häufen"
+    "hauf"
   ],
   "bild_datei": "häufig.webp",
   "audio_datei": "häufig.mp3",
@@ -36,6 +35,10 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Haufen"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "häufen"
     },
     {
@@ -43,24 +46,16 @@
       "target_lemma": "Häufung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "oft"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "ständig"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "öfters"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "manchmal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "selten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "immer"
+      "target_lemma": "oft"
     }
   ],
   "grammatische_formen": {

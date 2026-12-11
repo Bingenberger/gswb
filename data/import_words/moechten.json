@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "mögen"
+    "mög"
   ],
   "bild_datei": "möchten.webp",
   "audio_datei": "möchten.mp3",
@@ -37,7 +37,7 @@
       "target_lemma": "mögen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "wollen"
     },
     {
@@ -45,8 +45,8 @@
       "target_lemma": "wünschen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "brauchen"
+      "relation_type": "synonym",
+      "target_lemma": "wollen"
     }
   ],
   "grammatische_formen": {

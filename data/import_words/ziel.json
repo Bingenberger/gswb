@@ -32,20 +32,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "Vorhaben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wunsch"
+      "relation_type": "word_family",
+      "target_lemma": "zielen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Plan"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Vorhaben"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Vorhaben"
     }
   ],
   "fehlschreibungen": [

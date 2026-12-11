@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Monat",
-    "Blatt"
+    "monat",
+    "blatt"
   ],
   "bild_datei": "Monatsblatt.webp",
   "audio_datei": "Monatsblatt.mp3",
@@ -60,14 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Blatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeitung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heft"
     },
     {
       "relation_type": "synonym",

@@ -42,24 +42,20 @@
       "target_lemma": "berichtigen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "korrekt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wahr"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "falsch"
+      "target_lemma": "korrekt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "genau"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "stimmen"
+      "relation_type": "synonym",
+      "target_lemma": "korrekt"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "wahr"
     }
   ],
   "grammatische_formen": {

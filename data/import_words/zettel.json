@@ -28,36 +28,24 @@
     }
   },
   "wortfamilie_basen": [
-    "Zettel"
+    "zettel"
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Zettelbuch"
-    },
     {
       "relation_type": "word_family",
       "target_lemma": "Notizzettel"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "Wunschzettel"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "Notiz"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "Schein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Papier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Notizblock"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
+      "target_lemma": "Notiz"
     }
   ],
   "fehlschreibungen": [

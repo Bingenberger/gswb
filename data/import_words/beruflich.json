@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Beruf"
+    "ruf"
   ],
   "bild_datei": "beruflich.webp",
   "audio_datei": "beruflich.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "berufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausbildung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "fachlich"
     }
   ],
   "grammatische_formen": {

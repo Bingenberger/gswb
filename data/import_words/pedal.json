@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Pedal"
+    "pedal"
   ],
   "bild_datei": "Pedal.webp",
   "audio_datei": "Pedal.mp3",
@@ -31,20 +31,7 @@
       "translation": "دواسة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrrad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lenker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sattel"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Pedal",

@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "mut"
+    "vermut"
   ],
   "bild_datei": "vermuten.webp",
   "audio_datei": "vermuten.mp3",
@@ -37,18 +37,6 @@
       "target_lemma": "Vermutung"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "mutmaßen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "annehmen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "glauben"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "raten"
     },
@@ -59,6 +47,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "schätzen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "annehmen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "glauben"
     }
   ],
   "grammatische_formen": {

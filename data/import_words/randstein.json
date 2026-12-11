@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Rand",
-    "Stein"
+    "rand",
+    "stein"
   ],
   "bild_datei": "Randstein.webp",
   "audio_datei": "Randstein.mp3",
@@ -43,15 +43,7 @@
       "target_lemma": "Stein"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Bürgersteig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Bordstein"
     }
   ],

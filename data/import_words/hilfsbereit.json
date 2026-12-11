@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Hilfe",
+    "helf",
     "bereit"
   ],
   "bild_datei": "hilfsbereit.webp",
@@ -42,20 +42,16 @@
       "target_lemma": "helfen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "bereit"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "freundlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "fürsorglich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "großzügig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rücksichtsvoll"
     }
   ],
   "grammatische_formen": {

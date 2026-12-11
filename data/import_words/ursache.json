@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Sache"
+    "sache"
   ],
   "bild_datei": "Ursache.webp",
   "audio_datei": "Ursache.mp3",
@@ -37,16 +37,12 @@
       "target_lemma": "Sache"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Grund"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wirkung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Folge"
+      "relation_type": "synonym",
+      "target_lemma": "Grund"
     }
   ],
   "grammatische_formen": {

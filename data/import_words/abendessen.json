@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Abend",
-    "essen"
+    "abend",
+    "ess"
   ],
   "bild_datei": "Abendessen.webp",
   "audio_datei": "Abendessen.mp3",
@@ -62,20 +62,12 @@
       "target_lemma": "essen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Abendbrot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frühstück"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mittagessen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Mahlzeit"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Abendbrot"
     }
   ],
   "fehlschreibungen": [

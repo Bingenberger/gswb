@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ort"
+    "ort"
   ],
   "bild_datei": "Ortschaft.webp",
   "audio_datei": "Ortschaft.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "örtlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Dorf"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Gemeinde"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Stadt"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Dorf"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
+      "relation_type": "synonym",
+      "target_lemma": "Gemeinde"
     }
   ],
   "grammatische_formen": {

@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "froh",
-    "Sinn"
+    "sinn"
   ],
   "bild_datei": "Frohsinn.webp",
   "audio_datei": "Frohsinn.mp3",
@@ -43,12 +43,8 @@
       "target_lemma": "fröhlich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Fröhlichkeit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Heiterkeit"
+      "relation_type": "word_family",
+      "target_lemma": "Sinn"
     },
     {
       "relation_type": "word_field",
@@ -56,11 +52,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Lachen"
+      "target_lemma": "Fröhlichkeit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ausgelassenheit"
+      "relation_type": "synonym",
+      "target_lemma": "Fröhlichkeit"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Heiterkeit"
     }
   ],
   "grammatische_formen": {

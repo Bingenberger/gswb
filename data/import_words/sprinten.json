@@ -41,11 +41,11 @@
       "target_lemma": "Sprinter"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "rasen"
+      "relation_type": "word_field",
+      "target_lemma": "gehen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "rennen"
     },
     {
@@ -53,12 +53,12 @@
       "target_lemma": "laufen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Leichtathletik"
+      "relation_type": "synonym",
+      "target_lemma": "rasen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
+      "relation_type": "synonym",
+      "target_lemma": "rennen"
     }
   ],
   "grammatische_formen": {

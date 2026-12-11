@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "spar",
-    "Schwein"
+    "schwein"
   ],
   "bild_datei": "Sparschwein.webp",
   "audio_datei": "Sparschwein.mp3",
@@ -35,23 +35,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "spar"
+      "target_lemma": "sparen"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Schwein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Münze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sparen"
     }
   ],
   "grammatische_formen": {

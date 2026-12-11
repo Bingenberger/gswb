@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "lassen",
-    "nach"
+    "lass"
   ],
   "bild_datei": "nachlassen.webp",
   "audio_datei": "nachlassen.mp3",
@@ -70,14 +69,6 @@
       "target_lemma": "Nachlass"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "schwächer werden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "abnehmen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "aufhören"
     },
@@ -88,6 +79,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "sinken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schwächer werden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "abnehmen"
     }
   ],
   "fehlschreibungen": [

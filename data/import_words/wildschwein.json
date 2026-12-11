@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "wild",
-    "Schwein"
+    "schwein"
   ],
   "bild_datei": "Wildschwein.webp",
   "audio_datei": "Wildschwein.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schwein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fuchs"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wolf"
     }
   ],
   "grammatische_formen": {

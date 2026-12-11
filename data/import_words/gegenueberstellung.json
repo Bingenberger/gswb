@@ -10,9 +10,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stell",
     "gegen",
-    "über"
+    "über",
+    "stell"
   ],
   "bild_datei": "Gegenüberstellung.webp",
   "audio_datei": "Gegenüberstellung.mp3",
@@ -44,20 +44,12 @@
       "target_lemma": "Stellung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Vergleich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Vergleich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unterschied"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vergleich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tabelle"
     }
   ],
   "grammatische_formen": {

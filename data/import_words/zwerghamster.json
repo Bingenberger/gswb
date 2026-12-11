@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zwerg",
-    "Hamster"
+    "zwerg",
+    "hamster"
   ],
   "bild_datei": "Zwerghamster.webp",
   "audio_datei": "Zwerghamster.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hamster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meerschweinchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Maus"
     }
   ],
   "fehlschreibungen": [

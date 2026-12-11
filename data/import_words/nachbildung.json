@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Bild",
-    "nach"
+    "bild"
   ],
   "bild_datei": "Nachbildung.webp",
   "audio_datei": "Nachbildung.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "nachbilden"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Kopie"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Nachbau"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Original"
+      "target_lemma": "Kopie"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Modell"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Museum"
+      "relation_type": "synonym",
+      "target_lemma": "Kopie"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Nachbau"
     }
   ],
   "grammatische_formen": {

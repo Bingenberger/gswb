@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tor"
+    "tor"
   ],
   "bild_datei": "Tor.webp",
   "audio_datei": "Tor.mp3",
@@ -42,15 +42,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Fußball"
+      "target_lemma": "Tür"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Netz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfosten"
+      "target_lemma": "Einfahrt"
     },
     {
       "relation_type": "synonym",

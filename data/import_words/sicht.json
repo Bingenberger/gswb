@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "sehen",
-    "sicht"
+    "seh"
   ],
   "bild_datei": "Sicht.webp",
   "audio_datei": "Sicht.mp3",
@@ -46,20 +45,12 @@
       "target_lemma": "Aussicht"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Blick"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Nebel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Auge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aussicht"
+      "relation_type": "synonym",
+      "target_lemma": "Blick"
     }
   ],
   "grammatische_formen": {

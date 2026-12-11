@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Wurst"
+    "wurst"
   ],
   "bild_datei": "Wurst.webp",
   "audio_datei": "Wurst.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wurstbrot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fleisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brot"
     },
     {
       "relation_type": "synonym",

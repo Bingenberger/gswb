@@ -45,24 +45,20 @@
       "target_lemma": "Abart"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Sorte"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Weise"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Gattung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Tierart"
+      "relation_type": "synonym",
+      "target_lemma": "Sorte"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gruppe"
+      "relation_type": "synonym",
+      "target_lemma": "Weise"
     }
   ],
   "grammatische_formen": {

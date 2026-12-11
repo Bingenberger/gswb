@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Haus",
-    "halten"
+    "haus",
+    "halt"
   ],
   "bild_datei": "Haushalt.webp",
   "audio_datei": "Haushalt.mp3",
@@ -59,22 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "halten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wohnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Putzen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Familie"
     }
   ],
   "fehlschreibungen": [

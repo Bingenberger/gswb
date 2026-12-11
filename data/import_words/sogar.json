@@ -31,20 +31,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "selbst"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "ja sogar"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "auch"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "noch"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "selbst"
     }
   ],
   "grammatische_formen": {},

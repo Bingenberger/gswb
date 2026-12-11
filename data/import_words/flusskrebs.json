@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Fluss",
-    "Krebs"
+    "fließ",
+    "krebs"
   ],
   "bild_datei": "Flusskrebs.webp",
   "audio_datei": "Flusskrebs.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Krebs"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bachforelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frosch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Muschel"
     }
   ],
   "fehlschreibungen": [

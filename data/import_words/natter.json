@@ -28,22 +28,9 @@
     }
   },
   "wortfamilie_basen": [
-    "Natter"
+    "natter"
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlange"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ringelnatter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reptil"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Nater",
     "Nattr",

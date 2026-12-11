@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Storch",
-    "weiß"
+    "weiß",
+    "storch"
   ],
   "bild_datei": "Weißstorch.webp",
   "audio_datei": "Weißstorch.mp3",
@@ -37,14 +37,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Storch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zugvogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frosch"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Medikament"
+    "medikament"
   ],
   "bild_datei": "Medikament / die Medikamente.webp",
   "audio_datei": "Medikament / die Medikamente.mp3",
@@ -38,11 +38,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Tablette"
+      "target_lemma": "Medizin"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Arzt"
+      "target_lemma": "Arznei"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Medizin"
     },
     {
       "relation_type": "synonym",

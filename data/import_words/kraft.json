@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "kraft",
-    "kräft"
+    "kraft"
   ],
   "bild_datei": "Kraft.webp",
   "audio_datei": "Kraft.mp3",
@@ -39,23 +38,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "stärken"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Stärke"
+      "target_lemma": "kraftlos"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Muskel"
+      "target_lemma": "Stärke"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Energie"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
+      "relation_type": "synonym",
+      "target_lemma": "Stärke"
     }
   ],
   "grammatische_formen": {

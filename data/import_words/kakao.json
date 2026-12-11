@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kakao"
+    "kakao"
   ],
   "bild_datei": "Kakao.webp",
   "audio_datei": "Kakao.mp3",
@@ -58,14 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kakaopulver"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schokolade"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Milch"
     },
     {
       "relation_type": "synonym",

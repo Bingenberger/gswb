@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Solidarität",
     "solidar"
   ],
   "bild_datei": "solidarisch.webp",
@@ -42,24 +41,16 @@
       "target_lemma": "Solidarisierung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "hilfsbereit"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "zusammenhaltend"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "hilfsbereit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hilfsbereitschaft"
     }
   ],
   "grammatische_formen": {

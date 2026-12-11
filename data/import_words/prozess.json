@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Prozess"
+    "prozess"
   ],
   "bild_datei": "Prozess.webp",
   "audio_datei": "Prozess.mp3",
@@ -33,16 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "verarbeiten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Ablauf"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Verfahren"
+      "target_lemma": "Vorgang"
     },
     {
       "relation_type": "synonym",

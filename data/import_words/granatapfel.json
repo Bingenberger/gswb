@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Granat",
-    "Apfel"
+    "granat",
+    "apfel"
   ],
   "bild_datei": "Granatapfel.webp",
   "audio_datei": "Granatapfel.mp3",
@@ -34,16 +34,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Apfel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frucht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Orange"
     }
   ],
   "grammatische_formen": {

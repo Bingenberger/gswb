@@ -10,7 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "mittag"
+    "mitte",
+    "tag"
   ],
   "bild_datei": "Mittag.webp",
   "audio_datei": "Mittag.mp3",
@@ -59,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "mittags"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Morgen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abend"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Zwölf-Uhr-Zeit"
     }
   ],
   "fehlschreibungen": [

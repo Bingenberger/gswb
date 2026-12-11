@@ -9,7 +9,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Strahl"
+    "strahl"
   ],
   "bild_datei": "strahlen.webp",
   "audio_datei": "strahlen.mp3",
@@ -41,14 +41,6 @@
       "target_lemma": "strahlend"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "leuchten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "glänzen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "scheinen"
     },
@@ -59,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "funkeln"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "leuchten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "glänzen"
     }
   ],
   "grammatische_formen": {

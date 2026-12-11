@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "produzier",
-    "Produkt"
+    "produkt"
   ],
   "bild_datei": "Produktion.webp",
   "audio_datei": "Produktion.mp3",
@@ -40,10 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "produzieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fabrik"
     },
     {
       "relation_type": "word_field",

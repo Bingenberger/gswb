@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schreck"
+    "schreck"
   ],
   "bild_datei": "erschreckend.webp",
   "audio_datei": "erschreckend.mp3",
@@ -43,20 +43,16 @@
       "target_lemma": "erschrecken"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "gruselig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "unheimlich"
+      "relation_type": "word_field",
+      "target_lemma": "schrecklich"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "beängstigend"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "gefährlich"
+      "relation_type": "synonym",
+      "target_lemma": "beängstigend"
     }
   ],
   "grammatische_formen": {

@@ -68,20 +68,20 @@
       "target_lemma": "Wanderer"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "gehen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "laufen"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "spazieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Rucksack"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Berg"
+      "relation_type": "synonym",
+      "target_lemma": "spazieren"
     }
   ],
   "fehlschreibungen": [

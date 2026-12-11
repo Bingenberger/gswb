@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Plan"
+    "plan"
   ],
   "bild_datei": "planen.webp",
   "audio_datei": "planen.mp3",
@@ -68,24 +68,20 @@
       "target_lemma": "Planung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "organisieren"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "vorbereiten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "vorbereiten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "überlegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "organisieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entscheiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufschreiben"
     }
   ],
   "fehlschreibungen": [

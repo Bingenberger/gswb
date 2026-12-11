@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Feld",
-    "Salat"
+    "feld",
+    "salat"
   ],
   "bild_datei": "Feldsalat.webp",
   "audio_datei": "Feldsalat.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Salat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kopfsalat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemüse"
     },
     {
       "relation_type": "synonym",

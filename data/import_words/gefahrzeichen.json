@@ -10,8 +10,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Gefahr",
-    "Zeichen"
+    "gefahr",
+    "zeich"
   ],
   "bild_datei": "Gefahrzeichen.webp",
   "audio_datei": "Gefahrzeichen.mp3",
@@ -64,10 +64,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Warnschild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkehrszeichen"
     },
     {
       "relation_type": "synonym",

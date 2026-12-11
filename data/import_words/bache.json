@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "bache"
+  ],
   "bild_datei": "Bache.webp",
   "audio_datei": "Bache.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "خنزيرة برية"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wildschwein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frischling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Keiler"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Bache",

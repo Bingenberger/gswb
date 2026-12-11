@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "brech",
-    "Eisen"
+    "eisen"
   ],
   "bild_datei": "Brecheisen.webp",
   "audio_datei": "Brecheisen.mp3",
@@ -42,16 +42,8 @@
       "target_lemma": "Eisen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hammer"
-    },
-    {
       "relation_type": "synonym",
-      "target_lemma": "Hebeleisen"
+      "target_lemma": "Brechstange"
     }
   ],
   "grammatische_formen": {

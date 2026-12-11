@@ -45,20 +45,12 @@
       "target_lemma": "eigentlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Besitz"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Besitzer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vermögen"
+      "relation_type": "synonym",
+      "target_lemma": "Besitz"
     }
   ],
   "grammatische_formen": {

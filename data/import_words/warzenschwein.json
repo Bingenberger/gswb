@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Warze",
-    "Schwein"
+    "warze",
+    "schwein"
   ],
   "bild_datei": "Warzenschwein.webp",
   "audio_datei": "Warzenschwein.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schwein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wildschwein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Savanne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Afrika"
     }
   ],
   "grammatische_formen": {

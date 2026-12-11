@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Blei",
-    "Stift",
+    "blei",
+    "stift",
     "spitz"
   ],
   "bild_datei": "Bleistiftspitzer.webp",
@@ -37,23 +37,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "spitz"
+      "target_lemma": "Bleistift"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Stift"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Bleistift"
+      "relation_type": "word_family",
+      "target_lemma": "spitz"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Radiergummi"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Federmäppchen"
+      "relation_type": "word_family",
+      "target_lemma": "spitzen"
     }
   ],
   "grammatische_formen": {

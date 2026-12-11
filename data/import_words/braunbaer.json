@@ -10,7 +10,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "Bär"
+    "braun",
+    "bär"
   ],
   "bild_datei": "Braunbär.webp",
   "audio_datei": "Braunbär.mp3",
@@ -54,23 +55,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Bär"
+      "target_lemma": "braun"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Bärenjunges"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wolf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Luchs"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wildschwein"
+      "target_lemma": "Bär"
     }
   ],
   "fehlschreibungen": [

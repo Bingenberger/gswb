@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Freund"
+    "freund"
   ],
   "bild_datei": "unfreundlich.webp",
   "audio_datei": "unfreundlich.mp3",
@@ -42,14 +42,6 @@
       "target_lemma": "freundlich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "unhöflich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "grob"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "gemein"
     },
@@ -60,6 +52,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "unhöflich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "unhöflich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "grob"
     }
   ],
   "grammatische_formen": {

@@ -38,14 +38,10 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "ausgrabung"
+      "target_lemma": "Ausgrabung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "schaufeln"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "buddeln"
     },
     {
@@ -57,8 +53,12 @@
       "target_lemma": "wühlen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "ausheben"
+      "relation_type": "synonym",
+      "target_lemma": "buddeln"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schaufeln"
     }
   ],
   "grammatische_formen": {

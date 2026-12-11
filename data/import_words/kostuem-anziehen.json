@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "zieh",
-    "Kostüm"
+    "kostüm"
   ],
   "bild_datei": "Kostüm anziehen.webp",
   "audio_datei": "Kostüm anziehen.mp3",
@@ -70,20 +70,12 @@
       "target_lemma": "Kostüm"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verkleiden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Karneval"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkleidung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Theater"
+      "relation_type": "synonym",
+      "target_lemma": "verkleiden"
     }
   ],
   "fehlschreibungen": [

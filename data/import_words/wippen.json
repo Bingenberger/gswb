@@ -44,28 +44,16 @@
       "target_lemma": "Wippe"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Wipper"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schaukeln"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wackeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hüpfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "balancieren"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "schwingen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schaukeln"
     }
   ],
   "fehlschreibungen": [

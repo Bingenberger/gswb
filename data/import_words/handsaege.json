@@ -11,8 +11,8 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "säg",
-    "hand"
+    "hand",
+    "säg"
   ],
   "bild_datei": "Handsäge.webp",
   "audio_datei": "Handsäge.mp3",
@@ -56,23 +56,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "sägen"
+      "target_lemma": "Hand"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Säge"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Hammer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schraubenzieher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
+      "relation_type": "word_family",
+      "target_lemma": "sägen"
     }
   ],
   "fehlschreibungen": [

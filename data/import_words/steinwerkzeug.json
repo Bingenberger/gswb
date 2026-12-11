@@ -10,9 +10,9 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Stein",
-    "Werk",
-    "Zeug"
+    "stein",
+    "werk",
+    "zeug"
   ],
   "bild_datei": "Steinwerkzeug.webp",
   "audio_datei": "Steinwerkzeug.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Steinzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Faustkeil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfeilspitze"
     }
   ],
   "grammatische_formen": {

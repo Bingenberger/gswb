@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "minder",
-    "Minderheit"
+    "minder"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -65,23 +64,11 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "mindern"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Minderung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Gruppe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mehrheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vielfalt"
     }
   ]
 }

@@ -41,20 +41,12 @@
       "target_lemma": "bereichern"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "wohlhabend"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "arm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vermögen"
+      "relation_type": "synonym",
+      "target_lemma": "wohlhabend"
     }
   ],
   "grammatische_formen": {

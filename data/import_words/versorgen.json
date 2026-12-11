@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sorgen",
-    "Sorge"
+    "sorg"
   ],
   "bild_datei": "versorgen.webp",
   "audio_datei": "versorgen.mp3",
@@ -42,14 +41,6 @@
       "target_lemma": "Versorgung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "pflegen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "betreuen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "helfen"
     },
@@ -60,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "unterstützen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "pflegen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "betreuen"
     }
   ],
   "grammatische_formen": {

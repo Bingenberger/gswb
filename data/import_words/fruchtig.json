@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Frucht"
+    "frucht"
   ],
   "bild_datei": "fruchtig.webp",
   "audio_datei": "fruchtig.mp3",
@@ -43,24 +43,12 @@
       "target_lemma": "Frucht"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "fruchten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "frisch"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "süß"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "saftig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lecker"
     }
   ],
   "fehlschreibungen": [

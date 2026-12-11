@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "anakonda"
+  ],
   "bild_datei": "Anakonda.webp",
   "audio_datei": "Anakonda.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "أناكوندا"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlange"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenwald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reptil"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Anakonda",

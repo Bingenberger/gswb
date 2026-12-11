@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Tag"
+    "tag"
   ],
   "bild_datei": "Dienstag.webp",
   "audio_datei": "Dienstag.mp3",
@@ -37,18 +37,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Montag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mittwoch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Woche"
     }
   ],
   "grammatische_formen": {

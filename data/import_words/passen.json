@@ -34,10 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "pass"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "passend"
     },
     {
@@ -47,22 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "stimmen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "passen zu"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "anziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kleiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tragen"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,8 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "weiß",
-    "Ei"
+    "ei",
+    "weiß"
   ],
   "bild_datei": "Eiweiß.webp",
   "audio_datei": "Eiweiß.mp3",
@@ -55,19 +55,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "weiß"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nährstoff"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Ei"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Muskel"
+      "relation_type": "word_family",
+      "target_lemma": "weiß"
     }
   ],
   "fehlschreibungen": [

@@ -68,20 +68,12 @@
       "target_lemma": "Sieger"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "gewinnen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "kämpfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verlieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
+      "relation_type": "synonym",
+      "target_lemma": "gewinnen"
     }
   ],
   "fehlschreibungen": [

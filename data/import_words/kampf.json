@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "kämpf",
-    "Kampf"
+    "kampf"
   ],
   "bild_datei": "Kampf.webp",
   "audio_datei": "Kampf.mp3",
@@ -42,24 +41,12 @@
       "target_lemma": "Kämpfer"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Streit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Wettkampf"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Krieg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Turnier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sieg"
     }
   ],
   "grammatische_formen": {

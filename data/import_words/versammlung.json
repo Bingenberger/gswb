@@ -11,8 +11,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "sammeln",
-    "Sammel"
+    "sammel"
   ],
   "bild_datei": "Versammlung.webp",
   "audio_datei": "Versammlung.mp3",
@@ -63,24 +62,20 @@
       "target_lemma": "Sammlung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Treffen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Zusammenkunft"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Sitzung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gruppe"
+      "relation_type": "synonym",
+      "target_lemma": "Treffen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinschaft"
+      "relation_type": "synonym",
+      "target_lemma": "Zusammenkunft"
     }
   ],
   "fehlschreibungen": [

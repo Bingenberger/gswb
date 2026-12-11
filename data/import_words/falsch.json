@@ -33,16 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "unrichtig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verkehrt"
+      "relation_type": "word_family",
+      "target_lemma": "fälschen"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Fehler"
+      "target_lemma": "Fälschung"
     },
     {
       "relation_type": "word_family",
@@ -50,11 +46,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "richtig"
+      "target_lemma": "verkehrt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Irrtum"
+      "relation_type": "synonym",
+      "target_lemma": "unrichtig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verkehrt"
     }
   ],
   "grammatische_formen": {

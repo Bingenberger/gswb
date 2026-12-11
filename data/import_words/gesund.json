@@ -53,24 +53,20 @@
       "target_lemma": "gesunden"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "ungesund"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "fit"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "munter"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "wohlauf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "krank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Körper"
+      "target_lemma": "fit"
     }
   ]
 }

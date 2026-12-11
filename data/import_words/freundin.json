@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Freund"
+    "freund"
   ],
   "bild_datei": "Freundin.webp",
   "audio_datei": "Freundin.mp3",
@@ -45,20 +45,12 @@
       "target_lemma": "freundlich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Kameradin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Spielkameradin"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Kameradin"
     }
   ],
   "grammatische_formen": {

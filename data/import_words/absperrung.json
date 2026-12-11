@@ -61,24 +61,16 @@
       "target_lemma": "Sperre"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schranke"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Sperre"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Zaun"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Polizei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baustelle"
+      "relation_type": "synonym",
+      "target_lemma": "Schranke"
     }
   ],
   "fehlschreibungen": [

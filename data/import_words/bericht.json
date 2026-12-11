@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "berichten"
+    "richt"
   ],
   "bild_datei": "Bericht.webp",
   "audio_datei": "Bericht.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Berichterstatter"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Meldung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Nachricht"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Meldung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Mitteilung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeitung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachrichten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufsatz"
     }
   ],
   "grammatische_formen": {

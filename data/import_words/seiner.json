@@ -8,9 +8,7 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [
-    "sein"
-  ],
+  "wortfamilie_basen": [],
   "bild_datei": "seiner.webp",
   "audio_datei": "seiner.mp3",
   "uebersetzungen": [
@@ -32,10 +30,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "sein"
-    },
     {
       "relation_type": "word_field",
       "target_lemma": "meiner"

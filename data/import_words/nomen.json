@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Nom"
+    "nomen"
   ],
   "bild_datei": "Nomen.webp",
   "audio_datei": "Nomen.mp3",
@@ -51,14 +51,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Adjektiv"
-    },
     {
       "relation_type": "synonym",
       "target_lemma": "Namenwort"

@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "setz",
-    "Satz"
+    "setz"
   ],
   "bild_datei": "zersetzen.webp",
   "audio_datei": "zersetzen.mp3",
@@ -70,24 +69,20 @@
       "target_lemma": "Zersetzung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "auflösen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "abbauen"
+      "relation_type": "word_field",
+      "target_lemma": "verrotten"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "verwesen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "verrotten"
+      "relation_type": "synonym",
+      "target_lemma": "auflösen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Kompost"
+      "relation_type": "synonym",
+      "target_lemma": "abbauen"
     }
   ],
   "fehlschreibungen": [

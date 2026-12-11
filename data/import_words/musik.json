@@ -60,16 +60,8 @@
       "target_lemma": "Musiker"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Instrument"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lied"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rhythmus"
+      "relation_type": "word_family",
+      "target_lemma": "musizieren"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Latern"
+    "laterne"
   ],
   "bild_datei": "Laterne.webp",
   "audio_datei": "Laterne.mp3",
@@ -42,11 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Kerze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Licht"
+      "target_lemma": "Lampe"
     },
     {
       "relation_type": "synonym",

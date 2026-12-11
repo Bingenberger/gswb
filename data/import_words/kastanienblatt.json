@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kastanie",
-    "Blatt"
+    "kastanie",
+    "blatt"
   ],
   "bild_datei": "Kastanienblatt.webp",
   "audio_datei": "Kastanienblatt.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Blatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herbst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kastanienbaum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Laubblatt"
     }
   ],
   "grammatische_formen": {

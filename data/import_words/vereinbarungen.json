@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "einbar",
-    "vereinbar"
+    "ein"
   ],
   "bild_datei": "Vereinbarungen.webp",
   "audio_datei": "Vereinbarungen.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Vereinbarung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Abmachungen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Regeln"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Vertrag"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Klassenregeln"
+      "target_lemma": "Versprechen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Versprechen"
+      "relation_type": "synonym",
+      "target_lemma": "Abmachungen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Absprachen"
     }
   ],
   "grammatische_formen": {

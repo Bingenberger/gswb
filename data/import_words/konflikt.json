@@ -50,24 +50,20 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "Streit"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Problem"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Streit"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Auseinandersetzung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Streit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Versöhnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Problem"
     }
   ],
   "fehlschreibungen": [

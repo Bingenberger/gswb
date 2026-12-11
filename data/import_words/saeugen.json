@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Säug-"
+    "saug"
   ],
   "bild_datei": "säugen.webp",
   "audio_datei": "säugen.mp3",
@@ -34,19 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "saugen"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Säugetier"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Säugling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stillen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Muttermilch"
     },
     {
       "relation_type": "synonym",

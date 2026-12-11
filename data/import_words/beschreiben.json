@@ -41,8 +41,8 @@
       "target_lemma": "Beschreibung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "schildern"
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
     },
     {
       "relation_type": "word_field",
@@ -51,6 +51,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "erzählen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schildern"
     }
   ],
   "grammatische_formen": {

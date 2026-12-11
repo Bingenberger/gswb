@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schaden",
-    "Umwelt"
+    "welt",
+    "schad"
   ],
   "grammatische_formen": {
     "positiv": "umweltschädlich",
@@ -57,18 +57,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "naturschädlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltverschmutzung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klimawandel"
     }
   ],
   "bild_datei": "umweltschädlich.webp",

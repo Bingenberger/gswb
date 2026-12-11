@@ -57,23 +57,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Mixer"
+      "target_lemma": "vermischen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gemisch"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Gemisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zutaten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rezept"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Experiment"
     }
   ],
   "fehlschreibungen": [

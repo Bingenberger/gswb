@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tür"
+    "tür"
   ],
   "bild_datei": "Tür.webp",
   "audio_datei": "Tür.mp3",
@@ -42,11 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Fenster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wand"
+      "target_lemma": "Tor"
     },
     {
       "relation_type": "synonym",

@@ -28,23 +28,9 @@
     }
   },
   "wortfamilie_basen": [
-    "net",
-    "Netz"
+    "internet"
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Website"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Netzwerk"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Interned",
     "Internett",

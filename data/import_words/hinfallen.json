@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "fallen",
-    "Fall"
+    "fall"
   ],
   "bild_datei": "hinfallen.webp",
   "audio_datei": "hinfallen.mp3",
@@ -43,7 +42,7 @@
       "target_lemma": "Fall"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "stürzen"
     },
     {
@@ -51,12 +50,8 @@
       "target_lemma": "stolpern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "rutschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufstehen"
+      "relation_type": "synonym",
+      "target_lemma": "stürzen"
     }
   ],
   "grammatische_formen": {

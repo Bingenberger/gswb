@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Teich"
+    "teich"
   ],
   "bild_datei": "Teich.webp",
   "audio_datei": "Teich.mp3",
@@ -46,11 +46,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Bach"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fluss"
+      "target_lemma": "Weiher"
     },
     {
       "relation_type": "synonym",

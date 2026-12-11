@@ -11,7 +11,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Schlüssel"
+    "schlüssel"
   ],
   "bild_datei": "verschlüsseln.webp",
   "audio_datei": "verschlüsseln.mp3",
@@ -72,18 +72,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "kodieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geheimschrift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Passwort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
     }
   ],
   "fehlschreibungen": [

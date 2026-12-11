@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Monat",
-    "Blut"
+    "monat",
+    "blut"
   ],
   "bild_datei": "Monatsblutung.webp",
   "audio_datei": "Monatsblutung.mp3",
@@ -44,18 +44,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Periode"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pubertät"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Körper"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesundheit"
     }
   ],
   "grammatische_formen": {

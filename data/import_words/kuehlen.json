@@ -45,20 +45,12 @@
       "target_lemma": "Kühlschrank"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "abkühlen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "frieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kühlschrank"
+      "relation_type": "synonym",
+      "target_lemma": "abkühlen"
     }
   ],
   "grammatische_formen": {

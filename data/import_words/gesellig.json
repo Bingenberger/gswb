@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Gesell",
-    "Gesellschaft"
+    "gesell"
   ],
   "bild_datei": "gesellig.webp",
   "audio_datei": "gesellig.mp3",
@@ -43,20 +42,16 @@
       "target_lemma": "Geselle"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "freundlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "kontaktfreudig"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "fröhlich"
+      "target_lemma": "freundlich"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "offen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "kontaktfreudig"
     }
   ],
   "grammatische_formen": {

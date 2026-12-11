@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Burg"
+    "burg"
   ],
   "bild_datei": "Burg.webp",
   "audio_datei": "Burg.mp3",
@@ -41,16 +41,16 @@
       "target_lemma": "Burgruine"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "Burgherr"
+    },
+    {
       "relation_type": "word_field",
       "target_lemma": "Schloss"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Ritter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Turm"
+      "target_lemma": "Festung"
     },
     {
       "relation_type": "synonym",

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Libelle",
-    "Larve"
+    "libelle",
+    "larve"
   ],
   "bild_datei": "Libellenlarve.webp",
   "audio_datei": "Libellenlarve.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Larve"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verwandlung"
     }
   ],
   "fehlschreibungen": [

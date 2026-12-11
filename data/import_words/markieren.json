@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Marke",
-    "mark"
+    "marke"
   ],
   "bild_datei": "markieren.webp",
   "audio_datei": "markieren.mp3",
@@ -42,14 +41,6 @@
       "target_lemma": "Markierung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "kennzeichnen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "anstreichen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "unterstreichen"
     },
@@ -60,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "ankreuzen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "kennzeichnen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "anstreichen"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Rasen"
+    "rasen"
   ],
   "bild_datei": "Rasen.webp",
   "audio_datei": "Rasen.mp3",
@@ -34,15 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "rasenmähen"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Rasenmäher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
     },
     {
       "relation_type": "word_field",

@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Butter"
+    "butter"
   ],
   "bild_datei": "Butter.webp",
   "audio_datei": "Butter.mp3",
@@ -34,23 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "buttern"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Butterbrot"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Milch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Käse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brot"
+      "relation_type": "word_family",
+      "target_lemma": "buttern"
     }
   ],
   "grammatische_formen": {

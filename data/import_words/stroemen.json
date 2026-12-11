@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Strom"
+    "strom"
   ],
   "bild_datei": "strömen.webp",
   "audio_datei": "strömen.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "Strömung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "fließen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "fließen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "fluten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasser"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fließen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regen"
     }
   ],
   "grammatische_formen": {

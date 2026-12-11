@@ -41,7 +41,7 @@
       "target_lemma": "säubern"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Reinheit"
     },
     {
@@ -49,12 +49,8 @@
       "target_lemma": "Hygiene"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ordnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflege"
+      "relation_type": "synonym",
+      "target_lemma": "Reinheit"
     }
   ],
   "grammatische_formen": {

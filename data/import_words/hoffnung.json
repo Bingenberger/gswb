@@ -61,20 +61,16 @@
       "target_lemma": "hoffnungslos"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Wunsch"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Glaube"
+      "target_lemma": "Zuversicht"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Freude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mut"
+      "relation_type": "synonym",
+      "target_lemma": "Wunsch"
     }
   ],
   "fehlschreibungen": [

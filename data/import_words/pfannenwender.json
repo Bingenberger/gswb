@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "wenden",
-    "Pfanne"
+    "wend",
+    "pfanne"
   ],
   "bild_datei": "Pfannenwender.webp",
   "audio_datei": "Pfannenwender.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Pfanne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küchengerät"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfannkuchen"
     },
     {
       "relation_type": "synonym",

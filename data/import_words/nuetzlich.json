@@ -11,7 +11,6 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "nütz",
     "nutz"
   ],
   "bild_datei": "nützlich.webp",
@@ -44,20 +43,20 @@
       "target_lemma": "Nutzen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "brauchbar"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "praktisch"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "hilfreich"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "praktisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "brauchbar"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wichtig"
     }
   ],
   "grammatische_formen": {

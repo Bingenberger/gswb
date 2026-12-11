@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kart"
+    "karte"
   ],
   "bild_datei": "Karte.webp",
   "audio_datei": "Karte.mp3",
@@ -34,23 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Kartei"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Karton"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Landkarte"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Postkarte"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Zettel"
     }
   ],
   "grammatische_formen": {

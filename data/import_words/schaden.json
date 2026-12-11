@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schad"
+    "schad"
   ],
   "bild_datei": "schaden.webp",
   "audio_datei": "schaden.mp3",
@@ -68,14 +68,6 @@
       "target_lemma": "unschädlich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "verletzen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "beeinträchtigen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "zerstören"
     },
@@ -86,6 +78,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "beschädigen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verletzen"
     }
   ],
   "fehlschreibungen": [

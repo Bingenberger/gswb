@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Bügel"
+    "bügel"
   ],
   "bild_datei": "Bügel.webp",
   "audio_datei": "Bügel.mp3",
@@ -41,12 +41,8 @@
       "target_lemma": "Kleiderbügel"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Kleiderschrank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kleidung"
+      "relation_type": "word_family",
+      "target_lemma": "Bügeleisen"
     }
   ],
   "grammatische_formen": {

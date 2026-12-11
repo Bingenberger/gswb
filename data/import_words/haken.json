@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "hak"
+    "haken"
   ],
   "bild_datei": "Haken.webp",
   "audio_datei": "Haken.mp3",
@@ -56,16 +56,8 @@
       "target_lemma": "Häkchen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Nagel"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Kleiderhaken"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Öse"
     }
   ],
   "fehlschreibungen": [

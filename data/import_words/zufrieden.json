@@ -10,7 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Frieden"
+    "frieden"
   ],
   "bild_datei": "zufrieden.webp",
   "audio_datei": "zufrieden.mp3",
@@ -42,20 +42,20 @@
       "target_lemma": "Zufriedenheit"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "froh"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "glücklich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "glücklich"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "froh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fröhlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "traurig"
     }
   ],
   "grammatische_formen": {

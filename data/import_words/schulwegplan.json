@@ -10,9 +10,9 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schule",
-    "Weg",
-    "Plan"
+    "schule",
+    "weg",
+    "plan"
   ],
   "bild_datei": "Schulwegplan.webp",
   "audio_datei": "Schulwegplan.mp3",
@@ -46,18 +46,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Plan"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulweg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stadtplan"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkehrssicherheit"
     }
   ],
   "grammatische_formen": {

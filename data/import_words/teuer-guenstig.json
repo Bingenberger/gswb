@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Teuer",
-    "Günst"
+    "teuer",
+    "gunst"
   ],
   "bild_datei": "teuer / günstig.webp",
   "audio_datei": "teuer / günstig.mp3",
@@ -35,32 +35,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "billig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "kostspielig"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "Teuerung"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Gunst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Preis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kaufen"
     }
   ],
   "grammatische_formen": {

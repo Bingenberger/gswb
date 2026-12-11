@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "helfen",
-    "Hilfe"
+    "helf"
   ],
   "bild_datei": "helfen.webp",
   "audio_datei": "helfen.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "Helfer"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "unterstützen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "retten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "teilen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kümmern"
+      "relation_type": "synonym",
+      "target_lemma": "unterstützen"
     }
   ],
   "grammatische_formen": {

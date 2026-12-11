@@ -9,8 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "zieh",
-    "zug"
+    "zieh"
   ],
   "bild_datei": "Zug.webp",
   "audio_datei": "Zug.mp3",
@@ -44,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zuglok"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bahnhof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiene"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lokomotive"
     },
     {
       "relation_type": "synonym",

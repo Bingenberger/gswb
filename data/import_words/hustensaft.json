@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Husten",
-    "Saft"
+    "hust",
+    "saft"
   ],
   "bild_datei": "Hustensaft.webp",
   "audio_datei": "Hustensaft.mp3",
@@ -35,19 +35,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Husten"
+      "target_lemma": "husten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Medikament"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erkältung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Apotheke"
+      "relation_type": "word_family",
+      "target_lemma": "Saft"
     }
   ],
   "grammatische_formen": {

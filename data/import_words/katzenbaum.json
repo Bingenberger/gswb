@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Katze",
-    "Baum"
+    "katze",
+    "baum"
   ],
   "bild_datei": "Katzenbaum.webp",
   "audio_datei": "Katzenbaum.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "Baum"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Kratzbaum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Katzenkorb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kletterwand"
     }
   ],
   "grammatische_formen": {

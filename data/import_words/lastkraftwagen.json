@@ -9,9 +9,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Last",
-    "Kraft",
-    "Wagen"
+    "last",
+    "kraft",
+    "wagen"
   ],
   "bild_datei": "Lastkraftwagen.webp",
   "audio_datei": "Lastkraftwagen.mp3",
@@ -35,24 +35,24 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_family",
+      "target_lemma": "Last"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kraft"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wagen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Lkw"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Truck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Transport"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
     }
   ],
   "grammatische_formen": {

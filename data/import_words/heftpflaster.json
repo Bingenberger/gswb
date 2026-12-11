@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Pflaster"
+    "heft",
+    "pflaster"
   ],
   "bild_datei": "Heftpflaster.webp",
   "audio_datei": "Heftpflaster.mp3",
@@ -37,16 +38,8 @@
       "target_lemma": "Pflaster"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Verband"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wunde"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Pflaster"
+      "relation_type": "word_family",
+      "target_lemma": "heften"
     }
   ],
   "grammatische_formen": {

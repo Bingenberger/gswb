@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wanne"
+    "wanne"
   ],
   "bild_datei": "Wanne.webp",
   "audio_datei": "Wanne.mp3",
@@ -35,18 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Badewanne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Badewanne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dusche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Waschbecken"
     },
     {
       "relation_type": "synonym",

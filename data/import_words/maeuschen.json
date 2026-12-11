@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Maus"
+    "maus"
   ],
   "bild_datei": "Mäuschen.webp",
   "audio_datei": "Mäuschen.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mäuse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hamster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ratte"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Maus"
     }
   ],
   "grammatische_formen": {

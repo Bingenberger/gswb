@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Treppe"
+    "treppe"
   ],
   "bild_datei": "Treppe.webp",
   "audio_datei": "Treppe.mp3",
@@ -42,15 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Stufe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufzug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geländer"
+      "target_lemma": "Stiege"
     },
     {
       "relation_type": "synonym",

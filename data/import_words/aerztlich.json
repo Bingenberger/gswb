@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Arzt"
+    "arzt"
   ],
   "bild_datei": "ärztlich.webp",
   "audio_datei": "ärztlich.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Ärztin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Untersuchung"
     },
     {
       "relation_type": "synonym",

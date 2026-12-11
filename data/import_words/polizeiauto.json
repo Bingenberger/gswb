@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Polizei",
-    "Auto"
+    "polizei",
+    "auto"
   ],
   "bild_datei": "Polizeiauto.webp",
   "audio_datei": "Polizeiauto.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Auto"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blaulicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Polizist"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehrauto"
     },
     {
       "relation_type": "synonym",

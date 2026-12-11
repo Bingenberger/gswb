@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Heim"
+    "heim"
   ],
   "bild_datei": "heimlich.webp",
   "audio_datei": "heimlich.mp3",
@@ -54,24 +54,16 @@
       "target_lemma": "Geheimnis"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "geheim"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "geheim"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "versteckt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "flüstern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geheimnis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verstecken"
     }
   ]
 }

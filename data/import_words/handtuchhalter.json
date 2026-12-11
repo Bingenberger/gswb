@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hand",
-    "Tuch",
+    "hand",
+    "tuch",
     "halt"
   ],
   "bild_datei": "Handtuchhalter.webp",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Handtuch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Badezimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handtuch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Waschbecken"
     }
   ],
   "grammatische_formen": {

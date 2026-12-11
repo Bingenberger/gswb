@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "kommen",
-    "her"
+    "komm"
   ],
   "bild_datei": "herkommen.webp",
   "audio_datei": "herkommen.mp3",
@@ -49,10 +48,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "stammen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ankommen"
     },
     {
       "relation_type": "synonym",

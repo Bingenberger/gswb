@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Grenze",
-    "grenzen"
+    "grenz"
   ],
   "bild_datei": "Begrenzung.webp",
   "audio_datei": "Begrenzung.mp3",
@@ -42,14 +41,6 @@
       "target_lemma": "begrenzen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Grenze"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Rand"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Zaun"
     },
@@ -60,6 +51,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Absperrung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Rand"
     }
   ],
   "grammatische_formen": {

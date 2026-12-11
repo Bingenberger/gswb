@@ -67,24 +67,20 @@
       "target_lemma": "Reihenfolge"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Schlange"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Linie"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Schlange"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Zeile"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlange"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ordnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Linie"
     }
   ]
 }

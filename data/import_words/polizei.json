@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Polizei"
+    "polizei"
   ],
   "bild_datei": "Polizei.webp",
   "audio_datei": "Polizei.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Polizistin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rettungsdienst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Notruf"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "foto",
-    "Fotografie"
+    "foto"
   ],
   "grammatische_formen": {
     "infinitiv": "fotografieren",
@@ -61,20 +60,16 @@
       "target_lemma": "Fotograf"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "knipsen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kamera"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bild"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "aufnehmen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "filmen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "knipsen"
     }
   ],
   "uebersetzungen": [

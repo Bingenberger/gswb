@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Speis"
+    "speis"
   ],
   "bild_datei": "speisen.webp",
   "audio_datei": "speisen.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "Speisesaal"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "essen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "essen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "tafeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mahlzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Restaurant"
     }
   ],
   "grammatische_formen": {

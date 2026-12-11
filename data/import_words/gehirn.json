@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Bausteinwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "hirn"
+  ],
   "bild_datei": "Gehirn.webp",
   "audio_datei": "Gehirn.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "دماغ"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kopf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nerv"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Organ"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Gehirn",

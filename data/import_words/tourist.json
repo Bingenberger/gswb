@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tour"
+    "tour"
   ],
   "bild_datei": "Tourist.webp",
   "audio_datei": "Tourist.mp3",
@@ -62,18 +62,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Reisende"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Urlaub"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sehenswürdigkeit"
     }
   ],
   "fehlschreibungen": [

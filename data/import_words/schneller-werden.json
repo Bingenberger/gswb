@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "schnell",
-    "werden"
+    "werd"
   ],
   "bild_datei": "schneller werden.webp",
   "audio_datei": "schneller werden.mp3",
@@ -43,20 +43,12 @@
       "target_lemma": "werden"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "beschleunigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "rennen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rasen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "eilen"
+      "relation_type": "synonym",
+      "target_lemma": "beschleunigen"
     }
   ],
   "grammatische_formen": {

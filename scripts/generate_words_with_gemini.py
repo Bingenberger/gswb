@@ -478,15 +478,11 @@ Wichtige Regeln:
 - Verwende bei 'silben' Bindestriche zwischen den Silben.
 - Nutze nur die Beziehungstypen word_family, word_field und synonym.
 - Wenn du unsicher bist, gib bei 'beziehungen' lieber eine leere Liste zurueck.
-- Verwende 'word_family' nur bei echter Wortverwandtschaft. Leite Wortfamilien aus demselben Wortstamm oder aus klaren Ableitungen ab.
-- Bevorzuge bei 'word_family' die gemeinsame Stammform oder das Grundwort der Familie statt zufaellige Einzelableitungen. Beispiel: laufen, Läufer und Laufschuh gehoeren zur Wortfamilie 'Lauf'. Deshalb soll laufen eher auf Lauf zeigen als auf Läufer.
-- Vermeide Kreiszuordnungen innerhalb der Wortfamilie. Wenn Lauf die passende Familienbasis ist, dann sollen laufen -> Lauf und Läufer -> Lauf moeglich sein, aber nicht laufen -> Läufer und Läufer -> laufen als Hauptzuordnung.
-- Trage die Wortfamilien zusaetzlich in 'wortfamilie_basen' ein. Ein Wort kann eine oder mehrere Basen haben, zum Beispiel Haarbürste -> ['Haar', 'Bürste'].
-- Verwende 'synonym' nur fuer sinnverwandte Woerter, die Kinder zwischen 7 und 12 Jahren verstehen koennen. Vermeide zu schwierige, zu abstrakte oder ungewoehnliche Synonyme.
-- Verwende 'word_field' fuer thematisch zusammengehoerige Woerter, auch wenn sie nicht aus derselben Wortfamilie stammen.
-- Finde fuer 'word_field' nach Moeglichkeit 0 bis 3 sinnvolle Zielwoerter.
-- Verwechsle 'word_field' nicht mit 'word_family': thematische Naehe ist Wortfeld, gleiche Wortwurzel ist Wortfamilie.
-- Es ist erlaubt, Beziehungsziele zu nennen, auch wenn sie noch nicht in der aktuellen Datenbank oder Wortliste vorkommen.
+- 'word_family' nur bei echter Wortverwandtschaft, also demselben Wortstamm (fahren, Fahrer, Fahrt, Fahrrad). Gleiches Thema, gleiche Bedeutung oder Gegensatz ist keine Wortfamilie (Gesundheit -> Krankheit oder Arzt: nein). 0 bis 5 Ziele.
+- 'wortfamilie_basen' ist der Wortstamm in Kleinschreibung ohne Vor- und Nachsilben: Verben ohne -en/-n (fahren -> fahr, wandern -> wander), Nomen/Adjektive als Grundwort klein (Hand -> hand, gesund -> gesund). Umlaut- und Ablautformen bekommen den Stamm des Grundworts (Häuser -> haus, Kälte -> kalt, Gesang -> sing, Flug -> flieg). Gibt es ein Verb in der Familie, ist der Verbstamm die Basis (Lauf, Läufer -> lauf; Bäcker -> back). Zusammensetzungen haben eine Basis je Bestandteil ohne Fugenlaut (Haarbürste -> ['haar', 'bürst'], Handschuh -> ['hand', 'schuh']). Funktionswoerter ohne echte Verwandte bekommen eine leere Liste.
+- 'word_field' (Wortfeld) sind Woerter DERSELBEN WORTART mit aehnlicher Bedeutung, wie im Deutschunterricht: Wortfeld 'gehen' (laufen, rennen, schleichen), 'sagen' (rufen, fluestern), 'schön' (hübsch, herrlich). Thematische Naehe ist KEIN Wortfeld (Hund -> Knochen, Schule -> Lehrer: nein), ein Oberbegriff auch nicht (Giraffe -> Tier: nein). Nenne 0 bis 3 Ziele, zuerst das Leitwort des Feldes (das einfachste, haeufigste Wort dieser Bedeutungsgruppe, z. B. gehen, sagen, sehen, froh). Lieber leer lassen als ein schwaches Wortfeld erfinden.
+- 'synonym' nur fuer Woerter derselben Wortart mit (fast) gleicher Bedeutung, die Kinder zwischen 7 und 12 Jahren verstehen (anfangen -> beginnen). 0 bis 3 Ziele.
+- Es ist erlaubt, Beziehungsziele zu nennen, auch wenn sie noch nicht in der aktuellen Datenbank oder Wortliste vorkommen. Bevorzuge aber gebraeuchliche Grundwoerter.
 - Nutze fuer 'bild_datei' genau {lemma}.webp
 - Nutze fuer 'audio_datei' genau {lemma}.mp3
 - Liefere einige typische Kinderfehlschreibungen.

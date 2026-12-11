@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "forelle"
+  ],
   "bild_datei": "Forelle.webp",
   "audio_datei": "Forelle.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "سمكة التراوت"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bach"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lachs"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Forelle",

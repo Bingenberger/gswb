@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Dat"
+    "daten"
   ],
   "bild_datei": "Daten.webp",
   "audio_datei": "Daten.mp3",
@@ -34,19 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Datum"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Datenbank"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Information"
+      "relation_type": "word_family",
+      "target_lemma": "Datenschutz"
     },
     {
       "relation_type": "synonym",

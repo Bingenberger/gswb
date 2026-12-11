@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "find",
-    "fund"
+    "find"
   ],
   "bild_datei": "erfunden.webp",
   "audio_datei": "erfunden.mp3",
@@ -48,18 +47,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "ausgedacht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entdecken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erschaffen"
     }
   ],
   "grammatische_formen": {

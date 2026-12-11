@@ -68,12 +68,8 @@
       "target_lemma": "Hetze"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "eilen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "rasen"
+      "relation_type": "word_field",
+      "target_lemma": "gehen"
     },
     {
       "relation_type": "word_field",
@@ -81,11 +77,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "jagen"
+      "target_lemma": "eilen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "stürmen"
+      "relation_type": "synonym",
+      "target_lemma": "eilen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "rasen"
     }
   ],
   "fehlschreibungen": [

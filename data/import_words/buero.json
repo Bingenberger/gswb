@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Büro"
+    "büro"
   ],
   "bild_datei": "Büro.webp",
   "audio_datei": "Büro.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bürostuhl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schreibtisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Flasch"
+    "flasche"
   ],
   "bild_datei": "Flasche.webp",
   "audio_datei": "Flasche.mp3",
@@ -39,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Flaschenpfand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Becher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kanne"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Behälter"
     }
   ],
   "grammatische_formen": {

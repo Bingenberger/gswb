@@ -9,8 +9,8 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Elastik",
-    "elastisch"
+    "elastik",
+    "material"
   ],
   "bild_datei": "elastisches Material.webp",
   "audio_datei": "elastisches Material.mp3",
@@ -40,31 +40,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Elastik"
+      "target_lemma": "elastisch"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Elastizität"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "dehnbar"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "biegsam"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gummi"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Material"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weich"
     }
   ],
   "fehlschreibungen": [

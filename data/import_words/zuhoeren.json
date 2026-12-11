@@ -73,20 +73,12 @@
       "target_lemma": "Zuhörer"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "lauschen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "sprechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verstehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufpassen"
+      "relation_type": "synonym",
+      "target_lemma": "lauschen"
     }
   ],
   "fehlschreibungen": [

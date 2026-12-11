@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "merken",
-    "bemerken"
+    "merk"
   ],
   "bild_datei": "nicht bemerken.webp",
   "audio_datei": "nicht bemerken.mp3",
@@ -42,20 +41,20 @@
       "target_lemma": "bemerken"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "übersehen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verpassen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "ignorieren"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "nicht aufpassen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "übersehen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verpassen"
     }
   ],
   "grammatische_formen": {

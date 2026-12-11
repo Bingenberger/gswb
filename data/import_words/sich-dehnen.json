@@ -34,15 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "die Dehnung"
+      "target_lemma": "Dehnung"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "dehnbar"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sich strecken"
     },
     {
       "relation_type": "word_field",
@@ -55,6 +51,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "sich entspannen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sich strecken"
     }
   ],
   "grammatische_formen": {

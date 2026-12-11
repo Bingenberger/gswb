@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tal"
+    "tal"
   ],
   "bild_datei": "Tal.webp",
   "audio_datei": "Tal.mp3",
@@ -34,31 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Täler"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "talwärts"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Talgrund"
+      "relation_type": "word_field",
+      "target_lemma": "Senke"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Senke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Berg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fluss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hügel"
     }
   ],
   "grammatische_formen": {

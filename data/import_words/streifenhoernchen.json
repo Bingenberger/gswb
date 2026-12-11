@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Streifen",
-    "Horn"
+    "streif",
+    "horn"
   ],
   "bild_datei": "Streifenhörnchen.webp",
   "audio_datei": "Streifenhörnchen.mp3",
@@ -34,16 +34,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
+      "target_lemma": "Streifen"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Eichhörnchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hamster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nagetier"
     }
   ],
   "grammatische_formen": {

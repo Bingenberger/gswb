@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Grenze",
-    "grenzen"
+    "grenz"
   ],
   "bild_datei": "Ausgrenzung.webp",
   "audio_datei": "Ausgrenzung.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "ausgrenzen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Ausschluss"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Mobbing"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ungerechtigkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einsamkeit"
+      "relation_type": "synonym",
+      "target_lemma": "Ausschluss"
     }
   ],
   "grammatische_formen": {

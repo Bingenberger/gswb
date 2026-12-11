@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "hol",
-    "Erholung"
+    "hol"
   ],
   "bild_datei": "erholsam.webp",
   "audio_datei": "erholsam.mp3",
@@ -44,22 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "entspannend"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "ausruhend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Urlaub"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlaf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ruhe"
     }
   ],
   "grammatische_formen": {

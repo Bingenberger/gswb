@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "einzig",
-    "artig"
+    "art"
   ],
   "bild_datei": "einzigartig.webp",
   "audio_datei": "einzigartig.mp3",
@@ -40,7 +40,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "artig"
+      "target_lemma": "Art"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "besonders"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "selten"
     },
     {
       "relation_type": "synonym",
@@ -49,14 +57,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "außergewöhnlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "selten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verschieden"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Großmutter",
-    "Großvater"
+    "oma",
+    "opa"
   ],
   "bild_datei": "Oma und Opa.webp",
   "audio_datei": "Oma und Opa.mp3",
@@ -34,28 +34,16 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_family",
+      "target_lemma": "Oma"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Opa"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Großeltern"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Großmutter"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Großvater"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eltern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Enkel"
     }
   ],
   "grammatische_formen": {

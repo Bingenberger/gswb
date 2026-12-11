@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "entdecken",
-    "Deck"
+    "deck"
   ],
   "bild_datei": "Entdecker.webp",
   "audio_datei": "Entdecker.mp3",
@@ -62,24 +61,12 @@
       "target_lemma": "Entdeckung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Forscher"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "Abenteurer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Expedition"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
+      "target_lemma": "Forscher"
     }
   ],
   "fehlschreibungen": [

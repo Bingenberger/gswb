@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Gelenk"
+    "lenk"
   ],
   "bild_datei": "gelenkig.webp",
   "audio_datei": "gelenkig.mp3",
@@ -38,16 +38,16 @@
       "target_lemma": "Gelenk"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "beweglich"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "turnen"
+      "target_lemma": "biegsam"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Akrobat"
+      "relation_type": "synonym",
+      "target_lemma": "beweglich"
     }
   ],
   "grammatische_formen": {

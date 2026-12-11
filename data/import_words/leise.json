@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "leis"
+    "leise"
   ],
   "grammatische_formen": {
     "positiv": "leise",
@@ -43,8 +43,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Stille"
+      "relation_type": "word_field",
+      "target_lemma": "still"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "ruhig"
     },
     {
       "relation_type": "synonym",
@@ -53,18 +57,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "ruhig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "flüstern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "laut"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lärm"
     }
   ],
   "bild_datei": "leise.webp",

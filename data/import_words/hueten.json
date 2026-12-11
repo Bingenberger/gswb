@@ -38,11 +38,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Hut"
+      "target_lemma": "behüten"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "behüten"
+      "relation_type": "word_field",
+      "target_lemma": "schützen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "betreuen"
     },
     {
       "relation_type": "synonym",
@@ -51,18 +55,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "bewachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schützen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "pflegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "betreuen"
     }
   ],
   "grammatische_formen": {

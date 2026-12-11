@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Ton"
+    "ton"
   ],
   "bild_datei": "tönen.webp",
   "audio_datei": "tönen.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Getöne"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "klingen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schallen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "klingen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "schallen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "läuten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "klingeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "summen"
     }
   ],
   "grammatische_formen": {

@@ -36,7 +36,7 @@
     }
   },
   "wortfamilie_basen": [
-    "liefern"
+    "liefer"
   ],
   "beziehungen": [
     {
@@ -48,24 +48,16 @@
       "target_lemma": "Lieferant"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "bringen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "bringen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "schicken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Paket"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Post"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bestellen"
     }
   ],
   "fehlschreibungen": [

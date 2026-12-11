@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Nachbar",
-    "Land"
+    "nachbar",
+    "land"
   ],
   "bild_datei": "Nachbarland.webp",
   "audio_datei": "Nachbarland.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Land"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Grenze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Staat"
     }
   ],
   "grammatische_formen": {

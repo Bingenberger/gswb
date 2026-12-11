@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Architekt"
+    "architekt"
   ],
   "bild_datei": "Architekt.webp",
   "audio_datei": "Architekt.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Baumeister"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebäude"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Bauplaner"
     }
   ],
   "grammatische_formen": {

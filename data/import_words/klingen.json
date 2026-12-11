@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Klang",
-    "klingen"
+    "kling"
   ],
   "bild_datei": "klingen.webp",
   "audio_datei": "klingen.mp3",
@@ -39,11 +38,23 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Klänge"
+      "target_lemma": "klangvoll"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "klangvoll"
+      "target_lemma": "Klingel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "tönen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schallen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "läuten"
     },
     {
       "relation_type": "synonym",
@@ -52,18 +63,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "schallen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "läuten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Musik"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ton"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
-    "Glas"
+    "wasser",
+    "glas"
   ],
   "bild_datei": "Wasserglas.webp",
   "audio_datei": "Wasserglas.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Glas"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trinkglas"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tasse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Becher"
     },
     {
       "relation_type": "synonym",

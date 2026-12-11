@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "zeug"
+    "zeuge"
   ],
   "bild_datei": "Zeuge.webp",
   "audio_datei": "Zeuge.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zeugenaussage"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gericht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Polizei"
     },
     {
       "relation_type": "synonym",

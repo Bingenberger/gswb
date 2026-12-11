@@ -54,20 +54,12 @@
       "target_lemma": "Gesundheit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schädlich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "krank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Junk Food"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ernährung"
+      "relation_type": "synonym",
+      "target_lemma": "schädlich"
     }
   ]
 }

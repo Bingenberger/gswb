@@ -9,7 +9,7 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "Spaß"
+    "spaß"
   ],
   "bild_datei": "spaßen.webp",
   "audio_datei": "spaßen.mp3",
@@ -41,20 +41,16 @@
       "target_lemma": "spaßig"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "scherzen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "scherzen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "witzeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "spielen"
     }
   ],
   "grammatische_formen": {

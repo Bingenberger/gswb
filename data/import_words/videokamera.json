@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Video",
-    "Kamera"
+    "video",
+    "kamera"
   ],
   "bild_datei": "Videokamera.webp",
   "audio_datei": "Videokamera.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kamera"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fotokamera"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Film"
     },
     {
       "relation_type": "synonym",

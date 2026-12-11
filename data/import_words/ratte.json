@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Ratt-"
+    "ratte"
   ],
   "bild_datei": "Ratte.webp",
   "audio_datei": "Ratte.mp3",
@@ -53,23 +53,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Ratten"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Rattenfänger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Maus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hamster"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Nagetier"
     }
   ],
   "fehlschreibungen": [

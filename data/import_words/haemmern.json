@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Hammer"
+    "hammer"
   ],
   "bild_datei": "hämmern.webp",
   "audio_datei": "hämmern.mp3",
@@ -38,16 +38,12 @@
       "target_lemma": "Hammer"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Hammern"
+      "relation_type": "word_field",
+      "target_lemma": "klopfen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "nageln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bauen"
     },
     {
       "relation_type": "synonym",

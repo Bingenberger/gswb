@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "wund"
+    "wunde"
   ],
   "bild_datei": "Wunde.webp",
   "audio_datei": "Wunde.mp3",
@@ -47,14 +47,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Verletzung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflaster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
     },
     {
       "relation_type": "synonym",

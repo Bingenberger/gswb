@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "recht",
-    "finden"
+    "find"
   ],
   "bild_datei": "sich zurechtfinden.webp",
   "audio_datei": "sich zurechtfinden.mp3",
@@ -42,16 +42,12 @@
       "target_lemma": "recht"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "sich auskennen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "orientieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "ankommen"
+      "relation_type": "synonym",
+      "target_lemma": "sich auskennen"
     }
   ],
   "grammatische_formen": {

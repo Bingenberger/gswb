@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "biet",
-    "Verbot"
+    "biet"
   ],
   "bild_datei": "verboten.webp",
   "audio_datei": "verboten.mp3",
@@ -44,14 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "unerlaubt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erlaubt"
     }
   ],
   "grammatische_formen": {

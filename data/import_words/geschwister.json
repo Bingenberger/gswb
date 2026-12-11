@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schwester",
-    "Bruder"
+    "schwester"
   ],
   "bild_datei": "Geschwister.webp",
   "audio_datei": "Geschwister.mp3",
@@ -36,18 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schwester"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Bruder"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eltern"
     }
   ],
   "grammatische_formen": {

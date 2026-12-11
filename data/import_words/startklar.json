@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Start",
+    "start",
     "klar"
   ],
   "bild_datei": "startklar.webp",
@@ -42,24 +42,20 @@
       "target_lemma": "klar"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "bereit"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "fertig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "bereit"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "fertig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Startschuss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rennen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
     }
   ],
   "grammatische_formen": {

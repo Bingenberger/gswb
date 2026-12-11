@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sort"
+    "sorte"
   ],
   "bild_datei": "Sortierung.webp",
   "audio_datei": "Sortierung.mp3",
@@ -61,24 +61,20 @@
       "target_lemma": "Sorte"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Ordnung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Einteilung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Ordnung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Einteilung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reihenfolge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gruppe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ordnen"
     }
   ],
   "fehlschreibungen": [

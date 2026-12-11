@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Gras",
-    "Halm"
+    "gras",
+    "halm"
   ],
   "bild_datei": "Grashalm.webp",
   "audio_datei": "Grashalm.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Halm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wiese"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rasen"
     }
   ],
   "grammatische_formen": {

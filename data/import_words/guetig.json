@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Güte"
+    "gut"
   ],
   "grammatische_formen": {
     "positiv": "gütig",
@@ -50,7 +50,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "vergüten"
+      "target_lemma": "gut"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "nett"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "freundlich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "lieb"
     },
     {
       "relation_type": "synonym",
@@ -59,18 +71,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "lieb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nett"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "herzlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sanft"
     }
   ]
 }

@@ -60,24 +60,20 @@
       "target_lemma": "Speisekammer"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Gericht"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Mahlzeit"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Gericht"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Mahlzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Essen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teller"
     }
   ],
   "fehlschreibungen": [

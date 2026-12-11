@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schule",
-    "Ranzen"
+    "schule",
+    "ranzen"
   ],
   "bild_datei": "Schulranzen.webp",
   "audio_datei": "Schulranzen.mp3",
@@ -44,18 +44,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Schultasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Federmäppchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pausenbrot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heft"
     }
   ],
   "grammatische_formen": {

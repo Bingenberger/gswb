@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stein",
-    "Bock"
+    "stein",
+    "bock"
   ],
   "bild_datei": "Steinbock.webp",
   "audio_datei": "Steinbock.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bock"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gämse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Adler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Alpen"
     }
   ],
   "grammatische_formen": {

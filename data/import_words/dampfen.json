@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Dampf"
+    "dampf"
   ],
   "bild_datei": "dampfen.webp",
   "audio_datei": "dampfen.mp3",
@@ -39,26 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Dampfer"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "bedampfen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "dunsten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kochen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "brodeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rauchen"
     }
   ],
   "grammatische_formen": {

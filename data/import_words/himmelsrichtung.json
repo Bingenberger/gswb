@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Himmel",
-    "Richtung"
+    "himmel",
+    "richt"
   ],
   "bild_datei": "Himmelsrichtung.webp",
   "audio_datei": "Himmelsrichtung.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Richtung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kompass"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Karte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Norden"
     }
   ],
   "fehlschreibungen": [

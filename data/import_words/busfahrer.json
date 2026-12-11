@@ -10,8 +10,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "fahren",
-    "Bus"
+    "bus",
+    "fahr"
   ],
   "bild_datei": "Busfahrer.webp",
   "audio_datei": "Busfahrer.mp3",
@@ -36,23 +36,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Bus"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "fahren"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Fahrerin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straßenbahn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haltestelle"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Busfahrerin"
+      "target_lemma": "Fahrer"
     }
   ],
   "grammatische_formen": {

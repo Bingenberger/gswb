@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Spaß",
-    "machen"
+    "spaß",
+    "mach"
   ],
   "bild_datei": "Spaßmacher.webp",
   "audio_datei": "Spaßmacher.mp3",
@@ -43,24 +43,20 @@
       "target_lemma": "machen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Clown"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Witzbold"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Clown"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Witzbold"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zirkus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Witz"
     }
   ],
   "grammatische_formen": {

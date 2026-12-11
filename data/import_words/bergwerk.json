@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Berg",
-    "Werk"
+    "berg",
+    "werk"
   ],
   "bild_datei": "Bergwerk.webp",
   "audio_datei": "Bergwerk.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Werk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bergmann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kohle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stollen"
     },
     {
       "relation_type": "synonym",

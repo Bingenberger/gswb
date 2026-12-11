@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Pause"
+    "pause"
   ],
   "bild_datei": "pausieren.webp",
   "audio_datei": "pausieren.mp3",
@@ -68,14 +68,6 @@
       "target_lemma": "Pausierung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "innehalten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "rasten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "erholen"
     },
@@ -86,6 +78,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "ausruhen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "innehalten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "rasten"
     }
   ],
   "fehlschreibungen": [

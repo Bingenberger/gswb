@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kunst"
+    "kunst"
   ],
   "bild_datei": "Kunst.webp",
   "audio_datei": "Kunst.mp3",
@@ -39,22 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Künstler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Malerei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Musik"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Theater"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kreativität"
     }
   ],
   "grammatische_formen": {

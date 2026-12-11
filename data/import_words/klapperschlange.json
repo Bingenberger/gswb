@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "klapper",
-    "schlang"
+    "schlange"
   ],
   "bild_datei": "Klapperschlange.webp",
   "audio_datei": "Klapperschlange.mp3",
@@ -55,23 +55,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "klappern"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Klapper"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Schlange"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kobra"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reptil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gift"
     }
   ],
   "fehlschreibungen": [

@@ -8,10 +8,7 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [
-    "Skop",
-    "skopos"
-  ],
+  "wortfamilie_basen": [],
   "bild_datei": "Stethoskop.webp",
   "audio_datei": "Stethoskop.mp3",
   "grammatische_formen": {
@@ -51,20 +48,7 @@
       "translation": "سماعة الطبيب"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herzschlag"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Stetoskop",
     "Stethescop",

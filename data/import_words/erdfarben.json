@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Erde",
-    "Farbe"
+    "erde",
+    "farbe"
   ],
   "bild_datei": "erdfarben.webp",
   "audio_datei": "erdfarben.mp3",
@@ -43,20 +43,12 @@
       "target_lemma": "Farbe"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "braun"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "sandfarben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "naturfarben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beige"
+      "relation_type": "synonym",
+      "target_lemma": "braun"
     }
   ],
   "grammatische_formen": {

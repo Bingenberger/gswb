@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "horch",
-    "hör"
+    "horch"
   ],
   "bild_datei": "horchen.webp",
   "audio_datei": "horchen.mp3",
@@ -69,24 +68,20 @@
       "target_lemma": "aufhorchen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "hören"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "lauschen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "lauschen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "zuhören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufpassen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beobachten"
     }
   ],
   "fehlschreibungen": [

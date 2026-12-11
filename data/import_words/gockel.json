@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "gockel"
+  ],
   "bild_datei": "Gockel.webp",
   "audio_datei": "Gockel.mp3",
   "uebersetzungen": [
@@ -33,14 +35,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Hahn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Huhn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
     }
   ],
   "grammatische_formen": {

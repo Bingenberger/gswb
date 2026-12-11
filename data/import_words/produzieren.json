@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Produkt",
-    "Produktion"
+    "produkt"
   ],
   "bild_datei": "produzieren.webp",
   "audio_datei": "produzieren.mp3",
@@ -42,20 +41,20 @@
       "target_lemma": "Produktion"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "machen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "herstellen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "herstellen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "fertigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fabrik"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Maschine"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kreis",
+    "kreis",
     "lauf"
   ],
   "bild_datei": "Kreislauf.webp",
@@ -40,22 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blutkreislauf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasserkreislauf"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Zyklus"
     }
   ],
   "grammatische_formen": {

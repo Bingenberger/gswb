@@ -28,10 +28,13 @@
     }
   },
   "wortfamilie_basen": [
-    "weil",
-    "Weile"
+    "weil"
   ],
   "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "weilen"
+    },
     {
       "relation_type": "synonym",
       "target_lemma": "Moment"
@@ -39,18 +42,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Augenblick"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pause"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "weilen"
     }
   ],
   "fehlschreibungen": [

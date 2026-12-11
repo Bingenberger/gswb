@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "sorgen",
-    "Sorge"
+    "sorg"
   ],
   "bild_datei": "besorgen.webp",
   "audio_datei": "besorgen.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Sorge"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "einkaufen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "organisieren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "holen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "kaufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "einkaufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bringen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "organisieren"
     }
   ],
   "grammatische_formen": {

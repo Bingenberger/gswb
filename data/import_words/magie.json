@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "magi"
+    "magie"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -47,20 +47,16 @@
       "target_lemma": "Magier"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Zauber"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Zauberer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hexe"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Wunder"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Zauber"
     }
   ],
   "uebersetzungen": [

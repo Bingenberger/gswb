@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "stimm",
-    "bestimm"
+    "stimm"
   ],
   "bild_datei": "Bestimmung.webp",
   "audio_datei": "Bestimmung.mp3",
@@ -62,24 +61,20 @@
       "target_lemma": "Stimme"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Vorschrift"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Regel"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Aufgabe"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Regel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vorschrift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ziel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zweck"
     }
   ],
   "fehlschreibungen": [

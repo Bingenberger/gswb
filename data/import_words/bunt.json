@@ -43,7 +43,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "buntgemischt"
+      "target_lemma": "Buntstift"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "farbig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "farbenfroh"
     },
     {
       "relation_type": "synonym",
@@ -52,18 +60,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "farbig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Farbe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenbogen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bekleckst"
     }
   ],
   "fehlschreibungen": [

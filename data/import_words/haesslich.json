@@ -11,8 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Hass",
-    "häss"
+    "hass"
   ],
   "bild_datei": "hässlich.webp",
   "audio_datei": "hässlich.mp3",
@@ -44,16 +43,8 @@
       "target_lemma": "Hässlichkeit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "unschön"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "scheußlich"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "schön"
+      "target_lemma": "scheußlich"
     },
     {
       "relation_type": "word_field",
@@ -62,6 +53,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "grässlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "unschön"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "scheußlich"
     }
   ],
   "grammatische_formen": {

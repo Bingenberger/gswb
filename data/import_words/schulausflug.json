@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schule",
-    "fliegen"
+    "schule",
+    "flieg"
   ],
   "bild_datei": "Schulausflug.webp",
   "audio_datei": "Schulausflug.mp3",
@@ -62,20 +62,16 @@
       "target_lemma": "Ausflug"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Klassenausflug"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Klassenfahrt"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Exkursion"
+      "target_lemma": "Wandertag"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wandertag"
+      "relation_type": "synonym",
+      "target_lemma": "Klassenausflug"
     }
   ],
   "fehlschreibungen": [

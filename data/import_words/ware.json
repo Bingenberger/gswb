@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Ware"
+    "ware"
   ],
   "beziehungen": [
     {
@@ -40,24 +40,16 @@
       "target_lemma": "Warenlager"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Produkt"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Produkt"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Artikel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Laden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einkauf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Preis"
     }
   ],
   "uebersetzungen": [

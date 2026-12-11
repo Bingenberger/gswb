@@ -101,14 +101,15 @@ Vorhandene direkte word_family-Beziehungen:
 
 Definition fuer Wortfamilie:
 Eine Wortfamilie ist eine Gruppe von Wörtern, die vom selben Wortstamm abstammen und in ihrer Bedeutung verwandt sind.
-Nutze als Basis moeglichst das gemeinsame Grundwort oder die gemeinsame Stammform.
+Die Basis ist der Wortstamm in Kleinschreibung ohne Vor- und Nachsilben.
 
 Wichtige Regeln:
-- Gib nur Basen zurueck, die fachlich wirklich passen.
-- Ein Wort kann mehrere Basen haben, zum Beispiel Haarbürste -> Haar und Bürste.
-- Wenn nur eine Basis passt, gib genau eine zurueck.
-- Vermeide zu konkrete Ableitungen als Basis, wenn eine bessere gemeinsame Stammform moeglich ist.
-- Beispiel: laufen, Läufer, Laufschuh -> Basis Lauf.
+- Gib nur Basen zurueck, die fachlich wirklich passen (gleicher Wortstamm, nicht nur gleiches Thema).
+- Verben ohne -en/-n (fahren -> fahr, wandern -> wander); Nomen/Adjektive als Grundwort klein (Hand -> hand, gesund -> gesund).
+- Umlaut- und Ablautformen bekommen den Stamm des Grundworts (Häuser -> haus, Kälte -> kalt, Gesang -> sing, Flug -> flieg).
+- Gibt es ein Verb in der Familie, ist der Verbstamm die Basis (laufen, Läufer, Laufschuh -> lauf; Bäcker -> back).
+- Zusammensetzungen haben eine Basis je Bestandteil ohne Fugenlaut (Haarbürste -> haar und bürst).
+- Funktionswoerter ohne echte Verwandte bekommen keine Basis.
 - Nutze echte deutsche Schreibweise mit Umlauten und ß.
 - Gib keine leeren oder doppelten Eintraege zurueck.
 - Gib nur JSON zurueck.

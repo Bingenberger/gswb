@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "stand",
-    "stehen"
+    "steh"
   ],
   "bild_datei": "Abstand.webp",
   "audio_datei": "Abstand.mp3",
@@ -43,24 +42,16 @@
       "target_lemma": "Stand"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Abstand halten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Lücke"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Entfernung"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Nähe"
+      "target_lemma": "Strecke"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Strecke"
+      "relation_type": "synonym",
+      "target_lemma": "Entfernung"
     }
   ],
   "grammatische_formen": {

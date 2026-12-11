@@ -10,8 +10,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "rät",
-    "Rat"
+    "gerät"
   ],
   "bild_datei": "Gerät.webp",
   "audio_datei": "Gerät.mp3",
@@ -54,19 +53,7 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Rat"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "geraten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Apparat"
     },
     {
@@ -75,11 +62,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Technik"
+      "target_lemma": "Werkzeug"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
+      "relation_type": "synonym",
+      "target_lemma": "Apparat"
     }
   ],
   "fehlschreibungen": [

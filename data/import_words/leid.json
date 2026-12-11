@@ -9,8 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "leid",
-    "leiden"
+    "leid"
   ],
   "bild_datei": "Leid.webp",
   "audio_datei": "Leid.mp3",
@@ -46,24 +45,24 @@
       "target_lemma": "Leidenschaft"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Trauer"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kummer"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schmerz"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Schmerz"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Kummer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trauer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tränen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trost"
     }
   ],
   "grammatische_formen": {

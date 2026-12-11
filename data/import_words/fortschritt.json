@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "fort",
-    "schreiten"
+    "schreit"
   ],
   "bild_datei": "Fortschritt.webp",
   "audio_datei": "Fortschritt.mp3",
@@ -62,20 +61,16 @@
       "target_lemma": "fortschrittlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Verbesserung"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Erfolg"
+      "target_lemma": "Entwicklung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Leistung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ziel"
+      "relation_type": "synonym",
+      "target_lemma": "Verbesserung"
     }
   ],
   "fehlschreibungen": [

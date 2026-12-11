@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "nah",
-    "Verkehr"
+    "verkehr"
   ],
   "bild_datei": "Nahverkehr.webp",
   "audio_datei": "Nahverkehr.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Verkehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straßenbahn"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "ÖPNV"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "riskant",
-    "riskieren"
+    "riskier"
   ],
   "bild_datei": "Risiko.webp",
   "audio_datei": "Risiko.mp3",
@@ -61,19 +60,11 @@
       "target_lemma": "riskant"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gefahr"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Mut"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vorsicht"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Gefahr"
     }
   ],

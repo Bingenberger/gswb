@@ -10,8 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "zähl",
-    "Zahl"
+    "zahl"
   ],
   "bild_datei": "zählen.webp",
   "audio_datei": "zählen.mp3",
@@ -45,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "rechnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "messen"
     },
     {
       "relation_type": "synonym",

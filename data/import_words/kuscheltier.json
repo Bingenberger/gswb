@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "kuschel",
-    "Tier"
+    "tier"
   ],
   "bild_datei": "Kuscheltier.webp",
   "audio_datei": "Kuscheltier.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stofftier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spielzeug"
     },
     {
       "relation_type": "synonym",

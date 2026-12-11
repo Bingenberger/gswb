@@ -68,20 +68,12 @@
       "target_lemma": "Springer"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "hüpfen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "klettern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rennen"
+      "relation_type": "synonym",
+      "target_lemma": "hüpfen"
     }
   ],
   "fehlschreibungen": [

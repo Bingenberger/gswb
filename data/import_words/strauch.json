@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Strauch"
+    "strauch"
   ],
   "bild_datei": "Strauch.webp",
   "audio_datei": "Strauch.mp3",
@@ -33,20 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Sträucher"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "straucheln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baum"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Busch"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hecke"
     },
     {
       "relation_type": "synonym",

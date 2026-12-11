@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Bauch",
-    "Nabel"
+    "bauch",
+    "nabel"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -69,18 +69,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Nabelschnur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Körper"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauch"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Nabel"
     }
   ],
   "bild_datei": "Bauchnabel.webp",

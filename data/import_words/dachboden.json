@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Dach",
-    "Boden"
+    "dach",
+    "boden"
   ],
   "bild_datei": "Dachboden.webp",
   "audio_datei": "Dachboden.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Boden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Keller"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Speicher"
     },
     {
       "relation_type": "synonym",

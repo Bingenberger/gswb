@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "flieg",
-    "flug"
+    "flieg"
   ],
   "bild_datei": "fliegen.webp",
   "audio_datei": "fliegen.mp3",
@@ -73,20 +72,16 @@
       "target_lemma": "Flügel"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schweben"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Vogel"
+      "target_lemma": "gleiten"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Flugzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Himmel"
+      "target_lemma": "flattern"
     }
   ],
   "fehlschreibungen": [

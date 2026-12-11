@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "zeichen",
-    "zeichnen"
+    "zeichn"
   ],
   "bild_datei": "anzeichnen.webp",
   "audio_datei": "anzeichnen.mp3",
@@ -44,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "markieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "messen"
     },
     {
       "relation_type": "synonym",

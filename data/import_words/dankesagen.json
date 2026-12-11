@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Dank",
-    "sagen"
+    "dank",
+    "sag"
   ],
   "bild_datei": "Dankesagen.webp",
   "audio_datei": "Dankesagen.mp3",
@@ -42,20 +42,12 @@
       "target_lemma": "danken"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "sagen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Danksagung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Höflichkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gruß"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freundlichkeit"
     }
   ],
   "grammatische_formen": {

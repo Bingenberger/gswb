@@ -11,8 +11,8 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Fuß",
-    "Gang"
+    "fuß",
+    "geh"
   ],
   "bild_datei": "Fußgänger / die Fußgängerin.webp",
   "audio_datei": "Fußgänger / die Fußgängerin.mp3",
@@ -41,19 +41,11 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "gehen"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Gang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ampel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zebrastreifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bürgersteig"
     }
   ],
   "grammatische_formen": {

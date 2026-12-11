@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "zieh",
-    "Kraft"
+    "kraft"
   ],
   "bild_datei": "Anziehungskraft.webp",
   "audio_datei": "Anziehungskraft.mp3",
@@ -44,14 +44,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Schwerkraft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Magnet"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Schwerkraft"
     }
   ],

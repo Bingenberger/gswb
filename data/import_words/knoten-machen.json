@@ -9,8 +9,8 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Knoten",
-    "machen"
+    "knoten",
+    "mach"
   ],
   "bild_datei": "Knoten machen.webp",
   "audio_datei": "Knoten machen.mp3",
@@ -38,24 +38,24 @@
       "target_lemma": "Knoten"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "machen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "binden"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "knüpfen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "knüpfen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "binden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schnürsenkel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Seil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schleife"
     }
   ],
   "grammatische_formen": {

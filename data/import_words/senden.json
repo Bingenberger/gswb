@@ -41,20 +41,12 @@
       "target_lemma": "Absender"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schicken"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachricht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Post"
+      "relation_type": "synonym",
+      "target_lemma": "schicken"
     }
   ],
   "grammatische_formen": {

@@ -64,14 +64,6 @@
       "target_lemma": "geneigt"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Hang"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Vorliebe"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Steigung"
     },
@@ -80,8 +72,12 @@
       "target_lemma": "Gefälle"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Richtung"
+      "relation_type": "synonym",
+      "target_lemma": "Hang"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Vorliebe"
     }
   ],
   "bild_datei": "Neigung.webp",

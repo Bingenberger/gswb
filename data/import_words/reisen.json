@@ -36,7 +36,7 @@
     }
   },
   "wortfamilie_basen": [
-    "reis"
+    "reise"
   ],
   "fehlschreibungen": [
     "raisen",
@@ -74,24 +74,16 @@
       "target_lemma": "Reisender"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "fahren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "fahren"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "unterwegs sein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Urlaub"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Koffer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zug"
     }
   ]
 }

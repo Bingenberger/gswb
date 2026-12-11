@@ -10,7 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Skizze"
+    "skizze"
   ],
   "bild_datei": "skizzieren.webp",
   "audio_datei": "skizzieren.mp3",
@@ -69,24 +69,20 @@
       "target_lemma": "Skizzenblock"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "zeichnen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "entwerfen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "malen"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "zeichnen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "gestalten"
+      "relation_type": "synonym",
+      "target_lemma": "entwerfen"
     }
   ],
   "fehlschreibungen": [

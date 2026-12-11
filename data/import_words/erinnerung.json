@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "erinner"
+    "inner"
   ],
   "bild_datei": "Erinnerung.webp",
   "audio_datei": "Erinnerung.mp3",
@@ -57,24 +57,12 @@
       "target_lemma": "erinnern"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "erinnerlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Andenken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vergangenheit"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Gedächtnis"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Erlebnis"
+      "relation_type": "synonym",
+      "target_lemma": "Andenken"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Feuer"
+    "feuer"
   ],
   "bild_datei": "Feuer.webp",
   "audio_datei": "Feuer.mp3",
@@ -34,10 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "feuern"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "feurig"
     },
     {
@@ -45,20 +41,20 @@
       "target_lemma": "Feuerwehr"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Flamme"
+      "relation_type": "word_family",
+      "target_lemma": "feuern"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Rauch"
+      "target_lemma": "Flamme"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Glut"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Flamme"
+      "relation_type": "word_field",
+      "target_lemma": "Brand"
     }
   ],
   "grammatische_formen": {

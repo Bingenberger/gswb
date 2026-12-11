@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tour"
+    "tour"
   ],
   "bild_datei": "Tour.webp",
   "audio_datei": "Tour.mp3",
@@ -41,16 +41,8 @@
       "target_lemma": "Tournee"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Ausflug"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Reise"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Wanderung"
+      "target_lemma": "Ausflug"
     },
     {
       "relation_type": "word_field",
@@ -58,7 +50,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
+      "target_lemma": "Wanderung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Ausflug"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Reise"
     }
   ],
   "grammatische_formen": {

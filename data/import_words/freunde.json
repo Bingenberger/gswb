@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Freund"
+    "freund"
   ],
   "bild_datei": "Freunde.webp",
   "audio_datei": "Freunde.mp3",
@@ -66,18 +66,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Kumpel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spielen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
     }
   ],
   "fehlschreibungen": [

@@ -42,14 +42,6 @@
       "target_lemma": "Schüchternheit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "scheu"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zurückhaltend"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "ängstlich"
     },
@@ -58,8 +50,12 @@
       "target_lemma": "still"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "mutig"
+      "relation_type": "synonym",
+      "target_lemma": "scheu"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "zurückhaltend"
     }
   ],
   "fehlschreibungen": [

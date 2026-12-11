@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kette"
+    "kette"
   ],
   "bild_datei": "verketten.webp",
   "audio_datei": "verketten.mp3",
@@ -66,15 +66,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "verkettung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verbinden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verknüpfen"
+      "target_lemma": "Verkettung"
     },
     {
       "relation_type": "word_field",
@@ -83,6 +75,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "zusammenfügen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verbinden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verknüpfen"
     }
   ],
   "fehlschreibungen": [

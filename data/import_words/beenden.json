@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "End"
+    "ende"
   ],
   "bild_datei": "beenden.webp",
   "audio_datei": "beenden.mp3",
@@ -41,20 +41,20 @@
       "target_lemma": "endlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "aufhören"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "abschließen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "stoppen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "fertigmachen"
+      "relation_type": "synonym",
+      "target_lemma": "aufhören"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "abschließen"
     }
   ],
   "grammatische_formen": {

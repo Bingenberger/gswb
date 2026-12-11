@@ -34,10 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "dringend"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "eindringen"
     },
     {
@@ -45,16 +41,8 @@
       "target_lemma": "durchdringen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "eindringen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fließen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sickern"
+      "relation_type": "word_family",
+      "target_lemma": "dringend"
     }
   ],
   "grammatische_formen": {

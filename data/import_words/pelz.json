@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Pelz"
+    "pelz"
   ],
   "bild_datei": "Pelz.webp",
   "audio_datei": "Pelz.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Fell"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wolle"
     },
     {
       "relation_type": "synonym",

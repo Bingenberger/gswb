@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Code",
-    "codier"
+    "code"
   ],
   "bild_datei": "codieren.webp",
   "audio_datei": "codieren.mp3",
@@ -46,19 +45,11 @@
       "target_lemma": "Codierung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verschlüsseln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "programmieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "verschlüsseln"
     }
   ],

@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fließ",
-    "flüss"
+    "fließ"
   ],
   "bild_datei": "Flüssigkeit.webp",
   "audio_datei": "Flüssigkeit.mp3",
@@ -60,22 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "fließen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Flüssiges"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasser"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Saft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Milch"
     }
   ],
   "fehlschreibungen": [

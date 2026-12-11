@@ -45,24 +45,16 @@
       "target_lemma": "Erscheinung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "auftauchen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "kommen"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "zeigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verschwinden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sichtbar"
+      "target_lemma": "auftauchen"
     }
   ],
   "grammatische_formen": {

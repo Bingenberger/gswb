@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Berlin"
+    "berlin"
   ],
   "bild_datei": "Berliner.webp",
   "audio_datei": "Berliner.mp3",
@@ -39,10 +39,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Krapfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebäck"
     },
     {
       "relation_type": "synonym",

@@ -11,9 +11,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "dienen",
-    "Dienst",
-    "verdienen"
+    "geld",
+    "dien"
   ],
   "bild_datei": "Geld verdienen.webp",
   "audio_datei": "Geld verdienen.mp3",
@@ -45,20 +44,16 @@
       "target_lemma": "Verdienst"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Geld bekommen"
+      "relation_type": "word_family",
+      "target_lemma": "Geld"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "arbeiten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Lohn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beruf"
+      "relation_type": "synonym",
+      "target_lemma": "Geld bekommen"
     }
   ],
   "grammatische_formen": {

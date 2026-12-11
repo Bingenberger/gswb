@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Konto",
-    "Stand"
+    "konto",
+    "stand"
   ],
   "bild_datei": "Kontostand.webp",
   "audio_datei": "Kontostand.mp3",
@@ -60,22 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Konto"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bank"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Guthabensstand"
     }
   ],
   "fehlschreibungen": [

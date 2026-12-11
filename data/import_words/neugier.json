@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "neu",
-    "Gier"
+    "gier"
   ],
   "bild_datei": "Neugier.webp",
   "audio_datei": "Neugier.mp3",
@@ -62,20 +62,12 @@
       "target_lemma": "neugierig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Wissensdurst"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Interesse"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Staunen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entdeckergeist"
+      "relation_type": "synonym",
+      "target_lemma": "Wissensdurst"
     }
   ],
   "fehlschreibungen": [

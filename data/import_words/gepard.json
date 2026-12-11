@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Verlängerungswort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "gepard"
+  ],
   "bild_datei": "Gepard.webp",
   "audio_datei": "Gepard.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "فهد الصيد"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Löwe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tiger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Leopard"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Gepard",

@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Abschied",
-    "verabschieden"
+    "scheid"
   ],
   "bild_datei": "Verabschiedung.webp",
   "audio_datei": "Verabschiedung.mp3",
@@ -41,22 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "verabschieden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Abschied"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Begrüßung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wiedersehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Treffen"
     }
   ],
   "grammatische_formen": {

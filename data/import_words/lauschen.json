@@ -64,8 +64,12 @@
       "target_lemma": "Lauscher"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "lauschig"
+      "relation_type": "word_field",
+      "target_lemma": "hören"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "zuhören"
     },
     {
       "relation_type": "synonym",
@@ -74,18 +78,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "horchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "flüstern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schweigen"
     }
   ],
   "fehlschreibungen": [

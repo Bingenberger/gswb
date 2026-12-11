@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Knopf"
+    "knopf"
   ],
   "bild_datei": "Knopf.webp",
   "audio_datei": "Knopf.mp3",
@@ -34,27 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Knöpfe"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "knöpfen"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "aufknöpfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reißverschluss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nadel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Faden"
     }
   ],
   "grammatische_formen": {

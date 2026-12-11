@@ -68,24 +68,20 @@
       "target_lemma": "Erfinder"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "ausdenken"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "entwickeln"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ausdenken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "entwickeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entdecken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tüfteln"
     }
   ],
   "fehlschreibungen": [

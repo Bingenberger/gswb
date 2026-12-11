@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "stalt",
-    "gestalten"
+    "gestalt"
   ],
   "bild_datei": "Gestalt.webp",
   "audio_datei": "Gestalt.mp3",
@@ -61,24 +60,24 @@
       "target_lemma": "Gestaltung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Figur"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Form"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Silhouette"
+      "target_lemma": "Form"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Umriss"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Erscheinung"
+      "relation_type": "synonym",
+      "target_lemma": "Figur"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Form"
     }
   ],
   "fehlschreibungen": [

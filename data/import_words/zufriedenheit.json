@@ -11,8 +11,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "frieden",
-    "zufrieden"
+    "frieden"
   ],
   "bild_datei": "Zufriedenheit.webp",
   "audio_datei": "Zufriedenheit.mp3",
@@ -44,24 +43,20 @@
       "target_lemma": "Friede"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Glück"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Wohlbefinden"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Freude"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Glücklichsein"
+      "relation_type": "synonym",
+      "target_lemma": "Glück"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Dankbarkeit"
+      "relation_type": "synonym",
+      "target_lemma": "Wohlbefinden"
     }
   ],
   "grammatische_formen": {

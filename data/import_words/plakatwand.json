@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Plakat",
-    "Wand"
+    "plakat",
+    "wand"
   ],
   "bild_datei": "Plakatwand.webp",
   "audio_datei": "Plakatwand.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werbung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
     },
     {
       "relation_type": "synonym",

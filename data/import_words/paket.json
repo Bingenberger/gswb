@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Paket"
+    "paket"
   ],
   "bild_datei": "Paket.webp",
   "audio_datei": "Paket.mp3",
@@ -34,18 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Päckchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Post"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Päckchen"
     }
   ],

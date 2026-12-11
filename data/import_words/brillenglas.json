@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Brille",
-    "Glas"
+    "brille",
+    "glas"
   ],
   "bild_datei": "Brillenglas.webp",
   "audio_datei": "Brillenglas.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Glas"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brille"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sehhilfe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brillengestell"
     }
   ],
   "fehlschreibungen": [

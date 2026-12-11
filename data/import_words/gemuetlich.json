@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Gemüt"
+    "gemüt"
   ],
   "bild_datei": "gemütlich.webp",
   "audio_datei": "gemütlich.mp3",
@@ -37,28 +37,16 @@
       "target_lemma": "Gemüt"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "gemütvoll"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "behaglich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wohlig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "warm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entspannt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "kuschelig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "behaglich"
     }
   ],
   "grammatische_formen": {

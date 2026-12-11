@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Kopf"
+    "kopf"
   ],
   "bild_datei": "Köpfchen.webp",
   "audio_datei": "Köpfchen.mp3",
@@ -58,18 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "köpfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kopf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesicht"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Köpflein"
     }
   ],
   "fehlschreibungen": [

@@ -10,8 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "ziehen",
-    "Zug"
+    "zieh"
   ],
   "bild_datei": "umherziehen.webp",
   "audio_datei": "umherziehen.mp3",
@@ -43,14 +42,6 @@
       "target_lemma": "Zug"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wandern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "streifen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "reisen"
     },
@@ -61,6 +52,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "wandern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "wandern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "streifen"
     }
   ],
   "grammatische_formen": {

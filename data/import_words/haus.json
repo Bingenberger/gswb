@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Haus"
+    "haus"
   ],
   "beziehungen": [
     {
@@ -41,15 +41,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Wohnung"
+      "target_lemma": "Gebäude"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Gebäude"
+      "target_lemma": "Hütte"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Gebäude"
+      "relation_type": "word_field",
+      "target_lemma": "Wohnung"
     }
   ],
   "bild_datei": "Haus.webp",

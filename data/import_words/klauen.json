@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "klauen"
+    "klau"
   ],
   "bild_datei": "klauen.webp",
   "audio_datei": "klauen.mp3",
@@ -33,8 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Diebstahl"
+      "relation_type": "word_field",
+      "target_lemma": "stehlen"
     },
     {
       "relation_type": "synonym",
@@ -43,18 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "entwenden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schummeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lügen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "betrügen"
     }
   ],
   "grammatische_formen": {

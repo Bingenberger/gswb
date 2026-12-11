@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Stapel"
+    "stapel"
   ],
   "bild_datei": "stapeln.webp",
   "audio_datei": "stapeln.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "aufstapeln"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schichten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "aufschichten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "schichten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sortieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ordnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufräumen"
     }
   ],
   "grammatische_formen": {

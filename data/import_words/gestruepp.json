@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Strupp",
-    "struppig"
+    "gestrüpp"
   ],
   "bild_datei": "Gestrüpp.webp",
   "audio_datei": "Gestrüpp.mp3",
@@ -38,16 +37,20 @@
       "target_lemma": "struppig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Dickicht"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Wald"
+      "target_lemma": "Gebüsch"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Busch"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Dickicht"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Dickicht"
     }
   ],
   "grammatische_formen": {

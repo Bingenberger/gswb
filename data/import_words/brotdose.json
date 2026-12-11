@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Brot",
-    "Dose"
+    "brot",
+    "dose"
   ],
   "bild_datei": "Brotdose.webp",
   "audio_datei": "Brotdose.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Dose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pausenbrot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulranzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trinkflasche"
     },
     {
       "relation_type": "synonym",

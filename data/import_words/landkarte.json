@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Land",
-    "Karte"
+    "land",
+    "karte"
   ],
   "bild_datei": "Landkarte.webp",
   "audio_datei": "Landkarte.mp3",
@@ -41,22 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Karte"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Karte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Atlas"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Globus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kompass"
     }
   ],
   "grammatische_formen": {

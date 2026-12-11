@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Gummi",
-    "Band"
+    "gummi",
+    "band"
   ],
   "bild_datei": "Gummiband.webp",
   "audio_datei": "Gummiband.mp3",
@@ -61,14 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Band"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heftklammer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Büroklammer"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kaktus"
+    "kaktus"
   ],
   "bild_datei": "Kaktus.webp",
   "audio_datei": "Kaktus.mp3",
@@ -50,20 +50,7 @@
       "translation": "صبار"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflanze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wüste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stachel"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Caktus",
     "Kactus",

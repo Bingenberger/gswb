@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Merkwort mit ie"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "wiesel"
+  ],
   "bild_datei": "Wiesel.webp",
   "audio_datei": "Wiesel.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "ابن عرس"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Marder"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fuchs"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Iltis"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Wiesel",

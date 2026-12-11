@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Bus"
+    "bus"
   ],
   "beziehungen": [
     {
@@ -38,18 +38,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bushaltestelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straßenbahn"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Reisebus"
     }
   ],
   "fehlschreibungen": [

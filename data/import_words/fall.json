@@ -64,16 +64,12 @@
       "target_lemma": "Unfall"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Sturz"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Unfall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verletzung"
+      "relation_type": "synonym",
+      "target_lemma": "Sturz"
     }
   ],
   "fehlschreibungen": [

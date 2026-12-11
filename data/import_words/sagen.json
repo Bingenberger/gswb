@@ -72,14 +72,6 @@
       "target_lemma": "versagen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "sprechen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "meinen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "fragen"
     },
@@ -90,6 +82,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "erzählen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sprechen"
     }
   ],
   "fehlschreibungen": [

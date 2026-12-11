@@ -27,21 +27,10 @@
       }
     }
   },
-  "wortfamilie_basen": [],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "März"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mai"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frühling"
-    }
+  "wortfamilie_basen": [
+    "april"
   ],
+  "beziehungen": [],
   "uebersetzungen": [
     {
       "language_code": "en",

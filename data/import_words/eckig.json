@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Ecke"
+    "ecke"
   ],
   "bild_datei": "eckig.webp",
   "audio_datei": "eckig.mp3",
@@ -48,20 +48,12 @@
       "target_lemma": "Dreieck"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "kantig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "rund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "spitz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "flach"
+      "relation_type": "synonym",
+      "target_lemma": "kantig"
     }
   ],
   "fehlschreibungen": [

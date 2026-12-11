@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Team"
+    "team"
   ],
   "bild_datei": "Team.webp",
   "audio_datei": "Team.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Teamgeist"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Gruppe"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Mannschaft"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Gruppe"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Mannschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zusammenarbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Projekt"
     }
   ],
   "grammatische_formen": {

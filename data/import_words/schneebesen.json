@@ -10,8 +10,8 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Schnee",
-    "Besen"
+    "schnee",
+    "besen"
   ],
   "bild_datei": "Schneebesen.webp",
   "audio_datei": "Schneebesen.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Besen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rührschüssel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küchengerät"
     },
     {
       "relation_type": "synonym",

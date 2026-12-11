@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Apparat"
+    "apparat"
   ],
   "bild_datei": "Apparat.webp",
   "audio_datei": "Apparat.mp3",
@@ -37,24 +37,20 @@
       "target_lemma": "Apparatur"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Gerät"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Maschine"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Gerät"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Maschine"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fotoapparat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Telefon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
     }
   ],
   "grammatische_formen": {

@@ -12,7 +12,7 @@
   ],
   "wortfamilie_basen": [
     "wert",
-    "schätzen"
+    "schatz"
   ],
   "bild_datei": "wertschätzen.webp",
   "audio_datei": "wertschätzen.mp3",
@@ -71,24 +71,20 @@
       "target_lemma": "Schatz"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "achten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "respektieren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "schätzen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "achten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "loben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "danken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "respektieren"
     }
   ],
   "fehlschreibungen": [

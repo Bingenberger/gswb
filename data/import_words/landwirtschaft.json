@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Land",
-    "Wirt"
+    "land",
+    "wirt"
   ],
   "bild_datei": "Landwirtschaft.webp",
   "audio_datei": "Landwirtschaft.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wirt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ernte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Acker"
     }
   ],
   "grammatische_formen": {

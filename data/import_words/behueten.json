@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "hüten"
+    "hüt"
   ],
   "bild_datei": "behüten.webp",
   "audio_datei": "behüten.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Hüter"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "schützen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "beschützen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "aufpassen"
+      "target_lemma": "schützen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "bewachen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "pflegen"
+      "relation_type": "synonym",
+      "target_lemma": "schützen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "beschützen"
     }
   ],
   "grammatische_formen": {

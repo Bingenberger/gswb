@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Fluss",
-    "Pferd"
+    "fließ",
+    "pferd"
   ],
   "bild_datei": "Flusspferd.webp",
   "audio_datei": "Flusspferd.mp3",
@@ -63,16 +63,8 @@
       "target_lemma": "Pferd"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Nilpferd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krokodil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Elefant"
     }
   ],
   "fehlschreibungen": [

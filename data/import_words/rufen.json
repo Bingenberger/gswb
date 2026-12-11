@@ -68,24 +68,20 @@
       "target_lemma": "Ausruf"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schreien"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "schreien"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "ausrufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "flüstern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sprechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "winken"
     }
   ],
   "fehlschreibungen": [

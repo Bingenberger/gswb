@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Mast"
+    "mast"
   ],
   "bild_datei": "Mast.webp",
   "audio_datei": "Mast.mp3",
@@ -41,15 +41,7 @@
       "target_lemma": "Mastkorb"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Segel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiff"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Stange"
     }
   ],

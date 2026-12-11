@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "last",
-    "belast"
+    "last"
   ],
   "bild_datei": "belastbar.webp",
   "audio_datei": "belastbar.mp3",
@@ -43,20 +42,20 @@
       "target_lemma": "belasten"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "widerstandsfähig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zäh"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "stark"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "ausdauernd"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "widerstandsfähig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "zäh"
     }
   ],
   "grammatische_formen": {

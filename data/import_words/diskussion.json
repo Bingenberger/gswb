@@ -37,24 +37,20 @@
       "target_lemma": "diskutieren"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gespräch"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Streitgespräch"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Debatte"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Meinung"
+      "relation_type": "synonym",
+      "target_lemma": "Gespräch"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Argument"
+      "relation_type": "synonym",
+      "target_lemma": "Streitgespräch"
     }
   ],
   "grammatische_formen": {

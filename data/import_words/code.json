@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Code"
+    "code"
   ],
   "bild_datei": "Code.webp",
   "audio_datei": "Code.mp3",
@@ -61,15 +61,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Passwort"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Geheimschrift"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Schlüssel"
+      "relation_type": "word_field",
+      "target_lemma": "Passwort"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "schlecht",
-    "Geschlecht"
+    "geschlecht"
   ],
   "bild_datei": "Geschlecht.webp",
   "audio_datei": "Geschlecht.mp3",
@@ -36,18 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "geschlechtlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mädchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Junge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nomen"
     }
   ],
   "grammatische_formen": {

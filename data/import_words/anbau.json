@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bauen",
-    "Bau"
+    "bau"
   ],
   "bild_datei": "Anbau.webp",
   "audio_datei": "Anbau.mp3",
@@ -44,14 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Gebäude"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
     },
     {
       "relation_type": "synonym",

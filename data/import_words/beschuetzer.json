@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "schütz"
+    "schutz"
   ],
   "bild_datei": "Beschützer.webp",
   "audio_datei": "Beschützer.mp3",
@@ -61,16 +61,16 @@
       "target_lemma": "Schutz"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Hüter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Held"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Retter"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Wächter"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Hüter"
     }
   ],
   "fehlschreibungen": [

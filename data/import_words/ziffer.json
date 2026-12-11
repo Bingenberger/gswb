@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "ziffer"
+  ],
   "bild_datei": "Ziffer.webp",
   "audio_datei": "Ziffer.mp3",
   "uebersetzungen": [
@@ -32,14 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_field",
-      "target_lemma": "Zahl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rechnen"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Zahl"
     }
   ],

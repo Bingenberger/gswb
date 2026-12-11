@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Amt"
+    "amt"
   ],
   "bild_datei": "Amt.webp",
   "audio_datei": "Amt.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Beamte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rathaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Behörde"
     },
     {
       "relation_type": "synonym",

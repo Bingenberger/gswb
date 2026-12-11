@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Telefon"
+    "telefon"
   ],
   "fehlschreibungen": [
     "Telefohn",
@@ -47,20 +47,12 @@
       "target_lemma": "Telefonat"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Handy"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Klingel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachricht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gespräch"
+      "relation_type": "synonym",
+      "target_lemma": "Handy"
     }
   ],
   "uebersetzungen": [

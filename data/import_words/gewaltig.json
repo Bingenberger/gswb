@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Gewalt"
+    "gewalt"
   ],
   "bild_datei": "gewaltig.webp",
   "audio_datei": "gewaltig.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "gewaltsam"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "riesig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "mächtig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stark"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "groß"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "enorm"
+      "target_lemma": "riesig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "mächtig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "riesig"
     }
   ],
   "grammatische_formen": {

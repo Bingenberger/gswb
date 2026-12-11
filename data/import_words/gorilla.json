@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "gorilla"
+  ],
   "bild_datei": "Gorilla.webp",
   "audio_datei": "Gorilla.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "غوريلا"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schimpanse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Affe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dschungel"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Gorilla",

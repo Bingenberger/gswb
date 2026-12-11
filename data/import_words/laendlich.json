@@ -11,7 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Land"
+    "land"
   ],
   "bild_datei": "ländlich.webp",
   "audio_datei": "ländlich.mp3",
@@ -43,20 +43,12 @@
       "target_lemma": "Landschaft"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "dörflich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Natur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dorf"
+      "relation_type": "synonym",
+      "target_lemma": "dörflich"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "hängen",
-    "Hang"
+    "häng"
   ],
   "bild_datei": "anhängen.webp",
   "audio_datei": "anhängen.mp3",
@@ -43,16 +42,12 @@
       "target_lemma": "Anhänger"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "befestigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "anklipsen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "anknüpfen"
+      "relation_type": "synonym",
+      "target_lemma": "befestigen"
     }
   ],
   "grammatische_formen": {

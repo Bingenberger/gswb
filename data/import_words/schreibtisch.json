@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "schreib",
-    "Tisch"
+    "tisch"
   ],
   "bild_datei": "Schreibtisch.webp",
   "audio_datei": "Schreibtisch.mp3",
@@ -36,19 +36,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "schreib"
+      "target_lemma": "schreiben"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Tisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stuhl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regal"
     },
     {
       "relation_type": "synonym",

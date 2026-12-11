@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Geld",
-    "Schrank"
+    "geld",
+    "schrank"
   ],
   "bild_datei": "Geldschrank.webp",
   "audio_datei": "Geldschrank.mp3",
@@ -66,16 +66,8 @@
       "target_lemma": "Tresor"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Safe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schloss"
     }
   ],
   "fehlschreibungen": [

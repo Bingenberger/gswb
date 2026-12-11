@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Dunst"
+    "dunst"
   ],
   "bild_datei": "Dunst.webp",
   "audio_datei": "Dunst.mp3",
@@ -50,6 +50,15 @@
       "translation": "ضباب خفيف / بخار"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "dunstig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Nebel"
+    }
+  ],
   "fehlschreibungen": []
 }

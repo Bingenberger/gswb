@@ -60,7 +60,7 @@
       "target_lemma": "Sprache"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Redner"
     },
     {
@@ -68,12 +68,8 @@
       "target_lemma": "Moderator"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Nachrichten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Radio"
+      "relation_type": "synonym",
+      "target_lemma": "Redner"
     }
   ],
   "fehlschreibungen": [

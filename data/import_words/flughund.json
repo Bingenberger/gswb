@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "fliegen",
-    "Hund"
+    "flieg",
+    "hund"
   ],
   "bild_datei": "Flughund.webp",
   "audio_datei": "Flughund.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fledermaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flügel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tier"
     }
   ],
   "fehlschreibungen": [

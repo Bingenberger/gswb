@@ -61,20 +61,12 @@
       "target_lemma": "spannend"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Aufregung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefühl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nervosität"
+      "relation_type": "synonym",
+      "target_lemma": "Aufregung"
     }
   ],
   "fehlschreibungen": [

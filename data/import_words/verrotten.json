@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Rot",
-    "rotten"
+    "rott"
   ],
   "bild_datei": "verrotten.webp",
   "audio_datei": "verrotten.mp3",
@@ -63,11 +62,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "rotten"
+      "target_lemma": "Verrottung"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Verrottung"
+      "target_lemma": "verrottet"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "verfaulen"
     },
     {
       "relation_type": "synonym",
@@ -76,18 +79,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "zersetzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kompostieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verfaulen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zerfall"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Mut"
+    "mut"
   ],
   "bild_datei": "ermutigen.webp",
   "audio_datei": "ermutigen.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "mutig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "aufmuntern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "bestärken"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "loben"
+      "target_lemma": "aufmuntern"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "unterstützen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "helfen"
+      "relation_type": "synonym",
+      "target_lemma": "aufmuntern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "bestärken"
     }
   ],
   "grammatische_formen": {

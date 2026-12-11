@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Person",
-    "persönlich"
+    "person"
   ],
   "bild_datei": "Persönlichkeit.webp",
   "audio_datei": "Persönlichkeit.mp3",
@@ -62,19 +61,11 @@
       "target_lemma": "persönlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Charakter"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Eigenschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verhalten"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Charakter"
     }
   ],

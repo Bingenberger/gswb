@@ -10,8 +10,7 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "wachs",
-    "wach"
+    "wachs"
   ],
   "bild_datei": "erwachsen.webp",
   "audio_datei": "erwachsen.mp3",
@@ -43,16 +42,8 @@
       "target_lemma": "aufwachsen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "reifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entwickeln"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "heranwachsen"
+      "relation_type": "word_family",
+      "target_lemma": "Erwachsene"
     }
   ],
   "grammatische_formen": {

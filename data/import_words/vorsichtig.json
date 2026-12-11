@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Sicht",
-    "Vorsicht"
+    "seh"
   ],
   "bild_datei": "vorsichtig.webp",
   "audio_datei": "vorsichtig.mp3",
@@ -43,24 +42,16 @@
       "target_lemma": "vorsichtigerweise"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "aufmerksam"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "achtsam"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "behutsam"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufmerksam"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gefährlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sicher"
     }
   ],
   "grammatische_formen": {

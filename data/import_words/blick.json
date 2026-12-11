@@ -32,27 +32,15 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "Blicken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Auge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schauen"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "blicken"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "sehen"
+      "relation_type": "word_family",
+      "target_lemma": "erblicken"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
       "target_lemma": "Anblick"
     }
   ],

@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "spielen",
-    "Sucht"
+    "spiel",
+    "sucht"
   ],
   "bild_datei": "Spielsucht.webp",
   "audio_datei": "Spielsucht.mp3",
@@ -64,10 +64,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Abhängigkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computerspiel"
     },
     {
       "relation_type": "synonym",

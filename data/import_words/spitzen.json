@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Spitz"
+    "spitz"
   ],
   "bild_datei": "spitzen.webp",
   "audio_datei": "spitzen.mp3",
@@ -45,16 +45,12 @@
       "target_lemma": "Spitze"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schärfen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schreiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bleistift"
+      "relation_type": "synonym",
+      "target_lemma": "schärfen"
     }
   ],
   "grammatische_formen": {

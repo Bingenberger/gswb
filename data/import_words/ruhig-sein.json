@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ruhe",
-    "ruhig"
+    "ruh"
   ],
   "bild_datei": "ruhig sein.webp",
   "audio_datei": "ruhig sein.mp3",
@@ -43,24 +42,16 @@
       "target_lemma": "beruhigen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schweigen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "still sein"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "schweigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "flüstern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entspannen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "warten"
     }
   ],
   "grammatische_formen": {

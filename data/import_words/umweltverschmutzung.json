@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Umwelt",
-    "schmutzen"
+    "welt",
+    "schmutz"
   ],
   "bild_datei": "Umweltverschmutzung.webp",
   "audio_datei": "Umweltverschmutzung.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Verschmutzung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klimawandel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
     },
     {
       "relation_type": "synonym",

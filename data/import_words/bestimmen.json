@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stimm",
-    "Stimme"
+    "stimm"
   ],
   "bild_datei": "bestimmen.webp",
   "audio_datei": "bestimmen.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Bestimmung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "entscheiden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "festlegen"
+      "relation_type": "word_field",
+      "target_lemma": "anordnen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "regeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "anordnen"
+      "relation_type": "synonym",
+      "target_lemma": "entscheiden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "wählen"
+      "relation_type": "synonym",
+      "target_lemma": "festlegen"
     }
   ],
   "grammatische_formen": {

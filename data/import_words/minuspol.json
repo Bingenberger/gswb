@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Pol"
+    "minus",
+    "pol"
   ],
   "bild_datei": "Minuspol.webp",
   "audio_datei": "Minuspol.mp3",
@@ -38,18 +39,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Pluspol"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Batterie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stromkreis"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Pluspol"
     }
   ],

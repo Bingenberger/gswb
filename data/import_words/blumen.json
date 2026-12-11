@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Blum"
+    "blume"
   ],
   "bild_datei": "Blumen.webp",
   "audio_datei": "Blumen.mp3",
@@ -38,23 +38,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Blüte"
+      "target_lemma": "Blumentopf"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "blumig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflanze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Gewächse"
     }
   ],
   "grammatische_formen": {

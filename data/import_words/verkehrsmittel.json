@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Verkehr",
-    "Mittel"
+    "kehr",
+    "mittel"
   ],
   "bild_datei": "Verkehrsmittel.webp",
   "audio_datei": "Verkehrsmittel.mp3",
@@ -65,14 +65,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Fahrzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
     }
   ],
   "fehlschreibungen": [

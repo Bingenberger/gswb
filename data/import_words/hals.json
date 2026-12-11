@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Hals"
+    "hals"
   ],
   "bild_datei": "Hals.webp",
   "audio_datei": "Hals.mp3",
@@ -34,10 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "halsen"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Halskette"
     },
     {
@@ -45,20 +41,8 @@
       "target_lemma": "Halstuch"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Kopf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kehle"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kehle"
+      "relation_type": "word_family",
+      "target_lemma": "Halsband"
     }
   ],
   "grammatische_formen": {

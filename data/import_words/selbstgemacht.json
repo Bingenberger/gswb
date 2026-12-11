@@ -10,8 +10,8 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "machen",
-    "selbst"
+    "selbst",
+    "mach"
   ],
   "bild_datei": "selbstgemacht.webp",
   "audio_datei": "selbstgemacht.mp3",
@@ -40,23 +40,15 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "selbst"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "handgemacht"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "handgemacht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "backen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kochen"
     }
   ],
   "grammatische_formen": {

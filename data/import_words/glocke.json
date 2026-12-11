@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Glock"
+    "glocke"
   ],
   "bild_datei": "Glocke.webp",
   "audio_datei": "Glocke.mp3",
@@ -34,10 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "läuten"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Glöckchen"
     },
     {
@@ -45,16 +41,8 @@
       "target_lemma": "Glockenturm"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Turm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kirche"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Klingel"
+      "relation_type": "word_family",
+      "target_lemma": "Glöckner"
     }
   ],
   "grammatische_formen": {

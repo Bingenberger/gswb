@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "alligator"
+  ],
   "bild_datei": "Alligator.webp",
   "audio_datei": "Alligator.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "تمساح أمريكي"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krokodil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reptil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sumpf"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Alligator",

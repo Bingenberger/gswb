@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "scheib"
+    "scheibe"
   ],
   "bild_datei": "Scheibe.webp",
   "audio_datei": "Scheibe.mp3",
@@ -34,23 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "scheiben"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Scheibenputzer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fenster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brot"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Stück"
     }
   ],
   "grammatische_formen": {

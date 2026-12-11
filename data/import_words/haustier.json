@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Haus",
-    "Tier"
+    "haus",
+    "tier"
   ],
   "bild_datei": "Haustier.webp",
   "audio_datei": "Haustier.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Katze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tierpflege"
     }
   ],
   "grammatische_formen": {

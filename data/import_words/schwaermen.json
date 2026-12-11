@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Schwarm"
+    "schwarm"
   ],
   "bild_datei": "schwärmen.webp",
   "audio_datei": "schwärmen.mp3",
@@ -68,14 +68,6 @@
       "target_lemma": "Schwärmer"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "begeistert sein"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "schwelgen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "fliegen"
     },
@@ -86,6 +78,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "bewundern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "begeistert sein"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schwelgen"
     }
   ],
   "fehlschreibungen": [

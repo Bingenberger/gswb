@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kopf",
-    "hören"
+    "kopf",
+    "hör"
   ],
   "bild_datei": "Kopfhörer.webp",
   "audio_datei": "Kopfhörer.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "hören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lautsprecher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Musik"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Radio"
     }
   ],
   "fehlschreibungen": [

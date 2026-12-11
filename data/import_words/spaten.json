@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "spat"
+    "spaten"
   ],
   "bild_datei": "Spaten.webp",
   "audio_datei": "Spaten.mp3",
@@ -53,19 +53,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "spatenstich"
+      "target_lemma": "Spatenstich"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Schaufel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hacke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Harke"
     }
   ],
   "fehlschreibungen": [

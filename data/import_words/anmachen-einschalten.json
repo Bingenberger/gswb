@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "machen",
-    "schalten"
+    "mach",
+    "schalt"
   ],
   "bild_datei": "anmachen / einschalten.webp",
   "audio_datei": "anmachen / einschalten.mp3",
@@ -34,14 +34,6 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "einschalten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "anmachen"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "machen"
     },
@@ -50,16 +42,12 @@
       "target_lemma": "schalten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "ausschalten"
+      "relation_type": "synonym",
+      "target_lemma": "einschalten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "drücken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schalter"
+      "relation_type": "synonym",
+      "target_lemma": "anschalten"
     }
   ],
   "grammatische_formen": {

@@ -11,7 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Platz"
+    "plätzchen"
   ],
   "bild_datei": "Plätzchen.webp",
   "audio_datei": "Plätzchen.mp3",
@@ -34,18 +34,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Platz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Keks"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weihnachtsgebäck"
-    },
     {
       "relation_type": "synonym",
       "target_lemma": "Keks"

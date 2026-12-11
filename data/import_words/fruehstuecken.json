@@ -10,7 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Frühstück"
+    "früh",
+    "stück"
   ],
   "bild_datei": "frühstücken.webp",
   "audio_datei": "frühstücken.mp3",
@@ -40,14 +41,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "essen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Morgen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "morgens essen"
     }
   ],
   "grammatische_formen": {

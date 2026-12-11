@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Gewinn",
-    "bringen"
+    "gewinn",
+    "bring"
   ],
   "bild_datei": "gewinnbringend.webp",
   "audio_datei": "gewinnbringend.mp3",
@@ -44,19 +44,15 @@
       "target_lemma": "bringen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "lohnend"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "nützlich"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "vorteilhaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erfolgreich"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "lohnend"
     }
   ],

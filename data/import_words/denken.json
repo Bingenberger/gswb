@@ -38,27 +38,23 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Denker"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "nachdenken"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "Denker"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "überlegen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "lernen"
+      "target_lemma": "grübeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "verstehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erinnern"
+      "relation_type": "synonym",
+      "target_lemma": "überlegen"
     }
   ],
   "grammatische_formen": {

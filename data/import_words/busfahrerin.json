@@ -10,6 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
+    "bus",
     "fahr"
   ],
   "bild_datei": "Busfahrerin.webp",
@@ -54,23 +55,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Bus"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "fahren"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Busfahrer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haltestelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrgast"
     }
   ],
   "fehlschreibungen": [

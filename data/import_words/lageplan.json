@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Lage",
-    "Plan"
+    "lieg",
+    "plan"
   ],
   "bild_datei": "Lageplan.webp",
   "audio_datei": "Lageplan.mp3",
@@ -44,10 +44,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Karte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Grundriss"
     },
     {
       "relation_type": "synonym",

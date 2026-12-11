@@ -12,8 +12,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "sässig",
-    "Sasse"
+    "sitz"
   ],
   "bild_datei": "ansässig.webp",
   "audio_datei": "ansässig.mp3",
@@ -37,20 +36,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Sasse"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wohnhaft"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "heimisch"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wohnort"
+      "relation_type": "synonym",
+      "target_lemma": "wohnhaft"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,8 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Küche",
-    "Waage"
+    "koch",
+    "waage"
   ],
   "bild_datei": "Küchenwaage.webp",
   "audio_datei": "Küchenwaage.mp3",
@@ -40,18 +40,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Waage"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Backzubehör"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Messung"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Waage"
     }
   ],

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Strom",
-    "Kreis"
+    "strom",
+    "kreis"
   ],
   "bild_datei": "Stromkreis.webp",
   "audio_datei": "Stromkreis.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kreis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Batterie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schalter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Glühbirne"
     }
   ],
   "grammatische_formen": {

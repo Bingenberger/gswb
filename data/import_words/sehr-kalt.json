@@ -10,8 +10,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "kalt",
-    "Kälte"
+    "kalt"
   ],
   "bild_datei": "sehr kalt.webp",
   "audio_datei": "sehr kalt.mp3",
@@ -35,14 +34,6 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "eisig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "frostig"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "kalt"
     },
@@ -52,15 +43,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Winter"
+      "target_lemma": "eisig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schnee"
+      "relation_type": "synonym",
+      "target_lemma": "eisig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Frost"
+      "relation_type": "synonym",
+      "target_lemma": "frostig"
     }
   ],
   "grammatische_formen": {

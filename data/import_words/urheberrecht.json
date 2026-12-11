@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Recht",
-    "heben"
+    "heb",
+    "recht"
   ],
   "bild_datei": "Urheberrecht.webp",
   "audio_datei": "Urheberrecht.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "heben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesetz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erfinder"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Histor"
+    "histor"
   ],
   "bild_datei": "historisch.webp",
   "audio_datei": "historisch.mp3",
@@ -34,10 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Geschichte"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Historie"
     },
     {
@@ -46,7 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "vergangen"
+      "target_lemma": "geschichtlich"
     },
     {
       "relation_type": "synonym",

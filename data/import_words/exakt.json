@@ -45,20 +45,16 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "genau"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "genau"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "präzise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "korrekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sorgfältig"
     }
   ]
 }

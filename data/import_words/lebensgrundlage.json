@@ -10,8 +10,9 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "leben",
-    "Grund"
+    "leb",
+    "grund",
+    "lieg"
   ],
   "bild_datei": "Lebensgrundlage.webp",
   "audio_datei": "Lebensgrundlage.mp3",
@@ -60,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Grund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Natur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umwelt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Grundbedürfnis"
     }
   ],
   "fehlschreibungen": [

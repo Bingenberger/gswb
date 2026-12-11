@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Schatten",
-    "Wurf"
+    "schatten",
+    "werf"
   ],
   "bild_datei": "Schattenwurf.webp",
   "audio_datei": "Schattenwurf.mp3",
@@ -62,16 +62,8 @@
       "target_lemma": "Wurf"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Licht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonne"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Schattenfall"
+      "relation_type": "word_family",
+      "target_lemma": "werfen"
     }
   ],
   "fehlschreibungen": [

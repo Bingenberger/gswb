@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Optimum",
     "optimal"
   ],
   "bild_datei": "optimal.webp",
@@ -34,24 +33,24 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_family",
+      "target_lemma": "Optimum"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "perfekt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "ideal"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ideal"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "perfekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gut"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beste"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Optimum"
     }
   ],
   "grammatische_formen": {

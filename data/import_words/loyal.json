@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "loyal",
-    "Loyalität"
+    "loyal"
   ],
   "bild_datei": "loyal.webp",
   "audio_datei": "loyal.mp3",
@@ -38,20 +37,16 @@
       "target_lemma": "Loyalität"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "treu"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "treu"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "zuverlässig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ehrlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "freundschaftlich"
     }
   ],
   "grammatische_formen": {

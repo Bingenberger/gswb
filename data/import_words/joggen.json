@@ -41,7 +41,11 @@
       "target_lemma": "Jogging"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "gehen"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "laufen"
     },
     {
@@ -49,12 +53,8 @@
       "target_lemma": "rennen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "trainieren"
+      "relation_type": "synonym",
+      "target_lemma": "laufen"
     }
   ],
   "grammatische_formen": {

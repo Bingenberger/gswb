@@ -46,20 +46,12 @@
       "target_lemma": "siegreich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gewinner"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Medaille"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pokal"
+      "relation_type": "synonym",
+      "target_lemma": "Gewinner"
     }
   ],
   "grammatische_formen": {

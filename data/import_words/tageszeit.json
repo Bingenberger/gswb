@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Tag",
-    "Zeit"
+    "tag",
+    "zeit"
   ],
   "bild_datei": "Tageszeit.webp",
   "audio_datei": "Tageszeit.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Morgen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mittag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nacht"
     }
   ],
   "grammatische_formen": {

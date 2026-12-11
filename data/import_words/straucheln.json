@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "straucheln"
+    "strauchel"
   ],
   "bild_datei": "straucheln.webp",
   "audio_datei": "straucheln.mp3",
@@ -33,16 +33,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "stolpern"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "fallen"
+      "target_lemma": "taumeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "taumeln"
+      "relation_type": "synonym",
+      "target_lemma": "stolpern"
     }
   ],
   "grammatische_formen": {

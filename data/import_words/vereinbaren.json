@@ -10,8 +10,7 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "einbar",
-    "Vereinbarung"
+    "ein"
   ],
   "bild_datei": "vereinbaren.webp",
   "audio_datei": "vereinbaren.mp3",
@@ -43,14 +42,6 @@
       "target_lemma": "einig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "ausmachen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "absprechen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "abmachen"
     },
@@ -59,8 +50,12 @@
       "target_lemma": "besprechen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "planen"
+      "relation_type": "synonym",
+      "target_lemma": "ausmachen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "absprechen"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Vogel",
-    "Kanarie"
+    "vogel"
   ],
   "bild_datei": "Kanarienvogel.webp",
   "audio_datei": "Kanarienvogel.mp3",
@@ -36,18 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wellensittich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Singvogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
     }
   ],
   "grammatische_formen": {

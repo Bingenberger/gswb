@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "krank",
-    "Wagen"
+    "wagen"
   ],
   "bild_datei": "Krankenwagen.webp",
   "audio_datei": "Krankenwagen.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rettungsdienst"
     },
     {
       "relation_type": "synonym",

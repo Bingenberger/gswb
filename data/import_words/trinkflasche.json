@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "trink",
-    "Flasche"
+    "flasche"
   ],
   "bild_datei": "Trinkflasche.webp",
   "audio_datei": "Trinkflasche.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Flasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulrucksack"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Becher"
     },
     {
       "relation_type": "synonym",

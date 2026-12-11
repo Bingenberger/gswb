@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "klammer",
-    "büro"
+    "büro",
+    "klammer"
   ],
   "bild_datei": "Büroklammer.webp",
   "audio_datei": "Büroklammer.mp3",
@@ -55,23 +55,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Büro"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Klammer"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "klammern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hefter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Locher"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Paperclip"
     }
   ],
   "fehlschreibungen": [

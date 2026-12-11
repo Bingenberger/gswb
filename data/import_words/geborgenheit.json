@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bergen",
-    "geborgen"
+    "berg"
   ],
   "bild_datei": "Geborgenheit.webp",
   "audio_datei": "Geborgenheit.mp3",
@@ -42,11 +41,11 @@
       "target_lemma": "bergen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Sicherheit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schutz"
     },
     {
@@ -54,12 +53,8 @@
       "target_lemma": "Wärme"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Vertrauen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Liebe"
+      "relation_type": "synonym",
+      "target_lemma": "Sicherheit"
     }
   ],
   "grammatische_formen": {

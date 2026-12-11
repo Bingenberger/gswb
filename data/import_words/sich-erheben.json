@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "heben"
+    "heb"
   ],
   "grammatische_formen": {
     "infinitiv": "sich erheben",
@@ -63,11 +63,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "die Erhebung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufstehen"
+      "target_lemma": "Erhebung"
     },
     {
       "relation_type": "word_field",
@@ -80,6 +76,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "in die Höhe steigen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "aufstehen"
     }
   ],
   "fehlschreibungen": [

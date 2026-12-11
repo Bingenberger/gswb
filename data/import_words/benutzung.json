@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "nutz",
-    "benutz"
+    "nutz"
   ],
   "bild_datei": "Benutzung.webp",
   "audio_datei": "Benutzung.mp3",
@@ -43,16 +42,12 @@
       "target_lemma": "Benutzer"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Verwendung"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Gebrauch"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
+      "relation_type": "synonym",
+      "target_lemma": "Verwendung"
     }
   ],
   "grammatische_formen": {

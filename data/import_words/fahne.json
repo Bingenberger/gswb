@@ -9,7 +9,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Fahn"
+    "fahne"
   ],
   "bild_datei": "Fahne.webp",
   "audio_datei": "Fahne.mp3",
@@ -34,19 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "beflaggen"
+      "target_lemma": "Fahnenmast"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Fahnenmast"
+      "target_lemma": "Fähnchen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Flagge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wappen"
     },
     {
       "relation_type": "synonym",

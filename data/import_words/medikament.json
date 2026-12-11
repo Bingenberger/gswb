@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Medikament"
+    "medikament"
   ],
   "bild_datei": "Medikament.webp",
   "audio_datei": "Medikament.mp3",
@@ -33,20 +33,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "Medizin"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "Arznei"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
+      "relation_type": "synonym",
+      "target_lemma": "Medizin"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Apotheke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankheit"
+      "relation_type": "synonym",
+      "target_lemma": "Arznei"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "rennen",
-    "Maus"
+    "renn",
+    "maus"
   ],
   "bild_datei": "Rennmaus.webp",
   "audio_datei": "Rennmaus.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Maus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hamster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meerschweinchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
     }
   ],
   "fehlschreibungen": [

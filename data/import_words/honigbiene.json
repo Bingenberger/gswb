@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Honig",
-    "Biene"
+    "honig",
+    "biene"
   ],
   "bild_datei": "Honigbiene.webp",
   "audio_datei": "Honigbiene.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Biene"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hummel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nektar"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bienenstock"
     }
   ],
   "fehlschreibungen": [

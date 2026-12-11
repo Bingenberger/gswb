@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schreiben",
-    "Schrift"
+    "schreib"
   ],
   "bild_datei": "Mitschrift.webp",
   "audio_datei": "Mitschrift.mp3",
@@ -44,18 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Notizen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unterricht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
     }
   ],
   "grammatische_formen": {

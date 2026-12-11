@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stock"
+    "stock"
   ],
   "bild_datei": "Stöckchen.webp",
   "audio_datei": "Stöckchen.mp3",
@@ -36,10 +36,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stock"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Stöcke"
     },
     {
       "relation_type": "word_field",

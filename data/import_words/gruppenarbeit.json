@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Gruppe",
-    "Arbeit"
+    "gruppe",
+    "arbeit"
   ],
   "bild_datei": "Gruppenarbeit.webp",
   "audio_datei": "Gruppenarbeit.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Arbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teamarbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Projekt"
     },
     {
       "relation_type": "synonym",

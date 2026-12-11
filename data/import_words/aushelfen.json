@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "helfen",
-    "Hilfe"
+    "helf"
   ],
   "bild_datei": "aushelfen.webp",
   "audio_datei": "aushelfen.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Hilfe"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "einspringen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "unterstützen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "helfen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "unterstützen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "einspringen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "einspringen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "unterstützen"
     }
   ],
   "grammatische_formen": {

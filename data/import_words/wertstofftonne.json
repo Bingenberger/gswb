@@ -10,9 +10,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wert",
-    "Stoff",
-    "Tonne"
+    "wert",
+    "stoff",
+    "tonne"
   ],
   "bild_datei": "Wertstofftonne.webp",
   "audio_datei": "Wertstofftonne.mp3",
@@ -65,18 +65,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mülltrennung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gelbe Tonne"
     },
     {
       "relation_type": "synonym",

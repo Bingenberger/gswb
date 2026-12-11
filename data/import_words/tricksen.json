@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Trick"
+    "trick"
   ],
   "bild_datei": "tricksen.webp",
   "audio_datei": "tricksen.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "trickreich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "austricksen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "mogeln"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "zaubern"
+      "target_lemma": "schummeln"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "täuschen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schummeln"
+      "relation_type": "synonym",
+      "target_lemma": "austricksen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "mogeln"
     }
   ],
   "grammatische_formen": {

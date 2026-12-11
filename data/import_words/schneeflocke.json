@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Schnee",
-    "Flocke"
+    "schnee",
+    "flocke"
   ],
   "bild_datei": "Schneeflocke.webp",
   "audio_datei": "Schneeflocke.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Flocke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schneefall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eis"
     }
   ],
   "fehlschreibungen": [

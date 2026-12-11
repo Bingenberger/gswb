@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "lehnen",
-    "Lehne"
+    "lehn"
   ],
   "bild_datei": "Ablehnung.webp",
   "audio_datei": "Ablehnung.mp3",
@@ -62,24 +61,16 @@
       "target_lemma": "abgelehnt"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Absage"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Absage"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Verneinung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zustimmung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Widerspruch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einwilligung"
     }
   ],
   "fehlschreibungen": [

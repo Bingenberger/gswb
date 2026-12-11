@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Lager",
-    "Halle"
+    "lager",
+    "halle"
   ],
   "bild_datei": "Lagerhalle.webp",
   "audio_datei": "Lagerhalle.mp3",
@@ -64,18 +64,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Lagerhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fabrik"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Paketlager"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garage"
     }
   ],
   "fehlschreibungen": [

@@ -34,35 +34,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "sink"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "gesunken"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "versinken"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "fallen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "absinken"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "schwimmen"
+      "target_lemma": "fallen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "tauchen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "steigen"
+      "relation_type": "synonym",
+      "target_lemma": "absinken"
     }
   ],
   "grammatische_formen": {

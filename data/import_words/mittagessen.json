@@ -10,8 +10,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Mittag",
-    "essen"
+    "mitte",
+    "tag",
+    "ess"
   ],
   "bild_datei": "Mittagessen.webp",
   "audio_datei": "Mittagessen.mp3",
@@ -45,18 +46,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Mittagsmahlzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frühstück"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abendessen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mahlzeit"
     }
   ],
   "grammatische_formen": {

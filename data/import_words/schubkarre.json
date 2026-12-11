@@ -11,9 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "schieben",
-    "Schub",
-    "Karre"
+    "schieb",
+    "karre"
   ],
   "bild_datei": "Schubkarre.webp",
   "audio_datei": "Schubkarre.mp3",
@@ -61,18 +60,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Schubkraft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Karre"
     }
   ],

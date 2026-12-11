@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Mensch",
-    "ur-"
+    "mensch"
   ],
   "bild_datei": "Urmensch.webp",
   "audio_datei": "Urmensch.mp3",
@@ -44,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Höhlenmensch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Steinzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dinosaurier"
     }
   ],
   "grammatische_formen": {

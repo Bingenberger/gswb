@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Sonne",
-    "Schutz"
+    "sonne",
+    "schutz"
   ],
   "bild_datei": "Sonnenschutz.webp",
   "audio_datei": "Sonnenschutz.mp3",
@@ -60,22 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonnencreme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonnenbrille"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonnenbrand"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Sonnencreme"
     }
   ],
   "fehlschreibungen": [

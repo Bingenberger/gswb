@@ -10,8 +10,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "präsent",
-    "Präsentation"
+    "präsent"
   ],
   "bild_datei": "präsentieren.webp",
   "audio_datei": "präsentieren.mp3",
@@ -43,14 +42,6 @@
       "target_lemma": "Präsent"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "vorstellen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zeigen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "erklären"
     },
@@ -61,6 +52,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "vorführen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "vorstellen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "zeigen"
     }
   ],
   "grammatische_formen": {

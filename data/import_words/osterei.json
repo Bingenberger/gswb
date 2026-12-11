@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Oster",
-    "Ei"
+    "ostern",
+    "ei"
   ],
   "bild_datei": "Osterei.webp",
   "audio_datei": "Osterei.mp3",
@@ -35,23 +35,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Oster"
+      "target_lemma": "Ostern"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Ei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Osternest"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Osterhase"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ostern"
     }
   ],
   "grammatische_formen": {

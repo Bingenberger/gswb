@@ -9,9 +9,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Land",
-    "Haupt",
-    "Stadt"
+    "land",
+    "haupt",
+    "stadt"
   ],
   "bild_datei": "Landeshauptstadt.webp",
   "audio_datei": "Landeshauptstadt.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "Stadt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Bundesland"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Hauptstadt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regierung"
     }
   ],
   "grammatische_formen": {

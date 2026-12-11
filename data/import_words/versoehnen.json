@@ -10,8 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "söhn",
-    "Söhnung"
+    "versöhn"
   ],
   "bild_datei": "versöhnen.webp",
   "audio_datei": "versöhnen.mp3",
@@ -70,24 +69,20 @@
       "target_lemma": "versöhnlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "vertragen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Frieden schließen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "streiten"
+      "target_lemma": "verzeihen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "entschuldigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "verzeihen"
+      "relation_type": "synonym",
+      "target_lemma": "vertragen"
     }
   ],
   "fehlschreibungen": [

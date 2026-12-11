@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Charakter"
+    "charakter"
   ],
   "bild_datei": "Charakter.webp",
   "audio_datei": "Charakter.mp3",
@@ -60,20 +60,20 @@
       "target_lemma": "charakterisieren"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Eigenschaft"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Persönlichkeit"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Persönlichkeit"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Wesen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eigenschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verhalten"
     }
   ],
   "fehlschreibungen": [

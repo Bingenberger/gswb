@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "legen",
-    "unter"
+    "leg"
   ],
   "bild_datei": "unterlegen.webp",
   "audio_datei": "unterlegen.mp3",
@@ -44,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "verlieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "besiegen"
     },
     {
       "relation_type": "synonym",

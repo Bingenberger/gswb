@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Karte",
-    "Symbol"
+    "karte",
+    "symbol"
   ],
   "bild_datei": "Kartensymbol.webp",
   "audio_datei": "Kartensymbol.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Symbol"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Landkarte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Legende"
     },
     {
       "relation_type": "synonym",

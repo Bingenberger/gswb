@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wett",
+    "wett",
     "renn",
     "mach"
   ],
@@ -69,26 +69,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wettbewerb"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "gegeneinander antreten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "um die Wette laufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wettkampf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spiel"
     }
   ],
   "fehlschreibungen": [

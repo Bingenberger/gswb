@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "nutzen",
+    "nutz",
     "wieder"
   ],
   "bild_datei": "wiederbenutzen.webp",
@@ -43,20 +43,12 @@
       "target_lemma": "Benutzung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wiederverwenden"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "recyceln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "sparen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umweltschutz"
+      "relation_type": "synonym",
+      "target_lemma": "wiederverwenden"
     }
   ],
   "grammatische_formen": {

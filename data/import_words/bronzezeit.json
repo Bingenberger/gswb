@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zeit"
+    "bronze",
+    "zeit"
   ],
   "bild_datei": "Bronzezeit.webp",
   "audio_datei": "Bronzezeit.mp3",
@@ -37,12 +38,12 @@
       "target_lemma": "Zeit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Steinzeit"
+      "relation_type": "word_family",
+      "target_lemma": "Bronze"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Eisenzeit"
+      "relation_type": "word_family",
+      "target_lemma": "Steinzeit"
     }
   ],
   "grammatische_formen": {

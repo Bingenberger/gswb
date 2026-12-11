@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Eis",
-    "Zapfen"
+    "eis",
+    "zapfen"
   ],
   "bild_datei": "Eiszapfen.webp",
   "audio_datei": "Eiszapfen.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zapfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schnee"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frost"
     }
   ],
   "fehlschreibungen": [

@@ -10,7 +10,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Meise"
+    "kohle",
+    "meise"
   ],
   "bild_datei": "Kohlmeise.webp",
   "audio_datei": "Kohlmeise.mp3",
@@ -38,16 +39,8 @@
       "target_lemma": "Meise"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Blaumeise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Singvogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
+      "relation_type": "word_family",
+      "target_lemma": "Kohle"
     }
   ],
   "grammatische_formen": {

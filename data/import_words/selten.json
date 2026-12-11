@@ -37,24 +37,12 @@
       "target_lemma": "Seltenheit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "kaum"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "manchmal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "oft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "immer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nie"
+      "target_lemma": "kaum"
     }
   ],
   "grammatische_formen": {},

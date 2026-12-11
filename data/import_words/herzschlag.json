@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Herz",
+    "herz",
     "schlag"
   ],
   "bild_datei": "Herzschlag.webp",
@@ -43,16 +43,8 @@
       "target_lemma": "schlagen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Puls"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blutdruck"
-    },
-    {
       "relation_type": "synonym",
-      "target_lemma": "Herzschlagen"
+      "target_lemma": "Puls"
     }
   ],
   "grammatische_formen": {

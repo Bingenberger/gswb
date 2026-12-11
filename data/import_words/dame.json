@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Dame"
+    "dame"
   ],
   "bild_datei": "Dame.webp",
   "audio_datei": "Dame.mp3",
@@ -35,14 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Damespiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frau"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Königin"
     },
     {
       "relation_type": "synonym",

@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kabel",
+    "kabel",
     "wirr"
   ],
   "bild_datei": "Kabelgewirr.webp",
@@ -62,20 +62,12 @@
       "target_lemma": "wirr"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Kabelsalat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stecker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Leitung"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Durcheinander"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Kabelsalat"
     }
   ],
   "fehlschreibungen": [

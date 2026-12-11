@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hunger"
+    "hunger"
   ],
   "bild_datei": "hungrig.webp",
   "audio_datei": "hungrig.mp3",
@@ -44,18 +44,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "ausgehungert"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "durstig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "satt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "essen"
     }
   ],
   "grammatische_formen": {

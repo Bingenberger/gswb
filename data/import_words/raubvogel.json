@@ -11,8 +11,8 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "Raub",
-    "Vogel"
+    "raub",
+    "vogel"
   ],
   "bild_datei": "Raubvogel.webp",
   "audio_datei": "Raubvogel.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Adler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Falke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eule"
     }
   ],
   "fehlschreibungen": [

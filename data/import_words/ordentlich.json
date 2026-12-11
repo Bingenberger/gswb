@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Ordnung",
-    "orden"
+    "ordn"
   ],
   "bild_datei": "ordentlich.webp",
   "audio_datei": "ordentlich.mp3",
@@ -42,14 +41,6 @@
       "target_lemma": "ordnen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "aufgeräumt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sauber"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "sauber"
     },
@@ -60,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "aufgeräumt"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "aufgeräumt"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sauber"
     }
   ],
   "grammatische_formen": {

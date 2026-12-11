@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "schließ",
-    "schluss"
+    "schließ"
   ],
   "bild_datei": "Schluss.webp",
   "audio_datei": "Schluss.mp3",
@@ -42,24 +41,12 @@
       "target_lemma": "Abschluss"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Ende"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "Abschluss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Anfang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pause"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mitte"
+      "target_lemma": "Ende"
     }
   ],
   "grammatische_formen": {

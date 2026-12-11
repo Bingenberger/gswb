@@ -55,31 +55,27 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "schau"
+      "target_lemma": "Schau"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "spiel"
+      "target_lemma": "Spiel"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Schauspieler"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Theaterstück"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Theater"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bühne"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Vorstellung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Theaterstück"
     }
   ],
   "fehlschreibungen": [

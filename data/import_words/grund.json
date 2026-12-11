@@ -33,12 +33,24 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Boden"
+      "relation_type": "word_family",
+      "target_lemma": "gründlich"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "gründen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Grundlage"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Ursache"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Boden"
     },
     {
       "relation_type": "synonym",

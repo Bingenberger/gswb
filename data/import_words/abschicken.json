@@ -42,24 +42,16 @@
       "target_lemma": "verschicken"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "senden"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "senden"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "versenden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Paket"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Post"
     }
   ],
   "grammatische_formen": {

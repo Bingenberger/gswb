@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "kennen",
-    "lernen"
+    "kenn",
+    "lern"
   ],
   "bild_datei": "kennenlernen.webp",
   "audio_datei": "kennenlernen.mp3",
@@ -43,20 +43,12 @@
       "target_lemma": "lernen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "treffen"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "begegnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "begrüßen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vorstellen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "befreunden"
     }
   ],
   "grammatische_formen": {

@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Verkehr",
-    "Schild"
+    "kehr",
+    "schild"
   ],
   "bild_datei": "Verkehrsschild.webp",
   "audio_datei": "Verkehrsschild.mp3",
@@ -64,15 +64,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Ampel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zebrastreifen"
+      "target_lemma": "Verkehrszeichen"
     }
   ],
   "fehlschreibungen": [

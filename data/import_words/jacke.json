@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Jacke"
+    "jacke"
   ],
   "bild_datei": "Jacke.webp",
   "audio_datei": "Jacke.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Mantel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pullover"
     },
     {
       "relation_type": "synonym",

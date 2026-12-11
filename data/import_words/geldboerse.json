@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Geld",
-    "Börse"
+    "geld",
+    "börse"
   ],
   "bild_datei": "Geldbörse.webp",
   "audio_datei": "Geldbörse.mp3",
@@ -39,24 +39,16 @@
       "target_lemma": "Geld"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "Börse"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Portemonnaie"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "Brieftasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Münze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Banknote"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einkaufen"
+      "target_lemma": "Geldbeutel"
     }
   ],
   "grammatische_formen": {

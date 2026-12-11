@@ -32,16 +32,8 @@
       "target_lemma": "vergrößern"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "riesig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "weit"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "klein"
+      "target_lemma": "riesig"
     },
     {
       "relation_type": "word_field",
@@ -49,7 +41,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "breit"
+      "target_lemma": "gewaltig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "riesig"
     }
   ],
   "bild_datei": "groß.webp",

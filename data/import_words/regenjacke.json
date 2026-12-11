@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Regen",
-    "Jacke"
+    "regen",
+    "jacke"
   ],
   "bild_datei": "Regenjacke.webp",
   "audio_datei": "Regenjacke.mp3",
@@ -64,18 +64,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Regenmantel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenschirm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenstiefel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wetter"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "gewinn",
-    "winn"
+    "gewinn"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -63,30 +62,14 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Gewinnerin"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Gewinner"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Preis"
+      "relation_type": "word_family",
+      "target_lemma": "Gewinnerin"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "Beute"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wettbewerb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spiel"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Preis"
     }
   ]

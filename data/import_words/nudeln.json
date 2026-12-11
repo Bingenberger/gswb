@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Nudel"
+    "nudel"
   ],
   "bild_datei": "Nudeln.webp",
   "audio_datei": "Nudeln.mp3",
@@ -41,16 +41,8 @@
       "target_lemma": "Nudelsuppe"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Reis"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Pasta"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Soße"
     }
   ],
   "grammatische_formen": {

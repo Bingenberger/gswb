@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Buch",
-    "Regal"
+    "buch",
+    "regal"
   ],
   "bild_datei": "Bücherregal.webp",
   "audio_datei": "Bücherregal.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Regal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bibliothek"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schrank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bücherei"
     }
   ],
   "fehlschreibungen": [

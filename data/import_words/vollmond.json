@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Mond",
-    "voll"
+    "voll",
+    "mond"
   ],
   "bild_datei": "Vollmond.webp",
   "audio_datei": "Vollmond.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "voll"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Halbmond"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Neumond"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachthimmel"
     }
   ],
   "grammatische_formen": {

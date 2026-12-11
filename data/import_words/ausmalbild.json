@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "mal",
-    "Bild"
+    "bild"
   ],
   "bild_datei": "Ausmalbild.webp",
   "audio_datei": "Ausmalbild.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Malvorlage"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Buntstift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeichnung"
     },
     {
       "relation_type": "synonym",

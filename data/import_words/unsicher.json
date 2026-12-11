@@ -41,24 +41,20 @@
       "target_lemma": "Unsicherheit"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "ängstlich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "nervös"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ängstlich"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "nervös"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "mutig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tapfer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ängstlich"
     }
   ],
   "grammatische_formen": {

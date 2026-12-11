@@ -10,8 +10,8 @@
   ],
   "wortfamilie_basen": [
     "fern",
-    "sehen",
-    "Turm"
+    "seh",
+    "turm"
   ],
   "bild_datei": "Fernsehturm.webp",
   "audio_datei": "Fernsehturm.mp3",
@@ -36,27 +36,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "fern"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "sehen"
+      "target_lemma": "Fernsehen"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Turm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sendemast"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Antenne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fernsehen"
     }
   ],
   "grammatische_formen": {

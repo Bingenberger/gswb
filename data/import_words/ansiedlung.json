@@ -10,8 +10,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "siedeln",
-    "Siedlung"
+    "siedel"
   ],
   "bild_datei": "Ansiedlung.webp",
   "audio_datei": "Ansiedlung.mp3",
@@ -62,24 +61,12 @@
       "target_lemma": "Siedlung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Siedlung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Niederlassung"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Dorf"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wohnsiedlung"
+      "relation_type": "synonym",
+      "target_lemma": "Niederlassung"
     }
   ],
   "fehlschreibungen": [

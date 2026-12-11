@@ -9,7 +9,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "höhl"
+    "hohl"
   ],
   "bild_datei": "Höhle.webp",
   "audio_datei": "Höhle.mp3",
@@ -53,19 +53,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "hohl"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "aushöhlen"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Höhlung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Berg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fels"
     },
     {
       "relation_type": "synonym",

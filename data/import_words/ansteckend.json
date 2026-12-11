@@ -11,8 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "stecken",
-    "Ansteckung"
+    "steck"
   ],
   "bild_datei": "ansteckend.webp",
   "audio_datei": "ansteckend.mp3",
@@ -46,18 +45,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "übertragbar"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "krank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Virus"
     }
   ],
   "grammatische_formen": {

@@ -54,27 +54,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "wohn"
+      "target_lemma": "wohnen"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "raum"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Wohnzimmer"
+      "target_lemma": "Raum"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Zimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wohnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haus"
     }
   ],
   "fehlschreibungen": [

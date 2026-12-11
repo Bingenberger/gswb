@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Feuer",
-    "löschen"
+    "feuer",
+    "lösch"
   ],
   "bild_datei": "Feuerlöscher.webp",
   "audio_datei": "Feuerlöscher.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "löschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rauchmelder"
     }
   ],
   "grammatische_formen": {

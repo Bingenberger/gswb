@@ -34,6 +34,10 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "werben"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Werbung"
     },
     {
@@ -42,15 +46,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Beruf"
+      "target_lemma": "Handwerk"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Betrieb"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Handwerk"
     }
   ],
   "grammatische_formen": {

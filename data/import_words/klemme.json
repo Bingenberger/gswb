@@ -40,20 +40,12 @@
       "target_lemma": "Klemmleiste"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Klammer"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Zange"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schraubzwinge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
+      "relation_type": "synonym",
+      "target_lemma": "Klammer"
     }
   ],
   "fehlschreibungen": [

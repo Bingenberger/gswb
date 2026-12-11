@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Adler",
-    "Stein"
+    "stein",
+    "adler"
   ],
   "bild_datei": "Steinadler.webp",
   "audio_datei": "Steinadler.mp3",
@@ -38,16 +38,8 @@
       "target_lemma": "Adler"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Greifvogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Falke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Habicht"
+      "relation_type": "word_family",
+      "target_lemma": "Stein"
     }
   ],
   "grammatische_formen": {

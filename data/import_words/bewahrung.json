@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bewahr",
-    "wahr"
+    "bewahr"
   ],
   "bild_datei": "Bewahrung.webp",
   "audio_datei": "Bewahrung.mp3",
@@ -43,24 +42,20 @@
       "target_lemma": "Bewahrer"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Schutz"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Erhaltung"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Umweltschutz"
+      "target_lemma": "Schutz"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Pflege"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Sicherheit"
+      "relation_type": "synonym",
+      "target_lemma": "Schutz"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Erhaltung"
     }
   ],
   "grammatische_formen": {

@@ -11,8 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "fix",
-    "fixier"
+    "fix"
   ],
   "bild_datei": "Fixierung.webp",
   "audio_datei": "Fixierung.mp3",
@@ -59,24 +58,16 @@
       "target_lemma": "fixieren"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "fix"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Befestigung"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Verband"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klammer"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Halterung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Befestigung"
     }
   ],
   "fehlschreibungen": [

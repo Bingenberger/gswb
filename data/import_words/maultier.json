@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Maul",
-    "Tier"
+    "maul",
+    "tier"
   ],
   "bild_datei": "Maultier.webp",
   "audio_datei": "Maultier.mp3",
@@ -34,16 +34,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Esel"
+      "relation_type": "word_family",
+      "target_lemma": "Maul"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Pferd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lasttier"
+      "relation_type": "word_family",
+      "target_lemma": "Tier"
     }
   ],
   "grammatische_formen": {

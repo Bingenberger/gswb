@@ -31,20 +31,24 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "schlau"
+      "relation_type": "word_field",
+      "target_lemma": "klug"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "klug"
+      "relation_type": "word_field",
+      "target_lemma": "schlau"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "pfiffig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "geschickt"
+      "relation_type": "synonym",
+      "target_lemma": "schlau"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "klug"
     }
   ],
   "grammatische_formen": {

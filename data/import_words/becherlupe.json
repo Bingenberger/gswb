@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Becher",
-    "Lupe"
+    "becher",
+    "lupe"
   ],
   "bild_datei": "Becherlupe.webp",
   "audio_datei": "Becherlupe.mp3",
@@ -59,22 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Lupe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lupe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mikroskop"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insektenbeobachtung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Insektendose"
     }
   ],
   "fehlschreibungen": [

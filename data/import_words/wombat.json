@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "wombat"
+  ],
   "bild_datei": "Wombat.webp",
   "audio_datei": "Wombat.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "وومبات"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Känguru"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Koala"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beuteltier"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Wombat",

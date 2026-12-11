@@ -43,20 +43,16 @@
       "target_lemma": "Not"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "nötig"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "wichtig"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "wichtig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "unbedingt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wichtig"
+      "target_lemma": "nötig"
     }
   ],
   "grammatische_formen": {

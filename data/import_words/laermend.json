@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Lärm"
+    "lärm"
   ],
   "bild_datei": "lärmend.webp",
   "audio_datei": "lärmend.mp3",
@@ -42,24 +42,12 @@
       "target_lemma": "lärmen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "laut"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "krachend"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "laut"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Krach"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geräusch"
+      "relation_type": "synonym",
+      "target_lemma": "laut"
     }
   ],
   "grammatische_formen": {

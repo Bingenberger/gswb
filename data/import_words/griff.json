@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "greifen",
-    "Griff"
+    "greif"
   ],
   "bild_datei": "Griff.webp",
   "audio_datei": "Griff.mp3",
@@ -39,15 +38,15 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "begreifen"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Griffel"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Henkel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Halterung"
     },
     {
       "relation_type": "synonym",

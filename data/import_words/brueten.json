@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "brut"
+    "brüt"
   ],
   "bild_datei": "brüten.webp",
   "audio_datei": "brüten.mp3",
@@ -68,15 +68,7 @@
       "target_lemma": "Brutkasten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schlüpfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "nisten"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
       "target_lemma": "ausbrüten"
     }
   ],

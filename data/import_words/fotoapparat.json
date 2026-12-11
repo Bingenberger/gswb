@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Foto",
-    "Apparat"
+    "foto",
+    "apparat"
   ],
   "bild_datei": "Fotoapparat.webp",
   "audio_datei": "Fotoapparat.mp3",
@@ -58,20 +58,12 @@
       "target_lemma": "Foto"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "Apparat"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Kamera"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fotografie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Film"
     }
   ],
   "fehlschreibungen": [

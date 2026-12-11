@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ball",
-    "Spiel"
+    "ball",
+    "spiel"
   ],
   "bild_datei": "Ballspiel.webp",
   "audio_datei": "Ballspiel.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Spiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fußball"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport"
     },
     {
       "relation_type": "synonym",

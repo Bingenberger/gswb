@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Dreck"
+    "dreck"
   ],
   "bild_datei": "dreckig.webp",
   "audio_datei": "dreckig.mp3",
@@ -43,24 +43,16 @@
       "target_lemma": "verdrecken"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schmutzig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "schmutzig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "verdreckt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schmutzig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sauber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "waschen"
     }
   ],
   "grammatische_formen": {

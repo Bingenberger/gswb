@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stau",
-    "Damm"
+    "stau",
+    "damm"
   ],
   "bild_datei": "Staudamm.webp",
   "audio_datei": "Staudamm.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Damm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stausee"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasserkraftwerk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fluss"
     }
   ],
   "fehlschreibungen": [

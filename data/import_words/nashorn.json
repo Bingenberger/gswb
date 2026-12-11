@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Nase",
-    "Horn"
+    "nase",
+    "horn"
   ],
   "bild_datei": "Nashorn.webp",
   "audio_datei": "Nashorn.mp3",
@@ -34,16 +34,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Elefant"
+      "relation_type": "word_family",
+      "target_lemma": "Nase"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Nilpferd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Savanne"
+      "relation_type": "word_family",
+      "target_lemma": "Horn"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Nomade",
-    "Leben"
+    "nomad",
+    "leb"
   ],
   "bild_datei": "Nomadenleben.webp",
   "audio_datei": "Nomadenleben.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Leben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wüste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zelt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wanderung"
     }
   ],
   "grammatische_formen": {

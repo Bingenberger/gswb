@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Jugend"
+    "jung"
   ],
   "bild_datei": "Jugendlicher.webp",
   "audio_datei": "Jugendlicher.mp3",
@@ -42,20 +42,12 @@
       "target_lemma": "jugendlich"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "jung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Teenager"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erwachsener"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schüler"
     }
   ],
   "grammatische_formen": {

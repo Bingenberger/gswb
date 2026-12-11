@@ -41,20 +41,12 @@
       "target_lemma": "Frauchen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Dame"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Mann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mädchen"
+      "relation_type": "synonym",
+      "target_lemma": "Dame"
     }
   ],
   "grammatische_formen": {

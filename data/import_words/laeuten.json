@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Laut"
+    "laut"
   ],
   "bild_datei": "läuten.webp",
   "audio_datei": "läuten.mp3",
@@ -34,27 +34,23 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Laut"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Geläut"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "laut"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "klingeln"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Glocke"
+      "target_lemma": "schellen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Klingel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Turm"
+      "relation_type": "synonym",
+      "target_lemma": "klingeln"
     }
   ],
   "grammatische_formen": {

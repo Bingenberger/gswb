@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sinken",
-    "Sink"
+    "sink"
   ],
   "bild_datei": "absinken.webp",
   "audio_datei": "absinken.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "versinken"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "fallen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "hinuntergehen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "fallen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tauchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "versinken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schwimmen"
     }
   ],
   "grammatische_formen": {

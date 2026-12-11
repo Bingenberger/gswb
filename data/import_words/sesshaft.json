@@ -10,7 +10,6 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "sess",
     "sitz"
   ],
   "grammatische_formen": {
@@ -51,20 +50,12 @@
       "target_lemma": "Sesshaftigkeit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ansässig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Nomade"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heimat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wohnen"
+      "relation_type": "synonym",
+      "target_lemma": "ansässig"
     }
   ],
   "bild_datei": "sesshaft.webp",

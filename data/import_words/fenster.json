@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Fenster"
+    "fenster"
   ],
   "bild_datei": "Fenster.webp",
   "audio_datei": "Fenster.mp3",
@@ -41,16 +41,8 @@
       "target_lemma": "Fensterscheibe"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Tür"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haus"
+      "relation_type": "word_family",
+      "target_lemma": "Fensterbank"
     }
   ],
   "grammatische_formen": {

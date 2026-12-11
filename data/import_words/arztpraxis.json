@@ -10,8 +10,8 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Arzt",
-    "Praxis"
+    "arzt",
+    "praxis"
   ],
   "bild_datei": "Arztpraxis.webp",
   "audio_datei": "Arztpraxis.mp3",
@@ -43,15 +43,7 @@
       "target_lemma": "Ärztin"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wartezimmer"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
       "target_lemma": "Praxis"
     }
   ],

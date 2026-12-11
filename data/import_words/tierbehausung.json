@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Tier",
-    "Haus"
+    "tier",
+    "haus"
   ],
   "bild_datei": "Tierbehausung.webp",
   "audio_datei": "Tierbehausung.mp3",
@@ -43,10 +43,6 @@
       "target_lemma": "Haus"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Tierunterkunft"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Stall"
     },
@@ -57,6 +53,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Bau"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Tierunterkunft"
     }
   ],
   "grammatische_formen": {

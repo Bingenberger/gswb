@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "anemone"
+  ],
   "bild_datei": "Anemone.webp",
   "audio_datei": "Anemone.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "شقائق النعمان"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Blume"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wiese"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frühling"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Anemone",

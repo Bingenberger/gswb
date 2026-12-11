@@ -45,14 +45,6 @@
       "target_lemma": "Kippschalter"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "umfallen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "umwerfen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "fallen"
     },
@@ -61,8 +53,12 @@
       "target_lemma": "neigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "stürzen"
+      "relation_type": "synonym",
+      "target_lemma": "umfallen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "umwerfen"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Zwetschge"
+    "zwetschge"
   ],
   "bild_datei": "Zwetschge.webp",
   "audio_datei": "Zwetschge.mp3",
@@ -32,18 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflaume"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kirsche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aprikose"
-    },
     {
       "relation_type": "synonym",
       "target_lemma": "Pflaume"

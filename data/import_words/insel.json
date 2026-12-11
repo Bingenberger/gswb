@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Insel"
+    "insel"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Halbinsel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strand"
     }
   ]
 }

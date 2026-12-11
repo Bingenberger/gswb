@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Papier",
-    "Klo"
+    "klo",
+    "papier"
   ],
   "bild_datei": "Klopapier.webp",
   "audio_datei": "Klopapier.mp3",
@@ -39,12 +39,8 @@
       "target_lemma": "Papier"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Toilette"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Badezimmer"
+      "relation_type": "word_family",
+      "target_lemma": "Klo"
     },
     {
       "relation_type": "synonym",

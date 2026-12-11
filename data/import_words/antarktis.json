@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "antarktis"
+  ],
   "bild_datei": "Antarktis.webp",
   "audio_datei": "Antarktis.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "القارة القطبية الجنوبية"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arktis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Südpol"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pinguin"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Antarktis",

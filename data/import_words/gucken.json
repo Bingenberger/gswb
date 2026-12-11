@@ -33,28 +33,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Guck"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "schauen"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "sehen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "beobachten"
+      "target_lemma": "schauen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "blicken"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "starren"
+      "relation_type": "synonym",
+      "target_lemma": "schauen"
     }
   ],
   "grammatische_formen": {

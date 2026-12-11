@@ -33,28 +33,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "gedeihlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wachsen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "blühen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "wachsen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "pflanzen"
+      "target_lemma": "blühen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "blühen"
+      "relation_type": "synonym",
+      "target_lemma": "wachsen"
     }
   ],
   "grammatische_formen": {

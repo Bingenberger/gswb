@@ -9,8 +9,8 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "selbst",
-    "selb"
+    "von",
+    "selbst"
   ],
   "bild_datei": "von selbst.webp",
   "audio_datei": "von selbst.mp3",
@@ -34,24 +34,16 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_family",
+      "target_lemma": "selbst"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "automatisch"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "alleine"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "selbst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "eigenständig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "selbstständig"
     }
   ],
   "grammatische_formen": {},

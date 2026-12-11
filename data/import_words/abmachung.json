@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "machen"
+    "mach"
   ],
   "bild_datei": "Abmachung.webp",
   "audio_datei": "Abmachung.mp3",
@@ -41,14 +41,6 @@
       "target_lemma": "ausmachen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Vereinbarung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Versprechen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Vertrag"
     },
@@ -57,8 +49,8 @@
       "target_lemma": "Einigung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Regel"
+      "relation_type": "synonym",
+      "target_lemma": "Vereinbarung"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Ziege",
-    "Zicke"
+    "ziege"
   ],
   "bild_datei": "Zicklein.webp",
   "audio_datei": "Zicklein.mp3",
@@ -56,22 +55,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Ziege"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Zicke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lamm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kalb"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kitz"
     }
   ],
   "fehlschreibungen": [

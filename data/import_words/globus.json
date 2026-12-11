@@ -27,21 +27,10 @@
       }
     }
   },
-  "wortfamilie_basen": [],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Karte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Atlas"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erde"
-    }
+  "wortfamilie_basen": [
+    "globus"
   ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Globbus",
     "Klobus",

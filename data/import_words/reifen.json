@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Reif"
+    "reifen"
   ],
   "bild_datei": "Reifen.webp",
   "audio_datei": "Reifen.mp3",
@@ -31,24 +31,7 @@
       "translation": "إطار"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Reif"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gummi"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Reifen",

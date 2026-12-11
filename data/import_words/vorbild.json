@@ -11,8 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Bild",
-    "vor"
+    "bild"
   ],
   "bild_datei": "Vorbild.webp",
   "audio_datei": "Vorbild.mp3",
@@ -44,24 +43,12 @@
       "target_lemma": "vorbildlich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Held"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Beispiel"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Held"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Held"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Respekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bewunderung"
     }
   ],
   "grammatische_formen": {

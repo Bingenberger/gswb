@@ -10,8 +10,9 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Weihnacht",
-    "Baum"
+    "weih",
+    "nacht",
+    "baum"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -47,18 +48,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Baum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weihnachten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Christbaumkugel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Advent"
     },
     {
       "relation_type": "synonym",

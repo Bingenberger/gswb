@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "garage"
+  ],
   "bild_datei": "Garage.webp",
   "audio_datei": "Garage.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "كراج"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Auto"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Carport"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Parkplatz"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Garage",

@@ -41,24 +41,24 @@
       "target_lemma": "krümmen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schief"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "gebogen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "gerade"
+      "target_lemma": "gebogen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "verbogen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schräg"
+      "relation_type": "synonym",
+      "target_lemma": "schief"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "gebogen"
     }
   ],
   "grammatische_formen": {

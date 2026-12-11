@@ -41,20 +41,16 @@
       "target_lemma": "Redner"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Ansprache"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Vortrag"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Gespräch"
+      "target_lemma": "Ansprache"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Sprache"
+      "relation_type": "synonym",
+      "target_lemma": "Ansprache"
     }
   ],
   "grammatische_formen": {

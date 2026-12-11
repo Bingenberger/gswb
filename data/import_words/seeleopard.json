@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "See",
-    "Leopard"
+    "see",
+    "leopard"
   ],
   "bild_datei": "Seeleopard.webp",
   "audio_datei": "Seeleopard.mp3",
@@ -36,16 +36,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Robbe"
+      "relation_type": "word_family",
+      "target_lemma": "See"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Pinguin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Antarktis"
+      "relation_type": "word_family",
+      "target_lemma": "Leopard"
     }
   ],
   "grammatische_formen": {

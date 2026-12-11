@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "publik"
+    "publikum"
   ],
   "bild_datei": "Publikum.webp",
   "audio_datei": "Publikum.mp3",
@@ -33,24 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "publik"
-    },
-    {
       "relation_type": "synonym",
       "target_lemma": "Zuschauer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bühne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Konzert"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Theater"
     }
   ],
   "grammatische_formen": {

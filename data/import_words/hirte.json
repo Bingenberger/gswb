@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "hirt"
+    "hirte"
   ],
   "bild_datei": "Hirte.webp",
   "audio_datei": "Hirte.mp3",
@@ -33,16 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "hirt"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Schäfer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weide"
     },
     {
       "relation_type": "synonym",

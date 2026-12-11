@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Geld",
-    "Schein"
+    "geld",
+    "schein"
   ],
   "bild_datei": "Geldschein.webp",
   "audio_datei": "Geldschein.mp3",
@@ -64,18 +64,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Banknote"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Münze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Portemonnaie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kasse"
     }
   ],
   "fehlschreibungen": [

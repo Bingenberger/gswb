@@ -64,11 +64,7 @@
       "target_lemma": "Ehrung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Respekt"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Ansehen"
     },
     {
@@ -76,12 +72,8 @@
       "target_lemma": "Würde"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Auszeichnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stolz"
+      "relation_type": "synonym",
+      "target_lemma": "Ansehen"
     }
   ],
   "fehlschreibungen": [

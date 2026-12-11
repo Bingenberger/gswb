@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "weis",
-    "hin"
+    "weis"
   ],
   "bild_datei": "hinweisen.webp",
   "audio_datei": "hinweisen.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "Hinweis"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "zeigen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "zeigen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "aufmerksam machen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "warnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "mitteilen"
     }
   ],
   "grammatische_formen": {

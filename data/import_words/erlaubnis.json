@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "laub",
-    "erlauben"
+    "erlaub"
   ],
   "bild_datei": "Erlaubnis.webp",
   "audio_datei": "Erlaubnis.mp3",
@@ -43,20 +42,12 @@
       "target_lemma": "erlaubt"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Genehmigung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Verbot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einverständnis"
+      "relation_type": "synonym",
+      "target_lemma": "Genehmigung"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Förder"
+    "förder"
   ],
   "bild_datei": "fördern.webp",
   "audio_datei": "fördern.mp3",
@@ -41,24 +41,24 @@
       "target_lemma": "Förderer"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "helfen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "unterstützen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "stärken"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "unterstützen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "helfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lernen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "unterrichten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stärken"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Polizei",
-    "Wache"
+    "polizei",
+    "wach"
   ],
   "bild_datei": "Polizeiwache.webp",
   "audio_datei": "Polizeiwache.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Polizist"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Notruf"
     }
   ],
   "grammatische_formen": {

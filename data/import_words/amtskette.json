@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Amt",
-    "Kette"
+    "amt",
+    "kette"
   ],
   "bild_datei": "Amtskette.webp",
   "audio_datei": "Amtskette.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kette"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bürgermeister"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Orden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abzeichen"
     }
   ],
   "fehlschreibungen": [

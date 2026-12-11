@@ -10,9 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Kopf",
-    "Stand",
-    "stehen"
+    "kopf",
+    "steh"
   ],
   "bild_datei": "Kopfstand machen.webp",
   "audio_datei": "Kopfstand machen.mp3",
@@ -44,20 +43,12 @@
       "target_lemma": "stehen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "auf dem Kopf stehen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "turnen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "balancieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport machen"
+      "relation_type": "synonym",
+      "target_lemma": "auf dem Kopf stehen"
     }
   ],
   "grammatische_formen": {

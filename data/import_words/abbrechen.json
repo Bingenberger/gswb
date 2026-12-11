@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "brechen"
+    "brech"
   ],
   "bild_datei": "abbrechen.webp",
   "audio_datei": "abbrechen.mp3",
@@ -68,20 +68,24 @@
       "target_lemma": "Bruch"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "aufhören"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "beenden"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "stoppen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "aufhören"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "beenden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "unterbrechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stoppen"
     }
   ],
   "fehlschreibungen": [

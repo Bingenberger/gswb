@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Frisur",
-    "Friseur"
+    "frisier"
   ],
   "bild_datei": "frisieren.webp",
   "audio_datei": "frisieren.mp3",
@@ -42,20 +41,16 @@
       "target_lemma": "Friseur"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "kämmen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Haare"
+      "target_lemma": "bürsten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Spiegel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kamm"
+      "relation_type": "synonym",
+      "target_lemma": "kämmen"
     }
   ],
   "grammatische_formen": {

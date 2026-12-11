@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kasten"
+    "kasten"
   ],
   "bild_datei": "Kasten.webp",
   "audio_datei": "Kasten.mp3",
@@ -37,12 +37,8 @@
       "target_lemma": "Kästchen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Kiste"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Box"
     },
     {
       "relation_type": "word_field",
@@ -50,11 +46,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Behälter"
+      "target_lemma": "Truhe"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Truhe"
+      "relation_type": "synonym",
+      "target_lemma": "Kiste"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Box"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "zeug",
-    "erzeugen"
+    "zeug"
   ],
   "bild_datei": "erzeugen.webp",
   "audio_datei": "erzeugen.mp3",
@@ -46,20 +45,20 @@
       "target_lemma": "Erzeugung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "herstellen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "produzieren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "herstellen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "produzieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Energie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fabrik"
     }
   ],
   "grammatische_formen": {

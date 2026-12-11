@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kokos",
-    "Nuss"
+    "kokos",
+    "nuss"
   ],
   "bild_datei": "Kokosnuss.webp",
   "audio_datei": "Kokosnuss.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Nuss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Palme"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frucht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tropenfrucht"
     }
   ],
   "grammatische_formen": {

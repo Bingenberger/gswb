@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kette",
-    "ketten"
+    "kette"
   ],
   "bild_datei": "anketten.webp",
   "audio_datei": "anketten.mp3",
@@ -47,24 +46,16 @@
       "target_lemma": "verketten"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "festketten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "fesseln"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "befestigen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "sichern"
+      "target_lemma": "binden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "binden"
+      "relation_type": "synonym",
+      "target_lemma": "festketten"
     }
   ],
   "grammatische_formen": {

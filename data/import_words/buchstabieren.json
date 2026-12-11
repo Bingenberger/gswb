@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Buchstabe",
-    "buchstab"
+    "buchstabe"
   ],
   "bild_datei": "buchstabieren.webp",
   "audio_datei": "buchstabieren.mp3",
@@ -41,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Buchstabierung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lesen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schreiben"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufschlüsseln"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "frei",
-    "Zeit"
+    "zeit"
   ],
   "bild_datei": "Freizeit.webp",
   "audio_datei": "Freizeit.mp3",
@@ -61,20 +61,12 @@
       "target_lemma": "Zeit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Muße"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Hobby"
+      "target_lemma": "Ferien"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Urlaub"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spiel"
     }
   ],
   "fehlschreibungen": [

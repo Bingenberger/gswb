@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Ecke",
-    "Computer"
+    "computer",
+    "ecke"
   ],
   "bild_datei": "Computerecke.webp",
   "audio_datei": "Computerecke.mp3",
@@ -36,19 +36,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Ecke"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Computer"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Bibliothek"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klassenraum"
+      "relation_type": "word_family",
+      "target_lemma": "Ecke"
     }
   ],
   "grammatische_formen": {

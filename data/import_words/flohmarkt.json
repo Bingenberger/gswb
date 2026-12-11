@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Markt"
+    "floh",
+    "markt"
   ],
   "bild_datei": "Flohmarkt.webp",
   "audio_datei": "Flohmarkt.mp3",
@@ -53,15 +54,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Floh"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Markt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trödelmarkt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkauf"
     },
     {
       "relation_type": "synonym",

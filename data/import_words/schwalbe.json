@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schwalb"
+    "schwalbe"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -62,18 +62,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schwalbennest"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zugvogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schmetterling"
     }
   ]
 }

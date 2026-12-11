@@ -33,20 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "heiß"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "genannt werden"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "nennen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Name"
+      "relation_type": "synonym",
+      "target_lemma": "genannt werden"
     }
   ],
   "grammatische_formen": {

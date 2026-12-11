@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "legen"
+    "leg"
   ],
   "bild_datei": "anlegen.webp",
   "audio_datei": "anlegen.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Anlage"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "bauen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gestalten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "errichten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "einrichten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bauen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "pflanzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gestalten"
     }
   ],
   "grammatische_formen": {

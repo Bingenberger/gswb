@@ -41,24 +41,20 @@
       "target_lemma": "Festigkeit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "stabiler"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "härter"
+      "relation_type": "word_field",
+      "target_lemma": "hart"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "stark"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "hart"
+      "relation_type": "synonym",
+      "target_lemma": "stabiler"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "solide"
+      "relation_type": "synonym",
+      "target_lemma": "härter"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kerze",
-    "Licht"
+    "kerze",
+    "licht"
   ],
   "bild_datei": "Kerzenlicht.webp",
   "audio_datei": "Kerzenlicht.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Licht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kerzenschein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dunkelheit"
     },
     {
       "relation_type": "synonym",

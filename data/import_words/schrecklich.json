@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schreck"
+    "schreck"
   ],
   "bild_datei": "schrecklich.webp",
   "audio_datei": "schrecklich.mp3",
@@ -54,20 +54,20 @@
       "target_lemma": "erschrecken"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "furchtbar"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "schlimm"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "gruselig"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "unheimlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "furchtbar"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schlimm"
     }
   ]
 }

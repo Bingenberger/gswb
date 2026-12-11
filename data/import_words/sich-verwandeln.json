@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "wandel",
-    "wand"
+    "wandel"
   ],
   "bild_datei": "sich verwandeln.webp",
   "audio_datei": "sich verwandeln.mp3",
@@ -35,31 +34,23 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "die Verwandlung"
+      "target_lemma": "Verwandlung"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "der Wandel"
+      "target_lemma": "Wandel"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "sich verändern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "werden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wachsen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zaubern"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "sich entwickeln"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sich verändern"
     }
   ],
   "grammatische_formen": {

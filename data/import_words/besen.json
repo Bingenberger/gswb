@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Bes-",
-    "feg-"
+    "besen"
   ],
   "bild_datei": "Besen.webp",
   "audio_datei": "Besen.mp3",
@@ -35,19 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "kehren"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Besenstiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schaufel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wischmopp"
     },
     {
       "relation_type": "synonym",

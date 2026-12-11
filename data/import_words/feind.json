@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Feind"
+    "feind"
   ],
   "bild_datei": "Feind.webp",
   "audio_datei": "Feind.mp3",
@@ -41,20 +41,12 @@
       "target_lemma": "Feindschaft"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gegner"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Streit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krieg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freund"
+      "relation_type": "synonym",
+      "target_lemma": "Gegner"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "find",
-    "empfind"
+    "find"
   ],
   "bild_datei": "empfinden.webp",
   "audio_datei": "empfinden.mp3",
@@ -42,16 +41,8 @@
       "target_lemma": "empfindlich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "fühlen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "spüren"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Gefühl"
+      "target_lemma": "fühlen"
     },
     {
       "relation_type": "word_field",
@@ -60,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "erleben"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "fühlen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "spüren"
     }
   ],
   "grammatische_formen": {

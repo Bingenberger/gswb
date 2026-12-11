@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "retten"
+    "rett"
   ],
   "bild_datei": "Rettung.webp",
   "audio_datei": "Rettung.mp3",
@@ -42,20 +42,12 @@
       "target_lemma": "Retter"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Hilfe"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Notfall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefahr"
+      "relation_type": "synonym",
+      "target_lemma": "Hilfe"
     }
   ],
   "grammatische_formen": {

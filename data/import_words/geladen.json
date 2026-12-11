@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "laden"
+    "lad"
   ],
   "bild_datei": "geladen.webp",
   "audio_datei": "geladen.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "aufladen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Akku"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
     },
     {
       "relation_type": "synonym",

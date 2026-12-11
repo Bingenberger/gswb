@@ -14,8 +14,7 @@
     "superlativ": "am schwächsten"
   },
   "wortfamilie_basen": [
-    "schwach",
-    "Schwäche"
+    "schwach"
   ],
   "fehlschreibungen": [
     "schwack",
@@ -54,20 +53,16 @@
       "target_lemma": "schwächen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "kraftlos"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "müde"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "krank"
+      "target_lemma": "kraftlos"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "erschöpft"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "kraftlos"
     }
   ]
 }

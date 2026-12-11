@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schließ",
-    "schloss"
+    "schließ"
   ],
   "bild_datei": "geschlossen.webp",
   "audio_datei": "geschlossen.mp3",
@@ -49,18 +48,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "zugemacht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "öffnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tür"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fenster"
     }
   ],
   "grammatische_formen": {

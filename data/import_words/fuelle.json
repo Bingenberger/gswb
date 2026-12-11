@@ -9,7 +9,6 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "voll",
     "füll"
   ],
   "bild_datei": "Fülle.webp",
@@ -42,12 +41,8 @@
       "target_lemma": "voll"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Menge"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Reichtum"
     },
     {
       "relation_type": "word_field",
@@ -55,7 +50,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Vorrat"
+      "target_lemma": "Reichtum"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Menge"
     }
   ],
   "grammatische_formen": {

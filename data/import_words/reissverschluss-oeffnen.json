@@ -11,9 +11,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Reiß",
-    "Schluss",
-    "öffnen"
+    "reiß",
+    "schließ",
+    "öffn"
   ],
   "bild_datei": "Reißverschluss öffnen.webp",
   "audio_datei": "Reißverschluss öffnen.mp3",
@@ -43,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Reißverschluss schließen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Anziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jacke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tasche"
     }
   ],
   "grammatische_formen": {

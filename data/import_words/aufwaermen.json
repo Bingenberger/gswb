@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "warm",
-    "Wärme"
+    "warm"
   ],
   "bild_datei": "aufwärmen.webp",
   "audio_datei": "aufwärmen.mp3",
@@ -47,20 +46,12 @@
       "target_lemma": "wärmen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "erhitzen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "kochen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sport treiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "heizen"
+      "relation_type": "synonym",
+      "target_lemma": "erhitzen"
     }
   ],
   "grammatische_formen": {

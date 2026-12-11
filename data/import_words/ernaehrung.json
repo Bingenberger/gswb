@@ -11,8 +11,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "nähren",
-    "Nahrung"
+    "nähr"
   ],
   "bild_datei": "Ernährung.webp",
   "audio_datei": "Ernährung.mp3",
@@ -61,22 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Nahrung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kost"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesundheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lebensmittel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mahlzeit"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Telefon",
-    "mobil"
+    "mobil",
+    "telefon"
   ],
   "bild_datei": "Mobiltelefon.webp",
   "audio_datei": "Mobiltelefon.mp3",
@@ -34,28 +34,20 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_family",
+      "target_lemma": "Telefon"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "mobil"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Handy"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Smartphone"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Telefon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tablet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Internet"
     }
   ],
   "grammatische_formen": {

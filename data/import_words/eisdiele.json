@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Eis",
-    "Diele"
+    "eis",
+    "diele"
   ],
   "bild_datei": "Eisdiele.webp",
   "audio_datei": "Eisdiele.mp3",
@@ -39,16 +39,12 @@
       "target_lemma": "Eis"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
+      "target_lemma": "Diele"
+    },
+    {
+      "relation_type": "synonym",
       "target_lemma": "Eiscafé"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eiskugel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eiswaffel"
     }
   ],
   "grammatische_formen": {

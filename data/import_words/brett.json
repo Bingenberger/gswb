@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Brett"
+    "brett"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -40,19 +40,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Bretterbude"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Schneidebrett"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Holz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Balken"
+      "relation_type": "word_family",
+      "target_lemma": "Brettspiel"
     },
     {
       "relation_type": "synonym",

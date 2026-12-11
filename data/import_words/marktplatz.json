@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Markt",
-    "Platz"
+    "markt",
+    "platz"
   ],
   "bild_datei": "Marktplatz.webp",
   "audio_datei": "Marktplatz.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Platz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einkaufsstraße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wochenmarkt"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Markt"
     }
   ],
   "grammatische_formen": {

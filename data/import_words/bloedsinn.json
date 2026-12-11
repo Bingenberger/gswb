@@ -12,7 +12,7 @@
   ],
   "wortfamilie_basen": [
     "blöd",
-    "Sinn"
+    "sinn"
   ],
   "bild_datei": "Blödsinn.webp",
   "audio_datei": "Blödsinn.mp3",
@@ -44,20 +44,20 @@
       "target_lemma": "Sinn"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Unsinn"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Quatsch"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Unfug"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Dummheit"
+      "relation_type": "synonym",
+      "target_lemma": "Unsinn"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Quatsch"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Woche"
+    "woche"
   ],
   "bild_datei": "wöchentlich.webp",
   "audio_datei": "wöchentlich.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wochenende"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "täglich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "monatlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "jede Woche"
     }
   ],
   "grammatische_formen": {

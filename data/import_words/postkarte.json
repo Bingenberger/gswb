@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Post",
-    "Karte"
+    "post",
+    "karte"
   ],
   "bild_datei": "Postkarte.webp",
   "audio_datei": "Postkarte.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Karte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Briefmarke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Paket"
     },
     {
       "relation_type": "synonym",

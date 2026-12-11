@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Biet"
+    "biet"
   ],
   "bild_datei": "Gebiet.webp",
   "audio_datei": "Gebiet.mp3",
@@ -46,11 +46,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Fläche"
+      "target_lemma": "Bereich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gegend"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "Bereich"
+      "target_lemma": "Gegend"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Furcht"
+    "furcht"
   ],
   "bild_datei": "fürchten.webp",
   "audio_datei": "fürchten.mp3",
@@ -72,24 +72,20 @@
       "target_lemma": "fürchterlich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Angst haben"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sich ängstigen"
+      "relation_type": "word_field",
+      "target_lemma": "erschrecken"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "zittern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "erschrecken"
+      "relation_type": "synonym",
+      "target_lemma": "Angst haben"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "grausen"
+      "relation_type": "synonym",
+      "target_lemma": "sich ängstigen"
     }
   ],
   "fehlschreibungen": [

@@ -11,8 +11,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "weiß",
-    "Kohl"
+    "kohl",
+    "weiß"
   ],
   "bild_datei": "Kohlweißling.webp",
   "audio_datei": "Kohlweißling.mp3",
@@ -36,16 +36,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schmetterling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Raupe"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Kohl"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "weiß"
     }
   ],
   "grammatische_formen": {

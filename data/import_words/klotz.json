@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Klotz"
+    "klotz"
   ],
   "bild_datei": "Klotz.webp",
   "audio_datei": "Klotz.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Block"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Balken"
     },
     {
       "relation_type": "synonym",

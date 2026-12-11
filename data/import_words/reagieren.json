@@ -9,9 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "agier",
-    "reagier",
-    "Reaktion"
+    "reagier"
   ],
   "bild_datei": "reagieren.webp",
   "audio_datei": "reagieren.mp3",
@@ -66,24 +64,12 @@
       "target_lemma": "Reaktion"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Reaktor"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "antworten"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "ansprechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "handeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bemerken"
+      "target_lemma": "antworten"
     }
   ],
   "fehlschreibungen": [

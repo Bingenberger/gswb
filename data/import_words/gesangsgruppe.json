@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Gesang",
-    "Gruppe"
+    "sing",
+    "gruppe"
   ],
   "bild_datei": "Gesangsgruppe.webp",
   "audio_datei": "Gesangsgruppe.mp3",
@@ -45,18 +45,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Chor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Konzert"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lied"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sängerin"
     }
   ],
   "grammatische_formen": {

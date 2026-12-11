@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Film",
-    "drehen"
+    "film",
+    "dreh"
   ],
   "bild_datei": "Filmdreh.webp",
   "audio_datei": "Filmdreh.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Film"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kamera"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schauspieler"
     },
     {
       "relation_type": "synonym",

@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Glück"
+    "glück"
   ],
   "grammatische_formen": {
     "positiv": "glücklich",
@@ -54,11 +54,11 @@
       "target_lemma": "beglücken"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "froh"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "fröhlich"
     },
     {
@@ -66,8 +66,12 @@
       "target_lemma": "zufrieden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "strahlend"
+      "relation_type": "synonym",
+      "target_lemma": "froh"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "fröhlich"
     }
   ]
 }

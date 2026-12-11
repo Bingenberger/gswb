@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Grund"
+    "grund"
   ],
   "bild_datei": "gründlich.webp",
   "audio_datei": "gründlich.mp3",
@@ -43,24 +43,24 @@
       "target_lemma": "gründen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "sorgfältig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "genau"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "fleißig"
+      "target_lemma": "genau"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "ordentlich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "gewissenhaft"
+      "relation_type": "synonym",
+      "target_lemma": "sorgfältig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "genau"
     }
   ],
   "grammatische_formen": {

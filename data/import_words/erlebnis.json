@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "leben",
-    "erleben"
+    "leb"
   ],
   "bild_datei": "Erlebnis.webp",
   "audio_datei": "Erlebnis.mp3",
@@ -43,24 +42,12 @@
       "target_lemma": "Leben"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Abenteuer"
+      "relation_type": "word_field",
+      "target_lemma": "Ereignis"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Ereignis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausflug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erinnerung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abenteuer"
     }
   ],
   "grammatische_formen": {

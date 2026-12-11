@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schlafen",
-    "Schlaf"
+    "schlaf"
   ],
   "bild_datei": "einschlafen.webp",
   "audio_datei": "einschlafen.mp3",
@@ -79,18 +78,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "eindösen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "träumen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufwachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schnarchen"
     }
   ],
   "fehlschreibungen": [

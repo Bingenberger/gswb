@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "geh",
-    "gang"
+    "geh"
   ],
   "bild_datei": "gehen.webp",
   "audio_datei": "gehen.mp3",
@@ -73,16 +72,8 @@
       "target_lemma": "vergehen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "laufen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "schreiten"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "rennen"
+      "target_lemma": "laufen"
     },
     {
       "relation_type": "word_field",
@@ -91,6 +82,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "wandern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "laufen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schreiten"
     }
   ],
   "fehlschreibungen": [

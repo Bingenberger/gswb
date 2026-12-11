@@ -42,16 +42,16 @@
       "target_lemma": "Niedrigkeit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "klein"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "flach"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "hoch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "klein"
+      "relation_type": "synonym",
+      "target_lemma": "flach"
     }
   ],
   "grammatische_formen": {

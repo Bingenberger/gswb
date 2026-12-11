@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Film",
-    "Monster"
+    "film",
+    "monster"
   ],
   "bild_datei": "Filmmonster.webp",
   "audio_datei": "Filmmonster.mp3",
@@ -62,15 +62,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Horrorfilm"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Ungeheuer"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Filmungeheuer"
     }
   ],
   "fehlschreibungen": [

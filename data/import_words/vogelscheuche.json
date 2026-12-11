@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Vogel",
-    "scheuchen"
+    "vogel",
+    "scheuch"
   ],
   "bild_datei": "Vogelscheuche.webp",
   "audio_datei": "Vogelscheuche.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "scheuchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ernte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stroh"
     }
   ],
   "grammatische_formen": {

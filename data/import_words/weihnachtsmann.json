@@ -11,8 +11,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Weihnacht",
-    "Mann"
+    "weih",
+    "nacht",
+    "mann"
   ],
   "bild_datei": "Weihnachtsmann.webp",
   "audio_datei": "Weihnachtsmann.mp3",
@@ -61,18 +62,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschenk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tannenbaum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rentier"
     }
   ],
   "fehlschreibungen": [

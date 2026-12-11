@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "leben",
-    "Mittel"
+    "leb",
+    "mittel"
   ],
   "bild_datei": "Lebensmittel.webp",
   "audio_datei": "Lebensmittel.mp3",
@@ -59,15 +59,11 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "Mittel"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Lebensmittelgeschäft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Essen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einkauf"
     },
     {
       "relation_type": "word_field",

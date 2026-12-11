@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Papp"
+    "papp"
   ],
   "bild_datei": "pappen.webp",
   "audio_datei": "pappen.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "Pappkarton"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "kleben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "kleben"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "aufkleben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Klebstoff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "befestigen"
     }
   ],
   "grammatische_formen": {

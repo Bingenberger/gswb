@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stellen",
-    "Stelle"
+    "stell"
   ],
   "bild_datei": "Gestell.webp",
   "audio_datei": "Gestell.mp3",
@@ -42,24 +41,12 @@
       "target_lemma": "Stelle"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Regal"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Rahmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schrank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ablage"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Reptil"
+    "reptil"
   ],
   "bild_datei": "Reptil.webp",
   "audio_datei": "Reptil.mp3",
@@ -31,20 +31,7 @@
       "translation": "زاحف"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eidechse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlange"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krokodil"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Reptil",

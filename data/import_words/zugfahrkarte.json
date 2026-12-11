@@ -9,9 +9,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zug",
-    "fahren",
-    "Karte"
+    "zieh",
+    "fahr",
+    "karte"
   ],
   "bild_datei": "Zugfahrkarte.webp",
   "audio_datei": "Zugfahrkarte.mp3",
@@ -45,14 +45,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Karte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bahnhof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
     },
     {
       "relation_type": "synonym",

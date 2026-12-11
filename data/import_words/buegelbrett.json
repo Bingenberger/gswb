@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Bügel",
-    "Brett"
+    "bügel",
+    "brett"
   ],
   "bild_datei": "Bügelbrett.webp",
   "audio_datei": "Bügelbrett.mp3",
@@ -55,23 +55,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Bügel"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "bügeln"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Bügeleisen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Wäsche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kleidung"
+      "relation_type": "word_family",
+      "target_lemma": "Brett"
     }
   ],
   "fehlschreibungen": [

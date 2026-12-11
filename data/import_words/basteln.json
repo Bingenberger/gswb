@@ -41,24 +41,12 @@
       "target_lemma": "Bastler"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "werkeln"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "bauen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "malen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kleben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schneiden"
+      "relation_type": "synonym",
+      "target_lemma": "werkeln"
     }
   ],
   "grammatische_formen": {

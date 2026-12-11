@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Zeichen",
-    "zeichnen"
+    "zeichn"
   ],
   "bild_datei": "auszeichnen.webp",
   "audio_datei": "auszeichnen.mp3",
@@ -43,24 +42,16 @@
       "target_lemma": "Auszeichnung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "loben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ehren"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "belohnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Preis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Urkunde"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Medaille"
     }
   ],
   "grammatische_formen": {

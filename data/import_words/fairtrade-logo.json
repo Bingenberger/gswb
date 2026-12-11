@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "fair",
-    "Logo"
+    "logo"
   ],
   "bild_datei": "Fairtrade-Logo.webp",
   "audio_datei": "Fairtrade-Logo.mp3",
@@ -34,16 +34,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "fairer Handel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Siegel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schokolade"
+      "relation_type": "word_family",
+      "target_lemma": "fair"
     }
   ],
   "grammatische_formen": {

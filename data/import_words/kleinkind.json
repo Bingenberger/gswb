@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "klein",
-    "Kind"
+    "kind"
   ],
   "bild_datei": "Kleinkind.webp",
   "audio_datei": "Kleinkind.mp3",
@@ -43,20 +43,8 @@
       "target_lemma": "klein"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Baby"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Säugling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulkind"
     }
   ],
   "grammatische_formen": {

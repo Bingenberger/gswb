@@ -41,20 +41,20 @@
       "target_lemma": "Wirklichkeit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "tatsächlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wahrhaftig"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "echt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "bestimmt"
+      "relation_type": "synonym",
+      "target_lemma": "tatsächlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "echt"
     }
   ],
   "grammatische_formen": {},

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Keks"
+    "keks"
   ],
   "bild_datei": "Keks.webp",
   "audio_datei": "Keks.mp3",
@@ -32,14 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kuchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebäck"
-    },
     {
       "relation_type": "synonym",
       "target_lemma": "Plätzchen"

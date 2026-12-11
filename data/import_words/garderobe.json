@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "garderobe"
+  ],
   "bild_datei": "Garderobe.webp",
   "audio_datei": "Garderobe.mp3",
   "uebersetzungen": [
@@ -30,14 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kleiderhaken"
-    },
     {
       "relation_type": "synonym",
       "target_lemma": "Kleiderständer"

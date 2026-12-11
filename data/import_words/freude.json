@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "freuen",
-    "froh"
+    "freu"
   ],
   "bild_datei": "Freude.webp",
   "audio_datei": "Freude.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "freudig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Glück"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Spaß"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Vergnügen"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "Begeisterung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lachen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Glücksgefühl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fest"
+      "target_lemma": "Vergnügen"
     }
   ],
   "grammatische_formen": {

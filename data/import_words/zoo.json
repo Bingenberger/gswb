@@ -9,7 +9,7 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Zoo"
+    "zoo"
   ],
   "bild_datei": "Zoo.webp",
   "audio_datei": "Zoo.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Tierpark"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gehege"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tier"
     },
     {
       "relation_type": "synonym",

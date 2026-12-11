@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Feuer",
+    "feuer",
     "fest"
   ],
   "bild_datei": "feuerfest.webp",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "fest"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "feuersicher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hitzebeständig"
     },
     {
       "relation_type": "synonym",

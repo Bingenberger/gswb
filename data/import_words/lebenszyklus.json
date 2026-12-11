@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Leben",
-    "Zyklus"
+    "leb",
+    "zyklus"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -59,23 +59,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Leben"
+      "target_lemma": "leben"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Zyklus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entwicklung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wachstum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Natur"
     },
     {
       "relation_type": "synonym",

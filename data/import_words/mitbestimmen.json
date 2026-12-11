@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stimm",
-    "bestimm"
+    "stimm"
   ],
   "bild_datei": "mitbestimmen.webp",
   "audio_datei": "mitbestimmen.mp3",
@@ -43,14 +42,6 @@
       "target_lemma": "Bestimmung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "mitreden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "mitentscheiden"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "abstimmen"
     },
@@ -61,6 +52,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "wählen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "mitreden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "mitentscheiden"
     }
   ],
   "grammatische_formen": {

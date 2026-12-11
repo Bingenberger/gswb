@@ -12,7 +12,7 @@
   ],
   "wortfamilie_basen": [
     "allein",
-    "ziehen"
+    "zieh"
   ],
   "bild_datei": "Alleinerziehende.webp",
   "audio_datei": "Alleinerziehende.mp3",
@@ -37,23 +37,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "allein"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "erziehen"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Erziehung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Elternteil"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Alleinerziehender"
     }
   ],
   "grammatische_formen": {

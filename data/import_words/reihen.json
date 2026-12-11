@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Reihe"
+    "reih"
   ],
   "bild_datei": "reihen.webp",
   "audio_datei": "reihen.mp3",
@@ -45,14 +45,6 @@
       "target_lemma": "einreihen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "aufstellen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "ordnen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "sortieren"
     },
@@ -63,6 +55,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "anordnen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "aufstellen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "ordnen"
     }
   ],
   "grammatische_formen": {

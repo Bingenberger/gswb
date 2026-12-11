@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Them-"
+    "thema"
   ],
   "beziehungen": [
     {
@@ -36,16 +36,12 @@
       "target_lemma": "thematisch"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Inhalt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frage"
+      "relation_type": "synonym",
+      "target_lemma": "Inhalt"
     }
   ],
   "fehlschreibungen": [

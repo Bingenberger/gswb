@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "atem",
     "atm"
   ],
   "bild_datei": "atmen.webp",
@@ -43,14 +42,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "husten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "niesen"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "schnaufen"
     }
   ],

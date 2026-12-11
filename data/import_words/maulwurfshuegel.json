@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Maulwurf",
-    "Hügel"
+    "maulwurf",
+    "hügel"
   ],
   "bild_datei": "Maulwurfshügel.webp",
   "audio_datei": "Maulwurfshügel.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hügel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wiese"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erde"
     },
     {
       "relation_type": "synonym",

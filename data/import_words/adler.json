@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "adler"
+  ],
   "bild_datei": "Adler.webp",
   "audio_datei": "Adler.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "نسر"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feder"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schnabel"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Adler",

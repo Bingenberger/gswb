@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Problem"
+    "problem"
   ],
   "fehlschreibungen": [
     "Probläm",
@@ -67,7 +67,7 @@
       "target_lemma": "Problemlösung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schwierigkeit"
     },
     {
@@ -75,12 +75,8 @@
       "target_lemma": "Aufgabe"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Rätsel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herausforderung"
+      "relation_type": "synonym",
+      "target_lemma": "Schwierigkeit"
     }
   ]
 }

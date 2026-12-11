@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Hügel"
+    "hügel"
   ],
   "bild_datei": "Hügel.webp",
   "audio_datei": "Hügel.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Berg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tal"
     },
     {
       "relation_type": "synonym",

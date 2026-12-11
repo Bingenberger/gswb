@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Gitter"
+    "gitter"
   ],
   "bild_datei": "Gitter.webp",
   "audio_datei": "Gitter.mp3",
@@ -35,14 +35,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Zaun"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Käfig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Geflecht"
     }
   ],
   "grammatische_formen": {

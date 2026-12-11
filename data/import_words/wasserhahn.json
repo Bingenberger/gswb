@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
-    "Hahn"
+    "wasser",
+    "hahn"
   ],
   "bild_datei": "Wasserhahn.webp",
   "audio_datei": "Wasserhahn.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hahn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Waschbecken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dusche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rohr"
     }
   ],
   "fehlschreibungen": [

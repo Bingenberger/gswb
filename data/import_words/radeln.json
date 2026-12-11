@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Rad"
+    "rad"
   ],
   "bild_datei": "radeln.webp",
   "audio_datei": "radeln.mp3",
@@ -41,24 +41,12 @@
       "target_lemma": "Radler"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Rad fahren"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "radfahren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrrad"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "fahren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Helm"
+      "relation_type": "synonym",
+      "target_lemma": "Rad fahren"
     }
   ],
   "grammatische_formen": {

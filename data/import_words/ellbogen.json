@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Bogen"
+    "bieg"
   ],
   "bild_datei": "Ellbogen.webp",
   "audio_datei": "Ellbogen.mp3",
@@ -57,15 +57,7 @@
       "target_lemma": "Bogen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Arm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gelenk"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
       "target_lemma": "Ellenbogen"
     }
   ],

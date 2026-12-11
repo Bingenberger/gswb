@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Terrasse",
-    "Platte"
+    "terrasse",
+    "platte"
   ],
   "bild_datei": "Terrassenplatte.webp",
   "audio_datei": "Terrassenplatte.mp3",
@@ -44,15 +44,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Garten"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Pflasterstein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Terrasse"
     }
   ],
   "grammatische_formen": {

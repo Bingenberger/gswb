@@ -11,8 +11,8 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "Blut",
-    "Gefäß"
+    "blut",
+    "gefäß"
   ],
   "bild_datei": "Blutgefäß.webp",
   "audio_datei": "Blutgefäß.mp3",
@@ -42,14 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Gefäß"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ader"
     },
     {
       "relation_type": "synonym",

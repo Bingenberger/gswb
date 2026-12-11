@@ -9,10 +9,7 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Experte",
-    "Expertin",
-    "Expertise",
-    "Expertenwissen"
+    "experte"
   ],
   "bild_datei": "Expertin / der Experte.webp",
   "audio_datei": "Expertin / der Experte.mp3",
@@ -37,23 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Expertise"
+      "target_lemma": "Experte"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Expertenwissen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fachmann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wissenschaftlerin"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Fachfrau"
+      "target_lemma": "Expertise"
     }
   ],
   "grammatische_formen": {

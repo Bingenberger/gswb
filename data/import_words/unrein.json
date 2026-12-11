@@ -41,24 +41,20 @@
       "target_lemma": "Reinheit"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schmutzig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "dreckig"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "verschmutzt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "sauber"
+      "relation_type": "synonym",
+      "target_lemma": "schmutzig"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "hygienisch"
+      "relation_type": "synonym",
+      "target_lemma": "dreckig"
     }
   ],
   "grammatische_formen": {

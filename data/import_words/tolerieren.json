@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "tolerant",
-    "Toleranz"
+    "toler"
   ],
   "bild_datei": "tolerieren.webp",
   "audio_datei": "tolerieren.mp3",
@@ -42,14 +41,6 @@
       "target_lemma": "Toleranz"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "dulden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "akzeptieren"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "respektieren"
     },
@@ -60,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "vertragen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "dulden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "akzeptieren"
     }
   ],
   "grammatische_formen": {

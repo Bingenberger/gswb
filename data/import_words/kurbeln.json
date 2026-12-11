@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Kurbel"
+    "kurbel"
   ],
   "bild_datei": "kurbeln.webp",
   "audio_datei": "kurbeln.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "drehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schrauben"
     },
     {
       "relation_type": "synonym",

@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Katze",
-    "Klo"
+    "katze",
+    "klo"
   ],
   "bild_datei": "Katzenklo.webp",
   "audio_datei": "Katzenklo.mp3",
@@ -39,12 +39,8 @@
       "target_lemma": "Katze"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Katzenstreu"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustierpflege"
+      "relation_type": "word_family",
+      "target_lemma": "Klo"
     },
     {
       "relation_type": "synonym",

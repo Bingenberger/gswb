@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bild",
-    "bilden"
+    "bild"
   ],
   "bild_datei": "abbilden.webp",
   "audio_datei": "abbilden.mp3",
@@ -46,14 +45,6 @@
       "target_lemma": "Abbildung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "darstellen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "zeigen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "zeichnen"
     },
@@ -64,6 +55,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "malen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "darstellen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "zeigen"
     }
   ],
   "grammatische_formen": {

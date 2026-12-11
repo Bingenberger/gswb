@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Bund",
-    "Land"
+    "bund",
+    "land"
   ],
   "bild_datei": "Bundesland.webp",
   "audio_datei": "Bundesland.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Land"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hauptstadt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Deutschland"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regierung"
     }
   ],
   "grammatische_formen": {

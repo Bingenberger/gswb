@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Schmuck"
+    "schmuck"
   ],
   "bild_datei": "schmücken.webp",
   "audio_datei": "schmücken.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Schmuckstück"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "verzieren"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "dekorieren"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "dekorieren"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "verzieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gestalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bunt"
     }
   ],
   "grammatische_formen": {

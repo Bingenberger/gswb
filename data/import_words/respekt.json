@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Respekt"
+    "respekt"
   ],
   "bild_datei": "Respekt.webp",
   "audio_datei": "Respekt.mp3",
@@ -41,7 +41,7 @@
       "target_lemma": "respektvoll"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Achtung"
     },
     {
@@ -49,8 +49,8 @@
       "target_lemma": "Höflichkeit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Freundlichkeit"
+      "relation_type": "synonym",
+      "target_lemma": "Achtung"
     }
   ],
   "grammatische_formen": {

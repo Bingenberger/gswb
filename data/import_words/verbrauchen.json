@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "brauchen",
-    "Brauch"
+    "brauch"
   ],
   "bild_datei": "verbrauchen.webp",
   "audio_datei": "verbrauchen.mp3",
@@ -48,22 +47,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "aufbrauchen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "benutzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sparen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wegwerfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Energie"
     }
   ],
   "grammatische_formen": {

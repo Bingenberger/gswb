@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "treu",
-    "betreuen"
+    "treu"
   ],
   "bild_datei": "Betreuung.webp",
   "audio_datei": "Betreuung.mp3",
@@ -61,24 +60,20 @@
       "target_lemma": "Betreuer"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Pflege"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Fürsorge"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Fürsorge"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Aufsicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kindergarten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
     }
   ],
   "fehlschreibungen": [

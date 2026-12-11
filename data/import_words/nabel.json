@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Nabel"
+    "nabel"
   ],
   "bild_datei": "Nabel.webp",
   "audio_datei": "Nabel.mp3",
@@ -35,14 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bauchnabel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Körper"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "stimm",
-    "Stimme"
+    "stimm"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -67,20 +66,16 @@
       "target_lemma": "abstimmen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Wahl"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Klassenrat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Demokratie"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Entscheidung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Wahl"
     }
   ],
   "bild_datei": "Abstimmung.webp",

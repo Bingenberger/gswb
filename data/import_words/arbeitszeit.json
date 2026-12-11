@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Arbeit",
-    "Zeit"
+    "arbeit",
+    "zeit"
   ],
   "bild_datei": "Arbeitszeit.webp",
   "audio_datei": "Arbeitszeit.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beruf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arbeitsplatz"
     },
     {
       "relation_type": "synonym",

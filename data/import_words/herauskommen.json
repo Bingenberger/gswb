@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "kommen",
-    "heraus"
+    "komm"
   ],
   "bild_datei": "herauskommen.webp",
   "audio_datei": "herauskommen.mp3",
@@ -74,24 +73,16 @@
       "target_lemma": "rauskommen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "rauskommen"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "erscheinen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "hinausgehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verlassen"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "auftauchen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "erscheinen"
     }
   ],
   "fehlschreibungen": [

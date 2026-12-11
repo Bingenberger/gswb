@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bilden",
-    "Bild"
+    "bild"
   ],
   "bild_datei": "Umbildung.webp",
   "audio_datei": "Umbildung.mp3",
@@ -46,24 +45,20 @@
       "target_lemma": "umbilden"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Veränderung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Umgestaltung"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Verwandlung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Umbau"
+      "relation_type": "synonym",
+      "target_lemma": "Veränderung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Neugestaltung"
+      "relation_type": "synonym",
+      "target_lemma": "Umgestaltung"
     }
   ],
   "grammatische_formen": {

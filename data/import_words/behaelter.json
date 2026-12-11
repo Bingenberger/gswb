@@ -9,7 +9,6 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "halten",
     "halt"
   ],
   "bild_datei": "Behälter.webp",
@@ -42,14 +41,6 @@
       "target_lemma": "Inhalt"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Gefäß"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Dose"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Kiste"
     },
@@ -60,6 +51,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Topf"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Gefäß"
     }
   ],
   "grammatische_formen": {

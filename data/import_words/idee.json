@@ -9,7 +9,7 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Idee"
+    "idee"
   ],
   "bild_datei": "Idee.webp",
   "audio_datei": "Idee.mp3",
@@ -41,11 +41,11 @@
       "target_lemma": "Idealist"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Einfall"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Gedanke"
     },
     {
@@ -53,12 +53,12 @@
       "target_lemma": "Plan"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Erfindung"
+      "relation_type": "synonym",
+      "target_lemma": "Einfall"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Vorschlag"
+      "relation_type": "synonym",
+      "target_lemma": "Gedanke"
     }
   ],
   "grammatische_formen": {

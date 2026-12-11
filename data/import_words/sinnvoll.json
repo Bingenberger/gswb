@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Sinn",
+    "sinn",
     "voll"
   ],
   "bild_datei": "sinnvoll.webp",
@@ -40,7 +40,19 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "Unsinn"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "sinnlos"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "nützlich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "vernünftig"
     },
     {
       "relation_type": "synonym",
@@ -49,14 +61,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "vernünftig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "klug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hilfreich"
     }
   ],
   "grammatische_formen": {

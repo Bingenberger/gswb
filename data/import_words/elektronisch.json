@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Elektron",
-    "Elektronik"
+    "elektr"
   ],
   "bild_datei": "elektronisch.webp",
   "audio_datei": "elektronisch.mp3",
@@ -43,14 +42,10 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "digital"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "elektrisch"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "digital"
     }
   ],

@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "gardine"
+  ],
   "bild_datei": "Gardine.webp",
   "audio_datei": "Gardine.mp3",
   "uebersetzungen": [
@@ -33,10 +35,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Vorhang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fenster"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "tun"
+    "tu"
   ],
   "bild_datei": "tun.webp",
   "audio_datei": "tun.mp3",
@@ -68,7 +68,7 @@
       "target_lemma": "tätig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "machen"
     },
     {
@@ -76,8 +76,8 @@
       "target_lemma": "handeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "arbeiten"
+      "relation_type": "synonym",
+      "target_lemma": "machen"
     }
   ],
   "fehlschreibungen": [

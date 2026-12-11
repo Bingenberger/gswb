@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Koch",
-    "Topf"
+    "koch",
+    "topf"
   ],
   "bild_datei": "Kochtopf.webp",
   "audio_datei": "Kochtopf.mp3",
@@ -59,22 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Topf"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Topf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfanne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Herd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Deckel"
     }
   ],
   "fehlschreibungen": [

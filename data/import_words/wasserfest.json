@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
+    "wasser",
     "fest"
   ],
   "bild_datei": "wasserfest.webp",
@@ -43,20 +43,12 @@
       "target_lemma": "fest"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "wasserdicht"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "wasserabweisend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenjacke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenmantel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gummistiefel"
     }
   ],
   "grammatische_formen": {

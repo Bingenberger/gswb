@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "König"
+    "könig"
   ],
   "bild_datei": "König.webp",
   "audio_datei": "König.mp3",
@@ -42,14 +42,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Krone"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schloss"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Herrscher"
     }
   ],

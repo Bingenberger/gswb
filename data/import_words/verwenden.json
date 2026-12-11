@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "wend",
-    "verwend"
+    "wend"
   ],
   "bild_datei": "verwenden.webp",
   "audio_datei": "verwenden.mp3",
@@ -42,20 +41,20 @@
       "target_lemma": "Verwendung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "benutzen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "einsetzen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "brauchen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "nutzen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "benutzen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "einsetzen"
     }
   ],
   "grammatische_formen": {

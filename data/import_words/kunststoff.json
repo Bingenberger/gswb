@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kunst",
-    "Stoff"
+    "kunst",
+    "stoff"
   ],
   "bild_datei": "Kunststoff.webp",
   "audio_datei": "Kunststoff.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stoff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Plastik"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verpackung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Material"
     },
     {
       "relation_type": "synonym",

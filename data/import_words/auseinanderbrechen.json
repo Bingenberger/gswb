@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "brechen"
+    "brech"
   ],
   "bild_datei": "auseinanderbrechen.webp",
   "audio_datei": "auseinanderbrechen.mp3",
@@ -41,16 +41,8 @@
       "target_lemma": "zerbrechen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "zerbrechen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "zerstören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reißen"
+      "target_lemma": "kaputtgehen"
     }
   ],
   "grammatische_formen": {

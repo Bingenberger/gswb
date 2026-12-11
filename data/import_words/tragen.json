@@ -72,14 +72,6 @@
       "target_lemma": "Tracht"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "schleppen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "transportieren"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "heben"
     },
@@ -90,6 +82,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "schleppen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schleppen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "transportieren"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Fach"
+    "fach"
   ],
   "bild_datei": "Fach.webp",
   "audio_datei": "Fach.mp3",
@@ -33,12 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Unterricht"
+      "relation_type": "word_family",
+      "target_lemma": "Fachbuch"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
+      "relation_type": "word_family",
+      "target_lemma": "Fachmann"
     },
     {
       "relation_type": "synonym",

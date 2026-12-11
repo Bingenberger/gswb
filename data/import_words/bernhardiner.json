@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "bernhardiner"
+  ],
   "bild_datei": "Bernhardiner.webp",
   "audio_datei": "Bernhardiner.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "كلب سان برنار"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rettungshund"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rasse"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Bernhardiner",

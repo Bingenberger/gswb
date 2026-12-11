@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "spür",
-    "spüren"
+    "spur"
   ],
   "bild_datei": "verspüren.webp",
   "audio_datei": "verspüren.mp3",
@@ -42,16 +41,8 @@
       "target_lemma": "Gespür"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "fühlen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "wahrnehmen"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "merken"
+      "target_lemma": "fühlen"
     },
     {
       "relation_type": "word_field",
@@ -59,7 +50,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "bemerken"
+      "target_lemma": "merken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "fühlen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "wahrnehmen"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Farb"
+    "farbe"
   ],
   "bild_datei": "färben.webp",
   "audio_datei": "färben.mp3",
@@ -68,24 +68,20 @@
       "target_lemma": "Färbung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "malen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "anmalen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "anmalen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "einfärben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "malen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zeichnen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
     }
   ],
   "fehlschreibungen": [

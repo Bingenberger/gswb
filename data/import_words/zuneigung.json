@@ -66,14 +66,6 @@
       "target_lemma": "Neigung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Zugewandtheit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Sympathie"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Liebe"
     },
@@ -82,8 +74,8 @@
       "target_lemma": "Freundschaft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gefühl"
+      "relation_type": "synonym",
+      "target_lemma": "Sympathie"
     }
   ],
   "bild_datei": "Zuneigung.webp",

@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Sau",
-    "Schwein"
+    "sau"
   ],
   "bild_datei": "Sau.webp",
   "audio_datei": "Sau.mp3",
@@ -34,20 +33,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
+      "relation_type": "word_field",
       "target_lemma": "Schwein"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Ferkel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tier"
     }
   ],
   "grammatische_formen": {

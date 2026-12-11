@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "einig",
-    "einigen"
+    "einig"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -67,24 +66,12 @@
       "target_lemma": "einig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Übereinkunft"
+      "relation_type": "word_field",
+      "target_lemma": "Kompromiss"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Einverständnis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Streit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frieden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kompromiss"
     }
   ],
   "bild_datei": "Einigung.webp",

@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stück"
+    "stück"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -66,24 +66,16 @@
       "target_lemma": "zerstückeln"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Teil"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Teil"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Abschnitt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Scheibe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Portion"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brocken"
     }
   ],
   "bild_datei": "Stück.webp",

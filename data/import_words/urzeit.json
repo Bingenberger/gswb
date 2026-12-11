@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zeit",
-    "ur-"
+    "zeit"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -61,22 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zeit"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Urmensch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dinosaurier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschichte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fossil"
     }
   ]
 }

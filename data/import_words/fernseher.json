@@ -54,27 +54,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "fernsehen"
+      "target_lemma": "Fernsehen"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Fernsehsendung"
+      "target_lemma": "sehen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fern"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Flimmerkiste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fernbedienung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bildschirm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Radio"
     }
   ],
   "fehlschreibungen": [

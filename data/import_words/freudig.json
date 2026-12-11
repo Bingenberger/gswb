@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Freude"
+    "freu"
   ],
   "bild_datei": "freudig.webp",
   "audio_datei": "freudig.mp3",
@@ -42,20 +42,24 @@
       "target_lemma": "freuen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "froh"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "fröhlich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "glücklich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "fröhlich"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "glücklich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "begeistert"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "heiter"
     }
   ],
   "grammatische_formen": {

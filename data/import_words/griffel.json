@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "greifen"
+    "greif"
   ],
   "bild_datei": "Griffel.webp",
   "audio_datei": "Griffel.mp3",
@@ -37,16 +37,8 @@
       "target_lemma": "greifen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Stift"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tafel"
-    },
-    {
       "relation_type": "synonym",
-      "target_lemma": "Schreibstift"
+      "target_lemma": "Stift"
     }
   ],
   "grammatische_formen": {

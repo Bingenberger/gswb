@@ -30,24 +30,20 @@
   "wortfamilie_basen": [],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "Denkmal"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Skulptur"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Skulptur"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Figur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Denkmal"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Museum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kunstwerk"
     }
   ],
   "fehlschreibungen": [

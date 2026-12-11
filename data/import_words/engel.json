@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Engel"
+    "engel"
   ],
   "bild_datei": "Engel.webp",
   "audio_datei": "Engel.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "engelhaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heiliger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flügel"
     },
     {
       "relation_type": "synonym",

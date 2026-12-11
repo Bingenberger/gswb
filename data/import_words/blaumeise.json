@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Meise",
-    "blau"
+    "blau",
+    "meise"
   ],
   "bild_datei": "Blaumeise.webp",
   "audio_datei": "Blaumeise.mp3",
@@ -54,19 +54,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "blau"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Meise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kohlmeise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Singvogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
     }
   ],
   "fehlschreibungen": [

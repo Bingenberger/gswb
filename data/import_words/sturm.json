@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "sturm",
-    "stürm"
+    "sturm"
   ],
   "bild_datei": "Sturm.webp",
   "audio_datei": "Sturm.mp3",
@@ -46,20 +45,16 @@
       "target_lemma": "Sturmbö"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Unwetter"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Wind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regen"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Gewitter"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Unwetter"
     }
   ],
   "grammatische_formen": {

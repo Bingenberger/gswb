@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "helfen",
-    "nach"
+    "helf"
   ],
   "bild_datei": "nachhelfen.webp",
   "audio_datei": "nachhelfen.mp3",
@@ -42,16 +41,12 @@
       "target_lemma": "Hilfe"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "unterstützen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "fördern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
+      "relation_type": "synonym",
+      "target_lemma": "unterstützen"
     }
   ],
   "grammatische_formen": {

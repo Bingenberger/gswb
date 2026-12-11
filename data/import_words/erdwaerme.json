@@ -11,7 +11,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Erde",
+    "erde",
     "warm"
   ],
   "bild_datei": "Erdwärme.webp",
@@ -63,16 +63,8 @@
       "target_lemma": "Wärme"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Solarenergie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Windenergie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erneuerbare Energie"
+      "relation_type": "word_family",
+      "target_lemma": "warm"
     }
   ],
   "fehlschreibungen": [

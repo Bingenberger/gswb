@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Lampe"
+    "lampe"
   ],
   "bild_datei": "Lämpchen.webp",
   "audio_datei": "Lämpchen.mp3",
@@ -54,22 +54,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Lampe"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Laterne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kerze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Licht"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Lichtlein"
     }
   ],
   "fehlschreibungen": [

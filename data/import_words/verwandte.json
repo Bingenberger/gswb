@@ -10,7 +10,6 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "wandt",
     "verwandt"
   ],
   "bild_datei": "Verwandte.webp",
@@ -41,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Verwandtschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschwister"
     },
     {
       "relation_type": "synonym",

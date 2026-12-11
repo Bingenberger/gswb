@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Toast"
+    "toast"
   ],
   "bild_datei": "Toast.webp",
   "audio_datei": "Toast.mp3",
@@ -43,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Brot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frühstück"
     },
     {
       "relation_type": "synonym",

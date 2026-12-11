@@ -12,7 +12,7 @@
   ],
   "wortfamilie_basen": [
     "nähr",
-    "Pyramide"
+    "pyramide"
   ],
   "bild_datei": "Ernährungspyramide.webp",
   "audio_datei": "Ernährungspyramide.mp3",
@@ -44,16 +44,8 @@
       "target_lemma": "ernähren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Lebensmittel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesundheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nahrung"
+      "relation_type": "word_family",
+      "target_lemma": "Pyramide"
     }
   ],
   "grammatische_formen": {

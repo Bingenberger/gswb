@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "grau"
+    "grauen"
   ],
   "bild_datei": "grauen.webp",
   "audio_datei": "grauen.mp3",
@@ -34,10 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "grau"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "grauenhaft"
     },
     {
@@ -46,11 +42,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "erschaudern"
+      "target_lemma": "schaudern"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gruseln"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "schaudern"
+      "target_lemma": "gruseln"
     }
   ],
   "grammatische_formen": {

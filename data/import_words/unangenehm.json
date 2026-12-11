@@ -10,8 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "nehm",
-    "angenehm"
+    "nehm"
   ],
   "bild_datei": "unangenehm.webp",
   "audio_datei": "unangenehm.mp3",
@@ -43,20 +42,20 @@
       "target_lemma": "nehmen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "störend"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "eklig"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "unerfreulich"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "schlimm"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "störend"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "eklig"
     }
   ],
   "grammatische_formen": {

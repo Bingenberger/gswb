@@ -41,24 +41,20 @@
       "target_lemma": "Erneuerung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Nachricht"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Meldung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Nachricht"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Meldung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeitung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gerücht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bericht"
     }
   ],
   "grammatische_formen": {

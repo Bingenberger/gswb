@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Auster"
+    "auster"
   ],
   "bild_datei": "Austern.webp",
   "audio_datei": "Austern.mp3",
@@ -31,20 +31,7 @@
       "translation": "محار"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Muschel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meeresfrüchte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krabbe"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Auster",

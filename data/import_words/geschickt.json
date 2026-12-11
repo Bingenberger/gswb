@@ -14,7 +14,7 @@
     "superlativ": "am geschicktesten"
   },
   "wortfamilie_basen": [
-    "Geschick"
+    "geschick"
   ],
   "beziehungen": [
     {
@@ -26,20 +26,16 @@
       "target_lemma": "Geschicklichkeit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "gewandt"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "begabt"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "talentiert"
+      "target_lemma": "gewandt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "klug"
+      "relation_type": "synonym",
+      "target_lemma": "gewandt"
     }
   ],
   "fehlschreibungen": [

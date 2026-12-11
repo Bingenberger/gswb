@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "zang"
+    "zange"
   ],
   "bild_datei": "Zange.webp",
   "audio_datei": "Zange.mp3",
@@ -31,24 +31,7 @@
       "translation": "كماشة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "zangen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hammer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schraubenzieher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Zange",

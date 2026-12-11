@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "holen"
+    "hol"
   ],
   "bild_datei": "einholen.webp",
   "audio_datei": "einholen.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "abholen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "erreichen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "aufholen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "aufholen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "erreichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "überholen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rennen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verfolgen"
     }
   ],
   "grammatische_formen": {

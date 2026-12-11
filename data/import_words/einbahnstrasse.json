@@ -11,8 +11,9 @@
     "Merkwort mit ß"
   ],
   "wortfamilie_basen": [
-    "Bahn",
-    "Straße"
+    "ein",
+    "bahn",
+    "straße"
   ],
   "bild_datei": "Einbahnstraße.webp",
   "audio_datei": "Einbahnstraße.mp3",
@@ -42,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kreuzung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkehrsschild"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrbahn"
     }
   ],
   "grammatische_formen": {

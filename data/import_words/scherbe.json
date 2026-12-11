@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Scherb"
+    "scherbe"
   ],
   "bild_datei": "Scherbe.webp",
   "audio_datei": "Scherbe.mp3",
@@ -32,14 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Scherben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Glas"
-    },
     {
       "relation_type": "word_field",
       "target_lemma": "Splitter"

@@ -10,8 +10,8 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "Zukunft",
-    "Vision"
+    "zukunft",
+    "vision"
   ],
   "bild_datei": "Zukunftsvision.webp",
   "audio_datei": "Zukunftsvision.mp3",
@@ -62,24 +62,16 @@
       "target_lemma": "Vision"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Traum"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Zukunftstraum"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Zukunftsvorstellung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hoffnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Traum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Idee"
     }
   ],
   "fehlschreibungen": [

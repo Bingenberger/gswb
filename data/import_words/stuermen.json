@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Sturm"
+    "sturm"
   ],
   "bild_datei": "stürmen.webp",
   "audio_datei": "stürmen.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "stürmisch"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "rennen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "rasen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "preschen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rennen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gewitter"
     }
   ],
   "grammatische_formen": {

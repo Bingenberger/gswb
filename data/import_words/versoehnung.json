@@ -11,8 +11,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "söhnen",
-    "Sühne"
+    "versöhn"
   ],
   "bild_datei": "Versöhnung.webp",
   "audio_datei": "Versöhnung.mp3",
@@ -56,11 +55,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "söhnen"
+      "target_lemma": "versöhnen"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "versöhnen"
+      "target_lemma": "versöhnlich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Frieden"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Entschuldigung"
     },
     {
       "relation_type": "synonym",
@@ -69,18 +76,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Frieden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Streit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Entschuldigung"
     }
   ],
   "fehlschreibungen": [

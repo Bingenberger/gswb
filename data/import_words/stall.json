@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stall"
+    "stall"
   ],
   "bild_datei": "Stall.webp",
   "audio_datei": "Stall.mp3",
@@ -53,23 +53,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Ställe"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Stallgebäude"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "einstallen"
+      "target_lemma": "Stallkatze"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Scheune"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
     }
   ],
   "fehlschreibungen": [

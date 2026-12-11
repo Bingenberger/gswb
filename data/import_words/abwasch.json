@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "waschen",
-    "Wasch"
+    "wasch"
   ],
   "bild_datei": "Abwasch.webp",
   "audio_datei": "Abwasch.mp3",
@@ -64,18 +63,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Geschirrspülen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschirr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spülmittel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küche"
     }
   ],
   "fehlschreibungen": [

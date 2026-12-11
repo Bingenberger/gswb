@@ -45,24 +45,16 @@
       "target_lemma": "Viertel"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Stück"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Stück"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Abschnitt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ganzes"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hälfte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Puzzle"
     }
   ],
   "grammatische_formen": {

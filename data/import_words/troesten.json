@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Trost"
+    "trost"
   ],
   "bild_datei": "trösten.webp",
   "audio_datei": "trösten.mp3",
@@ -68,20 +68,16 @@
       "target_lemma": "tröstlich"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "beruhigen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "weinen"
+      "target_lemma": "aufmuntern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "helfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "traurig"
+      "relation_type": "synonym",
+      "target_lemma": "beruhigen"
     }
   ],
   "fehlschreibungen": [

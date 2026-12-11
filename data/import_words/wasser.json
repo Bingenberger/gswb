@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "wasser",
-    "wäss"
+    "wasser"
   ],
   "bild_datei": "Wasser.webp",
   "audio_datei": "Wasser.mp3",
@@ -63,18 +62,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wasserfall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fluss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "See"
     }
   ],
   "fehlschreibungen": [

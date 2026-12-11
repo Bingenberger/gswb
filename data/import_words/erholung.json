@@ -41,24 +41,16 @@
       "target_lemma": "erholsam"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Ruhe"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Entspannung"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "Ausruhen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Urlaub"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlaf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pause"
+      "target_lemma": "Entspannung"
     }
   ],
   "grammatische_formen": {

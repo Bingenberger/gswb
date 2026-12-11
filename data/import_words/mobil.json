@@ -41,16 +41,12 @@
       "target_lemma": "Mobiltelefon"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "beweglich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
+      "relation_type": "synonym",
+      "target_lemma": "beweglich"
     }
   ],
   "grammatische_formen": {

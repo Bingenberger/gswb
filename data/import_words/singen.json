@@ -41,23 +41,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "sing"
+      "target_lemma": "Sänger"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "Gesang"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "summen"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "trällern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Musik"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lied"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "tanzen"
     }
   ],
   "fehlschreibungen": [

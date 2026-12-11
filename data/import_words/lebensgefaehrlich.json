@@ -11,8 +11,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "leben",
-    "Gefahr"
+    "leb",
+    "gefahr"
   ],
   "bild_datei": "lebensgefährlich.webp",
   "audio_datei": "lebensgefährlich.mp3",
@@ -42,7 +42,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Leben"
+      "target_lemma": "leben"
     },
     {
       "relation_type": "word_family",
@@ -53,20 +53,8 @@
       "target_lemma": "gefährlich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "tödlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gefährlich"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "riskant"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bedrohlich"
     }
   ],
   "fehlschreibungen": [

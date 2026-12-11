@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Limonade"
+    "limonade"
   ],
   "bild_datei": "Limonade.webp",
   "audio_datei": "Limonade.mp3",
@@ -52,20 +52,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Zitrone"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Saft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasser"
-    },
-    {
       "relation_type": "synonym",
-      "target_lemma": "Sprudel"
+      "target_lemma": "Limo"
     }
   ],
   "fehlschreibungen": [

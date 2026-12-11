@@ -14,16 +14,44 @@
   "bild_datei": "schnell.webp",
   "audio_datei": "schnell.mp3",
   "uebersetzungen": [
-    { "language_code": "en", "translation": "fast" },
-    { "language_code": "fr", "translation": "rapide" },
-    { "language_code": "tr", "translation": "hızlı" },
-    { "language_code": "ar", "translation": "سريع" }
+    {
+      "language_code": "en",
+      "translation": "fast"
+    },
+    {
+      "language_code": "fr",
+      "translation": "rapide"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hızlı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سريع"
+    }
   ],
   "beziehungen": [
-    { "relation_type": "word_family", "target_lemma": "Schnelligkeit" },
-    { "relation_type": "synonym",     "target_lemma": "flink" },
-    { "relation_type": "synonym",     "target_lemma": "rasch" },
-    { "relation_type": "word_field",  "target_lemma": "rennen" }
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schnelligkeit"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "rasch"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "flink"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "flink"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "rasch"
+    }
   ],
   "grammatische_formen": {
     "positiv": "schnell",

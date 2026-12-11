@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Kröte"
+    "kröte"
   ],
   "bild_datei": "Kröte.webp",
   "audio_datei": "Kröte.mp3",
@@ -31,20 +31,7 @@
       "translation": "ضفدع البر"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frosch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Salamander"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lurche"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Kröte",

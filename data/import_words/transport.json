@@ -67,20 +67,12 @@
       "target_lemma": "Transportmittel"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Beförderung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Lieferung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
+      "relation_type": "synonym",
+      "target_lemma": "Beförderung"
     }
   ]
 }

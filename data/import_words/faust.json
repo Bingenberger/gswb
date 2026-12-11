@@ -28,28 +28,16 @@
     }
   },
   "wortfamilie_basen": [
-    "Faust"
+    "faust"
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "faustgroß"
-    },
     {
       "relation_type": "word_family",
       "target_lemma": "Faustschlag"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Hand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Finger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlag"
+      "relation_type": "word_family",
+      "target_lemma": "faustgroß"
     }
   ],
   "uebersetzungen": [

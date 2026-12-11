@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Creme"
+    "creme"
   ],
   "bild_datei": "eincremen.webp",
   "audio_datei": "eincremen.mp3",
@@ -38,15 +38,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "eingecremt"
+      "target_lemma": "cremen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "einreiben"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "einölen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "pflegen"
     },
     {
       "relation_type": "synonym",

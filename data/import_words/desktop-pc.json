@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Computer",
-    "PC"
+    "desktop",
+    "pc"
   ],
   "bild_datei": "Desktop-PC.webp",
   "audio_datei": "Desktop-PC.mp3",
@@ -35,15 +35,11 @@
   "beziehungen": [
     {
       "relation_type": "word_field",
+      "target_lemma": "Computer"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "Laptop"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tastatur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bildschirm"
     },
     {
       "relation_type": "synonym",

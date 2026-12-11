@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Kind"
+    "kind"
   ],
   "beziehungen": [
     {
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kindergarten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jugendlicher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baby"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Junge oder Mädchen"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "familiär",
-    "Familienname"
+    "familie"
   ],
   "bild_datei": "Familie.webp",
   "audio_datei": "Familie.mp3",
@@ -40,18 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Familienname"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eltern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kind"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Sippe"
     }
   ],
   "grammatische_formen": {

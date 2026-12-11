@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Thermo",
-    "Meter"
+    "therm",
+    "meter"
   ],
   "bild_datei": "Thermometer.webp",
   "audio_datei": "Thermometer.mp3",
@@ -32,20 +32,7 @@
       "translation": "ميزان الحرارة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Temperatur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fieber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wetter"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Thermometer",

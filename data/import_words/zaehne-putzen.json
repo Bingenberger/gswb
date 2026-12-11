@@ -11,7 +11,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Zahn",
+    "zahn",
     "putz"
   ],
   "bild_datei": "Zähne putzen.webp",
@@ -42,22 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "putzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zahnbürste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zahnpasta"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "waschen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Zähne schrubben"
     }
   ],
   "grammatische_formen": {

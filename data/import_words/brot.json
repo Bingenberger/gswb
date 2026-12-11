@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Brot"
+    "brot"
   ],
   "bild_datei": "Brot.webp",
   "audio_datei": "Brot.mp3",
@@ -43,18 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Brotdose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Butter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Käse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bäckerei"
     }
   ],
   "grammatische_formen": {

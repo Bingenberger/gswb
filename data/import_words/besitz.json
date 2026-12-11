@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "besitz"
+    "sitz"
   ],
   "beziehungen": [
     {
@@ -40,20 +40,12 @@
       "target_lemma": "Besitzer"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Eigentum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eigentümer"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Vermögen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Hab und Gut"
+      "relation_type": "synonym",
+      "target_lemma": "Eigentum"
     }
   ],
   "fehlschreibungen": [

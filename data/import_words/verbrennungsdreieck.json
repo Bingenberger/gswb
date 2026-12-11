@@ -10,9 +10,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "brennen",
-    "Drei",
-    "Eck"
+    "brenn",
+    "drei",
+    "ecke"
   ],
   "bild_datei": "Verbrennungsdreieck.webp",
   "audio_datei": "Verbrennungsdreieck.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Dreieck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sauerstoff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brandschutz"
     }
   ],
   "fehlschreibungen": [

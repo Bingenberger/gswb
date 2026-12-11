@@ -11,9 +11,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Natur",
-    "Schutz",
-    "Gebiet"
+    "natur",
+    "schutz",
+    "gebiet"
   ],
   "bild_datei": "Naturschutzgebiet.webp",
   "audio_datei": "Naturschutzgebiet.mp3",
@@ -70,10 +70,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Nationalpark"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wildnis"
     },
     {
       "relation_type": "synonym",

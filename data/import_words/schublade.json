@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "schieben",
-    "Lade"
+    "schieb",
+    "lade"
   ],
   "bild_datei": "Schublade.webp",
   "audio_datei": "Schublade.mp3",
@@ -40,18 +40,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Lade"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schrank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regal"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Lade"
     }
   ],

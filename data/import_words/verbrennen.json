@@ -11,8 +11,7 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "brennen",
-    "Brand"
+    "brenn"
   ],
   "bild_datei": "verbrennen.webp",
   "audio_datei": "verbrennen.mp3",
@@ -42,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Brand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flamme"
     },
     {
       "relation_type": "synonym",

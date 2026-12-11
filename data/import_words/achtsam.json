@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Acht",
-    "achten"
+    "acht"
   ],
   "bild_datei": "achtsam.webp",
   "audio_datei": "achtsam.mp3",
@@ -42,16 +41,8 @@
       "target_lemma": "achten"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "aufmerksam"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "vorsichtig"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "rücksichtsvoll"
+      "target_lemma": "vorsichtig"
     },
     {
       "relation_type": "word_field",
@@ -60,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "behutsam"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "aufmerksam"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "vorsichtig"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Putz"
+    "putz"
   ],
   "bild_datei": "verputzen.webp",
   "audio_datei": "verputzen.mp3",
@@ -48,10 +48,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "mauern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verkleiden"
     }
   ],
   "grammatische_formen": {

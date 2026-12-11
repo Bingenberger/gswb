@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "spannen",
-    "Spannung"
+    "spann"
   ],
   "bild_datei": "angespannt.webp",
   "audio_datei": "angespannt.mp3",
@@ -43,24 +42,20 @@
       "target_lemma": "Spannung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "nervös"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "unruhig"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "aufgeregt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "gestresst"
+      "relation_type": "synonym",
+      "target_lemma": "nervös"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "besorgt"
+      "relation_type": "synonym",
+      "target_lemma": "unruhig"
     }
   ],
   "grammatische_formen": {

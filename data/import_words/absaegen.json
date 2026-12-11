@@ -10,8 +10,7 @@
     "Merkwort mit ä"
   ],
   "wortfamilie_basen": [
-    "sägen",
-    "Säge"
+    "säg"
   ],
   "bild_datei": "absägen.webp",
   "audio_datei": "absägen.mp3",
@@ -43,20 +42,12 @@
       "target_lemma": "Säge"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schneiden"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "abschneiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Holz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ast"
     }
   ],
   "grammatische_formen": {

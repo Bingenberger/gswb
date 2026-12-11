@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "ledig",
-    "erledigt"
+    "erledig"
   ],
   "bild_datei": "erledigen.webp",
   "audio_datei": "erledigen.mp3",
@@ -35,31 +34,23 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "erledigt"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Erledigung"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "erledigt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schaffen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "machen"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "fertigmachen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "abschließen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hausaufgaben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "arbeiten"
+      "target_lemma": "schaffen"
     }
   ],
   "grammatische_formen": {

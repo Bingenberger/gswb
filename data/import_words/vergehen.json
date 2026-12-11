@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "gehen"
+    "geh"
   ],
   "bild_datei": "vergehen.webp",
   "audio_datei": "vergehen.mp3",
@@ -72,24 +72,20 @@
       "target_lemma": "Vergangenheit"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "vorbeigehen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "enden"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "vorbeigehen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "ablaufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "dauern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "enden"
     }
   ],
   "fehlschreibungen": [

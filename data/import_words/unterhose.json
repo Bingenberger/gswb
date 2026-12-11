@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Hose",
-    "unter"
+    "hose"
   ],
   "bild_datei": "Unterhose.webp",
   "audio_datei": "Unterhose.mp3",
@@ -36,14 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Socke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unterhemd"
     },
     {
       "relation_type": "synonym",

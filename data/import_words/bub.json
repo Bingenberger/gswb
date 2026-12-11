@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Bub"
+    "bub"
   ],
   "bild_datei": "Bub.webp",
   "audio_datei": "Bub.mp3",
@@ -37,28 +37,12 @@
       "target_lemma": "Bube"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Buben"
-    },
-    {
       "relation_type": "synonym",
       "target_lemma": "Junge"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Knabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mädchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
     }
   ],
   "grammatische_formen": {

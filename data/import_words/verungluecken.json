@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Glück",
-    "Unglück"
+    "glück"
   ],
   "bild_datei": "verunglücken.webp",
   "audio_datei": "verunglücken.mp3",
@@ -41,22 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Glück"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "einen Unfall haben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unfall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verletzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "retten"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "nehmen"
+    "nehm"
   ],
   "bild_datei": "hinnehmen.webp",
   "audio_datei": "hinnehmen.mp3",
@@ -69,20 +69,20 @@
       "target_lemma": "annehmen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "akzeptieren"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "dulden"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "ertragen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "sich abfinden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "akzeptieren"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "dulden"
     }
   ],
   "fehlschreibungen": [

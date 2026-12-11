@@ -10,8 +10,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "führ",
-    "Lok"
+    "lok",
+    "führ"
   ],
   "bild_datei": "Lokführer.webp",
   "audio_datei": "Lokführer.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Lokomotive"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bahnhof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schaffner"
     }
   ],
   "grammatische_formen": {

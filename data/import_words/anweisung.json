@@ -66,24 +66,20 @@
       "target_lemma": "Weisung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Anleitung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Auftrag"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Regel"
+      "target_lemma": "Befehl"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Erklärung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
+      "relation_type": "synonym",
+      "target_lemma": "Anleitung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Auftrag"
     }
   ]
 }

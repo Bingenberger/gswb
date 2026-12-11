@@ -10,9 +10,9 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Spiel",
-    "Zeug",
-    "Robot"
+    "spiel",
+    "zeug",
+    "roboter"
   ],
   "bild_datei": "Spielzeugroboter.webp",
   "audio_datei": "Spielzeugroboter.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Roboter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Actionfigur"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fernsteuerung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Baukasten"
     }
   ],
   "grammatische_formen": {

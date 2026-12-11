@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "generieren",
-    "Generation"
+    "generator"
   ],
   "bild_datei": "Generator.webp",
   "audio_datei": "Generator.mp3",
@@ -33,22 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "generieren"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Generation"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Maschine"
-    },
     {
       "relation_type": "synonym",
       "target_lemma": "Stromerzeuger"

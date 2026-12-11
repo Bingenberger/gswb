@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Nil",
-    "Pferd"
+    "nil",
+    "pferd"
   ],
   "bild_datei": "Nilpferd.webp",
   "audio_datei": "Nilpferd.mp3",
@@ -35,16 +35,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Elefant"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krokodil"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nashorn"
+      "relation_type": "word_family",
+      "target_lemma": "Pferd"
     }
   ],
   "grammatische_formen": {

@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "zeichen",
-    "zeichnen"
+    "zeichn"
   ],
   "bild_datei": "Auszeichnung.webp",
   "audio_datei": "Auszeichnung.mp3",
@@ -42,24 +41,24 @@
       "target_lemma": "Zeichen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Preis"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Ehrung"
+      "relation_type": "word_field",
+      "target_lemma": "Medaille"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Pokal"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Urkunde"
+      "relation_type": "synonym",
+      "target_lemma": "Preis"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Medaille"
+      "relation_type": "synonym",
+      "target_lemma": "Ehrung"
     }
   ],
   "grammatische_formen": {

@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Bio",
-    "Siegel"
+    "bio",
+    "siegel"
   ],
   "bild_datei": "Bio-Siegel.webp",
   "audio_datei": "Bio-Siegel.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bio"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bio-Produkt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lebensmittel"
     },
     {
       "relation_type": "synonym",

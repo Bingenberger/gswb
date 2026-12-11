@@ -11,9 +11,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Feuer",
-    "Wehr",
-    "Mann"
+    "feuer",
+    "wehr",
+    "mann"
   ],
   "bild_datei": "Feuerwehrmann.webp",
   "audio_datei": "Feuerwehrmann.mp3",
@@ -47,22 +47,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Feuerwehrfrau"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Helm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Löschfahrzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlauch"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Feuerwehrleute"
     }
   ],
   "grammatische_formen": {

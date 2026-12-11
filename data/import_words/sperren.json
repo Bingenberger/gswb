@@ -45,11 +45,7 @@
       "target_lemma": "versperren"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "blockieren"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schließen"
     },
     {
@@ -61,8 +57,12 @@
       "target_lemma": "abriegeln"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "sichern"
+      "relation_type": "synonym",
+      "target_lemma": "blockieren"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "schließen"
     }
   ],
   "grammatische_formen": {

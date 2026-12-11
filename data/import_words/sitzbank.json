@@ -36,15 +36,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "sitz"
+      "target_lemma": "Sitz"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "bank"
+      "target_lemma": "Bank"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Bank"
+      "relation_type": "word_family",
+      "target_lemma": "sitzen"
     },
     {
       "relation_type": "word_field",

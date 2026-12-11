@@ -37,7 +37,11 @@
       "target_lemma": "Fairness"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "unfair"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "gerecht"
     },
     {
@@ -45,8 +49,8 @@
       "target_lemma": "ehrlich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "freundlich"
+      "relation_type": "synonym",
+      "target_lemma": "gerecht"
     }
   ],
   "grammatische_formen": {

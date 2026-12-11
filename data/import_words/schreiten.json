@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "schreiten",
-    "Schritt"
+    "schreit"
   ],
   "bild_datei": "schreiten.webp",
   "audio_datei": "schreiten.mp3",
@@ -69,20 +68,12 @@
       "target_lemma": "Fortschritt"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "gehen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "stapfen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "marschieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wandern"
     },
     {
       "relation_type": "word_field",

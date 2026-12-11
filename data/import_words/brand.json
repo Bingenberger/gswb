@@ -9,7 +9,6 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "brand",
     "brenn"
   ],
   "bild_datei": "Brand.webp",
@@ -46,20 +45,12 @@
       "target_lemma": "Brandstelle"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Feuer"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rauch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Flamme"
+      "relation_type": "synonym",
+      "target_lemma": "Feuer"
     }
   ],
   "grammatische_formen": {

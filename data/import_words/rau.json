@@ -38,7 +38,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "aufrauhen"
+      "target_lemma": "aufrauen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "uneben"
     },
     {
       "relation_type": "synonym",
@@ -47,18 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "uneben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "glatt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hart"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weich"
     }
   ],
   "grammatische_formen": {

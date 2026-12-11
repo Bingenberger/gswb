@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "machen"
+    "mach",
+    "schalt"
   ],
   "bild_datei": "ausmachen / ausschalten.webp",
   "audio_datei": "ausmachen / ausschalten.mp3",
@@ -33,16 +34,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "ausschalten"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "machen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "anmachen"
+      "relation_type": "word_family",
+      "target_lemma": "schalten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "abschalten"
     }
   ],
   "grammatische_formen": {

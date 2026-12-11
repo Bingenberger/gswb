@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "teilen",
-    "Teil"
+    "teil"
   ],
   "bild_datei": "mitteilen.webp",
   "audio_datei": "mitteilen.mp3",
@@ -42,24 +41,24 @@
       "target_lemma": "Mitteilung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "erzählen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "berichten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "berichten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "informieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ankündigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erzählen"
     }
   ],
   "grammatische_formen": {

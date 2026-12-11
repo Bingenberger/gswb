@@ -60,7 +60,7 @@
       "target_lemma": "verschmutzen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Dreck"
     },
     {
@@ -68,12 +68,8 @@
       "target_lemma": "Staub"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fleck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Müll"
+      "relation_type": "synonym",
+      "target_lemma": "Dreck"
     }
   ],
   "fehlschreibungen": [

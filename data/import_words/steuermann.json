@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "steuern",
-    "Mann"
+    "steuer",
+    "mann"
   ],
   "bild_datei": "Steuermann.webp",
   "audio_datei": "Steuermann.mp3",
@@ -64,14 +64,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Kapitän"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiff"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Ruderer"
     }
   ],
   "fehlschreibungen": [

@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wasser",
+    "wasser",
     "schlepp"
   ],
   "bild_datei": "Wasserschleppen.webp",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "schleppen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wassereimer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brunnen"
     },
     {
       "relation_type": "synonym",

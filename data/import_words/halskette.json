@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Hals",
-    "Kette"
+    "hals",
+    "kette"
   ],
   "bild_datei": "Halskette.webp",
   "audio_datei": "Halskette.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Hals"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Armband"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schmuck"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kette"
     }
   ],
   "fehlschreibungen": [

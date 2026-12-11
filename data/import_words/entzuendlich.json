@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "zünden",
-    "Zündung"
+    "zünd"
   ],
   "bild_datei": "entzündlich.webp",
   "audio_datei": "entzündlich.mp3",
@@ -56,20 +55,12 @@
       "target_lemma": "Entzündung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "brennbar"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Feuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gefährlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wunde"
+      "relation_type": "synonym",
+      "target_lemma": "brennbar"
     }
   ]
 }

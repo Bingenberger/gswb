@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Höhle",
-    "Wand"
+    "hohl",
+    "wand"
   ],
   "bild_datei": "Höhlenwand.webp",
   "audio_datei": "Höhlenwand.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Höhle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fels"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stein"
     }
   ],
   "fehlschreibungen": [

@@ -34,11 +34,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Esser"
+      "target_lemma": "essbar"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "essbar"
+      "relation_type": "word_field",
+      "target_lemma": "futtern"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "speisen"
     },
     {
       "relation_type": "synonym",
@@ -47,18 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "futtern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "trinken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kochen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schmecken"
     }
   ],
   "grammatische_formen": {

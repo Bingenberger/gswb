@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "fertig",
-    "machen"
+    "mach"
   ],
   "bild_datei": "fertigmachen.webp",
   "audio_datei": "fertigmachen.mp3",
@@ -43,20 +43,16 @@
       "target_lemma": "machen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "abschließen"
+      "relation_type": "word_field",
+      "target_lemma": "vorbereiten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "beenden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "vorbereiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufräumen"
+      "relation_type": "synonym",
+      "target_lemma": "abschließen"
     }
   ],
   "grammatische_formen": {

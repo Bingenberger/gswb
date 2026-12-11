@@ -9,7 +9,7 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "Objekt"
+    "objekt"
   ],
   "bild_datei": "objektiv.webp",
   "audio_datei": "objektiv.mp3",
@@ -46,14 +46,6 @@
       "target_lemma": "Objektivität"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "fair"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sachlich"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "gerecht"
     },
@@ -64,6 +56,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "unparteiisch"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "fair"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sachlich"
     }
   ],
   "fehlschreibungen": [

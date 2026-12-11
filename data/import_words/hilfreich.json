@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Hilfe",
-    "helfen"
+    "helf"
   ],
   "bild_datei": "hilfreich.webp",
   "audio_datei": "hilfreich.mp3",
@@ -42,20 +41,16 @@
       "target_lemma": "helfen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "nützlich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "nützlich"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "behilflich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "freundlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fürsorglich"
     }
   ],
   "grammatische_formen": {

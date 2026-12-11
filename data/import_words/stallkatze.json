@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stall",
-    "Katze"
+    "stall",
+    "katze"
   ],
   "bild_datei": "Stallkatze.webp",
   "audio_datei": "Stallkatze.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Maus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
     }
   ],
   "fehlschreibungen": [

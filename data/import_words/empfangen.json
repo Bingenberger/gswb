@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "fangen",
-    "Empfang"
+    "fang"
   ],
   "bild_datei": "empfangen.webp",
   "audio_datei": "empfangen.mp3",
@@ -42,20 +41,20 @@
       "target_lemma": "Empfänger"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "bekommen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "erhalten"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "begrüßen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "schenken"
+      "relation_type": "synonym",
+      "target_lemma": "bekommen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "erhalten"
     }
   ],
   "grammatische_formen": {

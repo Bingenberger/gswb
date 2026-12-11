@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Schuh"
+    "schuh"
   ],
   "bild_datei": "Schuh.webp",
   "audio_datei": "Schuh.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Stiefel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Socke"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Treter"
     }
   ],
   "grammatische_formen": {

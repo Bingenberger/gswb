@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Charakter",
-    "Zug"
+    "charakter",
+    "zug"
   ],
   "bild_datei": "Charakterzug.webp",
   "audio_datei": "Charakterzug.mp3",
@@ -40,15 +40,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "charakteristisch"
+      "target_lemma": "Zug"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Eigenschaft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Persönlichkeit"
     },
     {
       "relation_type": "synonym",

@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "kauf",
-    "ein"
+    "kauf"
   ],
   "bild_datei": "Einkauf.webp",
   "audio_datei": "Einkauf.mp3",
@@ -40,23 +39,15 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "einkaufen"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Verkauf"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Besorgung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Supermarkt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geld"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einkaufsliste"
     }
   ],
   "grammatische_formen": {

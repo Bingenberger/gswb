@@ -12,9 +12,9 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Fuß",
-    "Gang",
-    "Weg"
+    "fuß",
+    "geh",
+    "weg"
   ],
   "bild_datei": "Fußgängerweg.webp",
   "audio_datei": "Fußgängerweg.mp3",
@@ -69,24 +69,12 @@
       "target_lemma": "Gehweg"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Gehweg"
+      "relation_type": "word_field",
+      "target_lemma": "Weg"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Bürgersteig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zebrastreifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ampel"
     }
   ],
   "fehlschreibungen": [

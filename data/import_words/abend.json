@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Abend"
+    "abend"
   ],
   "fehlschreibungen": [
     "Abendt",
@@ -64,18 +64,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Abendbrot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nacht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Morgen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Dämmerung"
     }
   ]
 }

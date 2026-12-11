@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "kippen"
+    "kipp"
   ],
   "bild_datei": "umkippen.webp",
   "audio_datei": "umkippen.mp3",
@@ -42,20 +42,20 @@
       "target_lemma": "Kipper"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "umfallen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "umstoßen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "fallen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "stürzen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "umfallen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "umstoßen"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "tätig"
+    "tu"
   ],
   "bild_datei": "Tätigkeit.webp",
   "audio_datei": "Tätigkeit.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "betätigen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Arbeit"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Beschäftigung"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Beschäftigung"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Aufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beruf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hobby"
     }
   ],
   "grammatische_formen": {

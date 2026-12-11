@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Friede",
-    "Frieden"
+    "frieden"
   ],
   "bild_datei": "befrieden.webp",
   "audio_datei": "befrieden.mp3",
@@ -43,20 +42,16 @@
       "target_lemma": "friedlich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "einigen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "versöhnen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "schlichten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "einigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "streiten"
     }
   ],
   "grammatische_formen": {

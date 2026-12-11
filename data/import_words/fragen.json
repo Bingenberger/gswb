@@ -45,24 +45,20 @@
       "target_lemma": "befragen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "anfragen"
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "nachfragen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "nachfragen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "antworten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reden"
+      "relation_type": "synonym",
+      "target_lemma": "anfragen"
     }
   ],
   "grammatische_formen": {

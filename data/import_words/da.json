@@ -31,14 +31,6 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "dort"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "hier"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "dort"
     },
@@ -47,8 +39,12 @@
       "target_lemma": "hier"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "weg"
+      "relation_type": "synonym",
+      "target_lemma": "dort"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "hier"
     }
   ],
   "grammatische_formen": {},

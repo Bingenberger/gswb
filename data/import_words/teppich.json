@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Teppich"
+    "teppich"
   ],
   "bild_datei": "Teppich.webp",
   "audio_datei": "Teppich.mp3",
@@ -38,11 +38,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Vorhang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fußmatte"
+      "target_lemma": "Läufer"
     },
     {
       "relation_type": "synonym",

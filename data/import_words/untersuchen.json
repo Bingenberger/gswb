@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "such",
-    "Untersuch"
+    "such"
   ],
   "bild_datei": "untersuchen.webp",
   "audio_datei": "untersuchen.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Untersuchung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "prüfen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "forschen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "prüfen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "begutachten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Experiment"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "forschen"
     }
   ],
   "grammatische_formen": {

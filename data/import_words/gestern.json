@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "gestern"
+  ],
   "bild_datei": "gestern.webp",
   "audio_datei": "gestern.mp3",
   "uebersetzungen": [
@@ -31,15 +33,7 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "heute"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "morgen"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "vorgestern"
     }
   ],

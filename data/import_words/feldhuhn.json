@@ -11,8 +11,8 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Feld",
-    "Huhn"
+    "feld",
+    "huhn"
   ],
   "bild_datei": "Feldhuhn.webp",
   "audio_datei": "Feldhuhn.mp3",
@@ -44,16 +44,8 @@
       "target_lemma": "Huhn"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Rebhuhn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fasan"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wachtel"
     }
   ],
   "grammatische_formen": {

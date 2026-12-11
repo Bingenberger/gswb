@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "forschen",
-    "Forsch"
+    "forsch"
   ],
   "bild_datei": "erforschen.webp",
   "audio_datei": "erforschen.mp3",
@@ -46,24 +45,20 @@
       "target_lemma": "Forschung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "untersuchen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "erkunden"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "untersuchen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "entdecken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beobachten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "experimentieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "herausfinden"
     }
   ],
   "grammatische_formen": {

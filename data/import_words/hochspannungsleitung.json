@@ -11,8 +11,8 @@
   ],
   "wortfamilie_basen": [
     "hoch",
-    "Spannung",
-    "Leitung"
+    "spann",
+    "leit"
   ],
   "bild_datei": "Hochspannungsleitung.webp",
   "audio_datei": "Hochspannungsleitung.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Leitung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strommast"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stromkabel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Elektrizität"
     }
   ],
   "grammatische_formen": {

@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Schnee",
-    "Leopard"
+    "schnee",
+    "leopard"
   ],
   "bild_datei": "Schneeleopard.webp",
   "audio_datei": "Schneeleopard.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Leopard"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tiger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Raubkatze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gepard"
     }
   ],
   "fehlschreibungen": [

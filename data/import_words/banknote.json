@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Bank",
-    "Note"
+    "bank",
+    "note"
   ],
   "bild_datei": "Banknote.webp",
   "audio_datei": "Banknote.mp3",
@@ -44,18 +44,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Geldschein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Münze"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geldbörse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geld"
     }
   ],
   "grammatische_formen": {

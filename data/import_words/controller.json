@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "control"
+    "controller"
   ],
   "bild_datei": "Controller.webp",
   "audio_datei": "Controller.mp3",
@@ -50,20 +50,7 @@
       "translation": "وحدة التحكم"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Videospiel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Konsole"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Joystick"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Controler",
     "Kontroler",

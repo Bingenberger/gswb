@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Sonne",
-    "gehen"
+    "sonne",
+    "geh"
   ],
   "bild_datei": "Sonnenuntergang.webp",
   "audio_datei": "Sonnenuntergang.mp3",
@@ -43,7 +43,7 @@
       "target_lemma": "Gang"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "word_family",
       "target_lemma": "Sonnenaufgang"
     },
     {

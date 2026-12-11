@@ -54,16 +54,16 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Werbung"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Plakat"
+      "target_lemma": "Anzeige"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Anzeige"
+      "relation_type": "synonym",
+      "target_lemma": "Werbung"
     }
   ],
   "bild_datei": "Reklame.webp",

@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "nenn",
-    "Nam"
+    "nenn"
   ],
   "bild_datei": "Name.webp",
   "audio_datei": "Name.mp3",
@@ -67,18 +66,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Bezeichnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Adresse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Person"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ausweis"
     }
   ],
   "fehlschreibungen": [

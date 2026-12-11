@@ -10,7 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Hahn"
+    "hahn"
   ],
   "bild_datei": "Truthahn.webp",
   "audio_datei": "Truthahn.mp3",
@@ -57,12 +57,8 @@
       "target_lemma": "Hahn"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Huhn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
+      "relation_type": "synonym",
+      "target_lemma": "Pute"
     }
   ],
   "fehlschreibungen": [

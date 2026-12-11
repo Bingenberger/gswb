@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "reißen"
+    "reiß"
   ],
   "bild_datei": "abreißen.webp",
   "audio_datei": "abreißen.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "zerreißen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "abbrechen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "abtrennen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "losreißen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "abschneiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "abbrechen"
     }
   ],
   "grammatische_formen": {

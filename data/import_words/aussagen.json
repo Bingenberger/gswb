@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sagen"
+    "sag"
   ],
   "bild_datei": "aussagen.webp",
   "audio_datei": "aussagen.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "Aussage"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "berichten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "berichten"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "erklären"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gericht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zeuge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bezeugen"
     }
   ],
   "grammatische_formen": {

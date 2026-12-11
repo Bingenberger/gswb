@@ -75,24 +75,16 @@
       "target_lemma": "stillen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "schweigen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "leise sein"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "ruhig sein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "flüstern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schweigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lauschen"
     }
   ]
 }

@@ -10,8 +10,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Schnabel",
-    "Tier"
+    "schnabel",
+    "tier"
   ],
   "bild_datei": "Schnabeltier.webp",
   "audio_datei": "Schnabeltier.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Biber"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ente"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Säugetier"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Blut",
-    "Egel"
+    "blut",
+    "egel"
   ],
   "bild_datei": "Blutegel.webp",
   "audio_datei": "Blutegel.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Egel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wurm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Saugnapf"
     }
   ],
   "grammatische_formen": {

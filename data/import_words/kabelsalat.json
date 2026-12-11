@@ -9,7 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kabel"
+    "kabel",
+    "salat"
   ],
   "bild_datei": "Kabelsalat.webp",
   "audio_datei": "Kabelsalat.mp3",
@@ -37,8 +38,8 @@
       "target_lemma": "Kabel"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Stecker"
+      "relation_type": "word_family",
+      "target_lemma": "Salat"
     },
     {
       "relation_type": "word_field",
@@ -46,7 +47,7 @@
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "Kabeldurcheinander"
+      "target_lemma": "Kabelgewirr"
     }
   ],
   "grammatische_formen": {

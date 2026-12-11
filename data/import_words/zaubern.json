@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Zauber"
+    "zauber"
   ],
   "bild_datei": "Zaubern.webp",
   "audio_datei": "Zaubern.mp3",
@@ -49,20 +49,12 @@
       "target_lemma": "Zaubertrick"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "hexen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Magie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trick"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Illusion"
+      "relation_type": "synonym",
+      "target_lemma": "hexen"
     }
   ],
   "grammatische_formen": {

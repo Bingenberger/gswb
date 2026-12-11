@@ -9,7 +9,7 @@
     "Merkwort mit Qu"
   ],
   "wortfamilie_basen": [
-    "Qualm"
+    "qualm"
   ],
   "bild_datei": "qualmen.webp",
   "audio_datei": "qualmen.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "verqualmen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "rauchen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "dampfen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "rauchen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "dampfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rauch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schornstein"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Bauch"
+    "bauch"
   ],
   "bild_datei": "Bauch.webp",
   "audio_datei": "Bauch.mp3",
@@ -43,22 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Bauchschmerzen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Magen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rücken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brust"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Körper"
     }
   ],
   "grammatische_formen": {

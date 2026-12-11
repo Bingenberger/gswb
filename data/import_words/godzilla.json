@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "godzilla"
+  ],
   "bild_datei": "Godzilla.webp",
   "audio_datei": "Godzilla.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "غودزيلا"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Monster"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Film"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Drache"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "Godzilla",

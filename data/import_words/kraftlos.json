@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kraft"
+    "kraft"
   ],
   "bild_datei": "kraftlos.webp",
   "audio_datei": "kraftlos.mp3",
@@ -46,12 +46,8 @@
       "target_lemma": "kräftig"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schwach"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "erschöpft"
     },
     {
       "relation_type": "word_field",
@@ -62,8 +58,12 @@
       "target_lemma": "matt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "krank"
+      "relation_type": "synonym",
+      "target_lemma": "schwach"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "erschöpft"
     }
   ],
   "fehlschreibungen": [

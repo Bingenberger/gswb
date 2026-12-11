@@ -68,24 +68,16 @@
       "target_lemma": "Schenkung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "geben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "verschenken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "überreichen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geburtstag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Weihnachten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freude"
     }
   ],
   "fehlschreibungen": [

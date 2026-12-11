@@ -28,28 +28,12 @@
     }
   },
   "wortfamilie_basen": [
-    "Kohl-"
+    "kohle"
   ],
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "kohlen"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Kohlenstoff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Energie"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Steinkohle"
     }
   ],
   "fehlschreibungen": [

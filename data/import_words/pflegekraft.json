@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "pflege",
+    "pfleg",
     "kraft"
   ],
   "bild_datei": "Pflegekraft.webp",
@@ -54,27 +54,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "pflege"
+      "target_lemma": "Pflege"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "kraft"
+      "target_lemma": "Kraft"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Pflegeperson"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenpfleger"
     }
   ],
   "fehlschreibungen": [

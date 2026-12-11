@@ -9,9 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "kling",
-    "klang",
-    "klungen"
+    "kling"
   ],
   "bild_datei": "Klang.webp",
   "audio_datei": "Klang.mp3",
@@ -40,23 +38,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Klänge"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Klangfarbe"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Ton"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Laut"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Musik"
+      "target_lemma": "Ton"
     },
     {
       "relation_type": "word_field",
@@ -64,7 +50,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Melodie"
+      "target_lemma": "Laut"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Ton"
     }
   ],
   "grammatische_formen": {

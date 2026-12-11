@@ -33,14 +33,6 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "richtig"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "fehlerfrei"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "Korrektheit"
     },
@@ -50,11 +42,19 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "genau"
+      "target_lemma": "richtig"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "sorgfältig"
+      "target_lemma": "genau"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "richtig"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "fehlerfrei"
     }
   ],
   "grammatische_formen": {

@@ -61,20 +61,12 @@
       "target_lemma": "süßen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Leckerei"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schokolade"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bonbon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Keks"
+      "relation_type": "synonym",
+      "target_lemma": "Leckerei"
     }
   ],
   "fehlschreibungen": [

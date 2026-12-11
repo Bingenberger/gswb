@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Drossel"
+    "drossel"
   ],
   "bild_datei": "Drossel.webp",
   "audio_datei": "Drossel.mp3",
@@ -50,20 +50,7 @@
       "translation": "طائر السمنة"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Singvogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Amsel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rotkehlchen"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Drosel",
     "Drossell",

@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Verwandte",
-    "Verwandtschaft"
+    "verwandt"
   ],
   "bild_datei": "verwandt.webp",
   "audio_datei": "verwandt.mp3",
@@ -45,18 +44,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "zugehörig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschwister"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eltern"
     }
   ],
   "grammatische_formen": {

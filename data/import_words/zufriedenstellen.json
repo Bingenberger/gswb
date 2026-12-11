@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Friede",
-    "stellen"
+    "frieden",
+    "stell"
   ],
   "bild_datei": "zufriedenstellen.webp",
   "audio_datei": "zufriedenstellen.mp3",
@@ -64,31 +64,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Friede"
+      "target_lemma": "zufrieden"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "stellen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "befriedigen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "gefallen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "glücklich machen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "loben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "helfen"
     }
   ],
   "fehlschreibungen": [

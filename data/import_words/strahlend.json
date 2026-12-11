@@ -11,7 +11,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Strahl"
+    "strahl"
   ],
   "bild_datei": "strahlend.webp",
   "audio_datei": "strahlend.mp3",
@@ -43,24 +43,20 @@
       "target_lemma": "strahlen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "hell"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "leuchtend"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "leuchtend"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "glänzend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "hell"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "glücklich"
     }
   ],
   "grammatische_formen": {

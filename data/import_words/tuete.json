@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tüte"
+    "tüte"
   ],
   "bild_datei": "Tüte.webp",
   "audio_datei": "Tüte.mp3",
@@ -33,24 +33,20 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "Beutel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Tasche"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Beutel"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Sack"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Einkaufstasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verpackung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Behälter"
     }
   ],
   "grammatische_formen": {

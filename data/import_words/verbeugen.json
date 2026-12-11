@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "beugen"
+    "beug"
   ],
   "bild_datei": "verbeugen.webp",
   "audio_datei": "verbeugen.mp3",
@@ -41,20 +41,12 @@
       "target_lemma": "Verbeugung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "sich verbeugen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "verneigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "grüßen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "applaudieren"
+      "relation_type": "synonym",
+      "target_lemma": "verneigen"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Freund"
+    "freund"
   ],
   "bild_datei": "Freundlichkeit.webp",
   "audio_datei": "Freundlichkeit.mp3",
@@ -61,24 +61,16 @@
       "target_lemma": "freundlich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Nettigkeit"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Liebenswürdigkeit"
+      "relation_type": "word_field",
+      "target_lemma": "Höflichkeit"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Hilfsbereitschaft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Höflichkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mitgefühl"
+      "relation_type": "synonym",
+      "target_lemma": "Nettigkeit"
     }
   ],
   "fehlschreibungen": [

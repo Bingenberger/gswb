@@ -9,7 +9,6 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "wart",
     "gegen"
   ],
   "bild_datei": "Gegenwart.webp",
@@ -36,18 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "gegenwärtig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vergangenheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zukunft"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Jetztzeit"
     }
   ],
   "grammatische_formen": {

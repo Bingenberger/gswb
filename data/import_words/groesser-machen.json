@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "groß",
-    "machen"
+    "mach"
   ],
   "bild_datei": "größer machen.webp",
   "audio_datei": "größer machen.mp3",
@@ -35,14 +35,6 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "vergrößern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "erweitern"
-    },
-    {
       "relation_type": "word_family",
       "target_lemma": "groß"
     },
@@ -51,12 +43,12 @@
       "target_lemma": "Größe"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "kleiner machen"
+      "relation_type": "word_family",
+      "target_lemma": "vergrößern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "verändern"
+      "relation_type": "synonym",
+      "target_lemma": "erweitern"
     }
   ],
   "grammatische_formen": {

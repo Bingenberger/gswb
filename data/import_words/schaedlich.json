@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schaden"
+    "schad"
   ],
   "bild_datei": "schädlich.webp",
   "audio_datei": "schädlich.mp3",
@@ -38,24 +38,20 @@
       "target_lemma": "Schaden"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "gefährlich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "ungesund"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "giftig"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "gefährlich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gesundheit"
+      "relation_type": "synonym",
+      "target_lemma": "ungesund"
     }
   ],
   "grammatische_formen": {

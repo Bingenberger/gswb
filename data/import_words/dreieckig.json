@@ -12,8 +12,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Eck",
-    "Dreieck"
+    "drei",
+    "ecke"
   ],
   "bild_datei": "dreieckig.webp",
   "audio_datei": "dreieckig.mp3",
@@ -42,15 +42,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Eck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rund"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "eckig"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "drei"
     },
     {
       "relation_type": "word_field",

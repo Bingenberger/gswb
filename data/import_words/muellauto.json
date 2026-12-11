@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Müll",
-    "Auto"
+    "müll",
+    "auto"
   ],
   "bild_datei": "Müllauto.webp",
   "audio_datei": "Müllauto.mp3",
@@ -59,19 +59,7 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Mülltonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mülltonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Müllmann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
+      "target_lemma": "Auto"
     },
     {
       "relation_type": "synonym",

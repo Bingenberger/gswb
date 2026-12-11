@@ -10,7 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Stein"
+    "bord",
+    "stein"
   ],
   "bild_datei": "Bordstein.webp",
   "audio_datei": "Bordstein.mp3",
@@ -38,16 +39,8 @@
       "target_lemma": "Stein"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Gehweg"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bürgersteig"
+      "relation_type": "word_family",
+      "target_lemma": "Bord"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "stuf"
+    "stufe"
   ],
   "bild_datei": "Stufe.webp",
   "audio_datei": "Stufe.mp3",
@@ -58,14 +58,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "abstufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Treppe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Leiter"
     },
     {
       "relation_type": "synonym",

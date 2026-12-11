@@ -9,9 +9,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Atom",
-    "Kraft",
-    "Werk"
+    "atom",
+    "kraft",
+    "werk"
   ],
   "bild_datei": "Atomkraftwerk.webp",
   "audio_datei": "Atomkraftwerk.mp3",
@@ -64,18 +64,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Werk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kraftwerk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strom"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Energie"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Wort"
+    "wort"
   ],
   "bild_datei": "Wort.webp",
   "audio_datei": "Wort.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "wörtlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Satz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Buchstabe"
     },
     {
       "relation_type": "synonym",

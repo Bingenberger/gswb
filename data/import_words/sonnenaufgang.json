@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Sonne",
-    "Gang"
+    "sonne",
+    "geh"
   ],
   "bild_datei": "Sonnenaufgang.webp",
   "audio_datei": "Sonnenaufgang.mp3",
@@ -64,18 +64,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Morgenrot"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sonnenuntergang"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Morgen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Horizont"
     }
   ],
   "fehlschreibungen": [

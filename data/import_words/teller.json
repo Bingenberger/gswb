@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Teller"
+    "teller"
   ],
   "fehlschreibungen": [
     "Teler",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Unterteller"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schüssel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tasse"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschirr"
     }
   ]
 }

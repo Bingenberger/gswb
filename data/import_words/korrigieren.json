@@ -10,7 +10,6 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Korrektur",
     "korrekt"
   ],
   "bild_datei": "korrigieren.webp",
@@ -43,20 +42,12 @@
       "target_lemma": "korrekt"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verbessern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fehler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lehrerin"
+      "relation_type": "synonym",
+      "target_lemma": "verbessern"
     }
   ],
   "grammatische_formen": {

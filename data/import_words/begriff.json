@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "greifen",
-    "griff"
+    "greif"
   ],
   "bild_datei": "Begriff.webp",
   "audio_datei": "Begriff.mp3",
@@ -67,18 +66,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Wort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bedeutung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sprache"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Erklärung"
     }
   ],
   "fehlschreibungen": [

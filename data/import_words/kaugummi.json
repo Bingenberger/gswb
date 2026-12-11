@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "kauen",
-    "Gummi"
+    "kau",
+    "gummi"
   ],
   "bild_datei": "Kaugummi.webp",
   "audio_datei": "Kaugummi.mp3",
@@ -59,18 +59,6 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Gummi"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bonbon"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Süßigkeit"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Gummi"
     }
   ],

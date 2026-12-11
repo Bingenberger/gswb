@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "antenne"
+  ],
   "bild_datei": "Antenne.webp",
   "audio_datei": "Antenne.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "هوائي"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Radio"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fernsehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Signal"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Antenne",

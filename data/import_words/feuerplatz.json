@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Feuer",
-    "Platz"
+    "feuer",
+    "platz"
   ],
   "bild_datei": "Feuerplatz.webp",
   "audio_datei": "Feuerplatz.mp3",
@@ -45,18 +45,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Feuerstelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lagerfeuer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kamin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Grillplatz"
     }
   ],
   "grammatische_formen": {

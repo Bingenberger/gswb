@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Web",
-    "Seite"
+    "web",
+    "seite"
   ],
   "bild_datei": "Webseite.webp",
   "audio_datei": "Webseite.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Seite"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Internet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
     },
     {
       "relation_type": "synonym",

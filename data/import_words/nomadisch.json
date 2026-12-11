@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Nomad"
+    "nomad"
   ],
   "bild_datei": "nomadisch.webp",
   "audio_datei": "nomadisch.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Nomadentum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wüste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Segel"
+    "segel"
   ],
   "bild_datei": "segeln.webp",
   "audio_datei": "segeln.mp3",
@@ -42,15 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "rudern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Boot"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "gleiten"
+      "target_lemma": "fahren"
     }
   ],
   "grammatische_formen": {

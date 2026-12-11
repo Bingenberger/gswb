@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Koffer"
+    "koffer"
   ],
   "bild_datei": "Koffer.webp",
   "audio_datei": "Koffer.mp3",
@@ -39,22 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Handkoffer"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Reisetasche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Reise"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gepäck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Urlaub"
     }
   ],
   "grammatische_formen": {

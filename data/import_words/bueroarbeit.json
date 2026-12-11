@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Büro",
-    "Arbeit"
+    "büro",
+    "arbeit"
   ],
   "bild_datei": "Büroarbeit.webp",
   "audio_datei": "Büroarbeit.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Arbeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schreibtisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Büro"
     }
   ],
   "fehlschreibungen": [

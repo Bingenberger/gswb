@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Tag"
+    "tag"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -60,14 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dienstag"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Woche"
     }
   ],
   "bild_datei": "Montag.webp",

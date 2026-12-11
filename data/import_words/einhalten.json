@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "halten"
+    "halt"
   ],
   "bild_datei": "einhalten.webp",
   "audio_datei": "einhalten.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Einhaltung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "befolgen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "beachten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "befolgen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "beachten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "versprechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pflicht"
     }
   ],
   "grammatische_formen": {

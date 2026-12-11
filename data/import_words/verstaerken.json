@@ -10,8 +10,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "stark",
-    "stärk"
+    "stark"
   ],
   "bild_datei": "verstärken.webp",
   "audio_datei": "verstärken.mp3",
@@ -43,24 +42,20 @@
       "target_lemma": "Stärke"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "stärken"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "steigern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "laut"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "kräftigen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "erhöhen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "stärken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "steigern"
     }
   ],
   "grammatische_formen": {

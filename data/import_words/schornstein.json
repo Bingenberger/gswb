@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stein"
+    "stein"
   ],
   "bild_datei": "Schornstein.webp",
   "audio_datei": "Schornstein.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Kamin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rauch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dach"
     }
   ],
   "grammatische_formen": {

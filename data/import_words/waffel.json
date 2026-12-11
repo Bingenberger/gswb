@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Waffel"
+    "waffel"
   ],
   "beziehungen": [
     {
@@ -38,18 +38,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Waffelteig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kuchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pfannkuchen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Weckerl"
     }
   ],
   "uebersetzungen": [

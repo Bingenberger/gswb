@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Natur"
+    "natur"
   ],
   "bild_datei": "natürlich.webp",
   "audio_datei": "natürlich.mp3",
@@ -41,24 +41,16 @@
       "target_lemma": "Naturkind"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "echt"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "echt"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "selbstverständlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umwelt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tier"
     }
   ],
   "grammatische_formen": {

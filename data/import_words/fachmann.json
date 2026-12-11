@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Fach",
-    "Mann"
+    "fach",
+    "mann"
   ],
   "bild_datei": "Fachmann.webp",
   "audio_datei": "Fachmann.mp3",
@@ -43,16 +43,12 @@
       "target_lemma": "Mann"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Experte"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Beruf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handwerker"
+      "relation_type": "synonym",
+      "target_lemma": "Experte"
     }
   ],
   "grammatische_formen": {

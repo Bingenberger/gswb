@@ -9,7 +9,9 @@
     "Bausteinwort",
     "Merkwort mit X"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "echse"
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Eidechse",
@@ -58,16 +60,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schlange"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gecko"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Chamäleon"
+      "relation_type": "word_family",
+      "target_lemma": "Echse"
     }
   ]
 }

@@ -9,8 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "schließ",
-    "schloss"
+    "schließ"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -71,10 +70,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Turm"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Burg"
     }
   ],
   "bild_datei": "Schloss.webp",

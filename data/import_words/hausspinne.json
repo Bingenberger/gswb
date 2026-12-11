@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Haus",
-    "Spinne"
+    "haus",
+    "spinn"
   ],
   "grammatische_formen": {
     "artikel": "die",
@@ -66,18 +66,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Spinne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spinne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Insekt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spinnennetz"
     }
   ]
 }

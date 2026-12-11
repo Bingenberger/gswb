@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Teil"
+    "teil"
   ],
   "bild_datei": "Anteil.webp",
   "audio_datei": "Anteil.mp3",
@@ -47,18 +47,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Portion"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hälfte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Menge"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Abschnitt"
     }
   ],
   "grammatische_formen": {

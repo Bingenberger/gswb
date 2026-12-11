@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Leopard"
+    "leopard"
   ],
   "bild_datei": "Leopard.webp",
   "audio_datei": "Leopard.mp3",
@@ -31,20 +31,7 @@
       "translation": "نمر"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tiger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Löwe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gepard"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Leopard",

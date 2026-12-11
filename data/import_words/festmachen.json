@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "fest",
-    "machen"
+    "mach"
   ],
   "bild_datei": "festmachen.webp",
   "audio_datei": "festmachen.mp3",
@@ -42,24 +42,24 @@
       "target_lemma": "machen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "befestigen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "anbinden"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "sichern"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "befestigen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "anbinden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "anschnallen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verknoten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sichern"
     }
   ],
   "grammatische_formen": {

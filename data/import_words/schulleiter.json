@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schule",
-    "leiten"
+    "schule",
+    "leit"
   ],
   "bild_datei": "Schulleiter.webp",
   "audio_datei": "Schulleiter.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "leiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lehrerin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sekretärin"
     },
     {
       "relation_type": "synonym",

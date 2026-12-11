@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Sport",
-    "Tag"
+    "sport",
+    "tag"
   ],
   "bild_datei": "Sporttag.webp",
   "audio_datei": "Sporttag.mp3",
@@ -44,15 +44,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Schulfest"
+      "target_lemma": "Sportfest"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Wettkampf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Olympiade"
     }
   ],
   "grammatische_formen": {

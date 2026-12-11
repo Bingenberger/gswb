@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Leim"
+    "leim"
   ],
   "bild_datei": "leimen.webp",
   "audio_datei": "leimen.mp3",
@@ -65,23 +65,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "verleimt"
+      "target_lemma": "verleimen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "kleben"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "kleben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "basteln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kleben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "reparieren"
     }
   ],
   "fehlschreibungen": [

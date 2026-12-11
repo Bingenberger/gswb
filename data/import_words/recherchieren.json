@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Recherche"
+    "recherchier"
   ],
   "bild_datei": "recherchieren.webp",
   "audio_datei": "recherchieren.mp3",
@@ -64,14 +64,6 @@
       "target_lemma": "Recherche"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "nachforschen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "nachschlagen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "suchen"
     },
@@ -82,6 +74,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "herausfinden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "nachforschen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "nachschlagen"
     }
   ],
   "fehlschreibungen": [

@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Blick"
+    "blick"
   ],
   "bild_datei": "blicken.webp",
   "audio_datei": "blicken.mp3",
@@ -68,24 +68,28 @@
       "target_lemma": "erblicken"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "schauen"
+      "relation_type": "word_family",
+      "target_lemma": "Anblick"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "sehen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schauen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "gucken"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "beobachten"
+      "relation_type": "synonym",
+      "target_lemma": "schauen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "starren"
+      "relation_type": "synonym",
+      "target_lemma": "gucken"
     }
   ],
   "fehlschreibungen": [

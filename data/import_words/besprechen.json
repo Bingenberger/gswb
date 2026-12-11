@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sprechen",
-    "Sprech"
+    "sprech"
   ],
   "bild_datei": "besprechen.webp",
   "audio_datei": "besprechen.mp3",
@@ -42,16 +41,8 @@
       "target_lemma": "Besprechung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "bereden"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "reden"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "erklären"
+      "target_lemma": "reden"
     },
     {
       "relation_type": "word_field",
@@ -60,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "diskutieren"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "bereden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "reden"
     }
   ],
   "grammatische_formen": {

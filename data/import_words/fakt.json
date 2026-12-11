@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Fakt"
+    "fakt"
   ],
   "bild_datei": "Fakt.webp",
   "audio_datei": "Fakt.mp3",
@@ -37,20 +37,12 @@
       "target_lemma": "faktisch"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Tatsache"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Wahrheit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Beweis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wissen"
+      "relation_type": "synonym",
+      "target_lemma": "Tatsache"
     }
   ],
   "grammatische_formen": {

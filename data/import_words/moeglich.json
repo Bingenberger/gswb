@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "möglich"
+    "mög"
   ],
   "grammatische_formen": {
     "positiv": "möglich",
@@ -52,8 +52,8 @@
       "target_lemma": "unmöglich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "machbar"
+      "relation_type": "word_family",
+      "target_lemma": "mögen"
     },
     {
       "relation_type": "word_field",
@@ -62,6 +62,10 @@
     {
       "relation_type": "word_field",
       "target_lemma": "denkbar"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "machbar"
     }
   ],
   "bild_datei": "möglich.webp",

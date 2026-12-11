@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "klingel",
-    "kling"
+    "klingel"
   ],
   "bild_datei": "anklingeln.webp",
   "audio_datei": "anklingeln.mp3",
@@ -42,7 +41,7 @@
       "target_lemma": "Klingel"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "anrufen"
     },
     {
@@ -50,12 +49,8 @@
       "target_lemma": "telefonieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "läuten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "klopfen"
+      "relation_type": "synonym",
+      "target_lemma": "anrufen"
     }
   ],
   "grammatische_formen": {

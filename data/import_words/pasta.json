@@ -31,16 +31,8 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Nudel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Soße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spaghetti"
+      "relation_type": "synonym",
+      "target_lemma": "Nudeln"
     }
   ],
   "grammatische_formen": {

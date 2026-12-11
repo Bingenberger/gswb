@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Kind",
-    "Zimmer"
+    "kind",
+    "zimmer"
   ],
   "bild_datei": "Kinderzimmer.webp",
   "audio_datei": "Kinderzimmer.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schlafzimmer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spielzimmer"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Kinderstube"
     }
   ],
   "fehlschreibungen": [

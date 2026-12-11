@@ -34,15 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "berg"
+      "target_lemma": "bergen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "verstecken"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verdecken"
+      "relation_type": "word_family",
+      "target_lemma": "verborgen"
     },
     {
       "relation_type": "word_field",
@@ -53,8 +49,12 @@
       "target_lemma": "tarnen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "geheimhalten"
+      "relation_type": "synonym",
+      "target_lemma": "verstecken"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verdecken"
     }
   ],
   "grammatische_formen": {

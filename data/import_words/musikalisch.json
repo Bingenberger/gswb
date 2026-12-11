@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Musik"
+    "musik"
   ],
   "bild_datei": "musikalisch.webp",
   "audio_datei": "musikalisch.mp3",
@@ -47,10 +47,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "rhythmisch"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "melodisch"
     }
   ],
   "grammatische_formen": {

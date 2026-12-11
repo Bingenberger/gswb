@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Not",
+    "not",
     "ruf"
   ],
   "bild_datei": "Notruf.webp",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "rufen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenwagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Polizei"
     }
   ],
   "grammatische_formen": {

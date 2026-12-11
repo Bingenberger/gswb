@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Ord"
+    "ordn"
   ],
   "bild_datei": "ordnen.webp",
   "audio_datei": "ordnen.mp3",
@@ -72,15 +72,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Orden"
+      "target_lemma": "ordentlich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "sortieren"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufräumen"
+      "relation_type": "word_family",
+      "target_lemma": "Ordner"
     },
     {
       "relation_type": "word_field",
@@ -93,6 +89,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "stapeln"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sortieren"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "aufräumen"
     }
   ]
 }

@@ -38,7 +38,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "abkühlen"
+      "target_lemma": "erkälten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "kühl"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "eisig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "frostig"
     },
     {
       "relation_type": "synonym",
@@ -47,18 +59,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "kühl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schnee"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Winter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eis"
     }
   ],
   "grammatische_formen": {

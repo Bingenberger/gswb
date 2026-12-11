@@ -49,8 +49,12 @@
       "target_lemma": "Diversität"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Diversifikation"
+      "relation_type": "word_field",
+      "target_lemma": "verschieden"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "unterschiedlich"
     },
     {
       "relation_type": "synonym",
@@ -59,18 +63,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "vielfältig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bunt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gemischt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "unterschiedlich"
     }
   ]
 }

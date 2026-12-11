@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Deutsch"
+    "deutsch"
   ],
   "bild_datei": "deutsch.webp",
   "audio_datei": "deutsch.mp3",
@@ -37,12 +37,8 @@
       "target_lemma": "Deutschland"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "europäisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "österreichisch"
+      "relation_type": "word_family",
+      "target_lemma": "Deutsche"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,6 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "bug",
     "debug"
   ],
   "bild_datei": "debuggen.webp",
@@ -32,20 +31,7 @@
       "translation": "تصحيح الأخطاء"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "programmieren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fehler"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "infinitiv": "debuggen",
     "praesens": {

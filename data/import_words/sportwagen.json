@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Sport",
-    "Wagen"
+    "sport",
+    "wagen"
   ],
   "bild_datei": "Sportwagen.webp",
   "audio_datei": "Sportwagen.mp3",
@@ -67,10 +67,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Rennwagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
     },
     {
       "relation_type": "synonym",

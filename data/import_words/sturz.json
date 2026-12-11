@@ -9,7 +9,6 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "sturz",
     "stürz"
   ],
   "bild_datei": "Sturz.webp",
@@ -42,16 +41,12 @@
       "target_lemma": "abstürzen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Fall"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Unfall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verletzung"
+      "relation_type": "synonym",
+      "target_lemma": "Fall"
     }
   ],
   "grammatische_formen": {

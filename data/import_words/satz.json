@@ -9,7 +9,6 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "satz",
     "setz"
   ],
   "bild_datei": "Satz.webp",
@@ -63,18 +62,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Aufsatz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wort"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Text"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Aussage"
     }
   ],
   "fehlschreibungen": [

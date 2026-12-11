@@ -41,20 +41,12 @@
       "target_lemma": "hungern"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Appetit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Durst"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Essen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sättigung"
+      "relation_type": "synonym",
+      "target_lemma": "Appetit"
     }
   ],
   "grammatische_formen": {

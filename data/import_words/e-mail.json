@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Bausteinwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "mail"
+  ],
   "bild_datei": "E-Mail.webp",
   "audio_datei": "E-Mail.mp3",
   "uebersetzungen": [
@@ -32,11 +34,11 @@
   "beziehungen": [
     {
       "relation_type": "word_field",
-      "target_lemma": "Internet"
+      "target_lemma": "Nachricht"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Nachricht"
+      "target_lemma": "Brief"
     },
     {
       "relation_type": "synonym",

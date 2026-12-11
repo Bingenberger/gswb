@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Angst"
+    "angst"
   ],
   "bild_datei": "ängstigen.webp",
   "audio_datei": "ängstigen.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "ängstlich"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "fürchten"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "erschrecken"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "einschüchtern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zittern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fürchten"
     }
   ],
   "grammatische_formen": {

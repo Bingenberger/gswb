@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Gymnast"
+    "gymnastik"
   ],
   "bild_datei": "Gymnastik.webp",
   "audio_datei": "Gymnastik.mp3",
@@ -33,24 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Gymnast"
-    },
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Gymnastin"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Turnen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Sport"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Turnen"
     }
   ],
   "grammatische_formen": {

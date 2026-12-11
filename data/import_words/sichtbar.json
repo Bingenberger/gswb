@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sehen",
-    "Sicht"
+    "seh"
   ],
   "bild_datei": "sichtbar.webp",
   "audio_datei": "sichtbar.mp3",
@@ -43,24 +42,16 @@
       "target_lemma": "sehen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "erkennbar"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sehbar"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "deutlich"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "klar"
+      "target_lemma": "erkennbar"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "unsichtbar"
+      "relation_type": "synonym",
+      "target_lemma": "erkennbar"
     }
   ],
   "grammatische_formen": {

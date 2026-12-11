@@ -9,8 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "bind",
-    "Band"
+    "bind"
   ],
   "bild_datei": "Band.webp",
   "audio_datei": "Band.mp3",
@@ -43,15 +42,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Schleife"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Schnur"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Streifen"
+      "relation_type": "word_field",
+      "target_lemma": "Schleife"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "Ehr"
+    "ehr"
   ],
   "bild_datei": "ehren.webp",
   "audio_datei": "ehren.mp3",
@@ -45,14 +45,6 @@
       "target_lemma": "Ehrung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "auszeichnen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "würdigen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "loben"
     },
@@ -61,8 +53,12 @@
       "target_lemma": "feiern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "danken"
+      "relation_type": "synonym",
+      "target_lemma": "auszeichnen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "würdigen"
     }
   ],
   "grammatische_formen": {

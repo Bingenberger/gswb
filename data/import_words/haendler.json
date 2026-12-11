@@ -9,8 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Handel",
-    "handeln"
+    "handel"
   ],
   "bild_datei": "Händler.webp",
   "audio_datei": "Händler.mp3",
@@ -42,20 +41,16 @@
       "target_lemma": "handeln"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Verkäufer"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Markt"
+      "target_lemma": "Kaufmann"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ware"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschäft"
+      "relation_type": "synonym",
+      "target_lemma": "Verkäufer"
     }
   ],
   "grammatische_formen": {

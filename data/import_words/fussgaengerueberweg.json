@@ -12,9 +12,9 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Fuß",
-    "gehen",
-    "Weg"
+    "fuß",
+    "geh",
+    "weg"
   ],
   "bild_datei": "Fußgängerüberweg.webp",
   "audio_datei": "Fußgängerüberweg.mp3",
@@ -43,23 +43,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Überweg"
+      "target_lemma": "Weg"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Zebrastreifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ampel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Straße"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verkehr"
     }
   ],
   "grammatische_formen": {

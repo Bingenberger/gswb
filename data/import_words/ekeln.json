@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Ekel"
+    "ekel"
   ],
   "bild_datei": "ekeln.webp",
   "audio_datei": "ekeln.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "anwidern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stinken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "würgen"
     }
   ],
   "grammatische_formen": {

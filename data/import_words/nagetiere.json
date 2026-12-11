@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "nagen",
-    "Tier"
+    "nag",
+    "tier"
   ],
   "bild_datei": "Nagetiere.webp",
   "audio_datei": "Nagetiere.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Säugetiere"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Maus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hamster"
     }
   ],
   "grammatische_formen": {

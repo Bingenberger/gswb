@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Sache",
-    "Quelle"
+    "sache",
+    "quell"
   ],
   "bild_datei": "Sachquelle.webp",
   "audio_datei": "Sachquelle.mp3",
@@ -36,16 +36,16 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_family",
+      "target_lemma": "Sache"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Quelle"
+    },
+    {
       "relation_type": "word_field",
       "target_lemma": "Schriftquelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Museum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geschichte"
     }
   ],
   "grammatische_formen": {

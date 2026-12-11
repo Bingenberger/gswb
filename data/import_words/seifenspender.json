@@ -28,8 +28,8 @@
     }
   },
   "wortfamilie_basen": [
-    "Seife",
-    "spenden"
+    "seife",
+    "spend"
   ],
   "bild_datei": "Seifenspender.webp",
   "audio_datei": "Seifenspender.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Spender"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Waschbecken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handtuch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Seife"
     }
   ],
   "fehlschreibungen": [

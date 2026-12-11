@@ -11,8 +11,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Maß",
-    "Stab"
+    "mess",
+    "stab"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -66,18 +66,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stab"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Karte"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lineal"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Skala"
     }
   ],
   "bild_datei": "Maßstab.webp",

@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Licht",
-    "schalten"
+    "licht",
+    "schalt"
   ],
   "bild_datei": "Lichtschalter.webp",
   "audio_datei": "Lichtschalter.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "schalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lampe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Steckdose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kabel"
     }
   ],
   "fehlschreibungen": [

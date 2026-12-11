@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Winter",
-    "Ruhe"
+    "winter",
+    "ruh"
   ],
   "bild_datei": "Winterruhe.webp",
   "audio_datei": "Winterruhe.mp3",
@@ -61,20 +61,12 @@
       "target_lemma": "Ruhe"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Winterschlaf"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Tiefschlaf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kälteschutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Igel"
+      "target_lemma": "Winterstarre"
     }
   ],
   "fehlschreibungen": [

@@ -9,8 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Szene",
-    "Inszenierung"
+    "szen"
   ],
   "bild_datei": "inszenieren.webp",
   "audio_datei": "inszenieren.mp3",
@@ -40,10 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Inszenierung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Theater"
     },
     {
       "relation_type": "word_field",

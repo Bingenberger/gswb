@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "neu",
-    "erneuern"
+    "neu"
   ],
   "bild_datei": "erneuerbar.webp",
   "audio_datei": "erneuerbar.mp3",
@@ -44,22 +43,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Erneuerung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "nachhaltig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Energie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Umwelt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachhaltigkeit"
     }
   ],
   "grammatische_formen": {

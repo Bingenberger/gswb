@@ -62,20 +62,20 @@
       "target_lemma": "Rennbahn"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "Renner"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "Wettkampf"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Staffellauf"
+      "target_lemma": "Wettlauf"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Sprint"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ziel"
+      "relation_type": "synonym",
+      "target_lemma": "Wettkampf"
     }
   ]
 }

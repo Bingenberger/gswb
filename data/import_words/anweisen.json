@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "weis",
-    "Weisung"
+    "weis"
   ],
   "bild_datei": "anweisen.webp",
   "audio_datei": "anweisen.mp3",
@@ -42,20 +41,12 @@
       "target_lemma": "Anweisung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "erklären"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "auffordern"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "befehlen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "unterweisen"
+      "relation_type": "synonym",
+      "target_lemma": "auffordern"
     }
   ],
   "grammatische_formen": {

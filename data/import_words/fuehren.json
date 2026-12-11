@@ -41,24 +41,20 @@
       "target_lemma": "Führung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "leiten"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "lenken"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "begleiten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "zeigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bringen"
+      "relation_type": "synonym",
+      "target_lemma": "leiten"
     }
   ],
   "grammatische_formen": {

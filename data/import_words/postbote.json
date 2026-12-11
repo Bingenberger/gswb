@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Post",
-    "Bote"
+    "post",
+    "bote"
   ],
   "bild_datei": "Postbote.webp",
   "audio_datei": "Postbote.mp3",
@@ -63,18 +63,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Briefträger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brief"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Paket"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Briefkasten"
     }
   ],
   "fehlschreibungen": [

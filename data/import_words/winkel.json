@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "winkeln",
-    "Winkel"
+    "winkel"
   ],
   "bild_datei": "Winkel.webp",
   "audio_datei": "Winkel.mp3",
@@ -43,15 +42,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Dreieck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geodreieck"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Grad"
+      "target_lemma": "Ecke"
     },
     {
       "relation_type": "synonym",

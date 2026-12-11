@@ -31,20 +31,16 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_field",
+      "target_lemma": "Auf Wiedersehen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Auf Wiedersehen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Ciao"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hallo"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Guten Morgen"
     }
   ],
   "grammatische_formen": {},

@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Mutter",
-    "Schwein"
+    "mutter",
+    "schwein"
   ],
   "bild_datei": "Mutterschwein.webp",
   "audio_datei": "Mutterschwein.mp3",
@@ -41,14 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schwein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ferkel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
     },
     {
       "relation_type": "synonym",

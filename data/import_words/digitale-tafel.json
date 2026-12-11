@@ -9,8 +9,8 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tafel",
-    "digital"
+    "digital",
+    "tafel"
   ],
   "bild_datei": "digitale Tafel.webp",
   "audio_datei": "digitale Tafel.mp3",
@@ -38,16 +38,12 @@
       "target_lemma": "Tafel"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "digital"
+    },
+    {
       "relation_type": "word_field",
       "target_lemma": "Whiteboard"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Beamer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Computer"
     }
   ],
   "grammatische_formen": {

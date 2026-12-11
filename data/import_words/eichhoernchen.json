@@ -8,9 +8,7 @@
   "rechtschreibkategorien": [
     "Bausteinwort"
   ],
-  "wortfamilie_basen": [
-    "Eiche"
-  ],
+  "wortfamilie_basen": [],
   "bild_datei": "Eichhörnchen.webp",
   "audio_datei": "Eichhörnchen.mp3",
   "grammatische_formen": {
@@ -50,24 +48,7 @@
       "translation": "سنجاب"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_family",
-      "target_lemma": "Eiche"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eichel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eule"
-    }
-  ],
+  "beziehungen": [],
   "fehlschreibungen": [
     "Aichhörnchen",
     "Eichhörchen",

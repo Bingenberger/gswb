@@ -33,24 +33,28 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
-      "target_lemma": "Gebiet"
+      "relation_type": "word_family",
+      "target_lemma": "gegen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Region"
+      "relation_type": "word_field",
+      "target_lemma": "Umgebung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gebiet"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Landschaft"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Ort"
+      "relation_type": "synonym",
+      "target_lemma": "Gebiet"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Umgebung"
+      "relation_type": "synonym",
+      "target_lemma": "Region"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Ufer"
+    "ufer"
   ],
   "bild_datei": "Ufer.webp",
   "audio_datei": "Ufer.mp3",
@@ -61,15 +61,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Fluss"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "See"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Strand"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Küste"
     },
     {
       "relation_type": "synonym",

@@ -38,11 +38,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "geknickt"
+      "target_lemma": "abknicken"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "abknicken"
+      "relation_type": "word_field",
+      "target_lemma": "falten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "biegen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "brechen"
     },
     {
       "relation_type": "synonym",
@@ -50,18 +58,6 @@
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "falten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "falzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "brechen"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "falten"
     }
   ],

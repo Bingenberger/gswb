@@ -42,24 +42,20 @@
       "target_lemma": "Kuscheltier"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "weich"
-    },
-    {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "gemütlich"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "warm"
+      "target_lemma": "weich"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "behaglich"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "weich"
+      "relation_type": "synonym",
+      "target_lemma": "gemütlich"
     }
   ],
   "grammatische_formen": {

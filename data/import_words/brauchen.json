@@ -70,23 +70,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "gebraucht"
+      "target_lemma": "gebrauchen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "brauchbar"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "benötigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wollen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "haben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "fehlen"
     }
   ]
 }

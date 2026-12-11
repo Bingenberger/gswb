@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "enkel"
+  ],
   "bild_datei": "Enkel.webp",
   "audio_datei": "Enkel.mp3",
   "uebersetzungen": [
@@ -31,16 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_field",
-      "target_lemma": "Großvater"
+      "relation_type": "word_family",
+      "target_lemma": "Enkelin"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Großmutter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
+      "relation_type": "word_family",
+      "target_lemma": "Enkelkind"
     }
   ],
   "grammatische_formen": {

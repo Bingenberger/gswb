@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "geschwind",
-    "schwind"
+    "geschwind"
   ],
   "bild_datei": "Geschwindigkeit.webp",
   "audio_datei": "Geschwindigkeit.mp3",
@@ -38,8 +37,12 @@
       "target_lemma": "geschwind"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "beschleunigen"
+      "relation_type": "word_field",
+      "target_lemma": "Tempo"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schnelligkeit"
     },
     {
       "relation_type": "synonym",
@@ -48,18 +51,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Schnelligkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strecke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bewegung"
     }
   ],
   "grammatische_formen": {

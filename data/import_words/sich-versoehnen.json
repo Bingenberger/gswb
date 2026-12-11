@@ -10,9 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "söhn",
-    "Söhnung",
-    "versöhn"
+    "söhn"
   ],
   "bild_datei": "sich versöhnen.webp",
   "audio_datei": "sich versöhnen.mp3",
@@ -37,11 +35,19 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "die Versöhnung"
+      "target_lemma": "Versöhnung"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "versöhnlich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "verzeihen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "sich vertragen"
     },
     {
       "relation_type": "synonym",
@@ -50,18 +56,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Frieden schließen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "streiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verzeihen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entschuldigen"
     }
   ],
   "grammatische_formen": {

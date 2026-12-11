@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Schlauch"
+    "schlauch"
   ],
   "bild_datei": "Schlauch.webp",
   "audio_datei": "Schlauch.mp3",
@@ -47,10 +47,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Leitung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Rohr"
     }
   ],
   "grammatische_formen": {

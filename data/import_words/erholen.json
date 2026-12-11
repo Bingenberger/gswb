@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "holen",
-    "Erholung"
+    "hol"
   ],
   "bild_datei": "erholen.webp",
   "audio_datei": "erholen.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "erholsam"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "ausruhen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "entspannen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "ausruhen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "entspannen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schlafen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pause"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Urlaub"
     }
   ],
   "grammatische_formen": {

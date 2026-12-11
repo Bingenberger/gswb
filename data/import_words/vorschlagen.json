@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schlag",
-    "vor"
+    "schlag"
   ],
   "bild_datei": "vorschlagen.webp",
   "audio_datei": "vorschlagen.mp3",
@@ -69,24 +68,16 @@
       "target_lemma": "schlagen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "empfehlen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "raten"
+    },
+    {
       "relation_type": "synonym",
-      "target_lemma": "anbieten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "besprechen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "entscheiden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "planen"
+      "target_lemma": "empfehlen"
     }
   ],
   "fehlschreibungen": [

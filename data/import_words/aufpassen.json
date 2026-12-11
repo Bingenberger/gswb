@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "passen",
-    "auf"
+    "pass"
   ],
   "bild_datei": "aufpassen.webp",
   "audio_datei": "aufpassen.mp3",
@@ -66,8 +65,8 @@
       "target_lemma": "passen"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "Aufmerksamkeit"
+      "relation_type": "word_field",
+      "target_lemma": "beobachten"
     },
     {
       "relation_type": "synonym",
@@ -76,18 +75,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "achten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "beobachten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zuhören"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vorsichtig sein"
     }
   ],
   "fehlschreibungen": [

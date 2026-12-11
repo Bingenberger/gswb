@@ -10,7 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hamster"
+    "gold",
+    "hamster"
   ],
   "bild_datei": "Goldhamster.webp",
   "audio_datei": "Goldhamster.mp3",
@@ -35,23 +36,15 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Gold"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Hamster"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "hamstern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meerschweinchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kaninchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
     }
   ],
   "grammatische_formen": {

@@ -31,24 +31,20 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Schwung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Begeisterung"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Energie"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Motivation"
+      "relation_type": "synonym",
+      "target_lemma": "Schwung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Tatendrang"
+      "relation_type": "synonym",
+      "target_lemma": "Begeisterung"
     }
   ],
   "grammatische_formen": {

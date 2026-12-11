@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Magnet",
-    "Stab"
+    "stab",
+    "magnet"
   ],
   "bild_datei": "Stabmagnet.webp",
   "audio_datei": "Stabmagnet.mp3",
@@ -42,16 +42,12 @@
       "target_lemma": "magnetisch"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "Stab"
+    },
+    {
       "relation_type": "word_field",
       "target_lemma": "Hufeisenmagnet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kompass"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pol"
     }
   ],
   "grammatische_formen": {

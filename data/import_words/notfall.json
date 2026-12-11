@@ -10,7 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Not",
+    "not",
     "fall"
   ],
   "bild_datei": "Notfall.webp",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Fall"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenwagen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Notruf"
     },
     {
       "relation_type": "synonym",

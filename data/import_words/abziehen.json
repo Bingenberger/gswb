@@ -69,20 +69,20 @@
       "target_lemma": "Abzug"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "wegnehmen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "abstreifen"
+      "relation_type": "word_field",
+      "target_lemma": "rechnen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "subtrahieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "ablösen"
+      "relation_type": "synonym",
+      "target_lemma": "wegnehmen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "abstreifen"
     }
   ],
   "fehlschreibungen": [

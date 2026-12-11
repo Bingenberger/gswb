@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Haus",
-    "Gabe"
+    "haus",
+    "geb"
   ],
   "bild_datei": "Hausaufgabe.webp",
   "audio_datei": "Hausaufgabe.mp3",
@@ -63,18 +63,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Schulaufgabe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Heft"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lehrer"
     }
   ],
   "fehlschreibungen": [

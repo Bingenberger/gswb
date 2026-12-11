@@ -56,16 +56,12 @@
       "target_lemma": "tapfer"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Mut"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Heldenmut"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stärke"
+      "relation_type": "synonym",
+      "target_lemma": "Mut"
     }
   ],
   "fehlschreibungen": [

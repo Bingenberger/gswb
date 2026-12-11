@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stunde",
-    "Plan"
+    "stunde",
+    "plan"
   ],
   "bild_datei": "Stundenplan.webp",
   "audio_datei": "Stundenplan.mp3",
@@ -40,18 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Plan"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Unterricht"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Lehrplan"
     }
   ],
   "grammatische_formen": {

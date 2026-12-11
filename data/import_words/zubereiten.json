@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bereit",
-    "bereiten"
+    "bereit"
   ],
   "bild_datei": "zubereiten.webp",
   "audio_datei": "zubereiten.mp3",
@@ -42,24 +41,12 @@
       "target_lemma": "Zubereitung"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "kochen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "machen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "kochen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Rezept"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küche"
+      "relation_type": "synonym",
+      "target_lemma": "kochen"
     }
   ],
   "grammatische_formen": {

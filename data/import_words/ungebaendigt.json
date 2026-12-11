@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "bändigen"
+    "bändig"
   ],
   "bild_datei": "ungebändigt.webp",
   "audio_datei": "ungebändigt.mp3",
@@ -38,20 +38,16 @@
       "target_lemma": "bändigen"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "wild"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "wild"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "ungezähmt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "frei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "mutig"
     }
   ],
   "grammatische_formen": {

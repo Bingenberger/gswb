@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Hebel"
+    "heb"
   ],
   "bild_datei": "hebeln.webp",
   "audio_datei": "hebeln.mp3",
@@ -65,27 +65,15 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "heben"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "aufhebeln"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "stemmen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "aufhebeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "drücken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stemmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "öffnen"
     }
   ],
   "fehlschreibungen": [

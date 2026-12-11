@@ -9,7 +9,7 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Experiment"
+    "experiment"
   ],
   "bild_datei": "Experiment.webp",
   "audio_datei": "Experiment.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Versuch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Labor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Forscher"
     },
     {
       "relation_type": "synonym",

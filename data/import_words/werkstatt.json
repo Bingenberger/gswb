@@ -10,8 +10,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Werk",
-    "Statt"
+    "werk",
+    "statt"
   ],
   "bild_datei": "Werkstatt.webp",
   "audio_datei": "Werkstatt.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Handwerk"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Garage"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Atelier"
     }
   ],
   "fehlschreibungen": [

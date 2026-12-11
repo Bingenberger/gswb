@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Polizei"
+    "polizei"
   ],
   "bild_datei": "Polizist / die Polizistin.webp",
   "audio_datei": "Polizist / die Polizistin.mp3",
@@ -35,18 +35,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Polizei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Feuerwehrmann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenwagen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Ordnungshüter"
     }
   ],
   "grammatische_formen": {

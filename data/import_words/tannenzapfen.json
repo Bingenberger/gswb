@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Tanne",
-    "Zapfen"
+    "tanne",
+    "zapfen"
   ],
   "bild_datei": "Tannenzapfen.webp",
   "audio_datei": "Tannenzapfen.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Zapfen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wald"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nadelbaum"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eichel"
     }
   ],
   "fehlschreibungen": [

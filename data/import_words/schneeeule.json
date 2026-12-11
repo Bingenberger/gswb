@@ -10,8 +10,8 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Schnee",
-    "Eule"
+    "schnee",
+    "eule"
   ],
   "bild_datei": "Schneeeule.webp",
   "audio_datei": "Schneeeule.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Eule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eule"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arktis"
     }
   ],
   "grammatische_formen": {

@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "mahl",
-    "malen (speisen)"
+    "zeit"
   ],
   "bild_datei": "Mahlzeit.webp",
   "audio_datei": "Mahlzeit.mp3",
@@ -62,12 +62,8 @@
       "target_lemma": "Abendmahl"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Frühstück"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mittagessen"
+      "relation_type": "word_family",
+      "target_lemma": "Zeit"
     },
     {
       "relation_type": "synonym",

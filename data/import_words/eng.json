@@ -41,16 +41,12 @@
       "target_lemma": "einengen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schmal"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "breit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "weit"
+      "relation_type": "synonym",
+      "target_lemma": "schmal"
     }
   ],
   "grammatische_formen": {

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Motor"
+    "motor"
   ],
   "bild_datei": "Motor.webp",
   "audio_datei": "Motor.mp3",
@@ -61,15 +61,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Maschine"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Antrieb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrzeug"
     }
   ],
   "fehlschreibungen": [

@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Dorf"
+    "dorf"
   ],
   "beziehungen": [
     {
@@ -38,14 +38,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Dorfbewohner"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stadt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gemeinde"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Pirat"
+    "pirat"
   ],
   "bild_datei": "Pirat.webp",
   "audio_datei": "Pirat.mp3",
@@ -39,14 +39,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Piratenschiff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schatz"
     },
     {
       "relation_type": "synonym",

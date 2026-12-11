@@ -41,20 +41,20 @@
       "target_lemma": "Diener"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "helfen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "unterstützen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "arbeiten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "pflegen"
+      "relation_type": "synonym",
+      "target_lemma": "helfen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "unterstützen"
     }
   ],
   "grammatische_formen": {

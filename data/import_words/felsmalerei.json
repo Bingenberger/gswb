@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Fels",
-    "malen"
+    "fels",
+    "mal"
   ],
   "bild_datei": "Felsmalerei.webp",
   "audio_datei": "Felsmalerei.mp3",
@@ -42,16 +42,8 @@
       "target_lemma": "Fels"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Höhlenmalerei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Steinzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kunstwerk"
     }
   ],
   "grammatische_formen": {

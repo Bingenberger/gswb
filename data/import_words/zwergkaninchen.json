@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Zwerg",
-    "Kaninchen"
+    "zwerg",
+    "kaninchen"
   ],
   "bild_datei": "Zwergkaninchen.webp",
   "audio_datei": "Zwergkaninchen.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kaninchen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hase"
     }
   ],
   "grammatische_formen": {

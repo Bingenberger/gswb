@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Arbeit",
-    "Platz"
+    "arbeit",
+    "platz"
   ],
   "bild_datei": "Arbeitsplatz.webp",
   "audio_datei": "Arbeitsplatz.mp3",
@@ -62,20 +62,16 @@
       "target_lemma": "Platz"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Arbeitsstelle"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Büro"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Schreibtisch"
+      "target_lemma": "Werkstatt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Werkstatt"
+      "relation_type": "synonym",
+      "target_lemma": "Arbeitsstelle"
     }
   ],
   "fehlschreibungen": [

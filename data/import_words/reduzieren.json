@@ -9,7 +9,7 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "reduz"
+    "reduzier"
   ],
   "bild_datei": "reduzieren.webp",
   "audio_datei": "reduzieren.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Reduktion"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "verringern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "verkleinern"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "sparen"
+      "target_lemma": "verringern"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "kürzen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "begrenzen"
+      "relation_type": "synonym",
+      "target_lemma": "verringern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verkleinern"
     }
   ],
   "grammatische_formen": {

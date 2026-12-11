@@ -10,8 +10,7 @@
     "Merkwort mit Dehnungs-h"
   ],
   "wortfamilie_basen": [
-    "nehm",
-    "nahm"
+    "nehm"
   ],
   "bild_datei": "Annahme.webp",
   "audio_datei": "Annahme.mp3",
@@ -62,10 +61,6 @@
       "target_lemma": "annehmen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Vermutung"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Vermutung"
     },
@@ -74,8 +69,8 @@
       "target_lemma": "Meinung"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Entscheidung"
+      "relation_type": "synonym",
+      "target_lemma": "Vermutung"
     }
   ],
   "fehlschreibungen": [

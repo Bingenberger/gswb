@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Gürtel"
+    "gürtel"
   ],
   "bild_datei": "Gürtel.webp",
   "audio_datei": "Gürtel.mp3",
@@ -34,23 +34,7 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "gürteln"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Gürteltier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hose"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schnalle"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Bauchband"
     }
   ],
   "grammatische_formen": {

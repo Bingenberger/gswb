@@ -41,16 +41,12 @@
       "target_lemma": "Stoppschild"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Halt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Achtung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Vorsicht"
+      "relation_type": "synonym",
+      "target_lemma": "Halt"
     }
   ],
   "grammatische_formen": {},

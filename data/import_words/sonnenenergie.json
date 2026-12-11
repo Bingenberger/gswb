@@ -11,8 +11,8 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Sonne",
-    "Energie"
+    "sonne",
+    "energie"
   ],
   "bild_datei": "Sonnenenergie.webp",
   "audio_datei": "Sonnenenergie.mp3",
@@ -61,14 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Energie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Windenergie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Solaranlage"
     },
     {
       "relation_type": "synonym",

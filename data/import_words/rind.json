@@ -9,7 +9,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Rind"
+    "rind"
   ],
   "bild_datei": "Rind.webp",
   "audio_datei": "Rind.mp3",
@@ -34,10 +34,6 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Rinder"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "Rindfleisch"
     },
     {
@@ -47,10 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Stier"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bauernhof"
     }
   ],
   "grammatische_formen": {

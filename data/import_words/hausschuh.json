@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Haus",
-    "Schuh"
+    "haus",
+    "schuh"
   ],
   "bild_datei": "Hausschuh.webp",
   "audio_datei": "Hausschuh.mp3",
@@ -44,22 +44,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Pantoffel"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Slipper"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Socke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Turnschuh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stiefel"
     }
   ],
   "grammatische_formen": {

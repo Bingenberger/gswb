@@ -9,7 +9,6 @@
     "Merkwort mit ie"
   ],
   "wortfamilie_basen": [
-    "Liebe",
     "lieb"
   ],
   "bild_datei": "lieben.webp",
@@ -46,24 +45,20 @@
       "target_lemma": "Liebling"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "mögen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gernhaben"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "mögen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "gernhaben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kuscheln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "umarmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Freundschaft"
     }
   ],
   "grammatische_formen": {

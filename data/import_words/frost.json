@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "frost"
+    "frier"
   ],
   "bild_datei": "Frost.webp",
   "audio_datei": "Frost.mp3",
@@ -34,6 +34,10 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "frieren"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "frostig"
     },
     {
@@ -42,14 +46,6 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Schnee"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eis"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Kälte"
     }
   ],

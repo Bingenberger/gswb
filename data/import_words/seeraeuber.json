@@ -11,8 +11,8 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "See",
-    "Raub"
+    "see",
+    "raub"
   ],
   "bild_datei": "Seeräuber.webp",
   "audio_datei": "Seeräuber.mp3",
@@ -56,6 +56,10 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "See"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Räuber"
     },
     {
@@ -65,18 +69,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Pirat"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schiff"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Meer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schatz"
     }
   ],
   "fehlschreibungen": [

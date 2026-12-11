@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Milch",
-    "Mann"
+    "milch",
+    "mann"
   ],
   "bild_datei": "Milchmann.webp",
   "audio_datei": "Milchmann.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mann"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bäcker"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Briefträger"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Molkerei"
     }
   ],
   "grammatische_formen": {

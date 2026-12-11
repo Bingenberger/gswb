@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "halt",
-    "halten"
+    "halt"
   ],
   "bild_datei": "anhalten.webp",
   "audio_datei": "anhalten.mp3",
@@ -46,24 +45,20 @@
       "target_lemma": "Haltestelle"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "bremsen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "stoppen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "stoppen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "stehen bleiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bremsen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "losfahren"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "warten"
     }
   ],
   "grammatische_formen": {

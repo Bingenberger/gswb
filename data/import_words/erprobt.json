@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "proben",
-    "erproben"
+    "probe"
   ],
   "bild_datei": "erprobt.webp",
   "audio_datei": "erprobt.mp3",
@@ -43,20 +42,20 @@
       "target_lemma": "Probe"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "bewährt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "zuverlässig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "bewährt"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "zuverlässig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sicher"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "getestet"
     }
   ],
   "grammatische_formen": {

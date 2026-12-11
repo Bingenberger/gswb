@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Antwort"
+    "antwort"
   ],
   "bild_datei": "antworten.webp",
   "audio_datei": "antworten.mp3",
@@ -41,24 +41,24 @@
       "target_lemma": "Antwortzettel"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "erwidern"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "reagieren"
+      "relation_type": "word_field",
+      "target_lemma": "sagen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "fragen"
+      "target_lemma": "erwidern"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "erklären"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "sprechen"
+      "relation_type": "synonym",
+      "target_lemma": "erwidern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "reagieren"
     }
   ],
   "grammatische_formen": {

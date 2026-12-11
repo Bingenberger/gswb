@@ -8,7 +8,9 @@
   "rechtschreibkategorien": [
     "Merkwort mit doppeltem Vokal"
   ],
-  "wortfamilie_basen": [],
+  "wortfamilie_basen": [
+    "halloween"
+  ],
   "bild_datei": "Halloween.webp",
   "audio_datei": "Halloween.mp3",
   "uebersetzungen": [
@@ -29,20 +31,7 @@
       "translation": "هالوين"
     }
   ],
-  "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kostüm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kürbis"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gespenst"
-    }
-  ],
+  "beziehungen": [],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "Halloween",

@@ -10,8 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "find",
-    "empfind"
+    "find"
   ],
   "bild_datei": "empfindlich.webp",
   "audio_datei": "empfindlich.mp3",
@@ -43,20 +42,16 @@
       "target_lemma": "Empfindung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "verletzlich"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "sensibel"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "zart"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verletzlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "zärtlich"
     }
   ],
   "grammatische_formen": {

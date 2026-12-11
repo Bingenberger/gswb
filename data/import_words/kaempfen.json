@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Kampf"
+    "kampf"
   ],
   "bild_datei": "kämpfen.webp",
   "audio_datei": "kämpfen.mp3",
@@ -41,24 +41,12 @@
       "target_lemma": "Kämpfer"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "streiten"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "ringen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "siegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verteidigen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "angreifen"
     }
   ],
   "grammatische_formen": {

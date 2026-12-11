@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "statten",
-    "Ausstattung"
+    "statt"
   ],
   "bild_datei": "ausstatten.webp",
   "audio_datei": "ausstatten.mp3",
@@ -43,24 +42,20 @@
       "target_lemma": "ausgestattet"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "ausrüsten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "einrichten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "vorbereiten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "einrichten"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "versorgen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "ausrüsten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "einrichten"
     }
   ],
   "grammatische_formen": {

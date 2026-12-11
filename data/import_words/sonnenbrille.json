@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Sonne",
-    "Brille"
+    "sonne",
+    "brille"
   ],
   "bild_datei": "Sonnenbrille.webp",
   "audio_datei": "Sonnenbrille.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Brille"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Strand"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sommer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schutzbrille"
     }
   ],
   "grammatische_formen": {

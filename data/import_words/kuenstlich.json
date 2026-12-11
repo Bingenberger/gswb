@@ -9,7 +9,7 @@
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "Kunst"
+    "kunst"
   ],
   "bild_datei": "künstlich.webp",
   "audio_datei": "künstlich.mp3",
@@ -41,24 +41,20 @@
       "target_lemma": "Künstler"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "unecht"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gefälscht"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "unecht"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "nachgemacht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "natürlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "echt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gefälscht"
     }
   ],
   "grammatische_formen": {

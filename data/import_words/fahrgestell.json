@@ -11,8 +11,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "fahren",
-    "stellen"
+    "fahr",
+    "stell"
   ],
   "bild_datei": "Fahrgestell.webp",
   "audio_datei": "Fahrgestell.mp3",
@@ -61,18 +61,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "stellen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Motor"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Karosserie"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Achse"
     }
   ],
   "fehlschreibungen": [

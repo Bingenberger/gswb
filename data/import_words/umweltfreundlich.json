@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Umwelt",
-    "Freund"
+    "welt",
+    "freund"
   ],
   "bild_datei": "umweltfreundlich.webp",
   "audio_datei": "umweltfreundlich.mp3",
@@ -45,18 +45,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "naturfreundlich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Recycling"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nachhaltigkeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Natur"
     }
   ],
   "grammatische_formen": {

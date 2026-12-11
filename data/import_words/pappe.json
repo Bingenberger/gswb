@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Pappe"
+    "papp"
   ],
   "bild_datei": "Pappe.webp",
   "audio_datei": "Pappe.mp3",
@@ -32,6 +32,10 @@
     }
   ],
   "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "pappen"
+    },
     {
       "relation_type": "word_family",
       "target_lemma": "Pappkarton"

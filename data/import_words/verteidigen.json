@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Verteidigung",
-    "Verteidiger"
+    "verteidig"
   ],
   "bild_datei": "verteidigen.webp",
   "audio_datei": "verteidigen.mp3",
@@ -42,24 +41,20 @@
       "target_lemma": "Verteidiger"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "schützen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "beschützen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "kämpfen"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "schützen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "angreifen"
+      "relation_type": "synonym",
+      "target_lemma": "beschützen"
     }
   ],
   "grammatische_formen": {

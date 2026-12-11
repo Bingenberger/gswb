@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tapfer"
+    "tapfer"
   ],
   "bild_datei": "tapfer.webp",
   "audio_datei": "tapfer.mp3",
@@ -37,24 +37,16 @@
       "target_lemma": "Tapferkeit"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "mutig"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "mutig"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "furchtlos"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "stark"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "mutig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kühn"
     }
   ],
   "grammatische_formen": {

@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Freund"
+    "freund"
   ],
   "bild_datei": "Freundschaft.webp",
   "audio_datei": "Freundschaft.mp3",
@@ -42,20 +42,16 @@
       "target_lemma": "freundlich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Kameradschaft"
-    },
-    {
       "relation_type": "word_field",
-      "target_lemma": "Vertrauen"
+      "target_lemma": "Kameradschaft"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Zusammenhalt"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Liebe"
+      "relation_type": "synonym",
+      "target_lemma": "Kameradschaft"
     }
   ],
   "grammatische_formen": {

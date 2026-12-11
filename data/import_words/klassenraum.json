@@ -10,8 +10,8 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Klasse",
-    "Raum"
+    "klasse",
+    "raum"
   ],
   "bild_datei": "Klassenraum.webp",
   "audio_datei": "Klassenraum.mp3",
@@ -43,16 +43,8 @@
       "target_lemma": "Raum"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Tafel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schulbank"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lehrerpult"
+      "relation_type": "synonym",
+      "target_lemma": "Klassenzimmer"
     },
     {
       "relation_type": "synonym",

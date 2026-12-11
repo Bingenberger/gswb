@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Anspruch",
-    "Spruch"
+    "sprech"
   ],
   "bild_datei": "beanspruchen.webp",
   "audio_datei": "beanspruchen.mp3",
@@ -69,20 +68,20 @@
       "target_lemma": "anspruchsvoll"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "fordern"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "verlangen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "fordern"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "verlangen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "besitzen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "einfordern"
     }
   ],
   "fehlschreibungen": [

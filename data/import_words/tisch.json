@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Tisch"
+    "tisch"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -62,14 +62,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Tischdecke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stuhl"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schrank"
     },
     {
       "relation_type": "synonym",

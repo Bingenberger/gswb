@@ -38,7 +38,15 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "der Gedanke"
+      "target_lemma": "Gedanke"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "überlegen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "grübeln"
     },
     {
       "relation_type": "synonym",
@@ -47,18 +55,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "grübeln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "verstehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "lösen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "erinnern"
     }
   ],
   "grammatische_formen": {

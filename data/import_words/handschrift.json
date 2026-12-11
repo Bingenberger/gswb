@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Hand",
+    "hand",
     "schreib"
   ],
   "bild_datei": "Handschrift.webp",
@@ -43,16 +43,8 @@
       "target_lemma": "Schrift"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Schreiben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stift"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Schreibweise"
+      "relation_type": "word_family",
+      "target_lemma": "schreiben"
     }
   ],
   "grammatische_formen": {

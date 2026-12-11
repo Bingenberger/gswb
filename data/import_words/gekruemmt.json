@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "krümm"
+    "krumm"
   ],
   "bild_datei": "gekrümmt.webp",
   "audio_datei": "gekrümmt.mp3",
@@ -42,24 +42,20 @@
       "target_lemma": "Krümmung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "krumm"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gebogen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "gebogen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "krumm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gerade"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "gewunden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "rund"
     }
   ],
   "grammatische_formen": {

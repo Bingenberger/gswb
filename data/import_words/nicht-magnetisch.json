@@ -9,7 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Magnet"
+    "magnet"
   ],
   "bild_datei": "nicht magnetisch.webp",
   "audio_datei": "nicht magnetisch.mp3",
@@ -44,14 +44,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Magnet"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "magnetisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kraft"
     },
     {
       "relation_type": "synonym",

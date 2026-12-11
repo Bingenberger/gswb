@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "schluck",
-    "schlucken"
+    "schluck"
   ],
   "bild_datei": "verschlucken.webp",
   "audio_datei": "verschlucken.mp3",
@@ -72,18 +71,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "hinunterschlucken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "essen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "trinken"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "würgen"
     }
   ],
   "fehlschreibungen": [

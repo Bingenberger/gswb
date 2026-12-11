@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "sicht",
-    "sehen"
+    "seh"
   ],
   "bild_datei": "unsichtbar.webp",
   "audio_datei": "unsichtbar.mp3",
@@ -42,16 +41,12 @@
       "target_lemma": "Sicht"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "verborgen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Zauberei"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "dunkel"
+      "relation_type": "synonym",
+      "target_lemma": "verborgen"
     }
   ],
   "grammatische_formen": {

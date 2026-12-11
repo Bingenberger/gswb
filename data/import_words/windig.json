@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Wind"
+    "wind"
   ],
   "bild_datei": "windig.webp",
   "audio_datei": "windig.mp3",
@@ -47,20 +47,12 @@
       "target_lemma": "Windmühle"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "stürmisch"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "regnerisch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "sonnig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bewölkt"
+      "relation_type": "synonym",
+      "target_lemma": "stürmisch"
     }
   ],
   "fehlschreibungen": [

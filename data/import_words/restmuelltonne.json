@@ -10,9 +10,9 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Müll",
-    "Rest",
-    "Tonne"
+    "rest",
+    "müll",
+    "tonne"
   ],
   "bild_datei": "Restmülltonne.webp",
   "audio_datei": "Restmülltonne.mp3",
@@ -42,18 +42,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mülltonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Biotonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wertstofftonne"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Papiertonne"
     }
   ],
   "grammatische_formen": {

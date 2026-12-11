@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Strumpf"
+    "strumpf"
   ],
   "bild_datei": "Strumpf.webp",
   "audio_datei": "Strumpf.mp3",
@@ -43,14 +43,6 @@
     {
       "relation_type": "word_field",
       "target_lemma": "Socke"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schuh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kleidung"
     },
     {
       "relation_type": "synonym",

@@ -68,12 +68,8 @@
       "target_lemma": "eilig"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "hasten"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sich beeilen"
+      "relation_type": "word_field",
+      "target_lemma": "gehen"
     },
     {
       "relation_type": "word_field",
@@ -81,7 +77,15 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "laufen"
+      "target_lemma": "hasten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "hasten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sich beeilen"
     }
   ],
   "fehlschreibungen": [

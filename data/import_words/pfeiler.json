@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Pfeiler"
+    "pfeiler"
   ],
   "bild_datei": "Pfeiler.webp",
   "audio_datei": "Pfeiler.mp3",
@@ -32,10 +32,6 @@
     }
   ],
   "beziehungen": [
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Brücke"
-    },
     {
       "relation_type": "word_field",
       "target_lemma": "Säule"

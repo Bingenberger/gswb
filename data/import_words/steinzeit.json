@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Stein",
-    "Zeit"
+    "stein",
+    "zeit"
   ],
   "bild_datei": "Steinzeit.webp",
   "audio_datei": "Steinzeit.mp3",
@@ -43,15 +43,7 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Höhlenmensch"
-    },
-    {
-      "relation_type": "word_field",
       "target_lemma": "Urzeit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Werkzeug"
     }
   ],
   "grammatische_formen": {

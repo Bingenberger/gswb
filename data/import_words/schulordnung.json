@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Schule",
-    "Ordnung"
+    "schule",
+    "ordn"
   ],
   "bild_datei": "Schulordnung.webp",
   "audio_datei": "Schulordnung.mp3",
@@ -43,11 +43,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Klassenregeln"
+      "target_lemma": "Hausordnung"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Hausordnung"
+      "target_lemma": "Klassenregeln"
     },
     {
       "relation_type": "synonym",

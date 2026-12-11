@@ -10,7 +10,7 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Geduld"
+    "duld"
   ],
   "bild_datei": "geduldig.webp",
   "audio_datei": "geduldig.mp3",
@@ -39,7 +39,19 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "gedulden"
+      "target_lemma": "dulden"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "ruhig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gelassen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "ausdauernd"
     },
     {
       "relation_type": "synonym",
@@ -48,14 +60,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "gelassen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ausdauernd"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "besonnen"
     }
   ],
   "grammatische_formen": {

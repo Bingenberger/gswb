@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Jahr",
+    "jahr",
     "hundert"
   ],
   "fehlschreibungen": [
@@ -65,15 +65,15 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "hundert"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Jahrzehnt"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Jahrtausend"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jahrzehnt"
     },
     {
       "relation_type": "word_field",

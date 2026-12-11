@@ -10,7 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Mann"
+    "mann"
   ],
   "bild_datei": "Mannschaft.webp",
   "audio_datei": "Mannschaft.mp3",
@@ -57,20 +57,12 @@
       "target_lemma": "Mann"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Gruppe"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Team"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spieler"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Trainer"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Turnier"
     }
   ],
   "fehlschreibungen": [

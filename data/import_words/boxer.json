@@ -9,7 +9,7 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Box"
+    "box"
   ],
   "grammatische_formen": {
     "artikel": "der",
@@ -62,19 +62,11 @@
     },
     {
       "relation_type": "word_family",
+      "target_lemma": "Boxkampf"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Boxhandschuh"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Ring"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kampfsport"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Handschuh"
     }
   ],
   "bild_datei": "Boxer.webp",

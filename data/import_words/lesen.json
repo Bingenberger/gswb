@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "les",
-    "lese"
+    "les"
   ],
   "bild_datei": "lesen.webp",
   "audio_datei": "lesen.mp3",
@@ -39,27 +38,23 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Lektüre"
-    },
-    {
-      "relation_type": "word_family",
       "target_lemma": "vorlesen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_family",
+      "target_lemma": "Lesung"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "schmökern"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Buch"
+      "target_lemma": "blättern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Bibliothek"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schreiben"
+      "relation_type": "synonym",
+      "target_lemma": "schmökern"
     }
   ],
   "grammatische_formen": {

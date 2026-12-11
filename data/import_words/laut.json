@@ -33,24 +33,20 @@
   ],
   "beziehungen": [
     {
+      "relation_type": "word_family",
+      "target_lemma": "Lautsprecher"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Lautstärke"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "lautlos"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "lautstark"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "grell"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lärm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geräusch"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "leise"
     }
   ],
   "grammatische_formen": {

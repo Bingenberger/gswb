@@ -11,9 +11,9 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Elektro",
-    "fahren",
-    "Rad"
+    "elektr",
+    "fahr",
+    "rad"
   ],
   "bild_datei": "Elektrofahrrad.webp",
   "audio_datei": "Elektrofahrrad.mp3",
@@ -42,19 +42,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "Elektromotor"
+      "target_lemma": "fahren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Fahrrad"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Roller"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Motorrad"
+      "relation_type": "word_family",
+      "target_lemma": "elektrisch"
     },
     {
       "relation_type": "synonym",

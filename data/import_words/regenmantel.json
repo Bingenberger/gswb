@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Regen",
-    "Mantel"
+    "regen",
+    "mantel"
   ],
   "bild_datei": "Regenmantel.webp",
   "audio_datei": "Regenmantel.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Mantel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regenschirm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gummistiefel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Jacke"
     },
     {
       "relation_type": "synonym",

@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "schütz"
+    "schutz"
   ],
   "bild_datei": "Schutz.webp",
   "audio_datei": "Schutz.mp3",
@@ -41,19 +41,11 @@
       "target_lemma": "Schutzhelm"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Sicherheit"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Helm"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gefahr"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Sicherheit"
     }
   ],

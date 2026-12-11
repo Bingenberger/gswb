@@ -69,24 +69,20 @@
       "target_lemma": "Vorführung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "zeigen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "demonstrieren"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "präsentieren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "auftreten"
+      "relation_type": "synonym",
+      "target_lemma": "zeigen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "erklären"
+      "relation_type": "synonym",
+      "target_lemma": "demonstrieren"
     }
   ],
   "fehlschreibungen": [

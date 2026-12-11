@@ -9,8 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Zeug",
-    "Zeuge"
+    "zeug"
   ],
   "bild_datei": "zeugen.webp",
   "audio_datei": "zeugen.mp3",
@@ -46,14 +45,6 @@
       "target_lemma": "Zeugnis"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "beweisen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "belegen"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "aussagen"
     },
@@ -62,8 +53,8 @@
       "target_lemma": "berichten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "beobachten"
+      "relation_type": "synonym",
+      "target_lemma": "aussagen"
     }
   ],
   "grammatische_formen": {

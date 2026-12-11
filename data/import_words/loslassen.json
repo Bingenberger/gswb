@@ -10,8 +10,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "lassen",
-    "los"
+    "lass"
   ],
   "bild_datei": "loslassen.webp",
   "audio_datei": "loslassen.mp3",
@@ -39,28 +38,8 @@
       "target_lemma": "lassen"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "loslösen"
-    },
-    {
       "relation_type": "synonym",
       "target_lemma": "freigeben"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "loslösen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "festhalten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "greifen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "werfen"
     }
   ],
   "grammatische_formen": {

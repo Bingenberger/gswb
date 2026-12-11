@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "beugen",
-    "Beugung"
+    "beug"
   ],
   "bild_datei": "vorbeugen.webp",
   "audio_datei": "vorbeugen.mp3",
@@ -42,24 +41,16 @@
       "target_lemma": "Beugung"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "verhindern"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "verhindern"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "schützen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gesundheit"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Schutz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Sicherheit"
     }
   ],
   "grammatische_formen": {

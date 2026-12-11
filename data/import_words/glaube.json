@@ -45,24 +45,16 @@
       "target_lemma": "Unglaube"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Überzeugung"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Vertrauen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Religion"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Hoffnung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Gebet"
+      "relation_type": "synonym",
+      "target_lemma": "Überzeugung"
     }
   ],
   "grammatische_formen": {

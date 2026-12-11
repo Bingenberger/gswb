@@ -10,7 +10,7 @@
   ],
   "wortfamilie_basen": [
     "krank",
-    "Haus"
+    "haus"
   ],
   "bild_datei": "Krankenhaus.webp",
   "audio_datei": "Krankenhaus.mp3",
@@ -40,14 +40,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Haus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenwagen"
     },
     {
       "relation_type": "synonym",

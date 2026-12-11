@@ -11,8 +11,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Kasse",
-    "kassier"
+    "kasse"
   ],
   "bild_datei": "Kassierer.webp",
   "audio_datei": "Kassierer.mp3",
@@ -65,18 +64,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Kassiererin"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Supermarkt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Geld"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Verkäufer"
     }
   ],
   "fehlschreibungen": [

@@ -10,8 +10,8 @@
     "Merkwort mit X"
   ],
   "wortfamilie_basen": [
-    "Wüste",
-    "Fuchs"
+    "wüste",
+    "fuchs"
   ],
   "bild_datei": "Wüstenfuchs.webp",
   "audio_datei": "Wüstenfuchs.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wüste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fennek"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wüste"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Tier"
     }
   ],
   "fehlschreibungen": [

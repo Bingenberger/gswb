@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Staub",
-    "saugen"
+    "staub",
+    "saug"
   ],
   "bild_datei": "Staubsauger.webp",
   "audio_datei": "Staubsauger.mp3",
@@ -60,14 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "saugen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Besen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wischmopp"
     },
     {
       "relation_type": "synonym",

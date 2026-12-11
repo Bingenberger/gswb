@@ -10,8 +10,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "blick",
-    "blicken"
+    "blick"
   ],
   "bild_datei": "Anblick.webp",
   "audio_datei": "Anblick.mp3",
@@ -43,24 +42,16 @@
       "target_lemma": "Blick"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Aussicht"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Anschau"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Aussicht"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Szene"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Bild"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Aussicht"
     }
   ],
   "grammatische_formen": {

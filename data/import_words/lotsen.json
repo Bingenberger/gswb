@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Lots"
+    "lotse"
   ],
   "bild_datei": "lotsen.webp",
   "audio_datei": "lotsen.mp3",
@@ -41,14 +41,6 @@
       "target_lemma": "Lotsin"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "führen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "leiten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "navigieren"
     },
@@ -59,6 +51,14 @@
     {
       "relation_type": "word_field",
       "target_lemma": "begleiten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "führen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "leiten"
     }
   ],
   "grammatische_formen": {

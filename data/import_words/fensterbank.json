@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Fenster",
-    "Bank"
+    "fenster",
+    "bank"
   ],
   "bild_datei": "Fensterbank.webp",
   "audio_datei": "Fensterbank.mp3",
@@ -42,16 +42,8 @@
       "target_lemma": "Bank"
     },
     {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Fensterbrett"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fensterrahmen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fensterläden"
     }
   ],
   "grammatische_formen": {

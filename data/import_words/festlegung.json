@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "legen",
-    "fest"
+    "fest",
+    "leg"
   ],
   "bild_datei": "Festlegung.webp",
   "audio_datei": "Festlegung.mp3",
@@ -42,20 +42,20 @@
       "target_lemma": "festlegen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Entscheidung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Bestimmung"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "Regel"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "Vereinbarung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Entscheidung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Bestimmung"
     }
   ],
   "grammatische_formen": {

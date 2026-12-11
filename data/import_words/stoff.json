@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Stoff"
+    "stoff"
   ],
   "bild_datei": "Stoff.webp",
   "audio_datei": "Stoff.mp3",
@@ -45,24 +45,16 @@
       "target_lemma": "Kunststoff"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Material"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Material"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Gewebe"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wolle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nadel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kleidung"
     }
   ],
   "grammatische_formen": {

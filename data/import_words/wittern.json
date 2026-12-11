@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Witter"
+    "witter"
   ],
   "grammatische_formen": {
     "infinitiv": "wittern",
@@ -73,24 +73,20 @@
       "target_lemma": "gewittert"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "riechen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "schnüffeln"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "spüren"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "jagen"
+      "relation_type": "synonym",
+      "target_lemma": "riechen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Nase"
+      "relation_type": "synonym",
+      "target_lemma": "schnüffeln"
     }
   ]
 }

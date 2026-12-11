@@ -45,24 +45,12 @@
       "target_lemma": "abstellen"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
+      "target_lemma": "legen"
+    },
+    {
+      "relation_type": "word_field",
       "target_lemma": "setzen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "legen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "räumen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "legen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "ordnen"
     }
   ],
   "grammatische_formen": {

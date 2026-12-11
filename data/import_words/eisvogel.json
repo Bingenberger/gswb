@@ -10,8 +10,8 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "Vogel",
-    "Eis"
+    "eis",
+    "vogel"
   ],
   "bild_datei": "Eisvogel.webp",
   "audio_datei": "Eisvogel.mp3",
@@ -36,19 +36,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "Eis"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Vogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bach"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wasservogel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Fisch"
     }
   ],
   "grammatische_formen": {

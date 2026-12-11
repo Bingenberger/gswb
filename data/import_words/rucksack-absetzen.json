@@ -10,8 +10,9 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Sack",
-    "setzen"
+    "ruck",
+    "sack",
+    "setz"
   ],
   "bild_datei": "Rucksack absetzen.webp",
   "audio_datei": "Rucksack absetzen.mp3",
@@ -45,18 +46,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Rucksack hinlegen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Rucksack anziehen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Pause machen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "wandern"
     }
   ],
   "grammatische_formen": {

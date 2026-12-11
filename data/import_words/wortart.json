@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Wort",
-    "Art"
+    "wort",
+    "art"
   ],
   "bild_datei": "Wortart.webp",
   "audio_datei": "Wortart.mp3",
@@ -59,18 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Art"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Nomen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Verb"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Adjektiv"
     }
   ],
   "fehlschreibungen": [

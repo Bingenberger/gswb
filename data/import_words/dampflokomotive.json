@@ -10,8 +10,8 @@
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "Dampf",
-    "Lokomotive"
+    "dampf",
+    "lokomotive"
   ],
   "bild_datei": "Dampflokomotive.webp",
   "audio_datei": "Dampflokomotive.mp3",
@@ -60,18 +60,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Lokomotive"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Eisenbahn"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Zug"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bahnhof"
     }
   ],
   "fehlschreibungen": [

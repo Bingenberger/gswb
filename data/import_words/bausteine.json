@@ -9,8 +9,8 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "Bau",
-    "Stein"
+    "bau",
+    "stein"
   ],
   "bild_datei": "Bausteine.webp",
   "audio_datei": "Bausteine.mp3",
@@ -59,14 +59,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Stein"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Lego"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Spielzeug"
     },
     {
       "relation_type": "synonym",

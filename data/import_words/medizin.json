@@ -9,7 +9,7 @@
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
-    "Medizin"
+    "medizin"
   ],
   "bild_datei": "Medizin.webp",
   "audio_datei": "Medizin.mp3",
@@ -46,19 +46,11 @@
     },
     {
       "relation_type": "synonym",
+      "target_lemma": "Medikament"
+    },
+    {
+      "relation_type": "synonym",
       "target_lemma": "Heilmittel"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Arzt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Krankenhaus"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Apotheke"
     }
   ],
   "grammatische_formen": {

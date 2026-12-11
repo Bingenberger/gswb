@@ -48,8 +48,12 @@
       "target_lemma": "Fröhlichkeit"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "froh"
+      "relation_type": "word_field",
+      "target_lemma": "lustig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "heiter"
     },
     {
       "relation_type": "synonym",
@@ -58,14 +62,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "heiter"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "traurig"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "aufgeregt"
     }
   ],
   "fehlschreibungen": [

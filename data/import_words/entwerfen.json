@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "werfen",
-    "Entwurf"
+    "werf"
   ],
   "bild_datei": "entwerfen.webp",
   "audio_datei": "entwerfen.mp3",
@@ -42,24 +41,24 @@
       "target_lemma": "werfen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "planen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "skizzieren"
+      "relation_type": "word_field",
+      "target_lemma": "zeichnen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "zeichnen"
+      "target_lemma": "planen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "gestalten"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "bauen"
+      "relation_type": "synonym",
+      "target_lemma": "planen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "skizzieren"
     }
   ],
   "grammatische_formen": {

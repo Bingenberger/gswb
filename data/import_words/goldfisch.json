@@ -10,8 +10,8 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Fisch",
-    "Gold"
+    "gold",
+    "fisch"
   ],
   "bild_datei": "Goldfisch.webp",
   "audio_datei": "Goldfisch.mp3",
@@ -41,18 +41,6 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Gold"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Aquarium"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Teich"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Haustier"
     }
   ],
   "grammatische_formen": {

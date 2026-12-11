@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "gehen",
-    "auf"
+    "geh"
   ],
   "bild_datei": "hinaufgehen.webp",
   "audio_datei": "hinaufgehen.mp3",
@@ -69,24 +68,20 @@
       "target_lemma": "hinuntergehen"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "hochgehen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "hinaufsteigen"
+      "relation_type": "word_field",
+      "target_lemma": "steigen"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "klettern"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "steigen"
+      "relation_type": "synonym",
+      "target_lemma": "hochgehen"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "aufsteigen"
+      "relation_type": "synonym",
+      "target_lemma": "hinaufsteigen"
     }
   ],
   "fehlschreibungen": [

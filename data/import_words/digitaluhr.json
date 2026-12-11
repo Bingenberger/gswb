@@ -11,7 +11,7 @@
   ],
   "wortfamilie_basen": [
     "digital",
-    "Uhr"
+    "uhr"
   ],
   "bild_datei": "Digitaluhr.webp",
   "audio_datei": "Digitaluhr.mp3",
@@ -36,19 +36,11 @@
   "beziehungen": [
     {
       "relation_type": "word_family",
+      "target_lemma": "digital"
+    },
+    {
+      "relation_type": "word_family",
       "target_lemma": "Uhr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Analoguhr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Armbanduhr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wecker"
     }
   ],
   "grammatische_formen": {

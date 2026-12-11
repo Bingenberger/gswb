@@ -12,7 +12,7 @@
   ],
   "wortfamilie_basen": [
     "lieb",
-    "haben"
+    "hab"
   ],
   "bild_datei": "liebhaben.webp",
   "audio_datei": "liebhaben.mp3",
@@ -71,20 +71,20 @@
       "target_lemma": "Liebe"
     },
     {
+      "relation_type": "word_family",
+      "target_lemma": "haben"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "mögen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "mögen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "gernhaben"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "kuscheln"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "umarmen"
     }
   ],
   "fehlschreibungen": [

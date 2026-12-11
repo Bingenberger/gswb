@@ -68,24 +68,16 @@
       "target_lemma": "Wunschzettel"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "begehren"
+      "relation_type": "word_field",
+      "target_lemma": "wollen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "hoffen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "hoffen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "träumen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "bitten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "schenken"
     }
   ],
   "fehlschreibungen": [

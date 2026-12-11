@@ -33,12 +33,12 @@
   ],
   "beziehungen": [
     {
-      "relation_type": "word_family",
-      "target_lemma": "Rausch"
+      "relation_type": "word_field",
+      "target_lemma": "plätschern"
     },
     {
-      "relation_type": "word_family",
-      "target_lemma": "rauschend"
+      "relation_type": "word_field",
+      "target_lemma": "brausen"
     },
     {
       "relation_type": "synonym",
@@ -47,18 +47,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "brausen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "plätschern"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Wind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Bach"
     }
   ],
   "grammatische_formen": {

@@ -68,10 +68,6 @@
       "target_lemma": "Küche"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "zubereiten"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "backen"
     },
@@ -81,7 +77,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Rezept"
+      "target_lemma": "zubereiten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "zubereiten"
     }
   ],
   "fehlschreibungen": [

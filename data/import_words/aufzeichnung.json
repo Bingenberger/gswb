@@ -9,8 +9,7 @@
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
-    "zeichen",
-    "zeichnen"
+    "zeichn"
   ],
   "bild_datei": "Aufzeichnung.webp",
   "audio_datei": "Aufzeichnung.mp3",
@@ -67,18 +66,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Notiz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Video"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kamera"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Mikrofon"
     }
   ],
   "fehlschreibungen": [

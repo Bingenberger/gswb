@@ -45,24 +45,20 @@
       "target_lemma": "Ortsname"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "Platz"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Stelle"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "Platz"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "Stelle"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Dorf"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Stadt"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Adresse"
     }
   ],
   "grammatische_formen": {

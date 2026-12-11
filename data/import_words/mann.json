@@ -28,7 +28,7 @@
     }
   },
   "wortfamilie_basen": [
-    "Mann"
+    "mann"
   ],
   "fehlschreibungen": [
     "Mahn",
@@ -67,18 +67,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Herr"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Frau"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kind"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Familie"
     }
   ]
 }

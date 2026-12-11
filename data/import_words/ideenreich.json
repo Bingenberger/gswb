@@ -10,7 +10,7 @@
     "Merkwort mit doppeltem Vokal"
   ],
   "wortfamilie_basen": [
-    "Idee",
+    "idee",
     "reich"
   ],
   "bild_datei": "ideenreich.webp",
@@ -43,20 +43,20 @@
       "target_lemma": "reich"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "einfallsreich"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "kreativ"
-    },
-    {
       "relation_type": "word_field",
       "target_lemma": "fantasievoll"
     },
     {
       "relation_type": "word_field",
       "target_lemma": "erfinderisch"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "einfallsreich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "kreativ"
     }
   ],
   "grammatische_formen": {

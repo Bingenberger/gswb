@@ -38,15 +38,11 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "die Wäsche"
+      "target_lemma": "Wäsche"
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "der Waschraum"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "sich reinigen"
+      "target_lemma": "Waschraum"
     },
     {
       "relation_type": "word_field",
@@ -54,11 +50,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "die Seife"
+      "target_lemma": "baden"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "das Handtuch"
+      "relation_type": "synonym",
+      "target_lemma": "sich reinigen"
     }
   ],
   "grammatische_formen": {

@@ -57,22 +57,14 @@
     },
     {
       "relation_type": "word_family",
-      "target_lemma": "eigentlich"
+      "target_lemma": "Eigentum"
     },
     {
-      "relation_type": "synonym",
+      "relation_type": "word_field",
       "target_lemma": "Merkmal"
     },
     {
-      "relation_type": "word_field",
-      "target_lemma": "Beschreibung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Charakter"
-    },
-    {
-      "relation_type": "word_field",
+      "relation_type": "synonym",
       "target_lemma": "Merkmal"
     }
   ],

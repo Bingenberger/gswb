@@ -10,9 +10,9 @@
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
-    "Ofen",
-    "Hand",
-    "Schuh"
+    "ofen",
+    "hand",
+    "schuh"
   ],
   "bild_datei": "Ofenhandschuh.webp",
   "audio_datei": "Ofenhandschuh.mp3",
@@ -50,18 +50,6 @@
     {
       "relation_type": "synonym",
       "target_lemma": "Topflappen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Backofen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Kochen"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Küche"
     }
   ],
   "grammatische_formen": {

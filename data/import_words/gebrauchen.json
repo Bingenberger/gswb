@@ -41,20 +41,24 @@
       "target_lemma": "Gebrauch"
     },
     {
+      "relation_type": "word_field",
+      "target_lemma": "benutzen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "verwenden"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "nutzen"
+    },
+    {
       "relation_type": "synonym",
       "target_lemma": "benutzen"
     },
     {
       "relation_type": "synonym",
       "target_lemma": "verwenden"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "arbeiten"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "anfassen"
     }
   ],
   "grammatische_formen": {

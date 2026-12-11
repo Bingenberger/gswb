@@ -9,7 +9,7 @@
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
-    "Wetter"
+    "wetter"
   ],
   "grammatische_formen": {
     "artikel": "das",
@@ -48,19 +48,11 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Blitz"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Donner"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Regen"
-    },
-    {
-      "relation_type": "synonym",
       "target_lemma": "Unwetter"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Sturm"
     }
   ],
   "uebersetzungen": [
