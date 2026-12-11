@@ -64,6 +64,7 @@ CHECK_DESCRIPTIONS = {
     "umschrift_statt_umlaut": "Text enthaelt ae/oe/ue/ss-Umschrift eines Wortes mit Umlaut/ß",
     # Kategorien (Heuristik)
     "kat_kuerze_fehlt": "Doppelkonsonant/ck/tz im Wort, aber kein 'Wort mit Kürzezeichen'",
+    "kat_kuerze_nur_bausteingrenze": "'Wort mit Kürzezeichen', aber der Doppelkonsonant entsteht nur an einer Vorsilbengrenze (ab|biegen) → Bausteinwort",
     "kat_kuerze_ohne_grund": "'Wort mit Kürzezeichen' ohne Doppelkonsonant/ck/tz",
     "kat_ie_fehlt": "ie im Wort, aber kein 'Merkwort mit ie'",
     "kat_ie_ohne_grund": "'Merkwort mit ie' ohne ie",
@@ -112,6 +113,42 @@ def split_compound_parts(payload):
     """Grobe Annaeherung an die Wortbausteine ueber die Silben."""
     silben = str(payload.get("silben", ""))
     return [s for s in re.split(r"[-·|\s]+", silben) if s]
+
+
+# Vorsilben, an deren Grenze ein doppelter Buchstabe nur durch Zusammensetzung entsteht
+# (ab|biegen, an|nehmen, ver|raten, mit|teilen). Das ist kein Kuerzezeichen.
+BOUNDARY_PREFIXES = ["ab", "an", "auf", "aus", "um", "mit", "ver", "er", "zer", "her", "vor", "ent", "un", "in", "dar", "über", "unter"]
+
+
+def kuerze_candidates(word):
+    """Doppelkonsonanten/ck/tz, die nicht nur an einer Vorsilbengrenze entstehen.
+
+    Zusammensetzungen wie Fahr|rad erkennt diese Heuristik nicht sicher; sie
+    werden in der inhaltlichen Pruefung behandelt.
+    """
+    found = []
+    for m in DOUBLE_CONS.finditer(word):
+        seq, pos = m.group(0), m.start()
+        left, right = word[: pos + 1], word[pos + 1 :]
+        if seq == "ck":
+            found.append(seq)
+            continue
+        boundary = left in BOUNDARY_PREFIXES or is_compound_boundary(left, right)
+        if not boundary:
+            found.append(seq)
+    return found
+
+
+KNOWN_WORDS = set()
+
+
+def is_compound_boundary(left, right):
+    """True, wenn links ein bekanntes Wort/Stamm endet und rechts ein bekanntes Wort beginnt (Fahr|rad)."""
+    if len(left) < 3 or len(right) < 3:
+        return False
+    left_known = left in KNOWN_WORDS or (left + "en") in KNOWN_WORDS or (left + "n") in KNOWN_WORDS
+    right_known = any(right.startswith(w) for w in KNOWN_WORDS if len(w) >= 3 and right[:3] == w[:3])
+    return left_known and right_known
 
 
 def has_dehnungs_h(word):
@@ -231,10 +268,14 @@ def audit_file(path, payload):
 
     # --- Kategorien (Heuristik) ---
     word = low.replace(" ", "")
-    if DOUBLE_CONS.search(word) and "Wort mit Kürzezeichen" not in catset:
-        add("kat_kuerze_fehlt", DOUBLE_CONS.search(word).group(0))
-    if "Wort mit Kürzezeichen" in catset and not DOUBLE_CONS.search(word):
-        add("kat_kuerze_ohne_grund")
+    internal_doubles = kuerze_candidates(word)
+    if internal_doubles and "Wort mit Kürzezeichen" not in catset:
+        add("kat_kuerze_fehlt", ", ".join(internal_doubles))
+    if "Wort mit Kürzezeichen" in catset and not internal_doubles:
+        if DOUBLE_CONS.search(word):
+            add("kat_kuerze_nur_bausteingrenze", DOUBLE_CONS.search(word).group(0))
+        else:
+            add("kat_kuerze_ohne_grund")
 
     simple = [
         ("ie", "ie", "Merkwort mit ie", "kat_ie"),
@@ -326,6 +367,9 @@ def main():
     args = parser.parse_args()
 
     entries = load_all(Path(args.import_dir))
+    for _, payload, error in entries:
+        if not error:
+            KNOWN_WORDS.add(str(payload.get("lemma", "")).lower().replace(" ", ""))
     results = defaultdict(list)
     lemma_index = defaultdict(list)
     for path, payload, error in entries:
