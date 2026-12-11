@@ -48,11 +48,34 @@ def categories():
     return render_template("categories.html", categories=all_categories)
 
 
+GRADE_LEVELS = ("1/2", "3/4")
+
+
+def _grade_arg():
+    value = request.args.get("stufe", "").strip()
+    return value if value in GRADE_LEVELS else None
+
+
 @bp.route("/category/<category>")
 def category_words(category):
     repository = current_app.extensions["word_repository"]
-    words = repository.get_words_by_spelling_category(category)
-    return render_template("category_words.html", category=category, words=words)
+    grade_level = _grade_arg()
+    words = repository.get_words_by_spelling_category(category, grade_level=grade_level)
+    return render_template(
+        "category_words.html", category=category, words=words, grade_level=grade_level, grade_levels=GRADE_LEVELS
+    )
+
+
+@bp.route("/grundwortschatz")
+def basic_vocabulary():
+    repository = current_app.extensions["word_repository"]
+    grade_level = _grade_arg()
+    entries = repository.get_basic_vocabulary_words()
+    if grade_level:
+        entries = [e for e in entries if e["grade_level"] == grade_level]
+    return render_template(
+        "basic_vocabulary.html", entries=entries, grade_level=grade_level, grade_levels=GRADE_LEVELS
+    )
 
 
 @bp.route("/writing-check", methods=["GET", "POST"])
@@ -213,7 +236,7 @@ def _flag(name):
 
 @bp.route("/api/words")
 def api_words():
-    """Word lists for reading tools, e.g. /api/words?kategorie=Mitsprechwort&silben=2&mit_bild=1"""
+    """Word lists for reading tools, e.g. /api/words?kategorie=Mitsprechwort&silben=2&mit_bild=1&klassenstufe=1/2&grundwortschatz=1"""
     syllables = _int_arg("silben", 1, 12)
     result = current_app.extensions["word_list_service"].find(
         categories=[c.strip() for value in request.args.getlist("kategorie") for c in value.split(",") if c.strip()],
@@ -225,6 +248,8 @@ def api_words():
         max_length=_int_arg("max_laenge", 1, 40),
         with_image=_flag("mit_bild"),
         with_audio=_flag("mit_ton"),
+        grade_level=request.args.get("klassenstufe", "").strip() or None,
+        basic_vocabulary=_flag("grundwortschatz"),
         limit=_int_arg("anzahl", 1, 200) or 20,
         shuffle=_flag("zufall"),
     )
@@ -320,6 +345,8 @@ def _public_word_payload(word):
         "example_sentence": word.get("example_sentence"),
         "spelling_strategy": word.get("spelling_strategy"),
         "spelling_categories": word.get("spelling_categories", []),
+        "grade_level": word.get("grade_level"),
+        "basic_vocabulary_forms": word.get("basic_vocabulary_forms", []),
         "translations": word.get("translations", []),
         "relations": word.get("relations", []),
         "relations_grouped": group_relations(word.get("relations", [])),

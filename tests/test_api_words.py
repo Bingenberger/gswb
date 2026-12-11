@@ -39,6 +39,9 @@ class ApiWordsTest(unittest.TestCase):
                 (images / f"{lemma}.webp").write_bytes(b"x")
             if has_audio:
                 (audio / f"{lemma}.mp3").write_bytes(b"x")
+        connection.execute("UPDATE words SET grade_level = '3/4'")
+        connection.execute("UPDATE words SET grade_level = '1/2' WHERE lemma IN ('Lama', 'Auge')")
+        connection.execute("UPDATE words SET basic_vocabulary = 'Auge' WHERE lemma = 'Auge'")
         connection.commit()
         connection.close()
         app = create_app({
@@ -72,9 +75,14 @@ class ApiWordsTest(unittest.TestCase):
         self.assertEqual(data["words"][0], {
             "lemma": "Lama", "syllables": ["La", "ma"], "part_of_speech": "Nomen",
             "spelling_categories": ["Mitsprechwort"], "image": "/static/images/Lama.webp", "audio": "/static/audio/Lama.mp3",
+            "grade_level": "1/2", "basic_vocabulary": False,
         })
         self.assertEqual(response.headers["Access-Control-Allow-Origin"], "*")
         self.assertEqual(self.client.get("/api/words?buchstaben=mam").get_json()["words"][0]["image"], None)
+
+    def test_grade_level_and_basic_vocabulary_filters(self):
+        self.assertEqual(self.lemmas("?klassenstufe=1/2"), ["Auge", "Lama"])
+        self.assertEqual(self.lemmas("?grundwortschatz=1"), ["Auge"])
 
     def test_invalid_numbers_are_ignored_and_limited(self):
         self.assertEqual(len(self.lemmas("?silben=abc&anzahl=99999")), 5)

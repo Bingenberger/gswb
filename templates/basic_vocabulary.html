@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Grundwortschatz NRW | Grundschul-Wörterbuch{% endblock %}
+
+{% block content %}
+<article class="word-page">
+    <section class="card detail-card card-accent">
+        <div class="section-heading">
+            <img class="section-icon" src="{{ url_for('static', filename='vendor/phosphor/book-open-text.svg') }}" alt="">
+            <h1 style="font-size: 1.6rem;">Grundwortschatz NRW</h1>
+        </div>
+        <p class="muted-hint">
+            Diese Wörter gehören zum verbindlichen Rechtschreibwortschatz für die Grundschule in Nordrhein-Westfalen
+            (533 Wörter, Klasse 1–4). Die Klassenstufe ist eine Empfehlung dieses Wörterbuchs, keine Vorgabe des Landes.
+            Bei Formen wie „fährt“ oder „ist“ führt der Link zur Grundform.
+        </p>
+        <nav class="level-filter" aria-label="Nach Klassenstufe filtern">
+            <a class="level-pill level-pill-small {% if not grade_level %}is-active{% endif %}" href="{{ url_for('main.basic_vocabulary') }}">Alle</a>
+            {% for level in grade_levels %}
+            <a class="level-pill level-pill-small {% if grade_level == level %}is-active{% endif %}" href="{{ url_for('main.basic_vocabulary', stufe=level) }}">Klasse {{ level }}</a>
+            {% endfor %}
+        </nav>
+        <p class="muted-hint">{{ entries | length }} Wörter im Wörterbuch</p>
+        {% if entries %}
+        <ul class="category-words-list">
+            {% for entry in entries %}
+            {% set pos = part_of_speech_meta.get(entry.part_of_speech, {"label": entry.part_of_speech, "class_name": "is-generic"}) %}
+            <li class="category-words-item">
+                <a class="category-words-link" href="{{ url_for('main.word_page', lemma=entry.lemma) }}">{{ entry.form }}</a>
+                {% if entry.form != entry.lemma %}<span class="muted">→ {{ entry.lemma }}</span>{% endif %}
+                <span class="pos-pill {{ pos.class_name }} pos-pill-small">{{ pos.label }}</span>
+            </li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <p class="muted">Keine Wörter gefunden.</p>
+        {% endif %}
+    </section>
+</article>
+{% endblock %}

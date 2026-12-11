@@ -251,3 +251,24 @@ Die Liste aller Änderungen steht in `wortfamilien_wortfelder_aenderungen.csv`.
 - Formen, deren Grundform sich mit einem Nomen die Schreibung teilt: fester (fest/Fest), geladen (laden/Laden). Das Wörterbuch kennt pro Schreibung nur einen Eintrag.
 
 **Suche:** Damit Kinder trotzdem fündig werden, sucht die Suche jetzt auch in den Beugungsformen aller Wörter. Gibt man *Räder*, *ist*, *lief*, *versteckt* oder *am größten* ein, landet man direkt bei *Rad*, *sein*, *laufen*, *verstecken* bzw. *groß*. In der Vorschlagsliste sind solche Treffer mit „Grundform“ markiert.
+
+## Klassenstufe und Grundwortschatz NRW (11.12.2026)
+
+**Grundwortschatz NRW:** Grundlage ist die amtliche Wortliste von QUA-LiS NRW (`wortliste-grundwortschatz-nrw.xlsx`, 533 Wörter, Klasse 1–4).
+- Jeder Eintrag bekommt im neuen Feld `grundwortschatz_nrw` die Schreibungen der Liste, die er abdeckt.
+- Die Liste enthält bewusst auch gebeugte Formen als Merkwörter. Diese stehen bei der Grundform: sein ← bin, bist, ist, sind; fahren ← fährt.
+- 476 Schreibungen sind 445 Einträgen zugeordnet.
+- **57 Wörter der Liste fehlen im Wörterbuch** und stehen in `data/grundwortschatz_nrw_fehlend.txt`. Darunter sind häufige Funktionswörter (aber, nicht, für, nach, warum, wer, mein, dein, kein). Gleich geschriebene Wörter wurden bewusst nicht zugeordnet: kriegen (≠ Krieg), wachen (≠ Wache), weg (≠ Weg), gefallen (≠ fallen).
+
+**Klassenstufe:** Die NRW-Liste ordnet keine Klassenstufen zu. Das neue Feld `klassenstufe` („1/2“ oder „3/4“) ist eine Einschätzung des Wörterbuchs:
+- Maßstab: Ab wann gehört das Wort typischerweise zum aktiven Wortschatz?
+  - 1/2: Lebenswelt jüngerer Kinder, häufige Funktionswörter, konkrete Alltagswörter.
+  - 3/4: Sachunterrichts-Fachwörter, abstrakte Begriffe, Fremdwörter.
+- Ergebnis: 1.970 Wörter (35 %) Klasse 1/2, 3.736 Wörter Klasse 3/4.
+- Die Werte lassen sich im Redaktionsbereich pro Wort ändern.
+
+**Anzeige:**
+- Wortseite: Markierungen „Klasse 1/2“ und „Grundwortschatz“.
+- Neue Seite `/grundwortschatz` mit Filter nach Klassenstufe.
+- Kategorieseiten: Filter nach Klassenstufe.
+- API `/api/words`: neue Filter `klassenstufe=1/2` und `grundwortschatz=1`.

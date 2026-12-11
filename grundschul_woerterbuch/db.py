@@ -127,6 +127,9 @@ def init_db(database_path):
         ensure_column(connection, "verb_forms", "praeteritum_wir", "TEXT")
         ensure_column(connection, "verb_forms", "praeteritum_ihr", "TEXT")
         ensure_column(connection, "verb_forms", "praeteritum_sie", "TEXT")
+        # Klassenstufe ("1/2" oder "3/4") und Schreibungen des Grundwortschatzes NRW ("|"-getrennt)
+        ensure_column(connection, "words", "grade_level", "TEXT")
+        ensure_column(connection, "words", "basic_vocabulary", "TEXT")
         connection.execute("PRAGMA user_version = 1")
 
 

@@ -56,6 +56,7 @@ docker pull ghcr.io/bingenberger/gswb:0.1.0 && docker tag ghcr.io/bingenberger/g
 - **Grammatik** – Deklination (Nomen), Konjugation (Verb), Steigerung (Adjektiv)
 - **Übersetzungen** in Englisch, Französisch, Türkisch und Arabisch
 - **Rechtschreibkategorien** durchsuchbar – alle Wörter einer Kategorie auf einen Blick
+- **Grundwortschatz NRW und Klassenstufe** – Markierung der 533 Wörter der amtlichen NRW-Liste, Klassenstufe 1/2 oder 3/4 je Wort, Übersichtsseite `/grundwortschatz`, Filter auf Kategorieseiten und in `/api/words`
 - **Wort des Tages** auf der Startseite
 - **Schreibproben-Analyse** – Foto hochladen, Fehler markieren lassen (Gemini Vision)
 - **Suchfeld im Header** auf allen Wortseiten

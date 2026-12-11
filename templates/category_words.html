@@ -14,6 +14,12 @@
             &nbsp;·&nbsp;
             {{ words | length }} Wörter
         </p>
+        <nav class="level-filter" aria-label="Nach Klassenstufe filtern">
+            <a class="level-pill level-pill-small {% if not grade_level %}is-active{% endif %}" href="{{ url_for('main.category_words', category=category) }}">Alle</a>
+            {% for level in grade_levels %}
+            <a class="level-pill level-pill-small {% if grade_level == level %}is-active{% endif %}" href="{{ url_for('main.category_words', category=category, stufe=level) }}">Klasse {{ level }}</a>
+            {% endfor %}
+        </nav>
         {% if words %}
         <ul class="category-words-list">
             {% for word in words %}
@@ -21,6 +27,7 @@
             <li class="category-words-item">
                 <a class="category-words-link" href="{{ url_for('main.word_page', lemma=word.lemma) }}">{{ word.lemma }}</a>
                 <span class="pos-pill {{ pos.class_name }} pos-pill-small">{{ pos.label }}</span>
+                {% if word.basic_vocabulary %}<span class="level-pill is-basic level-pill-small" title="Grundwortschatz NRW">GWS</span>{% endif %}
             </li>
             {% endfor %}
         </ul>

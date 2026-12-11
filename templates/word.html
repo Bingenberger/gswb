@@ -21,6 +21,13 @@
             </div>
             <div class="word-meta-row">
                 <span class="pos-pill {{ pos.class_name }}">{{ pos.label }}</span>
+                {% if word.grade_level %}
+                <span class="level-pill" title="Ab dieser Klassenstufe gehört das Wort meist zum Wortschatz">Klasse {{ word.grade_level }}</span>
+                {% endif %}
+                {% if word.basic_vocabulary_forms %}
+                <a class="level-pill is-basic" href="{{ url_for('main.basic_vocabulary') }}"
+                   title="Gehört zum verbindlichen Grundwortschatz NRW">Grundwortschatz{% if word.basic_vocabulary_forms != [word.lemma] %}: {{ word.basic_vocabulary_forms | join(', ') }}{% endif %}</a>
+                {% endif %}
             </div>
         </div>
         <div class="word-hero-media">

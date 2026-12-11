@@ -84,3 +84,6 @@ Spelling categories follow FRESCH with school-specific rules (see `docs/pruefung
 Relations (see `docs/pruefung/PRUEFBERICHT.md`, section "Wortfamilien und Wortfelder"): `word_field` = same part of speech and similar meaning (no thematic lists or hypernyms); `word_family` = same stem, and a family target is never repeated as word_field/synonym. `wortfamilie_basen` = lowercase stem: verb stem for verb families (`fahr`), the base word for denominal verbs (`farbe`, `ecke`), no separable particles (vorlesen → `les`), and homographs are split (`reis`/`reise`).
 
 Only `Nomen`, `Verb`, and `Adjektiv` are fully supported. Relation types are constrained to `word_family`, `word_field`, and `synonym` at the database level. Umlaut normalization is used for search indexing but German text (with Umlaute and ß) is preserved in all visible output.
+
+
+Optional word fields: `klassenstufe` ("1/2" or "3/4", an estimate by this project, not an official NRW assignment) and `grundwortschatz_nrw` (list of spellings from the official NRW Grundwortschatz this entry covers, e.g. `sein` → ["bin", "bist", "ist", "sein", "sind"]). Stored in `words.grade_level` / `words.basic_vocabulary`. NRW words not yet in the dictionary are listed in `data/grundwortschatz_nrw_fehlend.txt`.

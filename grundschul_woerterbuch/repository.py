@@ -111,6 +111,7 @@ class WordRepository:
         word["misspellings"] = [item["variant"] for item in misspellings]
         word["word_family_boxes"] = word_family_boxes
         word["word_field_boxes"] = word_field_boxes
+        word["basic_vocabulary_forms"] = [f for f in (word.get("basic_vocabulary") or "").split("|") if f]
         word["image_exists"] = self._media_exists("static/images", word.get("image_filename"))
         word["audio_exists"] = self._media_exists("static/audio", word.get("audio_filename"))
         return word
@@ -293,17 +294,33 @@ class WordRepository:
             rows = connection.execute(query).fetchall()
         return [dict(row) for row in rows]
 
-    def get_words_by_spelling_category(self, category):
+    def get_words_by_spelling_category(self, category, grade_level=None):
         query = """
-            SELECT w.lemma, w.part_of_speech
+            SELECT w.lemma, w.part_of_speech, w.grade_level, w.basic_vocabulary
             FROM spelling_categories sc
             JOIN words w ON w.id = sc.word_id
-            WHERE sc.category = ?
+            WHERE sc.category = ? AND (? IS NULL OR w.grade_level = ?)
             ORDER BY w.lemma
         """
         with self._connect() as connection:
-            rows = connection.execute(query, (category,)).fetchall()
+            rows = connection.execute(query, (category, grade_level, grade_level)).fetchall()
         return [dict(row) for row in rows]
+
+    def get_basic_vocabulary_words(self):
+        """Woerter des Grundwortschatzes NRW mit den Schreibungen der amtlichen Liste."""
+        query = """
+            SELECT lemma, part_of_speech, grade_level, basic_vocabulary
+            FROM words
+            WHERE basic_vocabulary IS NOT NULL AND basic_vocabulary != ''
+        """
+        with self._connect() as connection:
+            rows = connection.execute(query).fetchall()
+        entries = []
+        for row in rows:
+            for form in row["basic_vocabulary"].split("|"):
+                if form:
+                    entries.append({"form": form, **dict(row)})
+        return sorted(entries, key=lambda e: (e["form"].casefold(), e["form"]))
 
     def get_word_of_the_day(self):
         today = datetime.date.today().isoformat()

@@ -89,6 +89,9 @@ def parse_args():
     return parser.parse_args()
 
 
+VALID_GRADE_LEVELS = ("1/2", "3/4")
+
+
 def validate_payload(payload, filename):
     errors = []
     for field in REQUIRED_FIELDS:
@@ -97,6 +100,12 @@ def validate_payload(payload, filename):
 
     if payload.get("wortart") not in VALID_POS:
         errors.append(f"{filename}: wortart muss eine der Werte {sorted(VALID_POS)} sein.")
+
+    if payload.get("klassenstufe") not in (None, "", *VALID_GRADE_LEVELS):
+        errors.append(f"{filename}: klassenstufe muss {' oder '.join(VALID_GRADE_LEVELS)} sein.")
+    basic = payload.get("grundwortschatz_nrw")
+    if basic is not None and (not isinstance(basic, list) or not all(isinstance(x, str) and x.strip() for x in basic)):
+        errors.append(f"{filename}: grundwortschatz_nrw muss eine Liste von Schreibungen sein.")
 
     for translation in payload.get("uebersetzungen", []):
         if not translation.get("language_code") or not translation.get("translation"):
@@ -253,6 +262,15 @@ def insert_word(connection, payload):
             ),
         )
         word_id = cursor.lastrowid
+
+    connection.execute(
+        "UPDATE words SET grade_level = ?, basic_vocabulary = ? WHERE id = ?",
+        (
+            payload.get("klassenstufe") or None,
+            "|".join(payload.get("grundwortschatz_nrw") or []) or None,
+            word_id,
+        ),
+    )
 
     for translation in payload.get("uebersetzungen", []):
         connection.execute(

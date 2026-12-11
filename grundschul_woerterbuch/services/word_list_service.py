@@ -46,6 +46,7 @@ class WordListService:
     def _rows(self):
         query = """
             SELECT w.lemma, w.syllables, w.part_of_speech, w.image_filename, w.audio_filename,
+                   w.grade_level, w.basic_vocabulary,
                    GROUP_CONCAT(sc.category, '|') AS categories
             FROM words w
             LEFT JOIN spelling_categories sc ON sc.word_id = w.id
@@ -70,7 +71,7 @@ class WordListService:
 
     def find(self, *, categories=(), part_of_speech=None, syllables_min=None, syllables_max=None,
              letters=None, contains=None, max_length=None, with_image=False, with_audio=False,
-             limit=20, shuffle=False):
+             grade_level=None, basic_vocabulary=False, limit=20, shuffle=False):
         images, audios = self._existing_media()
         allowed = _letters(letters) if letters else None
         contains = contains.lower() if contains else None
@@ -100,11 +101,17 @@ class WordListService:
                 continue
             if with_audio and not audio:
                 continue
+            if grade_level and row["grade_level"] != grade_level:
+                continue
+            if basic_vocabulary and not row["basic_vocabulary"]:
+                continue
             matches.append({
                 "lemma": lemma,
                 "syllables": parts,
                 "part_of_speech": row["part_of_speech"],
                 "spelling_categories": row_categories,
+                "grade_level": row["grade_level"],
+                "basic_vocabulary": bool(row["basic_vocabulary"]),
                 "image": f"/static/images/{image}" if image else None,
                 "audio": f"/static/audio/{audio}" if audio else None,
             })
