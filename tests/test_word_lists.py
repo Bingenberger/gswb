@@ -78,6 +78,17 @@ class WordListTest(unittest.TestCase):
         self.assertEqual(self.client.get(edit_path).status_code, 404)
         self.assertEqual(self.client.get(public_path).status_code, 404)
 
+    def test_exercise_pages(self):
+        edit_path = self.create()
+        page = self.client.get(edit_path).get_data(as_text=True)
+        public_id = re.search(r'href="https?://[^/"]+/liste/([^"/]+)"', page).group(1)
+        for mode in ("luecke", "merken", "silben"):
+            response = self.client.get(f"/ueben?liste={public_id}&modus={mode}")
+            self.assertEqual(response.status_code, 200)
+        self.assertIn("exercise-data", self.client.get(f"/ueben?liste={public_id}&modus=merken").get_data(as_text=True))
+        self.assertEqual(self.client.get("/ueben").status_code, 200)
+        self.assertEqual(self.client.get("/ueben?liste=gibtsnicht").status_code, 404)
+
     def test_unknown_edit_token_is_404(self):
         self.assertEqual(self.client.get("/liste/bearbeiten/falsch").status_code, 404)
 

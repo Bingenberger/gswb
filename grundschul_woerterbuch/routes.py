@@ -64,8 +64,14 @@ def category_words(category):
     grade_level = _grade_arg()
     words = repository.get_words_by_spelling_category(category, grade_level=grade_level)
     return render_template(
-        "category_words.html", category=category, words=words, grade_level=grade_level, grade_levels=GRADE_LEVELS
+        "category_words.html", category=category, words=words, grade_level=grade_level, grade_levels=GRADE_LEVELS,
+        exercise_categories=_exercise_categories(),
     )
+
+
+def _exercise_categories():
+    from .services.exercise_service import GAP_RULES
+    return GAP_RULES
 
 
 @bp.route("/grundwortschatz")
@@ -188,6 +194,55 @@ def api_word_list(public_id):
             for c in cards if not c["missing"]
         ],
     })
+
+
+# --- Uebungen -------------------------------------------------------------------------
+
+EXERCISE_MODES = {
+    "luecke": "Strategie-Lücke",
+    "merken": "Merken und schreiben",
+    "silben": "Silben zählen",
+}
+
+
+@bp.route("/ueben")
+def exercises():
+    from .services.exercise_service import GAP_RULES
+
+    service = current_app.extensions["exercise_service"]
+    mode = request.args.get("modus", "luecke")
+    mode = mode if mode in EXERCISE_MODES else "luecke"
+    list_id = request.args.get("liste", "").strip()
+    category = request.args.get("kategorie", "").strip()
+    category = category if category in GAP_RULES else None
+    grade_level = _grade_arg()
+    title, items = None, []
+    if list_id:
+        word_list = current_app.extensions["word_list_store"].get_by_public_id(list_id)
+        if not word_list:
+            return render_template("404.html", lemma="Wortliste"), 404
+        title = word_list["title"]
+        items = service.build_items(service.words_for_lemmas(word_list["lemmas"]))
+    elif category or grade_level:
+        title = " · ".join(filter(None, [category, f"Klasse {grade_level}" if grade_level else None]))
+        rows = service.random_words(category=category, grade_level=grade_level, limit=60)
+        items = service.build_items(rows, prefer=category)
+        if category and mode == "luecke":
+            items = [item for item in items if item["gap"] and item["gap"]["category"] == category]
+        items = items[:10]
+    if mode == "luecke":
+        items = [item for item in items if item["gap"]]
+    return render_template(
+        "exercises.html",
+        title=title,
+        items=items,
+        mode=mode,
+        modes=EXERCISE_MODES,
+        source_args={k: v for k, v in {"liste": list_id, "kategorie": category, "stufe": grade_level}.items() if v},
+        categories=GAP_RULES,
+        grade_levels=GRADE_LEVELS,
+        icons=SPELLING_CATEGORY_ICONS,
+    )
 
 
 @bp.route("/writing-check", methods=["GET", "POST"])

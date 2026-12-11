@@ -85,6 +85,11 @@ def create_app(test_config=None):
         app.config["DATABASE"], app.config["MEDIA_IMAGE_DIR"], app.config["MEDIA_AUDIO_DIR"]
     )
     app.extensions["word_list_store"] = WordListStore(app.config["DATABASE"])
+    from .routes import SPELLING_CATEGORY_ICONS
+    from .services.exercise_service import ExerciseService
+    app.extensions["exercise_service"] = ExerciseService(
+        app.config["DATABASE"], app.config["MEDIA_IMAGE_DIR"], app.config["MEDIA_AUDIO_DIR"], icons=SPELLING_CATEGORY_ICONS
+    )
     app.extensions["handwriting_service"] = handwriting_service
     app.extensions["json_review_service"] = json_review_service
 

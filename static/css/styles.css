@@ -1557,6 +1557,7 @@ tr:last-child td {
 }
 
 .word-list-form input,
+.word-list-form select,
 .word-list-form textarea {
     font: inherit;
     font-weight: 400;
@@ -1626,4 +1627,120 @@ tr:last-child td {
     .flash-messages {
         display: none;
     }
+}
+
+/* Uebungen */
+.exercise-card {
+    display: grid;
+    justify-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: #fff;
+    border-radius: 1.2rem;
+    text-align: center;
+}
+
+.exercise-progress {
+    color: var(--ink-soft, #64748b);
+    margin: 0 0 0.5rem;
+}
+
+.exercise-media {
+    display: grid;
+    justify-items: center;
+    gap: 0.5rem;
+}
+
+.exercise-media img {
+    max-width: 220px;
+    max-height: 180px;
+    object-fit: contain;
+}
+
+.exercise-word {
+    font-size: 2.6rem;
+    margin: 0;
+    letter-spacing: 0.02em;
+}
+
+.exercise-slot {
+    display: inline-block;
+    min-width: 1.2em;
+    border-bottom: 4px solid var(--periwinkle-soft);
+    color: #94a3b8;
+}
+
+.exercise-slot.is-filled {
+    color: #15803d;
+    border-color: #86efac;
+}
+
+.exercise-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    justify-content: center;
+}
+
+.exercise-option {
+    font: inherit;
+    font-size: 1.8rem;
+    min-width: 4.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    border: 3px solid var(--periwinkle-soft);
+    background: #fff;
+    cursor: pointer;
+}
+
+.exercise-option.is-wrong {
+    opacity: 0.4;
+    text-decoration: line-through;
+}
+
+.exercise-category {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+    font-weight: 700;
+    margin: 0;
+}
+
+.exercise-category img {
+    width: 2rem;
+    height: 2rem;
+}
+
+.exercise-feedback.is-good {
+    color: #15803d;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+.exercise-feedback.is-hint {
+    background: var(--lagoon-mist);
+    border-radius: 0.8rem;
+    padding: 0.5rem 1rem;
+}
+
+.exercise-strategy {
+    max-width: 38rem;
+}
+
+.exercise-syllables .syllable-arc {
+    font-size: 2rem;
+}
+
+.exercise-write {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.exercise-write input {
+    font: inherit;
+    font-size: 1.8rem;
+    padding: 0.3rem 0.8rem;
+    border: 3px solid var(--periwinkle-soft);
+    border-radius: 0.8rem;
+    width: 14ch;
 }

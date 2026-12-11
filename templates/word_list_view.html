@@ -10,6 +10,11 @@
             <h1 style="font-size: 1.6rem;">{{ word_list.title }}</h1>
         </div>
         <p class="muted-hint">{{ cards | length }} Wörter. Tippe auf ein Wort, um mehr darüber zu erfahren.</p>
+        <nav class="level-filter" aria-label="Üben">
+            <a class="level-pill" href="{{ url_for('main.exercises', liste=word_list.public_id, modus='luecke') }}">Strategie-Lücke</a>
+            <a class="level-pill" href="{{ url_for('main.exercises', liste=word_list.public_id, modus='merken') }}">Merken und schreiben</a>
+            <a class="level-pill" href="{{ url_for('main.exercises', liste=word_list.public_id, modus='silben') }}">Silben zählen</a>
+        </nav>
         <ul class="word-list-cards">
             {% for card in cards %}
             <li>

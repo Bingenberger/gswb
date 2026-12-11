@@ -14,6 +14,9 @@
             &nbsp;·&nbsp;
             {{ words | length }} Wörter
         </p>
+        {% if category in exercise_categories %}
+        <p><a class="primary-button" href="{{ url_for('main.exercises', kategorie=category, stufe=grade_level) if grade_level else url_for('main.exercises', kategorie=category) }}">Diese Strategie üben</a></p>
+        {% endif %}
         <nav class="level-filter" aria-label="Nach Klassenstufe filtern">
             <a class="level-pill level-pill-small {% if not grade_level %}is-active{% endif %}" href="{{ url_for('main.category_words', category=category) }}">Alle</a>
             {% for level in grade_levels %}
