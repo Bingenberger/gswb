@@ -12,6 +12,7 @@ function suggestionLabel(matchType) {
         exact: "genau",
         prefix: "beginnt so",
         fehlschreibung: "fast richtig",
+        form: "Grundform",
         "meintest-du": "meintest du?",
     };
     return labels[matchType] || "";

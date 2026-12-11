@@ -12,14 +12,47 @@ class SearchService:
     def __init__(self, repository):
         self.repository = repository
         self._search_terms_cache = None
+        self._form_index_cache = None
 
     def invalidate_cache(self):
         self._search_terms_cache = None
+        self._form_index_cache = None
 
     def _get_search_terms(self):
         if self._search_terms_cache is None:
             self._search_terms_cache = self.repository.get_search_terms()
         return self._search_terms_cache
+
+    # Woerter, die vor einer Beugungsform stehen ("ich", "die", "am" ...), werden entfernt:
+    # "ist gewesen" -> "gewesen", "die Räder" -> "Räder", "am größten" -> "größten".
+    FORM_PREFIXES = {
+        "der", "die", "das", "des", "dem", "den", "am", "ich", "du", "er", "es", "wir", "ihr", "sie",
+        "bin", "bist", "ist", "sind", "seid", "habe", "hast", "hat", "haben", "habt",
+    }
+
+    def _get_form_index(self):
+        """Ordnet Beugungsformen (Räder, ist, versteckt, größer) ihrer Grundform zu."""
+        if self._form_index_cache is None:
+            index = {}
+            for item in self._get_search_terms().get("forms", []):
+                # " / " trennt Varianten ("der Schüler / die Schülerin"), "ist/hat" ist ein Hilfsverb-Paar.
+                for part in re.split(r"\s+/\s+", item["form"]):
+                    key = self.normalize(self.strip_form_prefixes(part))
+                    if key:
+                        index.setdefault(key, {"lemma": item["lemma"], "part_of_speech": item["part_of_speech"]})
+            self._form_index_cache = index
+        return self._form_index_cache
+
+    def strip_form_prefixes(self, text):
+        words = (text or "").split()
+        while len(words) > 1 and all(w in self.FORM_PREFIXES for w in words[0].lower().split("/")):
+            words = words[1:]
+        return " ".join(words)
+
+    def get_word_by_form(self, query):
+        """Sucht die Grundform zu einer Beugungsform; "am größten" findet wie "größten" das Wort groß."""
+        index = self._get_form_index()
+        return index.get(self.normalize(query)) or index.get(self.normalize(self.strip_form_prefixes(query)))
 
     @staticmethod
     def normalize(text):
@@ -50,6 +83,10 @@ class SearchService:
         if misspelling_match:
             return {"match": misspelling_match, "suggestions": []}
 
+        form_match = self.get_word_by_form(query)
+        if form_match:
+            return {"match": {"lemma": form_match["lemma"]}, "suggestions": []}
+
         suggestions = self.autocomplete(query)
         exact_suggestion = next((item for item in suggestions if item["lemma_normalized"] == normalized), None)
         if exact_suggestion:
@@ -74,6 +111,10 @@ class SearchService:
                 direct_match["part_of_speech"],
                 "exact",
             )
+
+        form_match = self.get_word_by_form(query)
+        if form_match:
+            self._add_suggestion(suggestions, seen, form_match["lemma"], form_match["part_of_speech"], "form")
 
         prefix_matches = self.repository.get_prefix_matches(normalized, limit=limit)
         for item in prefix_matches:

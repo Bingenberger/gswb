@@ -1,9 +1,9 @@
 [
   {
     "target_lemma": "Tier",
-    "count": 25,
+    "count": 24,
     "relation_types": {
-      "word_family": 25
+      "word_family": 24
     },
     "source_lemmas": [
       "Beuteltier",
@@ -15,7 +15,6 @@
       "Maultier",
       "Murmeltier",
       "Nagetier",
-      "Nagetiere",
       "Raubtier",
       "Rentier",
       "Schnabeltier",
@@ -32,7 +31,7 @@
       "Wildtier",
       "tierisch"
     ],
-    "score": 125
+    "score": 120
   },
   {
     "target_lemma": "sorgen",
@@ -71,25 +70,6 @@
       "schnüren"
     ],
     "score": 28
-  },
-  {
-    "target_lemma": "bewachen",
-    "count": 9,
-    "relation_types": {
-      "word_field": 4,
-      "synonym": 3,
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Wache",
-      "Wachen",
-      "absichern",
-      "behüten",
-      "beschützen",
-      "hüten",
-      "schützen"
-    ],
-    "score": 27
   },
   {
     "target_lemma": "abschließen",
@@ -165,24 +145,6 @@
     "score": 24
   },
   {
-    "target_lemma": "Abdruck",
-    "count": 7,
-    "relation_types": {
-      "word_family": 3,
-      "word_field": 3,
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Druck",
-      "Eindruck",
-      "Pfotenabdruck",
-      "Spur",
-      "Spuren",
-      "Tierspur"
-    ],
-    "score": 24
-  },
-  {
     "target_lemma": "einpacken",
     "count": 6,
     "relation_types": {
@@ -200,20 +162,22 @@
     "score": 24
   },
   {
-    "target_lemma": "Schutzhelm",
-    "count": 5,
+    "target_lemma": "bewachen",
+    "count": 8,
     "relation_types": {
-      "word_family": 4,
-      "synonym": 1
+      "word_field": 4,
+      "synonym": 3,
+      "word_family": 1
     },
     "source_lemmas": [
-      "Helm",
-      "Schutz",
+      "Wache",
+      "absichern",
+      "behüten",
       "beschützen",
-      "geschützt",
+      "hüten",
       "schützen"
     ],
-    "score": 23
+    "score": 22
   },
   {
     "target_lemma": "erschöpft",
@@ -230,6 +194,23 @@
       "müde",
       "schläfrig",
       "schwach"
+    ],
+    "score": 22
+  },
+  {
+    "target_lemma": "Abdruck",
+    "count": 6,
+    "relation_types": {
+      "word_family": 3,
+      "word_field": 2,
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "Druck",
+      "Eindruck",
+      "Pfotenabdruck",
+      "Spur",
+      "Tierspur"
     ],
     "score": 22
   },
@@ -556,6 +537,21 @@
     "score": 18
   },
   {
+    "target_lemma": "Schutzhelm",
+    "count": 4,
+    "relation_types": {
+      "word_family": 3,
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "Helm",
+      "Schutz",
+      "beschützen",
+      "schützen"
+    ],
+    "score": 18
+  },
+  {
     "target_lemma": "Begeisterung",
     "count": 7,
     "relation_types": {
@@ -785,21 +781,6 @@
       "Wächter",
       "behüten",
       "hüten"
-    ],
-    "score": 16
-  },
-  {
-    "target_lemma": "Törtchen",
-    "count": 4,
-    "relation_types": {
-      "synonym": 2,
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Küchlein",
-      "Muffin",
-      "Torte",
-      "Torten"
     ],
     "score": 16
   },
@@ -1218,19 +1199,6 @@
       "Feuerzeug",
       "Spielzeug",
       "Werkzeug"
-    ],
-    "score": 15
-  },
-  {
-    "target_lemma": "zweifelhaft",
-    "count": 3,
-    "relation_types": {
-      "word_family": 3
-    },
-    "source_lemmas": [
-      "Zweifel",
-      "zweifeln",
-      "zweifelnd"
     ],
     "score": 15
   },
@@ -1716,34 +1684,6 @@
     "score": 13
   },
   {
-    "target_lemma": "metallisch",
-    "count": 3,
-    "relation_types": {
-      "synonym": 1,
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Metall",
-      "Metalle",
-      "blechern"
-    ],
-    "score": 13
-  },
-  {
-    "target_lemma": "muskulös",
-    "count": 3,
-    "relation_types": {
-      "synonym": 1,
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Muskel",
-      "Muskeln",
-      "kräftig"
-    ],
-    "score": 13
-  },
-  {
     "target_lemma": "mühen",
     "count": 3,
     "relation_types": {
@@ -1810,20 +1750,6 @@
       "Drehung",
       "Rotor",
       "rotieren"
-    ],
-    "score": 13
-  },
-  {
-    "target_lemma": "Schuhband",
-    "count": 3,
-    "relation_types": {
-      "synonym": 1,
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Schnürsenkel",
-      "Schuh",
-      "Schuhe"
     ],
     "score": 13
   },
@@ -1987,20 +1913,6 @@
       "Gewürz",
       "salzen",
       "versüßen"
-    ],
-    "score": 12
-  },
-  {
-    "target_lemma": "blättern",
-    "count": 3,
-    "relation_types": {
-      "word_family": 2,
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "Blatt",
-      "Blätter",
-      "lesen"
     ],
     "score": 12
   },
@@ -2358,6 +2270,20 @@
       "Starre",
       "Starrheit",
       "steif"
+    ],
+    "score": 11
+  },
+  {
+    "target_lemma": "Törtchen",
+    "count": 3,
+    "relation_types": {
+      "synonym": 2,
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Küchlein",
+      "Muffin",
+      "Torte"
     ],
     "score": 11
   },
@@ -3872,18 +3798,6 @@
     "score": 10
   },
   {
-    "target_lemma": "Errichtung",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "errichten",
-      "errichtet"
-    ],
-    "score": 10
-  },
-  {
     "target_lemma": "erschweren",
     "count": 2,
     "relation_types": {
@@ -4100,18 +4014,6 @@
     "score": 10
   },
   {
-    "target_lemma": "gehabt",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "haben",
-      "hat"
-    ],
-    "score": 10
-  },
-  {
     "target_lemma": "geheuer",
     "count": 2,
     "relation_types": {
@@ -4192,18 +4094,6 @@
     "source_lemmas": [
       "Wachstum",
       "wachsen"
-    ],
-    "score": 10
-  },
-  {
-    "target_lemma": "geworden",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "werden",
-      "wird"
     ],
     "score": 10
   },
@@ -4568,18 +4458,6 @@
     "score": 10
   },
   {
-    "target_lemma": "Königin",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "König",
-      "Könige"
-    ],
-    "score": 10
-  },
-  {
     "target_lemma": "köpfen",
     "count": 2,
     "relation_types": {
@@ -4660,18 +4538,6 @@
     "source_lemmas": [
       "Liebhaberin",
       "lieben"
-    ],
-    "score": 10
-  },
-  {
-    "target_lemma": "linieren",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Linie",
-      "Linien"
     ],
     "score": 10
   },
@@ -4880,18 +4746,6 @@
     "score": 10
   },
   {
-    "target_lemma": "Nudelsuppe",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Nudel",
-      "Nudeln"
-    ],
-    "score": 10
-  },
-  {
     "target_lemma": "Nummerierung",
     "count": 2,
     "relation_types": {
@@ -5068,18 +4922,6 @@
     "source_lemmas": [
       "Reiter",
       "reiten"
-    ],
-    "score": 10
-  },
-  {
-    "target_lemma": "Rindfleisch",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Rind",
-      "Rinder"
     ],
     "score": 10
   },
@@ -5356,18 +5198,6 @@
     "source_lemmas": [
       "Spritze",
       "spritzen"
-    ],
-    "score": 10
-  },
-  {
-    "target_lemma": "spurlos",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Spur",
-      "Spuren"
     ],
     "score": 10
   },
@@ -5816,18 +5646,6 @@
     "score": 10
   },
   {
-    "target_lemma": "Versetzung",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "versetzen",
-      "versetzt"
-    ],
-    "score": 10
-  },
-  {
     "target_lemma": "versiegeln",
     "count": 2,
     "relation_types": {
@@ -5872,6 +5690,18 @@
     "source_lemmas": [
       "Verteidigung",
       "verteidigen"
+    ],
+    "score": 10
+  },
+  {
+    "target_lemma": "wachen",
+    "count": 2,
+    "relation_types": {
+      "word_family": 2
+    },
+    "source_lemmas": [
+      "Wächter",
+      "aufwachen"
     ],
     "score": 10
   },
@@ -6092,6 +5922,18 @@
     "score": 10
   },
   {
+    "target_lemma": "zweifelhaft",
+    "count": 2,
+    "relation_types": {
+      "word_family": 2
+    },
+    "source_lemmas": [
+      "Zweifel",
+      "zweifeln"
+    ],
+    "score": 10
+  },
+  {
     "target_lemma": "zweimal",
     "count": 2,
     "relation_types": {
@@ -6124,18 +5966,6 @@
     "source_lemmas": [
       "Zartheit",
       "zart"
-    ],
-    "score": 10
-  },
-  {
-    "target_lemma": "älteste",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "alt",
-      "älter"
     ],
     "score": 10
   },
@@ -6300,6 +6130,20 @@
       "Kasten",
       "Kiste",
       "Lautsprecher"
+    ],
+    "score": 9
+  },
+  {
+    "target_lemma": "bürsten",
+    "count": 3,
+    "relation_types": {
+      "word_family": 1,
+      "word_field": 2
+    },
+    "source_lemmas": [
+      "Bürste",
+      "frisieren",
+      "kämmen"
     ],
     "score": 9
   },
@@ -7485,6 +7329,32 @@
     "score": 8
   },
   {
+    "target_lemma": "metallisch",
+    "count": 2,
+    "relation_types": {
+      "synonym": 1,
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Metall",
+      "blechern"
+    ],
+    "score": 8
+  },
+  {
+    "target_lemma": "muskulös",
+    "count": 2,
+    "relation_types": {
+      "synonym": 1,
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Muskel",
+      "kräftig"
+    ],
+    "score": 8
+  },
+  {
     "target_lemma": "mühelos",
     "count": 2,
     "relation_types": {
@@ -7676,6 +7546,19 @@
     "source_lemmas": [
       "Unterschlupf",
       "Versteck"
+    ],
+    "score": 8
+  },
+  {
+    "target_lemma": "Schuhband",
+    "count": 2,
+    "relation_types": {
+      "synonym": 1,
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Schnürsenkel",
+      "Schuh"
     ],
     "score": 8
   },
@@ -8205,19 +8088,6 @@
     "score": 7
   },
   {
-    "target_lemma": "Strich",
-    "count": 3,
-    "relation_types": {
-      "word_field": 2,
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Linie",
-      "Linien"
-    ],
-    "score": 7
-  },
-  {
     "target_lemma": "träge",
     "count": 3,
     "relation_types": {
@@ -8396,6 +8266,19 @@
     "source_lemmas": [
       "geschäftig",
       "tätig"
+    ],
+    "score": 7
+  },
+  {
+    "target_lemma": "blättern",
+    "count": 2,
+    "relation_types": {
+      "word_family": 1,
+      "word_field": 1
+    },
+    "source_lemmas": [
+      "Blatt",
+      "lesen"
     ],
     "score": 7
   },
@@ -9471,18 +9354,6 @@
     "score": 6
   },
   {
-    "target_lemma": "riesengroß",
-    "count": 2,
-    "relation_types": {
-      "synonym": 2
-    },
-    "source_lemmas": [
-      "riesig",
-      "riesiger"
-    ],
-    "score": 6
-  },
-  {
     "target_lemma": "Samenzelle",
     "count": 2,
     "relation_types": {
@@ -9599,18 +9470,6 @@
     "source_lemmas": [
       "dreckig",
       "schmutzig"
-    ],
-    "score": 6
-  },
-  {
-    "target_lemma": "verknüpft",
-    "count": 2,
-    "relation_types": {
-      "synonym": 2
-    },
-    "source_lemmas": [
-      "gebunden",
-      "verbunden"
     ],
     "score": 6
   },
@@ -10041,18 +9900,6 @@
     "score": 5
   },
   {
-    "target_lemma": "behütet",
-    "count": 2,
-    "relation_types": {
-      "word_field": 1,
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "geschützt"
-    ],
-    "score": 5
-  },
-  {
     "target_lemma": "belästigen",
     "count": 2,
     "relation_types": {
@@ -10403,18 +10250,6 @@
     "score": 5
   },
   {
-    "target_lemma": "erstaunt",
-    "count": 2,
-    "relation_types": {
-      "word_field": 1,
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "überrascht"
-    ],
-    "score": 5
-  },
-  {
     "target_lemma": "erwidern",
     "count": 2,
     "relation_types": {
@@ -10592,18 +10427,6 @@
     },
     "source_lemmas": [
       "Gerede"
-    ],
-    "score": 5
-  },
-  {
-    "target_lemma": "gesichert",
-    "count": 2,
-    "relation_types": {
-      "word_field": 1,
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "geschützt"
     ],
     "score": 5
   },
@@ -11421,6 +11244,18 @@
     },
     "source_lemmas": [
       "Etage"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "Strich",
+    "count": 2,
+    "relation_types": {
+      "word_field": 1,
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "Linie"
     ],
     "score": 5
   },
@@ -13312,7 +13147,7 @@
       "word_family": 1
     },
     "source_lemmas": [
-      "Augen"
+      "Auge"
     ],
     "score": 5
   },
@@ -14566,7 +14401,7 @@
       "word_family": 1
     },
     "source_lemmas": [
-      "Blumen"
+      "Blume"
     ],
     "score": 5
   },
@@ -14610,7 +14445,7 @@
       "word_family": 1
     },
     "source_lemmas": [
-      "Blätter"
+      "Blatt"
     ],
     "score": 5
   },
@@ -16595,6 +16430,17 @@
     "score": 5
   },
   {
+    "target_lemma": "Errichtung",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "errichten"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Ersatzteile",
     "count": 1,
     "relation_types": {
@@ -17382,7 +17228,7 @@
       "word_family": 1
     },
     "source_lemmas": [
-      "Frauen"
+      "Frau"
     ],
     "score": 5
   },
@@ -17882,6 +17728,17 @@
     "score": 5
   },
   {
+    "target_lemma": "gehabt",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "haben"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Geheimcode",
     "count": 1,
     "relation_types": {
@@ -18328,7 +18185,7 @@
       "word_family": 1
     },
     "source_lemmas": [
-      "war"
+      "sein"
     ],
     "score": 5
   },
@@ -18362,6 +18219,17 @@
     },
     "source_lemmas": [
       "wittern"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "geworden",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "werden"
     ],
     "score": 5
   },
@@ -18659,6 +18527,17 @@
     },
     "source_lemmas": [
       "Garten"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "Habe",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "haben"
     ],
     "score": 5
   },
@@ -21182,6 +21061,17 @@
     "score": 5
   },
   {
+    "target_lemma": "Königin",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "König"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Köstlichkeit",
     "count": 1,
     "relation_types": {
@@ -21320,7 +21210,7 @@
       "word_family": 1
     },
     "source_lemmas": [
-      "Lämmer"
+      "Lamm"
     ],
     "score": 5
   },
@@ -21651,6 +21541,17 @@
     },
     "source_lemmas": [
       "Liege"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "linieren",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Linie"
     ],
     "score": 5
   },
@@ -22821,6 +22722,17 @@
     "score": 5
   },
   {
+    "target_lemma": "münzen",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Münze"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Mützenschirm",
     "count": 1,
     "relation_types": {
@@ -23086,6 +22998,17 @@
   },
   {
     "target_lemma": "Nudelauflauf",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Nudel"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "Nudelsuppe",
     "count": 1,
     "relation_types": {
       "word_family": 1
@@ -24757,6 +24680,17 @@
     "score": 5
   },
   {
+    "target_lemma": "Rindfleisch",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Rind"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Rippchen",
     "count": 1,
     "relation_types": {
@@ -25226,6 +25160,17 @@
     },
     "source_lemmas": [
       "schenken"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "scheren",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Schere"
     ],
     "score": 5
   },
@@ -26440,6 +26385,17 @@
     "score": 5
   },
   {
+    "target_lemma": "Soll",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "sollen"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Sommerferien",
     "count": 1,
     "relation_types": {
@@ -26737,6 +26693,17 @@
     "score": 5
   },
   {
+    "target_lemma": "spurlos",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Spur"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "spätestens",
     "count": 1,
     "relation_types": {
@@ -26974,7 +26941,7 @@
       "word_family": 1
     },
     "source_lemmas": [
-      "Sterne"
+      "Stern"
     ],
     "score": 5
   },
@@ -28712,7 +28679,7 @@
       "word_family": 1
     },
     "source_lemmas": [
-      "erledigt"
+      "erledigen"
     ],
     "score": 5
   },
@@ -29317,7 +29284,7 @@
       "word_family": 1
     },
     "source_lemmas": [
-      "vernetzt"
+      "vernetzen"
     ],
     "score": 5
   },
@@ -29417,6 +29384,17 @@
     },
     "source_lemmas": [
       "Schuld"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "Versetzung",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "versetzen"
     ],
     "score": 5
   },
@@ -31676,6 +31654,17 @@
     "score": 5
   },
   {
+    "target_lemma": "älteste",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "alt"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "Äste",
     "count": 1,
     "relation_types": {
@@ -31867,18 +31856,6 @@
     "score": 4
   },
   {
-    "target_lemma": "darf",
-    "count": 2,
-    "relation_types": {
-      "word_field": 2
-    },
-    "source_lemmas": [
-      "kann",
-      "muss"
-    ],
-    "score": 4
-  },
-  {
     "target_lemma": "Durcheinander",
     "count": 2,
     "relation_types": {
@@ -31987,18 +31964,6 @@
     "score": 4
   },
   {
-    "target_lemma": "Herrscher",
-    "count": 2,
-    "relation_types": {
-      "word_field": 2
-    },
-    "source_lemmas": [
-      "König",
-      "Könige"
-    ],
-    "score": 4
-  },
-  {
     "target_lemma": "Klassendienst",
     "count": 2,
     "relation_types": {
@@ -32043,18 +32008,6 @@
     "source_lemmas": [
       "Sitzkreis",
       "Stuhlkreis"
-    ],
-    "score": 4
-  },
-  {
-    "target_lemma": "nachdenklich",
-    "count": 2,
-    "relation_types": {
-      "word_field": 2
-    },
-    "source_lemmas": [
-      "ernst",
-      "zweifelnd"
     ],
     "score": 4
   },
@@ -32179,18 +32132,6 @@
     "score": 4
   },
   {
-    "target_lemma": "Versprechen",
-    "count": 2,
-    "relation_types": {
-      "word_field": 2
-    },
-    "source_lemmas": [
-      "Vereinbarung",
-      "Vereinbarungen"
-    ],
-    "score": 4
-  },
-  {
     "target_lemma": "wirbeln",
     "count": 2,
     "relation_types": {
@@ -32272,17 +32213,6 @@
     "score": 3
   },
   {
-    "target_lemma": "Abdrücke",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Spuren"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "abgeschlossen",
     "count": 1,
     "relation_types": {
@@ -32316,17 +32246,6 @@
     "score": 3
   },
   {
-    "target_lemma": "Abmachungen",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Vereinbarungen"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "abmühen",
     "count": 1,
     "relation_types": {
@@ -32356,17 +32275,6 @@
     },
     "source_lemmas": [
       "Ekel"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "abschirmend",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "isolierend"
     ],
     "score": 3
   },
@@ -32411,17 +32319,6 @@
     },
     "source_lemmas": [
       "Vorhaben"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Absprachen",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Vereinbarungen"
     ],
     "score": 3
   },
@@ -32932,17 +32829,6 @@
     "score": 3
   },
   {
-    "target_lemma": "aufgebaut",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "errichtet"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "aufgeladen",
     "count": 1,
     "relation_types": {
@@ -33438,17 +33324,6 @@
     "score": 3
   },
   {
-    "target_lemma": "befestigt",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "gebunden"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "befördern",
     "count": 1,
     "relation_types": {
@@ -33478,17 +33353,6 @@
     },
     "source_lemmas": [
       "schwärmen"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "begriffen",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "verstanden"
     ],
     "score": 3
   },
@@ -33845,17 +33709,6 @@
     "score": 3
   },
   {
-    "target_lemma": "blockiert",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "gesperrt"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "blubbern",
     "count": 1,
     "relation_types": {
@@ -34061,17 +33914,6 @@
     },
     "source_lemmas": [
       "Trainer"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Damen",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Frauen"
     ],
     "score": 3
   },
@@ -34303,17 +34145,6 @@
     },
     "source_lemmas": [
       "Drehscheibe"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Drops",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Bonbons"
     ],
     "score": 3
   },
@@ -34824,17 +34655,6 @@
     "score": 3
   },
   {
-    "target_lemma": "Empfindungen",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Gefühle"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "entgegennehmen",
     "count": 1,
     "relation_types": {
@@ -34945,17 +34765,6 @@
     "score": 3
   },
   {
-    "target_lemma": "erdacht",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "ausgedacht"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "Erdanziehung",
     "count": 1,
     "relation_types": {
@@ -35007,17 +34816,6 @@
     },
     "source_lemmas": [
       "Kontinent"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Erdäpfel",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Kartoffeln"
     ],
     "score": 3
   },
@@ -35440,17 +35238,6 @@
     "score": 3
   },
   {
-    "target_lemma": "Festkuchen",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Torten"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "Fettpölsterchen",
     "count": 1,
     "relation_types": {
@@ -35781,17 +35568,6 @@
     "score": 3
   },
   {
-    "target_lemma": "gebaut",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "errichtet"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "Gebräu",
     "count": 1,
     "relation_types": {
@@ -35876,17 +35652,6 @@
     },
     "source_lemmas": [
       "Münze"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Geldstücke",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Münzen"
     ],
     "score": 3
   },
@@ -36118,17 +35883,6 @@
     },
     "source_lemmas": [
       "Riese"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "gigantisch",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "riesiger"
     ],
     "score": 3
   },
@@ -36848,17 +36602,6 @@
     "score": 3
   },
   {
-    "target_lemma": "hütet",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "bewahrt"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "im Freien",
     "count": 1,
     "relation_types": {
@@ -37086,17 +36829,6 @@
     },
     "source_lemmas": [
       "Laufschuh"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Joggingschuhe",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Laufschuhe"
     ],
     "score": 3
   },
@@ -37405,17 +37137,6 @@
     },
     "source_lemmas": [
       "Verein"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Klötze",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Bausteine"
     ],
     "score": 3
   },
@@ -37988,17 +37709,6 @@
     },
     "source_lemmas": [
       "Leseecke"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Leute",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Menschen"
     ],
     "score": 3
   },
@@ -39213,17 +38923,6 @@
     "score": 3
   },
   {
-    "target_lemma": "reduziert",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "verkleinert"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "rege",
     "count": 1,
     "relation_types": {
@@ -39341,6 +39040,17 @@
     },
     "source_lemmas": [
       "Heldin"
+    ],
+    "score": 3
+  },
+  {
+    "target_lemma": "riesengroß",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "riesig"
     ],
     "score": 3
   },
@@ -40093,17 +39803,6 @@
     "score": 3
   },
   {
-    "target_lemma": "schützt",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "bewahrt"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "Seemann",
     "count": 1,
     "relation_types": {
@@ -40544,17 +40243,6 @@
     "score": 3
   },
   {
-    "target_lemma": "Sneaker",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Turnschuhe"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "Socken überstreifen",
     "count": 1,
     "relation_types": {
@@ -40683,17 +40371,6 @@
     },
     "source_lemmas": [
       "Spülung"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Staaten",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Länder"
     ],
     "score": 3
   },
@@ -40852,28 +40529,6 @@
     "score": 3
   },
   {
-    "target_lemma": "strenger",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "härter"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Striche",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Linien"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "Stromerzeuger",
     "count": 1,
     "relation_types": {
@@ -40896,17 +40551,6 @@
     "score": 3
   },
   {
-    "target_lemma": "Strümpfe",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Socken"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "Stube",
     "count": 1,
     "relation_types": {
@@ -40914,17 +40558,6 @@
     },
     "source_lemmas": [
       "Wohnzimmer"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "Stücke",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "Teile"
     ],
     "score": 3
   },
@@ -41523,17 +41156,6 @@
     "score": 3
   },
   {
-    "target_lemma": "unschlüssig",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "zweifelnd"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "Untergeschoss",
     "count": 1,
     "relation_types": {
@@ -41644,17 +41266,6 @@
     "score": 3
   },
   {
-    "target_lemma": "verblüfft",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "überrascht"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "Verbotstafel",
     "count": 1,
     "relation_types": {
@@ -41662,17 +41273,6 @@
     },
     "source_lemmas": [
       "Verbotsschild"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "vereist",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "gefroren"
     ],
     "score": 3
   },
@@ -41754,17 +41354,6 @@
     "score": 3
   },
   {
-    "target_lemma": "verkleidet",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "getarnt"
-    ],
-    "score": 3
-  },
-  {
     "target_lemma": "verknallen",
     "count": 1,
     "relation_types": {
@@ -41783,6 +41372,17 @@
     },
     "source_lemmas": [
       "verliebt"
+    ],
+    "score": 3
+  },
+  {
+    "target_lemma": "verknüpft",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "verbunden"
     ],
     "score": 3
   },
@@ -41871,17 +41471,6 @@
     },
     "source_lemmas": [
       "Putz"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "verringert",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "verkleinert"
     ],
     "score": 3
   },
@@ -41992,17 +41581,6 @@
     },
     "source_lemmas": [
       "brauchbar"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "verwendet",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "benutzt"
     ],
     "score": 3
   },
@@ -42520,17 +42098,6 @@
     },
     "source_lemmas": [
       "Klugheit"
-    ],
-    "score": 3
-  },
-  {
-    "target_lemma": "weitergekommen",
-    "count": 1,
-    "relation_types": {
-      "synonym": 1
-    },
-    "source_lemmas": [
-      "versetzt"
     ],
     "score": 3
   },
@@ -43877,17 +43444,6 @@
     "score": 2
   },
   {
-    "target_lemma": "besitzt",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "hat"
-    ],
-    "score": 2
-  },
-  {
     "target_lemma": "bestehen",
     "count": 1,
     "relation_types": {
@@ -44126,17 +43682,6 @@
     },
     "source_lemmas": [
       "Zugang"
-    ],
-    "score": 2
-  },
-  {
-    "target_lemma": "durfte",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "konnte"
     ],
     "score": 2
   },
@@ -44548,17 +44093,6 @@
     "score": 2
   },
   {
-    "target_lemma": "Fußballschuhe",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "Sportschuhe"
-    ],
-    "score": 2
-  },
-  {
     "target_lemma": "gackern",
     "count": 1,
     "relation_types": {
@@ -44830,6 +44364,17 @@
     },
     "source_lemmas": [
       "Schwarm"
+    ],
+    "score": 2
+  },
+  {
+    "target_lemma": "Herrscher",
+    "count": 1,
+    "relation_types": {
+      "word_field": 1
+    },
+    "source_lemmas": [
+      "König"
     ],
     "score": 2
   },
@@ -45505,17 +45050,6 @@
     "score": 2
   },
   {
-    "target_lemma": "musste",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "konnte"
-    ],
-    "score": 2
-  },
-  {
     "target_lemma": "Mörtel",
     "count": 1,
     "relation_types": {
@@ -45523,6 +45057,17 @@
     },
     "source_lemmas": [
       "Beton"
+    ],
+    "score": 2
+  },
+  {
+    "target_lemma": "nachdenklich",
+    "count": 1,
+    "relation_types": {
+      "word_field": 1
+    },
+    "source_lemmas": [
+      "ernst"
     ],
     "score": 2
   },
@@ -46363,17 +45908,6 @@
     "score": 2
   },
   {
-    "target_lemma": "stärker",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "härter"
-    ],
-    "score": 2
-  },
-  {
     "target_lemma": "summen",
     "count": 1,
     "relation_types": {
@@ -46737,6 +46271,17 @@
     "score": 2
   },
   {
+    "target_lemma": "Versprechen",
+    "count": 1,
+    "relation_types": {
+      "word_field": 1
+    },
+    "source_lemmas": [
+      "Vereinbarung"
+    ],
+    "score": 2
+  },
+  {
     "target_lemma": "vertraut werden",
     "count": 1,
     "relation_types": {
@@ -46788,17 +46333,6 @@
     },
     "source_lemmas": [
       "Zerfall"
-    ],
-    "score": 2
-  },
-  {
-    "target_lemma": "verwundert",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "überrascht"
     ],
     "score": 2
   },
@@ -46920,17 +46454,6 @@
     },
     "source_lemmas": [
       "Tierpark"
-    ],
-    "score": 2
-  },
-  {
-    "target_lemma": "will",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "kann"
     ],
     "score": 2
   },

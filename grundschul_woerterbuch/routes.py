@@ -286,6 +286,7 @@ SUGGESTION_MATCH_LABELS = {
     "exact": "genau",
     "prefix": "beginnt so",
     "fehlschreibung": "fast richtig",
+    "form": "Grundform",
     "meintest-du": "meintest du?",
 }
 

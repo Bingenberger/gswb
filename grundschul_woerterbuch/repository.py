@@ -365,7 +365,25 @@ class WordRepository:
                 """
             ).fetchall()
 
+            form_rows = []
+            for table in ("noun_forms", "verb_forms", "adjective_forms"):
+                columns = [row[1] for row in connection.execute(f"PRAGMA table_info({table})")]
+                form_columns = [column for column in columns if column != "word_id"]
+                if not form_columns:
+                    continue
+                rows = connection.execute(
+                    f"SELECT w.lemma, w.part_of_speech, {', '.join('f.' + c for c in form_columns)} "
+                    f"FROM {table} f JOIN words w ON w.id = f.word_id ORDER BY w.lemma"
+                ).fetchall()
+                for row in rows:
+                    for column in form_columns:
+                        if row[column]:
+                            form_rows.append(
+                                {"form": row[column], "lemma": row["lemma"], "part_of_speech": row["part_of_speech"]}
+                            )
+
         return {
             "words": [dict(row) for row in word_rows],
             "misspellings": [dict(row) for row in misspelling_rows],
+            "forms": form_rows,
         }

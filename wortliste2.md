@@ -904,9 +904,8 @@ probieren
 ## Mittagessen
 ### Nomen
 Suppe
-Nudeln
+Nudel
 Reis
-Kartoffeln
 Gemüse
 Salat
 Fleisch
@@ -1710,7 +1709,7 @@ Netz
 Bank
 Stoppuhr
 Trikot
-Turnschuhe
+Turnschuh
 Wasserflasche
 Mannschaft
 Trainer
@@ -2104,7 +2103,6 @@ Umzug
 Straße
 Dunkelheit
 Lied
-Kinder
 Familie
 Freund
 Freundin
@@ -2320,7 +2318,6 @@ Hotel
 Ferienwohnung
 Strand
 Meer
-Berge
 See
 Stadt
 Land

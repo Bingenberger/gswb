@@ -225,5 +225,29 @@ Die Liste aller Änderungen steht in `wortfamilien_wortfelder_aenderungen.csv`.
 ### Bekannte Grenzen und offene Punkte
 
 - **Homographen in einer Basis:** *fest* (Adjektiv) und *Fest* (Feier) teilen die Basis `fest`.
-- **Gebeugte Formen als eigene Einträge:** schaffte, sind, riesiger, schlechter, fester, bewahrt, geladen, geschützt, Stank sowie Pluralformen wie Räder, Rinder, Blätter, Berge, Scheren, Schienen, Bausteine, Abgase, Bonbons, Vereinbarungen. Zu den meisten gibt es auch die Grundform als Eintrag.
+- **Gebeugte Formen als eigene Einträge:** erledigt, siehe nächster Abschnitt.
 - **Nominalisierte Infinitive statt Verben:** Grüßen, Anschauen, Abmelden und Zaubern sind als Nomen bzw. großgeschrieben angelegt.
+
+
+## Gebeugte Formen entfernt (11.12.2026)
+
+102 Einträge waren nur gebeugte Formen eines Wortes, das schon als Eintrag vorhanden ist. Sie wurden gelöscht. Verweise anderer Wörter auf sie zeigen jetzt auf die Grundform (30 Verweise). Wortfamilien-Verweise der gelöschten Einträge wurden in die Grundform übernommen. `woerterliste.txt` und `wortliste2.md` wurden angepasst. Das Wörterbuch hat jetzt 5.706 Wörter.
+
+- **Plurale (55):** Abgase, Augen, Bausteine, Berge, Blätter, Blumen, Bonbons, Bürsten, Farben, Frauen, Freunde, Früchte, Gefühle, Haare, Handschuhe, Hausaufgaben, Hände, Kakteen, Kartoffeln, Kekse, Kinder, Könige, Laufschuhe, Linien, Lämmer, Länder, Menschen, Metalle, Muskeln, Münzen, Mütter, Nagetiere, Nudeln, Ohren, Pedale, Rinder, Räder, Scheren, Schienen, Schuhe, Sinne, Socken, Sportschuhe, Spuren, Sterne, Süßigkeiten, Teile, Torten, Turnschuhe, Vereinbarungen, Wachen, Wolken, Zwillinge, Zähne
+- **Steigerungsformen (6):** älter, größer, besser, härter, riesiger, schlechter
+- **Konjugierte Formen und Partizipien (41):**
+  - bin, bist, ist, sind, war → sein
+  - habe, hat, hatte → haben
+  - kann, konnte → können
+  - muss → müssen; soll → sollen; wird → werden
+  - schaffte → schaffen; Stank → stinken
+  - weitere Partizipien: ausgedacht, bedroht, benutzt, bewahrt, entwickelt, erledigt, errichtet, gefährdet, untersagt, verkleinert, vernetzt, versetzt, versteckt, überrascht, verstanden, gebraucht, gefroren, geschützt, gebogen, gebunden, gestorben, getarnt, gesperrt, gefüllt, gerollt, isolierend, zweifelnd
+
+**Bewusst behalten:**
+- Wörter mit eigener Bedeutung: Daten, Nachrichten, Werken, Atemwege
+- Gleichwertige Nebenformen: Felsen, Samen, Schrecken
+- Partizipien, die als Adjektiv gebraucht werden: geboren, geschlossen, verletzt, geborgen, bedacht, besorgt, verboten, vertraut
+- Formen ohne Grundform-Eintrag: bebaut, befördert, bevölkert, vergilbt, versteinert, gelungener
+- Formen, deren Grundform sich mit einem Nomen die Schreibung teilt: fester (fest/Fest), geladen (laden/Laden). Das Wörterbuch kennt pro Schreibung nur einen Eintrag.
+
+**Suche:** Damit Kinder trotzdem fündig werden, sucht die Suche jetzt auch in den Beugungsformen aller Wörter. Gibt man *Räder*, *ist*, *lief*, *versteckt* oder *am größten* ein, landet man direkt bei *Rad*, *sein*, *laufen*, *verstecken* bzw. *groß*. In der Vorschlagsliste sind solche Treffer mit „Grundform“ markiert.
