@@ -44,3 +44,6 @@ data/import_words_claude/
 # Betriebssystem
 .DS_Store
 Thumbs.db
+
+# Sperrdatei der Migration
+*.migration.lock
