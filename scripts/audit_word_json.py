@@ -1,0 +1,372 @@
+"""Prueft die Wort-JSON-Dateien in data/import_words/ technisch und heuristisch.
+
+Aufruf:
+    python3 scripts/audit_word_json.py                 # Zusammenfassung
+    python3 scripts/audit_word_json.py --json report.json
+    python3 scripts/audit_word_json.py --check kat_kuerze_fehlt --list
+
+Die Pruefungen zu den Rechtschreibkategorien sind Heuristiken: Ein Treffer
+heisst "bitte ansehen", nicht automatisch "falsch".
+"""
+
+import argparse
+import json
+import re
+import sys
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+IMPORT_DIR = ROOT_DIR / "data" / "import_words"
+
+VALID_POS = {
+    "Nomen", "Verb", "Adjektiv", "Adverb", "Pronomen", "Präposition",
+    "Konjunktion", "Interjektion", "Numerale", "Artikel", "Partikel",
+}
+VALID_CATEGORIES = {
+    "Wort mit Kürzezeichen", "Verlängerungswort", "Ableitungswort",
+    "Mitsprechwort", "Bausteinwort", "Merkwort mit Dehnungs-h",
+    "Merkwort mit ß", "Merkwort mit ie", "Merkwort mit V", "Merkwort mit X",
+    "Merkwort mit Qu", "Merkwort mit doppeltem Vokal",
+}
+LANGS = {"en", "fr", "tr", "ar"}
+PERSONS = ["ich", "du", "er_sie_es", "wir", "ihr", "sie"]
+CASES = ["nominativ", "genitiv", "dativ", "akkusativ"]
+VOWELS = "aeiouäöüy"
+
+CHECK_DESCRIPTIONS = {
+    # technisch
+    "datei_lemma_abweichung": "Dateiname passt nicht zum Lemma (weder exakt noch als Slug)",
+    "fremdzeichen": "Kyrillische/griechische Doppelgaenger, weiche Trennstriche oder unsichtbare Zeichen",
+    "strategie_behauptet_h": "Strategie spricht von (stummem/Dehnungs-)h, das Wort hat aber kein Vokal+h",
+    "strategie_behauptet_doppelvokal": "Strategie spricht von doppeltem Vokal, das Wort hat aber kein aa/ee/oo",
+    "lemma_doppelt": "Lemma kommt (ohne Gross-/Kleinschreibung) mehrfach vor",
+    "pflichtfeld_leer": "Pflichtfeld fehlt oder ist leer",
+    "wortart_ungueltig": "Ungueltige Wortart",
+    "kategorie_ungueltig": "Ungueltige Rechtschreibkategorie",
+    "kategorie_fehlt": "Keine Rechtschreibkategorie",
+    "kategorie_doppelt": "Kategorie doppelt eingetragen",
+    "strategie_leer": "Rechtschreibstrategie leer",
+    "medien_dateiname": "bild_datei/audio_datei passt nicht zum Lemma",
+    "uebersetzung_sprachen": "Uebersetzungen nicht genau en/fr/tr/ar",
+    "silben_passen_nicht": "Silben ergeben zusammengesetzt nicht das Lemma",
+    "grammatik_unvollstaendig": "Grammatische Formen unvollstaendig fuer die Wortart",
+    "artikel_ungueltig": "Artikel ist nicht der/die/das",
+    "deklination_artikel": "Artikel in der Deklination passt nicht zum Genus",
+    "beziehung_selbst": "Beziehung zeigt auf das Wort selbst",
+    "beziehung_doppelt": "Beziehung doppelt",
+    "beziehung_typ": "Ungueltiger Beziehungstyp",
+    "fehlschreibung_gleich_lemma": "Fehlschreibung ist identisch mit dem Lemma",
+    "fehlschreibung_leer": "Keine Fehlschreibungen",
+    "fehlschreibung_ist_anderes_wort": "Fehlschreibung ist ein anderes korrektes Wort im Woerterbuch",
+    "fehlschreibung_nur_umschrift": "Fehlschreibung unterscheidet sich nur in Gross-/Kleinschreibung bzw. ae/ss-Umschrift (Suche normalisiert sie weg)",
+    "umschrift_statt_umlaut": "Text enthaelt ae/oe/ue/ss-Umschrift eines Wortes mit Umlaut/ß",
+    # Kategorien (Heuristik)
+    "kat_kuerze_fehlt": "Doppelkonsonant/ck/tz im Wort, aber kein 'Wort mit Kürzezeichen'",
+    "kat_kuerze_ohne_grund": "'Wort mit Kürzezeichen' ohne Doppelkonsonant/ck/tz",
+    "kat_ie_fehlt": "ie im Wort, aber kein 'Merkwort mit ie'",
+    "kat_ie_ohne_grund": "'Merkwort mit ie' ohne ie",
+    "kat_ss_fehlt": "ß im Wort, aber kein 'Merkwort mit ß'",
+    "kat_ss_ohne_grund": "'Merkwort mit ß' ohne ß",
+    "kat_v_fehlt": "v im Wort, aber kein 'Merkwort mit V'",
+    "kat_v_ohne_grund": "'Merkwort mit V' ohne v",
+    "kat_x_fehlt": "x im Wort, aber kein 'Merkwort mit X'",
+    "kat_x_ohne_grund": "'Merkwort mit X' ohne x",
+    "kat_qu_fehlt": "qu im Wort, aber kein 'Merkwort mit Qu'",
+    "kat_qu_ohne_grund": "'Merkwort mit Qu' ohne qu",
+    "kat_doppelvokal_fehlt": "aa/ee/oo im Wort, aber kein 'Merkwort mit doppeltem Vokal'",
+    "kat_doppelvokal_ohne_grund": "'Merkwort mit doppeltem Vokal' ohne aa/ee/oo",
+    "kat_dehnungs_h_fehlt": "Vokal+h vor l/m/n/r, aber kein 'Merkwort mit Dehnungs-h'",
+    "kat_dehnungs_h_ohne_grund": "'Merkwort mit Dehnungs-h' ohne Vokal+h",
+    "kat_umlaut_ableitung_fehlt": "ä/äu im Wort, aber kein 'Ableitungswort'",
+    "kat_verlaengerung_ng": "'Verlängerungswort' bei Wort auf -ng (g wird nicht durch Verlängern hörbar)",
+    "kat_verlaengerung_ohne_auslaut": "'Verlängerungswort', aber kein Wortteil endet auf b/d/g/p/t/k",
+    "kat_verlaengerung_nur_ptk": "'Verlängerungswort' bei Auslaut p/t/k (laut Schulvorgabe nur b/d/g)",
+    "kat_verlaengerung_fehlt": "Wort endet auf b/d/g (nicht -ng), aber kein 'Verlängerungswort'",
+    "kat_mitsprech_kombiniert": "'Mitsprechwort' zusammen mit anderer Kategorie",
+    "kat_mitsprech_mit_phaenomen": "'Mitsprechwort', obwohl ein Merk-/Kürzephänomen im Wort steckt",
+    "strategie_ohne_kategorie": "Strategietext nennt ein Phaenomen, das nicht als Kategorie gesetzt ist",
+    "kategorie_ohne_strategie": "Kategorie gesetzt, aber der Strategietext erwaehnt sie nicht",
+    "strategie_zitiert_lemma_falsch": "Strategie zitiert das Lemma in falscher Schreibung",
+}
+
+GERMAN_TEXT_FIELDS = [
+    "lemma", "silben", "beispielsatz", "begriffserklaerung", "rechtschreibstrategie",
+    "fehlschreibungen", "beziehungen", "grammatische_formen", "wortfamilie_basen",
+]
+# Kyrillische/griechische Doppelgaenger, weiche Trennstriche, Nullbreitezeichen usw.
+FOREIGN_CHARS = re.compile(r"[\u0370-\u03ff\u0400-\u04ff\u00ad\u200b-\u200f\u2060\ufeff\u0250-\u02af]")
+
+
+def slugify(lemma):
+    s = lemma.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
+    s = re.sub(r"[^a-z0-9]+", "-", s)
+    return s.strip("-")
+
+
+DOUBLE_CONS = re.compile(r"(bb|dd|ff|gg|ll|mm|nn|pp|rr|ss|tt|zz|ck|tz)")
+
+
+def split_compound_parts(payload):
+    """Grobe Annaeherung an die Wortbausteine ueber die Silben."""
+    silben = str(payload.get("silben", ""))
+    return [s for s in re.split(r"[-·|\s]+", silben) if s]
+
+
+def has_dehnungs_h(word):
+    return re.search(rf"[{VOWELS}]h[lmnr]", word) is not None
+
+
+def has_any_vowel_h(word):
+    return re.search(rf"[{VOWELS}]h", word) is not None
+
+
+def ends_with_bdg(word):
+    w = word.lower()
+    return bool(re.search(r"[bdg]$", w)) and not w.endswith("ng")
+
+
+def audit_file(path, payload):
+    findings = []
+
+    def add(check, detail=""):
+        findings.append((check, detail))
+
+    lemma = str(payload.get("lemma", "")).strip()
+    low = lemma.lower()
+    pos = payload.get("wortart")
+    cats = payload.get("rechtschreibkategorien") or []
+    catset = set(cats)
+    strategy = str(payload.get("rechtschreibstrategie") or "")
+    s_low = strategy.lower()
+
+    # --- technisch ---
+    if path.stem not in {lemma, slugify(lemma)}:
+        add("datei_lemma_abweichung", f"{path.name} vs. '{lemma}' (erwartet {slugify(lemma)}.json)")
+    for field in GERMAN_TEXT_FIELDS:
+        value = json.dumps(payload.get(field, ""), ensure_ascii=False)
+        odd = sorted(set(FOREIGN_CHARS.findall(value)))
+        if odd:
+            add("fremdzeichen", f"{field}: {' '.join(repr(c) for c in odd)}")
+    for field in ["lemma", "wortart", "silben", "beispielsatz", "begriffserklaerung"]:
+        if not payload.get(field):
+            add("pflichtfeld_leer", field)
+    if pos not in VALID_POS:
+        add("wortart_ungueltig", str(pos))
+    for c in cats:
+        if c not in VALID_CATEGORIES:
+            add("kategorie_ungueltig", c)
+    if not cats:
+        add("kategorie_fehlt")
+    if len(cats) != len(catset):
+        add("kategorie_doppelt", ", ".join(cats))
+    if not strategy.strip():
+        add("strategie_leer")
+    if payload.get("bild_datei") != f"{lemma}.webp" or payload.get("audio_datei") != f"{lemma}.mp3":
+        add("medien_dateiname", f"{payload.get('bild_datei')} / {payload.get('audio_datei')}")
+    langs = [t.get("language_code") for t in payload.get("uebersetzungen") or []]
+    if set(langs) != LANGS or len(langs) != len(LANGS) or any(
+        not str(t.get("translation", "")).strip() for t in payload.get("uebersetzungen") or []
+    ):
+        add("uebersetzung_sprachen", ", ".join(map(str, langs)))
+    silben = str(payload.get("silben", ""))
+    if silben and re.sub(r"[-·|\s]", "", silben).lower() != re.sub(r"[-\s]", "", low):
+        add("silben_passen_nicht", silben)
+
+    grammar = payload.get("grammatische_formen") or {}
+    if pos == "Nomen":
+        art = grammar.get("artikel")
+        if not art or not grammar.get("singular") or not grammar.get("plural"):
+            add("grammatik_unvollstaendig", "artikel/singular/plural")
+        if art and art not in {"der", "die", "das"}:
+            add("artikel_ungueltig", str(art))
+        dek = grammar.get("deklination") or {}
+        for num in ["singular", "plural"]:
+            for case in CASES:
+                if not (dek.get(num) or {}).get(case):
+                    add("grammatik_unvollstaendig", f"deklination {num} {case}")
+        nom = str((dek.get("singular") or {}).get("nominativ", ""))
+        if art in {"der", "die", "das"} and nom and not nom.lower().startswith(art + " "):
+            add("deklination_artikel", f"artikel '{art}', Nominativ '{nom}'")
+    elif pos == "Verb":
+        if not grammar.get("infinitiv"):
+            add("grammatik_unvollstaendig", "infinitiv")
+        for tense in ["praesens", "perfekt", "praeteritum"]:
+            table = grammar.get(tense) or {}
+            for p in PERSONS:
+                if not table.get(p):
+                    add("grammatik_unvollstaendig", f"{tense} {p}")
+    elif pos == "Adjektiv":
+        for k in ["positiv", "komparativ", "superlativ"]:
+            if not grammar.get(k):
+                add("grammatik_unvollstaendig", k)
+
+    seen_rel = set()
+    for rel in payload.get("beziehungen") or []:
+        rt, tl = rel.get("relation_type"), str(rel.get("target_lemma", "")).strip()
+        if rt not in {"word_family", "word_field", "synonym"}:
+            add("beziehung_typ", str(rt))
+        if tl.lower() == low:
+            add("beziehung_selbst", f"{rt}: {tl}")
+        key = (rt, tl.lower())
+        if key in seen_rel:
+            add("beziehung_doppelt", f"{rt}: {tl}")
+        seen_rel.add(key)
+
+    misspellings = payload.get("fehlschreibungen") or []
+    if not misspellings:
+        add("fehlschreibung_leer")
+    for m in misspellings:
+        if str(m).strip() == lemma:
+            add("fehlschreibung_gleich_lemma", str(m))
+
+    if re.search(r"[äöüß]", low):
+        translit = (low.replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss"))
+        texts = " ".join(
+            str(payload.get(k, "")) for k in ["beispielsatz", "begriffserklaerung", "rechtschreibstrategie"]
+        ).lower()
+        if translit in texts:
+            add("umschrift_statt_umlaut", translit)
+
+    # --- Kategorien (Heuristik) ---
+    word = low.replace(" ", "")
+    if DOUBLE_CONS.search(word) and "Wort mit Kürzezeichen" not in catset:
+        add("kat_kuerze_fehlt", DOUBLE_CONS.search(word).group(0))
+    if "Wort mit Kürzezeichen" in catset and not DOUBLE_CONS.search(word):
+        add("kat_kuerze_ohne_grund")
+
+    simple = [
+        ("ie", "ie", "Merkwort mit ie", "kat_ie"),
+        ("ß", "ß", "Merkwort mit ß", "kat_ss"),
+        ("v", "v", "Merkwort mit V", "kat_v"),
+        ("x", "x", "Merkwort mit X", "kat_x"),
+        ("qu", "qu", "Merkwort mit Qu", "kat_qu"),
+    ]
+    for needle, _, cat, key in simple:
+        if needle in word and cat not in catset:
+            add(f"{key}_fehlt")
+        if cat in catset and needle not in word:
+            add(f"{key}_ohne_grund")
+    if re.search(r"(aa|ee|oo)", word) and "Merkwort mit doppeltem Vokal" not in catset:
+        add("kat_doppelvokal_fehlt", re.search(r"(aa|ee|oo)", word).group(0))
+    if "Merkwort mit doppeltem Vokal" in catset and not re.search(r"(aa|ee|oo)", word):
+        add("kat_doppelvokal_ohne_grund")
+    if has_dehnungs_h(word) and "Merkwort mit Dehnungs-h" not in catset:
+        add("kat_dehnungs_h_fehlt", re.search(rf"[{VOWELS}]h[lmnr]", word).group(0))
+    if "Merkwort mit Dehnungs-h" in catset and not has_any_vowel_h(word):
+        add("kat_dehnungs_h_ohne_grund")
+    if re.search(r"ä", word) and "Ableitungswort" not in catset:
+        add("kat_umlaut_ableitung_fehlt")
+
+    if "Verlängerungswort" in catset:
+        if word.endswith("ng"):
+            add("kat_verlaengerung_ng")
+        else:
+            parts = split_compound_parts(payload)
+            # Wortteile/Silben oder Woerter im Strategietext, die auf b/d/g enden
+            if not ends_with_bdg(word) and not any(ends_with_bdg(p) for p in parts) and not re.search(
+                r"[bdg]\b", word
+            ):
+                if re.search(r"[ptk]$", word) or any(re.search(r"[ptk]$", p) for p in parts):
+                    add("kat_verlaengerung_nur_ptk", word[-1])
+                else:
+                    add("kat_verlaengerung_ohne_auslaut")
+    elif ends_with_bdg(word) and pos in {"Nomen", "Adjektiv", "Verb", "Adverb"}:
+        add("kat_verlaengerung_fehlt")
+
+    if "Mitsprechwort" in catset and len(catset) > 1:
+        add("kat_mitsprech_kombiniert", ", ".join(cats))
+    if "Mitsprechwort" in catset and (
+        DOUBLE_CONS.search(word) or re.search(r"(ie|ß|v|x|qu|aa|ee|oo|ä)", word) or has_dehnungs_h(word)
+    ):
+        add("kat_mitsprech_mit_phaenomen")
+
+    strategy_markers = {
+        "Verlängerungswort": r"(verlänger|mehrzahl|plural|wir-form|\bwir\b|steiger|die \w+e\b|zwei)",
+        "Ableitungswort": r"(ableit|verwandt|abstamm|kommt von)",
+        "Wort mit Kürzezeichen": r"(kurz|doppel(te[nr]?)? ?konsonant|\bck\b|\btz\b|mitlaut)",
+        "Merkwort mit ie": r"\bie\b|'ie'|„ie“",
+        "Bausteinwort": r"(baustein|zusammengesetzt|besteht aus|steckt|vorsilbe|nachsilbe|endung)",
+    }
+    for cat, pattern in strategy_markers.items():
+        mentioned = re.search(pattern, s_low) is not None
+        strict = re.search(r"verlänger", s_low) is not None
+        if cat in {"Verlängerungswort"} and strict and cat not in catset:
+            add("strategie_ohne_kategorie", cat)
+        if cat in catset and strategy.strip() and not mentioned and cat in {"Verlängerungswort", "Ableitungswort"}:
+            add("kategorie_ohne_strategie", cat)
+
+    if re.search(r"(stumme[sn]? ?.?h|dehnungs-?h|mit h\b|einem h\b|ein h\b)", s_low) and not has_any_vowel_h(word):
+        add("strategie_behauptet_h", strategy[:120])
+    if re.search(r"(doppelte[nr]? vokal|zwei (a|e|o)\b|doppel-?(a|e|o)\b)", s_low) and not re.search(r"(aa|ee|oo)", word):
+        add("strategie_behauptet_doppelvokal", strategy[:120])
+
+    return findings
+
+
+def load_all(import_dir):
+    entries = []
+    for path in sorted(import_dir.glob("*.json")):
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+        except Exception as exc:  # noqa: BLE001
+            entries.append((path, None, str(exc)))
+            continue
+        entries.append((path, payload, None))
+    return entries
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--import-dir", default=str(IMPORT_DIR))
+    parser.add_argument("--json", help="Kompletten Bericht als JSON schreiben")
+    parser.add_argument("--check", action="append", help="Nur diese Pruefung(en) ausgeben")
+    parser.add_argument("--list", action="store_true", help="Treffer einzeln auflisten")
+    args = parser.parse_args()
+
+    entries = load_all(Path(args.import_dir))
+    results = defaultdict(list)
+    lemma_index = defaultdict(list)
+    for path, payload, error in entries:
+        if error:
+            results["json_ungueltig"].append({"datei": path.name, "detail": error})
+            continue
+        lemma_index[unicodedata.normalize("NFC", str(payload.get("lemma", ""))).lower()].append(path.name)
+        for check, detail in audit_file(path, payload):
+            results[check].append({"datei": path.name, "lemma": payload.get("lemma"), "detail": detail})
+    norm = lambda t: re.sub(r"[^a-z0-9]", "", str(t).lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss"))
+    lemma_norms = {norm(l): l for l in lemma_index}
+    for path, payload, error in entries:
+        if error:
+            continue
+        own = norm(payload.get("lemma", ""))
+        for m in payload.get("fehlschreibungen") or []:
+            nm = norm(m)
+            if nm and nm != own and nm in lemma_norms:
+                results["fehlschreibung_ist_anderes_wort"].append(
+                    {"datei": path.name, "lemma": payload.get("lemma"), "detail": f"{m} (= Eintrag '{lemma_norms[nm]}')"}
+                )
+            elif nm == own and str(m).strip() != str(payload.get("lemma", "")).strip():
+                results["fehlschreibung_nur_umschrift"].append(
+                    {"datei": path.name, "lemma": payload.get("lemma"), "detail": str(m)}
+                )
+    for lemma, files in lemma_index.items():
+        if len(files) > 1:
+            results["lemma_doppelt"].append({"lemma": lemma, "detail": ", ".join(files)})
+
+    selected = args.check or sorted(results)
+    print(f"Gepruefte Dateien: {len(entries)}")
+    for check in selected:
+        items = results.get(check, [])
+        print(f"{len(items):6d}  {check:36s} {CHECK_DESCRIPTIONS.get(check, '')}")
+        if args.list:
+            for item in items:
+                print(f"        - {item.get('lemma', item.get('datei'))}: {item.get('detail', '')}")
+    if args.json:
+        Path(args.json).write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

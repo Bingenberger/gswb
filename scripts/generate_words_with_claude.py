@@ -611,6 +611,9 @@ def apply_spelling_heuristics(lemma, part_of_speech, grammar, categories):
 def looks_like_verlaengerungswort(lemma_lower, part_of_speech, grammar):
     if not lemma_lower.endswith(("d", "b", "g")):
         return False
+    # Bei -ng ist das g hoerbar; Verlaengern erklaert hier nichts (Ring, lang, Zeitung).
+    if lemma_lower.endswith("ng"):
+        return False
     comparison = []
     if part_of_speech == "Nomen":
         comparison += [
