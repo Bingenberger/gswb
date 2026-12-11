@@ -108,7 +108,7 @@ def slugify(lemma):
     return s.strip("-")
 
 
-DOUBLE_CONS = re.compile(r"(bb|dd|ff|gg|ll|mm|nn|pp|rr|ss|tt|zz|ck|tz)")
+DOUBLE_CONS = re.compile(r"(bb|dd|ff|gg|kk|ll|mm|nn|pp|rr|ss|tt|zz|ck|tz)")
 
 
 def split_compound_parts(payload):
@@ -135,7 +135,10 @@ def kuerze_candidates(word):
         if seq == "ck":
             found.append(seq)
             continue
-        boundary = left in BOUNDARY_PREFIXES or is_compound_boundary(left, right)
+        prefix_boundary = left in BOUNDARY_PREFIXES and any(
+            right.startswith(w) for w in KNOWN_WORDS if len(w) >= 3 and right[:3] == w[:3]
+        )
+        boundary = prefix_boundary or is_compound_boundary(left, right)
         if not boundary:
             found.append(seq)
     return found

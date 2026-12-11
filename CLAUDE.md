@@ -16,8 +16,13 @@ pip install -r requirements.txt
 # Run the app (port 5005, set via .flaskenv)
 flask --app app run --debug
 
-# Rebuild the database from JSON files in data/import_words/
-python3 scripts/import_words.py --rebuild
+# Check, clean and rebuild (in this order)
+python3 scripts/audit_word_json.py           # technical + spelling-category audit (heuristic)
+python3 scripts/clean_word_json.py           # remove homoglyphs, misspelling == lemma, self-relations
+python3 scripts/import_words.py --rebuild    # rebuild SQLite; rejects invalid categories and duplicate lemmas
+
+# Run tests
+python3 -m pytest -q tests
 
 # Generate word entries via Gemini (Vertex AI key.json or GEMINI_API_KEY)
 python3 scripts/generate_words_with_gemini.py woerterliste.txt --skip-existing
@@ -73,5 +78,7 @@ Vertex AI credentials are auto-detected from `./key.json`, `./key3.json`, `./scr
 Word pages expect `static/images/<WORT>.webp` and `static/audio/<WORT>.mp3`. Missing files are handled gracefully with placeholders. Uploaded handwriting images land in `static/uploads/`.
 
 ## Word types and normalization
+
+Spelling categories follow FRESCH with school-specific rules (see `docs/pruefung/PRUEFBERICHT.md`, section "Prüfgrundlage"): "Wort mit Kürzezeichen" only inside a morpheme (not Fahr|rad), "Verlängerungswort" only for final b/d/g, "Merkwort mit ä" for non-derivable ä, "Merkwort mit X" includes chs, silbentrennendes h counts as Mitsprechwort. The full rule set is in the Gemini/Claude generator prompts; `import_words.py` enforces the letter-based rules.
 
 Only `Nomen`, `Verb`, and `Adjektiv` are fully supported. Relation types are constrained to `word_family`, `word_field`, and `synonym` at the database level. Umlaut normalization is used for search indexing but German text (with Umlaute and ß) is preserved in all visible output.

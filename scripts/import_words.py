@@ -1,5 +1,6 @@
 import argparse
 import json
+import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -10,6 +11,10 @@ if str(ROOT_DIR) not in sys.path:
 
 from grundschul_woerterbuch.db import get_connection, init_db
 from grundschul_woerterbuch.services.search_service import SearchService
+from grundschul_woerterbuch.word_cleaning import clean_payload, normalize_for_compare
+
+# Uebersetzungen (ar, tr ...) duerfen fremde Schriften enthalten; geprueft wird der Rest.
+FOREIGN_CHARS = re.compile(r"[\u0400-\u04ff\u00ad\u200b-\u200f\u2060\ufeff]")
 
 
 VALID_POS = {
@@ -34,6 +39,19 @@ VALID_SPELLING_CATEGORIES = {
     "Merkwort mit ä",
 }
 REQUIRED_FIELDS = ["lemma", "wortart", "silben", "beispielsatz", "begriffserklaerung"]
+
+# Merkwort-/Kuerzezeichen-Kategorien nur, wenn das Phaenomen im Wort steht.
+CATEGORY_REQUIRES = {
+    "Merkwort mit ie": r"ie",
+    "Merkwort mit ß": r"ß",
+    "Merkwort mit V": r"v",
+    "Merkwort mit Qu": r"qu",
+    "Merkwort mit X": r"x|chs",
+    "Merkwort mit ä": r"ä",
+    "Merkwort mit doppeltem Vokal": r"aa|ee|oo",
+    "Merkwort mit Dehnungs-h": r"h",
+    "Wort mit Kürzezeichen": r"bb|dd|ff|gg|kk|ll|mm|nn|pp|rr|ss|tt|zz|ck|tz",
+}
 
 
 def parse_args():
@@ -103,6 +121,16 @@ def validate_payload(payload, filename):
             errors.append(f"{filename}: wortfamilie_basen darf keine leeren Eintraege enthalten.")
     if not payload.get("rechtschreibkategorien"):
         errors.append(f"{filename}: Mindestens ein Rechtschreibphaenomen muss gesetzt sein.")
+    lemma_lower = str(payload.get("lemma", "")).lower()
+    categories = payload.get("rechtschreibkategorien") or []
+    for category, pattern in CATEGORY_REQUIRES.items():
+        if category in categories and not re.search(pattern, lemma_lower):
+            errors.append(f"{filename}: '{category}' gesetzt, aber das Wort enthaelt das Phaenomen nicht.")
+    if "Mitsprechwort" in categories and len(categories) > 1 and " " not in lemma_lower.strip():
+        errors.append(f"{filename}: 'Mitsprechwort' darf nicht mit anderen Kategorien kombiniert werden.")
+    without_translations = {k: v for k, v in payload.items() if k != "uebersetzungen"}
+    if FOREIGN_CHARS.search(json.dumps(without_translations, ensure_ascii=False)):
+        errors.append(f"{filename}: enthaelt kyrillische/unsichtbare Zeichen (scripts/clean_word_json.py ausfuehren).")
 
     grammar = payload.get("grammatische_formen", {})
     pos = payload.get("wortart")
@@ -465,6 +493,7 @@ def main():
         return 1
 
     payloads = {}
+    seen_lemmas = {}
     validation_errors = []
     skipped_files = []
     for json_file in sorted(import_dir.glob("*.json")):
@@ -479,7 +508,30 @@ def main():
             continue
 
         validation_errors.extend(validate_payload(payload, json_file.name))
+        normalized = SearchService.normalize(payload.get("lemma", ""))
+        if normalized in seen_lemmas:
+            validation_errors.append(
+                f"{json_file.name}: Lemma '{payload.get('lemma')}' gibt es schon in {seen_lemmas[normalized]} "
+                "(gleich nach Gross-/Kleinschreibung und Umlaut-Umschrift)."
+            )
+        seen_lemmas[normalized] = json_file.name
         payloads[payload.get("lemma", json_file.stem)] = payload
+
+    # Technische Bereinigung (Fehlschreibungen, Selbstbeziehungen ...) auch beim Import,
+    # damit unbereinigte Dateien nicht in die Datenbank gelangen.
+    known_lemmas = {normalize_for_compare(lemma) for lemma in payloads}
+    cleaned_count = 0
+    for lemma, payload in list(payloads.items()):
+        cleaned, changes = clean_payload(payload, known_lemmas=known_lemmas)
+        if changes:
+            cleaned_count += 1
+        payloads[lemma] = cleaned
+    if cleaned_count:
+        print(
+            f"Hinweis: {cleaned_count} Eintraege wurden beim Import technisch bereinigt; "
+            "scripts/clean_word_json.py bereinigt die Dateien dauerhaft.",
+            file=sys.stderr,
+        )
 
     if validation_errors:
         print("Import abgebrochen. Bitte zuerst diese Probleme beheben:", file=sys.stderr)

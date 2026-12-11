@@ -78,8 +78,8 @@
       "word_field": 1
     },
     "source_lemmas": [
-      "Einschließen",
       "beenden",
+      "einschließen",
       "enden",
       "erledigen",
       "erledigt",
@@ -1276,10 +1276,10 @@
       "word_family": 2
     },
     "source_lemmas": [
-      "Einschließen",
       "Schrank",
       "Schranke",
-      "begrenzen"
+      "begrenzen",
+      "einschließen"
     ],
     "score": 16
   },
@@ -3253,7 +3253,7 @@
       "synonym": 1
     },
     "source_lemmas": [
-      "Einschließen",
+      "einschließen",
       "riegeln",
       "siegeln",
       "sperren",
@@ -4360,21 +4360,6 @@
     "source_lemmas": [
       "Kabel",
       "verdrahten"
-    ],
-    "score": 10
-  },
-  {
-    "target_lemma": "verständnisvoll",
-    "count": 3,
-    "relation_types": {
-      "word_field": 1,
-      "synonym": 1,
-      "word_family": 1
-    },
-    "source_lemmas": [
-      "Verständnis",
-      "fühlsam",
-      "tolerant"
     ],
     "score": 10
   },
@@ -6239,18 +6224,6 @@
     "source_lemmas": [
       "Impfpass",
       "Passwort"
-    ],
-    "score": 10
-  },
-  {
-    "target_lemma": "Pflückkorb",
-    "count": 2,
-    "relation_types": {
-      "word_family": 2
-    },
-    "source_lemmas": [
-      "Pflücke",
-      "pflücken"
     ],
     "score": 10
   },
@@ -8384,20 +8357,6 @@
     "score": 8
   },
   {
-    "target_lemma": "Bude",
-    "count": 3,
-    "relation_types": {
-      "synonym": 2,
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "Kiosk",
-      "Stand",
-      "Verkaufstand"
-    ],
-    "score": 8
-  },
-  {
     "target_lemma": "Einverständnis",
     "count": 3,
     "relation_types": {
@@ -10226,6 +10185,19 @@
     "score": 8
   },
   {
+    "target_lemma": "verständnisvoll",
+    "count": 2,
+    "relation_types": {
+      "synonym": 1,
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "Verständnis",
+      "tolerant"
+    ],
+    "score": 8
+  },
+  {
     "target_lemma": "verwelken",
     "count": 2,
     "relation_types": {
@@ -10807,20 +10779,6 @@
     "source_lemmas": [
       "Linie",
       "Linien"
-    ],
-    "score": 7
-  },
-  {
-    "target_lemma": "Stromsparen",
-    "count": 3,
-    "relation_types": {
-      "synonym": 1,
-      "word_field": 2
-    },
-    "source_lemmas": [
-      "Energiesparen",
-      "Energieverbrauch",
-      "Umgang mit Energie:"
     ],
     "score": 7
   },
@@ -12685,19 +12643,6 @@
     "score": 6
   },
   {
-    "target_lemma": "Bergziege",
-    "count": 3,
-    "relation_types": {
-      "word_field": 3
-    },
-    "source_lemmas": [
-      "Gams",
-      "Gemse",
-      "Gämse"
-    ],
-    "score": 6
-  },
-  {
     "target_lemma": "Bewunderung",
     "count": 3,
     "relation_types": {
@@ -13279,18 +13224,6 @@
     "score": 6
   },
   {
-    "target_lemma": "abzupfen",
-    "count": 2,
-    "relation_types": {
-      "synonym": 2
-    },
-    "source_lemmas": [
-      "Pflücke",
-      "pflücken"
-    ],
-    "score": 6
-  },
-  {
     "target_lemma": "anspornen",
     "count": 2,
     "relation_types": {
@@ -13507,6 +13440,18 @@
     "score": 6
   },
   {
+    "target_lemma": "Bude",
+    "count": 2,
+    "relation_types": {
+      "synonym": 2
+    },
+    "source_lemmas": [
+      "Kiosk",
+      "Stand"
+    ],
+    "score": 6
+  },
+  {
     "target_lemma": "bummeln",
     "count": 2,
     "relation_types": {
@@ -13599,18 +13544,6 @@
     "source_lemmas": [
       "ankommen",
       "kommen"
-    ],
-    "score": 6
-  },
-  {
-    "target_lemma": "Energiebedarf",
-    "count": 2,
-    "relation_types": {
-      "synonym": 2
-    },
-    "source_lemmas": [
-      "Energieverbrauch",
-      "Umgang mit Energie:"
     ],
     "score": 6
   },
@@ -13839,18 +13772,6 @@
     "source_lemmas": [
       "aufbrechen",
       "starten"
-    ],
-    "score": 6
-  },
-  {
-    "target_lemma": "Marktstand",
-    "count": 2,
-    "relation_types": {
-      "synonym": 2
-    },
-    "source_lemmas": [
-      "Verkaufsstand",
-      "Verkaufstand"
     ],
     "score": 6
   },
@@ -14722,19 +14643,6 @@
     },
     "source_lemmas": [
       "eindringen"
-    ],
-    "score": 5
-  },
-  {
-    "target_lemma": "einfühlsam",
-    "count": 2,
-    "relation_types": {
-      "synonym": 1,
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "fühlsam",
-      "sensibel"
     ],
     "score": 5
   },
@@ -15810,6 +15718,19 @@
     "source_lemmas": [
       "ereignen",
       "geschehen"
+    ],
+    "score": 5
+  },
+  {
+    "target_lemma": "Stromsparen",
+    "count": 2,
+    "relation_types": {
+      "synonym": 1,
+      "word_field": 1
+    },
+    "source_lemmas": [
+      "Energiesparen",
+      "Energieverbrauch"
     ],
     "score": 5
   },
@@ -18282,7 +18203,7 @@
     "score": 5
   },
   {
-    "target_lemma": "bereifен",
+    "target_lemma": "bereifen",
     "count": 1,
     "relation_types": {
       "word_family": 1
@@ -29348,6 +29269,17 @@
     "score": 5
   },
   {
+    "target_lemma": "Pflückkorb",
+    "count": 1,
+    "relation_types": {
+      "word_family": 1
+    },
+    "source_lemmas": [
+      "pflücken"
+    ],
+    "score": 5
+  },
+  {
     "target_lemma": "pfänden",
     "count": 1,
     "relation_types": {
@@ -37672,6 +37604,18 @@
     "score": 4
   },
   {
+    "target_lemma": "Bergziege",
+    "count": 2,
+    "relation_types": {
+      "word_field": 2
+    },
+    "source_lemmas": [
+      "Gams",
+      "Gämse"
+    ],
+    "score": 4
+  },
+  {
     "target_lemma": "besonnen",
     "count": 2,
     "relation_types": {
@@ -38400,18 +38344,6 @@
     "source_lemmas": [
       "Gebärde",
       "Geste"
-    ],
-    "score": 4
-  },
-  {
-    "target_lemma": "mitfühlend",
-    "count": 2,
-    "relation_types": {
-      "word_field": 2
-    },
-    "source_lemmas": [
-      "fühlsam",
-      "sensibel"
     ],
     "score": 4
   },
@@ -39855,6 +39787,17 @@
     },
     "source_lemmas": [
       "wiegen"
+    ],
+    "score": 3
+  },
+  {
+    "target_lemma": "abzupfen",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "pflücken"
     ],
     "score": 3
   },
@@ -43110,7 +43053,7 @@
       "synonym": 1
     },
     "source_lemmas": [
-      "Einschließen"
+      "einschließen"
     ],
     "score": 3
   },
@@ -43291,13 +43234,13 @@
     "score": 3
   },
   {
-    "target_lemma": "Entdecken und Handeln",
+    "target_lemma": "Energiebedarf",
     "count": 1,
     "relation_types": {
       "synonym": 1
     },
     "source_lemmas": [
-      "Erkundung und Tun"
+      "Energieverbrauch"
     ],
     "score": 3
   },
@@ -44391,7 +44334,7 @@
     "score": 3
   },
   {
-    "target_lemma": "Folgsam­keit",
+    "target_lemma": "Folgsamkeit",
     "count": 1,
     "relation_types": {
       "synonym": 1
@@ -45194,7 +45137,7 @@
     "score": 3
   },
   {
-    "target_lemma": "glattstrei­chen",
+    "target_lemma": "glattstreichen",
     "count": 1,
     "relation_types": {
       "synonym": 1
@@ -48347,6 +48290,17 @@
     },
     "source_lemmas": [
       "perfekt"
+    ],
+    "score": 3
+  },
+  {
+    "target_lemma": "Marktstand",
+    "count": 1,
+    "relation_types": {
+      "synonym": 1
+    },
+    "source_lemmas": [
+      "Verkaufsstand"
     ],
     "score": 3
   },
@@ -58185,17 +58139,6 @@
     "score": 2
   },
   {
-    "target_lemma": "Dromedар",
-    "count": 1,
-    "relation_types": {
-      "word_field": 1
-    },
-    "source_lemmas": [
-      "Kamel"
-    ],
-    "score": 2
-  },
-  {
     "target_lemma": "Druckerpatrone",
     "count": 1,
     "relation_types": {
@@ -58416,6 +58359,17 @@
     "score": 2
   },
   {
+    "target_lemma": "einfühlsam",
+    "count": 1,
+    "relation_types": {
+      "word_field": 1
+    },
+    "source_lemmas": [
+      "sensibel"
+    ],
+    "score": 2
+  },
+  {
     "target_lemma": "Eingemachtes",
     "count": 1,
     "relation_types": {
@@ -58488,7 +58442,7 @@
       "word_field": 1
     },
     "source_lemmas": [
-      "Einschließen"
+      "einschließen"
     ],
     "score": 2
   },
@@ -62262,6 +62216,17 @@
     },
     "source_lemmas": [
       "zusammen"
+    ],
+    "score": 2
+  },
+  {
+    "target_lemma": "mitfühlend",
+    "count": 1,
+    "relation_types": {
+      "word_field": 1
+    },
+    "source_lemmas": [
+      "sensibel"
     ],
     "score": 2
   },

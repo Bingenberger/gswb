@@ -7,7 +7,7 @@ Stand: 11.12.2026 · geprüft: alle 5.819 Dateien in `data/import_words/`
 - **Technisch** lassen sich alle Dateien einlesen; alle Pflichtfelder sind vorhanden. Es gibt aber systematische Datenfehler, vor allem bei den Fehlschreibungen (richtiges Wort als „Fehler“, andere echte Wörter als „Fehler“, kyrillische Buchstaben).
 - **Rechtschreibstrategien:** 2.697 von 5.819 Einträgen (46 %) sind inhaltlich beanstandet oder wegen der neuen Kategorien anzupassen, davon **617 mit hoher Priorität**: Dort steht etwas fachlich Falsches, das Kinder so lernen würden (z. B. „Apfel hat ein doppeltes p“, „gleich mit stummem h“, „breit endet auf d“).
 - Die Fehler sind **nicht zufällig**, sondern kommen aus der Erzeugung: Der Gemini-Prompt kennt eure Regeln nur grob, eine Skript-Heuristik setzt „Verlängerungswort“ falsch, und beim Import wird nur geprüft, ob eine Kategorie zur erlaubten Liste gehört, nicht ob sie zum Wort passt.
-- Für jeden beanstandeten Eintrag liegt ein **Korrekturvorschlag** vor (Kategorien + neuer Strategietext). Noch ist **nichts an den JSON-Dateien geändert**.
+- Für jeden beanstandeten Eintrag lag ein **Korrekturvorschlag** vor (Kategorien + neuer Strategietext). Die Schule hat alle Vorschläge freigegeben; sie sind **in die JSON-Dateien übernommen und die Datenbank ist neu gebaut** (siehe „Umsetzung“).
 
 ## Prüfgrundlage
 
@@ -139,7 +139,32 @@ Noch zu bestätigen (in der Tabelle in der Spalte `hinweis` markiert):
 | `../../scripts/audit_word_json.py` | Prüfskript, jederzeit erneut ausführbar |
 | `../../scripts/apply_strategy_review.py` | übernimmt freigegebene Zeilen in die JSON-Dateien |
 
-## Empfohlenes Vorgehen
+## Umsetzung (11.12.2026)
+
+1. **Alle 2.697 Vorschläge übernommen** (`apply_strategy_review.py --alle`).
+2. **Lemmata korrigiert:** Schneeule → Schneeeule, Schneahase → Schneehase, Fussgängerampel → Fußgängerampel, Einschließen → einschließen; Verweise in anderen Einträgen und in `woerterliste.txt`/`wortlisteneu.md` angepasst. **Achtung:** Bild- und Tondateien heißen nach dem Lemma; auf dem Server müssen `Schneeule.*`, `Schneahase.*` und `Fussgängerampel.*` entsprechend umbenannt werden.
+3. **Gelöscht (11 Dateien):**
+   - Dubletten: Gesundheit.json, Schmetterling.json, verkaufstand.json, gemse.json, pfluecke.json, gern-haben.json, weh-tun.json, haende-waschen.json. Bei den letzten drei hatte der Import ohnehin nur die zusammengeschriebene Variante behalten, weil beide auf dasselbe Suchwort fallen.
+   - Keine Wörter: erkundung-und-tun.json, umgang-mit-energie.json (Inhalt steht in energieverbrauch.json), fuehlsam.json.
+4. **Silbentrennungen korrigiert (29):** z. B. Blätt-ter → Blät-ter, Glok-ke → Glo-cke, ängs-tlich → ängst-lich, Mos-chus → Mo-schus, Stern-schnu-ppe → Stern-schnup-pe.
+5. **Technische Bereinigung** (`scripts/clean_word_json.py`, 3.163 Dateien):
+   - 3.183 Fehlschreibungen entfernt, die das Wort selbst waren, 197, die ein anderes Wort des Wörterbuchs waren, und 288 doppelte;
+   - kyrillische Buchstaben umgeschrieben und weiche Trennstriche entfernt;
+   - 95 Beziehungen auf sich selbst und 34 doppelte Beziehungen entfernt.
+6. **Kürzezeichen in Bausteinen ergänzt** (63 Wörter wie Haltestelle, Kunststoff, zusammen…, Weltall); einzelne Restfehler korrigiert (Büro, aufhören).
+7. **Absicherung für neue Wörter:**
+   - `word_cleaning.py` bereinigt automatisch in den Generatoren (vor dem Speichern) und beim Import.
+   - Der Import bricht ab bei Merkwort-Kategorien ohne den Buchstaben, bei kombiniertem Mitsprechwort, bei kyrillischen oder unsichtbaren Zeichen und bei doppelten Lemmata.
+   - Der Generator-Prompt enthält die Schulregeln.
+   - Tests: `tests/test_word_cleaning.py`.
+8. **Datenbank neu gebaut:** 5.808 Wörter. Alle 15 Tests laufen durch.
+
+Was `audit_word_json.py` jetzt noch meldet, sind überwiegend Heuristik-Treffer ohne Fehler, z. B. „Handlung“ als Verlängerungswort (Hand → Hände) oder „ver-“ ohne Merkwort mit V. Verbleibende echte Baustellen außerhalb der Rechtschreibstrategien:
+
+- Doppellemmata mit Schrägstrich („Ärztin / der Arzt“) und Pluralwörter: Artikel und Deklination passen nicht zum Schema.
+- Wortfamilien mit Gegensätzen („Gesundheit“ → „Krankheit“); diese wurden nicht systematisch geprüft.
+
+## Empfohlenes Vorgehen (ursprünglich)
 
 1. Grenzfälle in der Spalte `hinweis` bestätigen.
 2. Tabelle durchsehen – mindestens alle 617 Zeilen „hoch“ – Text bei Bedarf direkt in `strategie_neu` anpassen und in `freigabe` „ja“ eintragen. Die Vorschläge sind maschinell erzeugt und gut, aber nicht unfehlbar.

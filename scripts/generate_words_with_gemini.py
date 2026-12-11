@@ -10,6 +10,7 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
 from grundschul_woerterbuch.db import get_connection, init_db
+from grundschul_woerterbuch.word_cleaning import clean_payload
 from scripts.import_words import insert_relations, insert_word, validate_payload
 
 try:
@@ -609,6 +610,8 @@ def sanitize_payload(payload, requested_lemma, allowed_targets):
             misspellings.append(normalized)
             seen_misspellings.add(normalized.lower())
     payload["fehlschreibungen"] = misspellings
+    # Homoglyphen, unsichtbare Zeichen, Fehlschreibung = Lemma, Selbstbeziehungen entfernen.
+    payload, _ = clean_payload(payload)
     return payload
 
 

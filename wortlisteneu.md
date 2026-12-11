@@ -129,7 +129,7 @@ das Sparschwein
 der Stoffbeutel
 der Supermarkt
 das Taschengeld
-der Verkaufstand
+der Verkaufsstand
 der Wunsch
 ### Verben (Tunwörter)
 bezahlen

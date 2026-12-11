@@ -1,37 +1,22 @@
-Gepruefte Dateien: 5819
-    40  artikel_ungueltig                    Artikel ist nicht der/die/das
-    34  beziehung_doppelt                    Beziehung doppelt
-    95  beziehung_selbst                     Beziehung zeigt auf das Wort selbst
+Gepruefte Dateien: 5808
+    39  artikel_ungueltig                    Artikel ist nicht der/die/das
     45  deklination_artikel                  Artikel in der Deklination passt nicht zum Genus
-  2329  fehlschreibung_gleich_lemma          Fehlschreibung ist identisch mit dem Lemma
-   208  fehlschreibung_ist_anderes_wort      Fehlschreibung ist ein anderes korrektes Wort im Woerterbuch
-     1  fehlschreibung_leer                  Keine Fehlschreibungen
-   781  fehlschreibung_nur_umschrift         Fehlschreibung unterscheidet sich nur in Gross-/Kleinschreibung bzw. ae/ss-Umschrift (Suche normalisiert sie weg)
-   232  fremdzeichen                         Kyrillische/griechische Doppelgaenger, weiche Trennstriche oder unsichtbare Zeichen
-   102  kat_dehnungs_h_fehlt                 Vokal+h vor l/m/n/r, aber kein 'Merkwort mit Dehnungs-h'
-    17  kat_dehnungs_h_ohne_grund            'Merkwort mit Dehnungs-h' ohne Vokal+h
-    15  kat_doppelvokal_fehlt                aa/ee/oo im Wort, aber kein 'Merkwort mit doppeltem Vokal'
-   127  kat_doppelvokal_ohne_grund           'Merkwort mit doppeltem Vokal' ohne aa/ee/oo
-   125  kat_ie_fehlt                         ie im Wort, aber kein 'Merkwort mit ie'
-   140  kat_ie_ohne_grund                    'Merkwort mit ie' ohne ie
-   153  kat_kuerze_fehlt                     Doppelkonsonant/ck/tz im Wort, aber kein 'Wort mit Kürzezeichen'
-    21  kat_kuerze_nur_bausteingrenze        'Wort mit Kürzezeichen', aber der Doppelkonsonant entsteht nur an einer Vorsilbengrenze (ab|biegen) → Bausteinwort
-   114  kat_kuerze_ohne_grund                'Wort mit Kürzezeichen' ohne Doppelkonsonant/ck/tz
-    65  kat_mitsprech_mit_phaenomen          'Mitsprechwort', obwohl ein Merk-/Kürzephänomen im Wort steckt
-    27  kat_ss_ohne_grund                    'Merkwort mit ß' ohne ß
-   124  kat_umlaut_ableitung_fehlt           ä/äu im Wort, aber weder 'Ableitungswort' noch 'Merkwort mit ä'
-   268  kat_v_fehlt                          v im Wort, aber kein 'Merkwort mit V'
-   109  kat_v_ohne_grund                     'Merkwort mit V' ohne v
-     1  kat_verlaengerung_fehlt              Wort endet auf b/d/g (nicht -ng), aber kein 'Verlängerungswort'
-   291  kat_verlaengerung_ng                 'Verlängerungswort' bei Wort auf -ng (g wird nicht durch Verlängern hörbar)
-    68  kat_verlaengerung_nur_ptk            'Verlängerungswort' bei Auslaut p/t/k (laut Schulvorgabe nur b/d/g)
-    94  kat_verlaengerung_ohne_auslaut       'Verlängerungswort', aber kein Wortteil endet auf b/d/g/p/t/k
-     4  kat_x_fehlt                          x im Wort, aber kein 'Merkwort mit X' (chs wird nicht verlangt, da nicht immer ks)
-    23  kat_x_ohne_grund                     'Merkwort mit X' ohne x oder chs
-  1365  kategorie_ohne_strategie             Kategorie gesetzt, aber der Strategietext erwaehnt sie nicht
-     2  lemma_doppelt                        Lemma kommt (ohne Gross-/Kleinschreibung) mehrfach vor
-    48  silben_passen_nicht                  Silben ergeben zusammengesetzt nicht das Lemma
-     5  strategie_behauptet_doppelvokal      Strategie spricht von doppeltem Vokal, das Wort hat aber kein aa/ee/oo
-   105  strategie_behauptet_h                Strategie spricht von (stummem/Dehnungs-)h, das Wort hat aber kein Vokal+h
-    62  strategie_ohne_kategorie             Strategietext nennt ein Phaenomen, das nicht als Kategorie gesetzt ist
+     7  fehlschreibung_leer                  Keine Fehlschreibungen
+     1  kat_ae_und_ableitung                 'Merkwort mit ä' und 'Ableitungswort' bei nur einem ä (bitte pruefen)
+    23  kat_dehnungs_h_fehlt                 Vokal+h vor l/m/n/r, aber kein 'Merkwort mit Dehnungs-h'
+     9  kat_doppelvokal_fehlt                aa/ee/oo im Wort, aber kein 'Merkwort mit doppeltem Vokal'
+    89  kat_ie_fehlt                         ie im Wort, aber kein 'Merkwort mit ie'
+    30  kat_kuerze_fehlt                     Doppelkonsonant/ck/tz im Wort, aber kein 'Wort mit Kürzezeichen'
+     5  kat_mitsprech_kombiniert             'Mitsprechwort' zusammen mit anderer Kategorie
+    32  kat_mitsprech_mit_phaenomen          'Mitsprechwort', obwohl ein Merk-/Kürzephänomen im Wort steckt
+   243  kat_v_fehlt                          v im Wort, aber kein 'Merkwort mit V'
+     6  kat_verlaengerung_fehlt              Wort endet auf b/d/g (nicht -ng), aber kein 'Verlängerungswort'
+     9  kat_verlaengerung_ng                 'Verlängerungswort' bei Wort auf -ng (g wird nicht durch Verlängern hörbar)
+     9  kat_verlaengerung_nur_ptk            'Verlängerungswort' bei Auslaut p/t/k (laut Schulvorgabe nur b/d/g)
+     6  kat_verlaengerung_ohne_auslaut       'Verlängerungswort', aber kein Wortteil endet auf b/d/g/p/t/k
+   484  kategorie_ohne_strategie             Kategorie gesetzt, aber der Strategietext erwaehnt sie nicht
+    24  silben_passen_nicht                  Silben ergeben zusammengesetzt nicht das Lemma
+     3  strategie_behauptet_doppelvokal      Strategie spricht von doppeltem Vokal, das Wort hat aber kein aa/ee/oo
+    53  strategie_behauptet_h                Strategie spricht von (stummem/Dehnungs-)h, das Wort hat aber kein Vokal+h
+     5  strategie_ohne_kategorie             Strategietext nennt ein Phaenomen, das nicht als Kategorie gesetzt ist
      1  uebersetzung_sprachen                Uebersetzungen nicht genau en/fr/tr/ar
