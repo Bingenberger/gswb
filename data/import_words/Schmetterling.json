@@ -4,7 +4,7 @@
   "silben": "Schmet-ter-ling",
   "beispielsatz": "Der bunte Schmetterling fliegt von Blume zu Blume und saugt Nektar.",
   "begriffserklaerung": "Ein Schmetterling ist ein Insekt mit großen, bunten Flügeln. Er schlüpft aus einer Raupe und fliegt tagsüber zu Blüten.",
-  "rechtschreibstrategie": "Sprich 'Schmet-ter-ling' laut in Silben. Das 'e' in 'ter' ist kurz – deshalb braucht das Wort zwei 't' hintereinander.",
+  "rechtschreibstrategie": "Sprich „Schmet-ter-ling“ in Silben. Das „e“ in „Schmet“ klingt kurz, darum schreibst du zwei „t“.",
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
@@ -14,15 +14,36 @@
   "bild_datei": "Schmetterling.webp",
   "audio_datei": "Schmetterling.mp3",
   "uebersetzungen": [
-    { "language_code": "en", "translation": "butterfly" },
-    { "language_code": "fr", "translation": "papillon" },
-    { "language_code": "tr", "translation": "kelebek" },
-    { "language_code": "ar", "translation": "فراشة" }
+    {
+      "language_code": "en",
+      "translation": "butterfly"
+    },
+    {
+      "language_code": "fr",
+      "translation": "papillon"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelebek"
+    },
+    {
+      "language_code": "ar",
+      "translation": "فراشة"
+    }
   ],
   "beziehungen": [
-    { "relation_type": "synonym",   "target_lemma": "Falter" },
-    { "relation_type": "word_field", "target_lemma": "Insekt" },
-    { "relation_type": "word_field", "target_lemma": "Blume" }
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Falter"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Insekt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Blume"
+    }
   ],
   "grammatische_formen": {
     "artikel": "der",

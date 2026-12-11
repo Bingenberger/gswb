@@ -8,6 +8,7 @@ und "strategie_neu" duerfen vorher von Hand angepasst werden.
     python3 scripts/apply_strategy_review.py --dry-run
     python3 scripts/apply_strategy_review.py
     python3 scripts/apply_strategy_review.py --alle-hoch   # alle Zeilen mit Prioritaet hoch, ohne Freigabespalte
+    python3 scripts/apply_strategy_review.py --alle        # alle Zeilen (Gesamtfreigabe)
 
 Danach: python3 scripts/import_words.py --rebuild
 """
@@ -34,6 +35,7 @@ def main():
     parser.add_argument("--import-dir", default=str(IMPORT_DIR))
     parser.add_argument("--dry-run", action="store_true", help="Nur anzeigen, nichts schreiben")
     parser.add_argument("--alle-hoch", action="store_true", help="Alle Zeilen mit Prioritaet 'hoch' uebernehmen")
+    parser.add_argument("--alle", action="store_true", help="Alle Zeilen uebernehmen (Gesamtfreigabe)")
     args = parser.parse_args()
 
     import_dir = Path(args.import_dir)
@@ -43,7 +45,7 @@ def main():
     applied, errors = 0, []
     for row in rows:
         approved = row.get("freigabe", "").strip().lower() in YES
-        if not approved and not (args.alle_hoch and row.get("prioritaet") == "hoch"):
+        if not (approved or args.alle or (args.alle_hoch and row.get("prioritaet") == "hoch")):
             continue
         path = import_dir / row["datei"]
         if not path.exists():

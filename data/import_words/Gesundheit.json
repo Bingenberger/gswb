@@ -4,9 +4,9 @@
   "silben": "Ge-sund-heit",
   "beispielsatz": "Viel Bewegung und gutes Essen sind wichtig für deine Gesundheit.",
   "begriffserklaerung": "Gesundheit bedeutet, dass Körper und Seele in Ordnung sind und man sich wohlfühlt – also nicht krank ist.",
-  "rechtschreibstrategie": "Im Wort steckt 'gesund'. Verlängere: 'gesunde' – da hörst du das 'd'. Deshalb schreibt man 'gesund' mit 'd', nicht mit 't'. Dahinter hängt die Nachsilbe '-heit'.",
+  "rechtschreibstrategie": "Im Wort stecken „gesund“ und die Nachsilbe „-heit“. Verlängere „gesund“ zu „gesunde“ – dann hörst du das „d“.",
   "rechtschreibkategorien": [
-    "Ableitungswort",
+    "Bausteinwort",
     "Verlängerungswort"
   ],
   "wortfamilie_basen": [
@@ -15,16 +15,40 @@
   "bild_datei": "Gesundheit.webp",
   "audio_datei": "Gesundheit.mp3",
   "uebersetzungen": [
-    { "language_code": "en", "translation": "health" },
-    { "language_code": "fr", "translation": "santé" },
-    { "language_code": "tr", "translation": "sağlık" },
-    { "language_code": "ar", "translation": "صحة" }
+    {
+      "language_code": "en",
+      "translation": "health"
+    },
+    {
+      "language_code": "fr",
+      "translation": "santé"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sağlık"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صحة"
+    }
   ],
   "beziehungen": [
-    { "relation_type": "word_family", "target_lemma": "gesund" },
-    { "relation_type": "word_family", "target_lemma": "Krankheit" },
-    { "relation_type": "word_field",  "target_lemma": "Arzt" },
-    { "relation_type": "word_field",  "target_lemma": "Sport" }
+    {
+      "relation_type": "word_family",
+      "target_lemma": "gesund"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Krankheit"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Arzt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Sport"
+    }
   ],
   "grammatische_formen": {
     "artikel": "die",
