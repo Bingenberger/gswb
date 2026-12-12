@@ -74,6 +74,12 @@ richtig installierbar und offline nutzbar gemacht.
   Registrierung nur wenn `location.protocol` http/https und `serviceWorker in navigator`.
   Die Seite „Hinweise“ bekommt einen kurzen Abschnitt „Als App installieren“ (iPad, Android,
   PC/Chromebook), damit Lehrkräfte die Anleitung auch ohne Video finden.
+- Download (entschieden): Die Seite „Hinweise“ bekommt einen Knopf „Wörterbuch als Datei
+  herunterladen“ (Link auf `woerterbuch.html` mit `download`-Attribut) und einen Satz, wofür
+  die Datei gedacht ist (Moodle, Lernplattform, Gerät ohne Internet). Der Knopf erscheint nur,
+  wenn die Seite über http(s) läuft – in der heruntergeladenen Datei selbst ist er sinnlos.
+  Die Datei bleibt eigenständig: unter `file://` keine Service-Worker-Registrierung, keine
+  Manifest-Abhängigkeit.
 - Der Pages-Workflow muss bei Änderungen an den neuen Dateien neu bauen (`paths` ergänzen).
 - Tests: `pytest` prüft, dass der Build Manifest, Service Worker und Symbole erzeugt, dass die
   Build-Kennung eingesetzt ist und dass `woerterbuch.html` ohne diese Dateien funktionsfähig
@@ -108,7 +114,8 @@ richtig installierbar und offline nutzbar gemacht.
   7. Als App installieren: PC/Chromebook (Chrome/Edge, Aufnahme), Android (nachgestellte
      Schritte), iPad (Safari → Teilen → Zum Home-Bildschirm, nachgestellte Schritte in
      Remotion), danach offline nutzbar.
-  8. Abschluss: Adresse, wo es Hilfe gibt.
+  8. Abschluss: Adresse des Wörterbuchs; Fragen und Fehlermeldungen per Mail an
+     florian@foerster.rocks (entschieden, wird gesprochen und eingeblendet).
 - Die iPad- und Android-Schritte werden in Remotion als nachgebaute, vereinfachte Grafiken
   gezeigt (keine Bildschirmfotos fremder Oberflächen). Die PC-Installation wird echt
   aufgenommen, soweit Playwright den Installationsdialog zeigen kann; sonst ebenfalls
