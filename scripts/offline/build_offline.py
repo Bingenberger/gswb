@@ -292,15 +292,20 @@ def build(args):
             "st": fresch_strategies(word, lemmas),
         }
         if word.get("grundwortschatz_nrw"):
-            entry["g"] = 1
+            entry["g"] = word["grundwortschatz_nrw"]
         if word.get("grammatische_formen"):
             entry["f"] = word["grammatische_formen"]
         if word.get("uebersetzungen"):
             entry["t"] = [[t["language_code"], t["translation"]] for t in word["uebersetzungen"]]
+        # Wie im Web: Wortfamilie = alle Woerter mit derselben Basis, Wortfeld = alle Woerter mit demselben Oberbegriff
+        if word.get("wortfamilie_basen"):
+            entry["fb"] = word["wortfamilie_basen"]
         relations = {}
         for relation in word.get("beziehungen") or []:
-            if relation["target_lemma"] in lemmas:
-                relations.setdefault(REL_KEYS.get(relation["relation_type"], "x"), []).append(relation["target_lemma"])
+            if relation["target_lemma"] in lemmas and relation["target_lemma"] != word["lemma"]:
+                key = REL_KEYS.get(relation["relation_type"])
+                if key and relation["target_lemma"] not in relations.get(key, []):
+                    relations.setdefault(key, []).append(relation["target_lemma"])
         if relations:
             entry["r"] = relations
         if word.get("fehlschreibungen"):
@@ -333,16 +338,22 @@ def build(args):
     data_b64, data_raw = pack(entries)
     svg_b64, svg_raw = pack(svgs)
 
-    def font(name):
-        return base64.b64encode((ROOT / "static/fonts" / name).read_bytes()).decode("ascii")
+    def font_uri(match):
+        path = ROOT / "static/fonts" / match.group(1)
+        kind = "font/otf" if path.suffix == ".otf" else "font/ttf"
+        return f'url("data:{kind};base64,{base64.b64encode(path.read_bytes()).decode("ascii")}")'
+
+    # Dasselbe Stylesheet wie die Web-Fassung, Schriften als data-URIs
+    styles = re.sub(r'url\("/static/fonts/([^"]+)"\)', font_uri, (ROOT / "static/css/styles.css").read_text(encoding="utf-8"))
+    phosphor = {p.stem: compact_svg(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "static/vendor/phosphor").glob("*.svg"))}
+    meta["phosphor"] = phosphor
 
     template = (HERE / "template.html").read_text(encoding="utf-8")
     html = (
         template.replace("/*META*/", json.dumps(meta, ensure_ascii=False).replace("</", "<\\/"))
         .replace("__DATA__", data_b64)
         .replace("__SVGS__", svg_b64)
-        .replace("__FONT_GRUND__", font("GrundschriftRegular.otf"))
-        .replace("__FONT_FREDOKA__", font("Fredoka-Medium.ttf"))
+        .replace("/*STYLES*/", styles)
     )
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
