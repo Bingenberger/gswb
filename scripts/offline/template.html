@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Grundschul-Wörterbuch</title>
+<style>
+@font-face { font-family: "Grundschrift"; src: url(data:font/otf;base64,__FONT_GRUND__) format("opentype"); font-display: swap; }
+@font-face { font-family: "Fredoka"; src: url(data:font/ttf;base64,__FONT_FREDOKA__) format("truetype"); font-display: swap; }
+:root {
+  --ink: #1f2a44; --muted: #5b6684; --line: #dde3f4; --card: #ffffffee; --accent: #3b5bdb;
+  --syl-a: #34489a; --syl-b: #c8501e; --bg1: #fdf6ee; --bg2: #e9efff;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; color: var(--ink); font: 17px/1.5 "Fredoka", system-ui, sans-serif;
+  background: linear-gradient(160deg, var(--bg1), var(--bg2)) fixed; min-height: 100vh;
+}
+a { color: var(--accent); }
+button { font: inherit; color: inherit; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 1rem 1rem 3rem; }
+header.top { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.brand { font-weight: 600; font-size: 1.2rem; text-decoration: none; color: var(--ink); background: var(--card); padding: .55rem 1rem; border-radius: 999px; box-shadow: 0 4px 16px #3b5bdb14; }
+.search { position: relative; flex: 1 1 260px; max-width: 420px; }
+.search input { width: 100%; font: inherit; font-size: 1.1rem; padding: .7rem 1rem; border-radius: 999px; border: 2px solid var(--line); background: #fff; outline: none; }
+.search input:focus { border-color: #9fb2f5; }
+.suggest { position: absolute; z-index: 5; left: 0; right: 0; top: calc(100% + 4px); background: #fff; border-radius: 1rem; box-shadow: 0 10px 30px #1f2a4426; list-style: none; margin: 0; padding: .3rem; display: none; max-height: 60vh; overflow: auto; }
+.suggest.open { display: block; }
+.suggest li { padding: .5rem .8rem; border-radius: .7rem; cursor: pointer; display: flex; justify-content: space-between; gap: 1rem; }
+.suggest li.active, .suggest li:hover { background: #eef2ff; }
+.suggest small { color: var(--muted); }
+.card { background: var(--card); border-radius: 1.4rem; padding: 1.2rem 1.3rem; box-shadow: 0 6px 24px #3b5bdb12; margin-bottom: 1rem; }
+h1, h2, h3 { font-weight: 600; line-height: 1.2; margin: 0 0 .6rem; }
+h2 { font-size: 1.15rem; }
+.hero { display: grid; grid-template-columns: auto 1fr; gap: 1.2rem; align-items: center; }
+.hero .symbol { width: 150px; height: 150px; object-fit: contain; background: #fff; border-radius: 1.2rem; padding: .4rem; border: 2px solid var(--line); }
+.word-big { font-family: "Grundschrift", "Fredoka", sans-serif; font-size: 3rem; line-height: 1.1; display: flex; flex-wrap: wrap; align-items: baseline; gap: .1em .35em; }
+.article { font-size: .55em; color: var(--muted); }
+.syllables { display: inline-flex; gap: .12em; }
+.syl { padding: 0 .06em .12em; border-bottom: 3px solid currentColor; border-radius: 0 0 .9em .9em / 0 0 .5em .5em; }
+.syl:nth-child(odd) { color: var(--syl-a); }
+.syl:nth-child(even) { color: var(--syl-b); }
+.pills { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0; }
+.pill { font-size: .85rem; padding: .15rem .65rem; border-radius: 999px; background: #eef2ff; color: #33408a; text-decoration: none; border: 0; cursor: pointer; }
+.pill.active { background: var(--accent); color: #fff; }
+.pill.gws { background: #fff3d6; color: #7a5400; }
+.speak-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
+.speak { display: inline-flex; align-items: center; gap: .35rem; border: 2px solid #c7d2fe; background: #eef2ff; border-radius: 999px; padding: .35rem .85rem; cursor: pointer; }
+.speak:active { transform: scale(.97); }
+.speak svg { width: 1.1rem; height: 1.1rem; }
+.speak.small { padding: .15rem .5rem; border-width: 1px; font-size: .85rem; }
+.no-speech .speak { display: none; }
+.sentence { font-family: "Grundschrift", sans-serif; font-size: 1.35rem; }
+.strategy { display: grid; grid-template-columns: 3rem 1fr; gap: .8rem; align-items: start; padding: .6rem 0; border-top: 1px solid var(--line); }
+.strategy:first-of-type { border-top: 0; }
+.strategy .icon { width: 3rem; height: 3rem; }
+.strategy b { display: block; }
+.grid-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .6rem; }
+.tile { display: flex; flex-direction: column; align-items: center; gap: .3rem; text-align: center; text-decoration: none; color: var(--ink); background: #fff; border: 2px solid var(--line); border-radius: 1rem; padding: .8rem .5rem; }
+.tile img { width: 3.2rem; height: 3.2rem; object-fit: contain; }
+.tile small { color: var(--muted); }
+.word-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: .5rem; }
+.word-list a { display: flex; align-items: center; gap: .5rem; text-decoration: none; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: .8rem; padding: .35rem .6rem; font-family: "Grundschrift", sans-serif; font-size: 1.2rem; min-height: 3rem; }
+.word-list img { width: 2.2rem; height: 2.2rem; object-fit: contain; flex: none; }
+.letters { display: flex; flex-wrap: wrap; gap: .35rem; }
+.letters a { width: 2.4rem; height: 2.4rem; display: grid; place-items: center; background: #fff; border: 1px solid var(--line); border-radius: .6rem; text-decoration: none; font-weight: 600; }
+.letters a.active { background: var(--accent); color: #fff; }
+.relations a { font-family: "Grundschrift", sans-serif; font-size: 1.15rem; margin-right: .2rem; }
+.relations p { margin: .2rem 0 .6rem; line-height: 1.9; }
+.relations a { display: inline-block; background: #fff; border: 1px solid var(--line); border-radius: .6rem; padding: 0 .5rem; text-decoration: none; color: var(--ink); }
+details summary { cursor: pointer; font-weight: 600; }
+table { border-collapse: collapse; width: 100%; margin-top: .6rem; font-size: .95rem; }
+th, td { text-align: left; padding: .3rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 500; }
+.translations td:first-child { color: var(--muted); width: 7rem; }
+.translations [dir=rtl] { text-align: right; }
+.muted { color: var(--muted); }
+.hint { font-size: .9rem; color: var(--muted); }
+footer { font-size: .85rem; color: var(--muted); text-align: center; margin-top: 2rem; }
+.loading { text-align: center; padding: 4rem 1rem; color: var(--muted); }
+@media (max-width: 560px) {
+  .hero { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .hero .speak-row, .hero .pills, .word-big { justify-content: center; }
+  .word-big { font-size: 2.4rem; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#/">Grundschul-Wörterbuch</a>
+    <div class="search" role="search">
+      <input id="q" type="search" placeholder="Wort suchen …" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Wort suchen" aria-autocomplete="list" aria-controls="suggest">
+      <ul class="suggest" id="suggest" role="listbox"></ul>
+    </div>
+  </header>
+  <main id="view"><div class="loading">Wörterbuch wird geladen …</div></main>
+  <footer>
+    Symbole: <a href="https://symbole.urff.app/" target="_blank" rel="noopener">symbole.urff.app</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a> ·
+    Schrift: Grundschrift · <a href="#/info">Hinweise</a>
+  </footer>
+</div>
+<script id="data" type="application/octet-stream">__DATA__</script>
+<script id="svgs" type="application/octet-stream">__SVGS__</script>
+<script>
+"use strict";
+const META = /*META*/;
+const LANGS = { en: ["Englisch", "en-GB"], fr: ["Französisch", "fr-FR"], tr: ["Türkisch", "tr-TR"], ar: ["Arabisch", "ar-SA"], uk: ["Ukrainisch", "uk-UA"], ru: ["Russisch", "ru-RU"], pl: ["Polnisch", "pl-PL"] };
+const REL = { fam: "Wortfamilie", fie: "Wortfeld", syn: "Ähnliche Bedeutung" };
+const FORM_PREFIXES = new Set("der die das des dem den am ich du er es wir ihr sie bin bist ist sind seid habe hast hat haben habt".split(" "));
+const SPEAKER = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+
+let WORDS = [], SVGS = [], BY_LEMMA = new Map(), INDEX = [], FORMS = new Map(), MISSPELL = new Map();
+const svgUrlCache = new Map();
+const view = document.getElementById("view");
+
+// ---------- Hilfsfunktionen ----------
+function el(tag, attrs, ...children) {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(attrs || {})) {
+    if (value == null || value === false) continue;
+    if (key === "class") node.className = value;
+    else if (key.startsWith("on")) node.addEventListener(key.slice(2), value);
+    else node.setAttribute(key, value === true ? "" : value);
+  }
+  for (const child of children.flat()) {
+    if (child == null || child === false) continue;
+    node.append(child instanceof Node ? child : document.createTextNode(String(child)));
+  }
+  return node;
+}
+function norm(text) {
+  return (text || "").trim().toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "");
+}
+function stripPrefixes(text) {
+  let parts = (text || "").split(/\s+/).filter(Boolean);
+  while (parts.length > 1 && parts[0].toLowerCase().split("/").every(p => FORM_PREFIXES.has(p))) parts = parts.slice(1);
+  return parts.join(" ");
+}
+async function unpack(id) {
+  const b64 = document.getElementById(id).textContent.trim();
+  const bin = atob(b64);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+  return JSON.parse(await new Response(stream).text());
+}
+function symbolUrl(index) {
+  if (index == null || !SVGS[index]) return null;
+  if (!svgUrlCache.has(index)) svgUrlCache.set(index, URL.createObjectURL(new Blob([SVGS[index]], { type: "image/svg+xml" })));
+  return svgUrlCache.get(index);
+}
+function iconUrl(strategy) {
+  const key = "icon:" + strategy;
+  if (!svgUrlCache.has(key)) svgUrlCache.set(key, URL.createObjectURL(new Blob([META.icons[strategy]], { type: "image/svg+xml" })));
+  return svgUrlCache.get(key);
+}
+function link(lemma) { return "#/wort/" + encodeURIComponent(lemma); }
+function syllableNodes(word) {
+  return el("span", { class: "syllables" }, word.s.split("-").filter(s => s.trim()).map(s => el("span", { class: "syl" }, s)));
+}
+function forEachForm(value, fn) {
+  if (typeof value === "string") fn(value);
+  else if (value && typeof value === "object") Object.values(value).forEach(v => forEachForm(v, fn));
+}
+
+// ---------- Sprachausgabe (Gerätestimmen) ----------
+const speech = "speechSynthesis" in window ? window.speechSynthesis : null;
+if (!speech) document.documentElement.classList.add("no-speech");
+function pickVoice(lang) {
+  if (!speech) return null;
+  const base = lang.slice(0, 2);
+  const voices = speech.getVoices().filter(v => v.lang && v.lang.toLowerCase().startsWith(base));
+  const score = v => (v.lang.replace("_", "-") === lang ? 4 : 0) + (/premium|enhanced|erweitert|natural/i.test(v.name) ? 3 : 0) + (/anna|helena|petra|markus|yannick/i.test(v.name) ? 2 : 0) + (v.localService ? 1 : 0);
+  return voices.sort((a, b) => score(b) - score(a))[0] || null;
+}
+function speak(parts, lang = "de-DE", rate = 0.85) {
+  if (!speech) return;
+  speech.cancel();
+  const voice = pickVoice(lang);
+  for (const text of [].concat(parts)) {
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = lang;
+    utterance.rate = rate;
+    if (voice) utterance.voice = voice;
+    speech.speak(utterance);
+  }
+}
+if (speech) speech.onvoiceschanged = () => {};
+function speakButton(label, parts, lang, rate, small) {
+  const button = el("button", { class: "speak" + (small ? " small" : ""), type: "button", "aria-label": label + " vorlesen", onclick: () => speak(parts, lang, rate) });
+  button.innerHTML = SPEAKER;
+  if (label) button.append(label);
+  return button;
+}
+
+// ---------- Suche ----------
+function buildIndex() {
+  WORDS.forEach((word, i) => {
+    BY_LEMMA.set(word.l, word);
+    INDEX.push([norm(word.l), i]);
+    if (word.f) forEachForm(word.f, form => {
+      for (const part of form.split(/\s+\/\s+/)) {
+        const key = norm(stripPrefixes(part));
+        if (key && !FORMS.has(key)) FORMS.set(key, i);
+      }
+    });
+    (word.x || []).forEach(wrong => { const key = norm(wrong); if (key && !MISSPELL.has(key)) MISSPELL.set(key, i); });
+  });
+  INDEX.sort((a, b) => a[0].localeCompare(b[0]));
+  // eigene Lemmata haben Vorrang vor gleichlautenden Formen
+  for (const [key] of INDEX) FORMS.delete(key);
+}
+function search(query, limit = 12) {
+  const key = norm(query);
+  if (!key) return [];
+  const results = [], seen = new Set();
+  const add = (i, note) => { if (!seen.has(i) && results.length < limit) { seen.add(i); results.push({ word: WORDS[i], note }); } };
+  for (const [k, i] of INDEX) if (k === key) add(i);
+  const keyAlt = norm(stripPrefixes(query));
+  if (FORMS.has(key)) add(FORMS.get(key), "Grundform");
+  else if (FORMS.has(keyAlt)) add(FORMS.get(keyAlt), "Grundform");
+  for (const [k, i] of INDEX) { if (k.startsWith(key)) add(i); if (results.length >= limit) break; }
+  if (MISSPELL.has(key)) add(MISSPELL.get(key), "Meintest du?");
+  if (results.length < 4 && key.length >= 3) for (const [k, i] of INDEX) { if (k.includes(key)) add(i); if (results.length >= limit) break; }
+  return results;
+}
+const input = document.getElementById("q");
+const suggest = document.getElementById("suggest");
+let active = -1, current = [];
+function renderSuggest() {
+  suggest.replaceChildren(...current.map((r, i) => el("li", { role: "option", class: i === active ? "active" : null, onmousedown: e => { e.preventDefault(); go(r.word.l); } }, r.word.l, r.note ? el("small", {}, r.note) : el("small", {}, r.word.p))));
+  suggest.classList.toggle("open", current.length > 0);
+}
+function go(lemma) { input.value = ""; current = []; renderSuggest(); input.blur(); location.hash = link(lemma); }
+input.addEventListener("input", () => { current = search(input.value); active = current.length ? 0 : -1; renderSuggest(); });
+input.addEventListener("keydown", e => {
+  if (e.key === "ArrowDown") { active = Math.min(active + 1, current.length - 1); renderSuggest(); e.preventDefault(); }
+  else if (e.key === "ArrowUp") { active = Math.max(active - 1, 0); renderSuggest(); e.preventDefault(); }
+  else if (e.key === "Enter") { if (current[active]) go(current[active].word.l); else if (input.value.trim()) { location.hash = "#/suche/" + encodeURIComponent(input.value.trim()); input.blur(); } }
+  else if (e.key === "Escape") { current = []; renderSuggest(); }
+});
+input.addEventListener("blur", () => setTimeout(() => suggest.classList.remove("open"), 150));
+
+// ---------- Ansichten ----------
+function wordTile(word) {
+  const url = symbolUrl(word.i);
+  return el("a", { href: link(word.l) }, url ? el("img", { src: url, alt: "", loading: "lazy" }) : null, word.l);
+}
+function strategyCard(name) {
+  return el("a", { class: "tile", href: "#/strategie/" + encodeURIComponent(name) }, el("img", { src: iconUrl(name), alt: "" }), el("b", {}, name), el("small", {}, META.info[name].split(".")[0] + "."));
+}
+function home() {
+  const day = Math.floor(Date.now() / 86400000);
+  const pool = WORDS.filter(w => w.g && w.i != null);
+  const word = (pool.length ? pool : WORDS)[day % (pool.length || WORDS.length)];
+  return [
+    el("section", { class: "card" },
+      el("h1", {}, "Finde ein Wort"),
+      el("p", { class: "muted" }, `${META.count.toLocaleString("de-DE")} Wörter mit Silben, Erklärung, Beispielsatz und Rechtschreibstrategie. Tippe oben ein Wort ein.`),
+      el("div", { class: "pills" },
+        el("a", { class: "pill", href: "#/abc/A" }, "Wörter von A bis Z"),
+        el("a", { class: "pill gws", href: "#/gws" }, "Grundwortschatz NRW"),
+        el("a", { class: "pill", href: "#/info" }, "Hinweise zur Sprachausgabe"))),
+    el("section", { class: "card" }, el("h2", {}, "Rechtschreibstrategien (FRESCH)"), el("div", { class: "grid-links" }, META.order.map(strategyCard))),
+    word ? el("section", { class: "card" }, el("h2", {}, "Wort des Tages"), el("div", { class: "word-list" }, wordTile(word))) : null,
+  ];
+}
+function grammar(word) {
+  const f = word.f;
+  if (!f) return null;
+  let table = null;
+  if (f.deklination) {
+    const cases = ["nominativ", "genitiv", "dativ", "akkusativ"];
+    const sg = f.deklination.singular || {}, pl = f.deklination.plural || {};
+    table = el("table", {}, el("tr", {}, el("th", {}, ""), el("th", {}, "Einzahl"), el("th", {}, "Mehrzahl")),
+      cases.map(c => el("tr", {}, el("th", {}, c[0].toUpperCase() + c.slice(1)), el("td", {}, sg[c] || ""), el("td", {}, pl[c] || ""))));
+  } else if (f.praesens) {
+    const persons = [["ich", "ich"], ["du", "du"], ["er_sie_es", "er/sie/es"], ["wir", "wir"], ["ihr", "ihr"], ["sie", "sie"]];
+    const tenses = [["praesens", "Gegenwart"], ["praeteritum", "Vergangenheit"], ["perfekt", "Perfekt"]].filter(([k]) => f[k]);
+    table = el("table", {}, el("tr", {}, el("th", {}, ""), tenses.map(([, label]) => el("th", {}, label))),
+      persons.map(([key, label]) => el("tr", {}, el("th", {}, label), tenses.map(([k]) => el("td", {}, f[k][key] || "")))));
+  } else if (f.komparativ) {
+    table = el("table", {}, el("tr", {}, el("th", {}, "Grundstufe"), el("th", {}, "Vergleichsstufe"), el("th", {}, "Höchststufe")),
+      el("tr", {}, el("td", {}, f.positiv || word.l), el("td", {}, f.komparativ), el("td", {}, f.superlativ || "")));
+  }
+  return table ? el("section", { class: "card" }, el("details", {}, el("summary", {}, "Wortformen"), table)) : null;
+}
+function wordPage(lemma) {
+  const word = BY_LEMMA.get(lemma);
+  if (!word) return notFound(lemma);
+  document.title = word.l + " – Grundschul-Wörterbuch";
+  const url = symbolUrl(word.i);
+  const article = word.f && word.f.artikel ? word.f.artikel : null;
+  const syllables = word.s.split("-").map(s => s.trim()).filter(Boolean);
+  const plural = word.f && word.f.plural;
+  const sections = [
+    el("section", { class: "card hero" },
+      url ? el("img", { class: "symbol", src: url, alt: word.l }) : null,
+      el("div", {},
+        el("div", { class: "word-big" }, article ? el("span", { class: "article" }, article) : null, syllableNodes(word)),
+        el("div", { class: "pills" },
+          el("span", { class: "pill" }, word.p),
+          word.k ? el("span", { class: "pill" }, "Klasse " + word.k) : null,
+          word.g ? el("a", { class: "pill gws", href: "#/gws" }, "Grundwortschatz") : null,
+          plural ? el("span", { class: "pill" }, "Mehrzahl: " + plural) : null),
+        el("div", { class: "speak-row" },
+          speakButton("Wort", (article ? article + " " : "") + word.l),
+          syllables.length > 1 ? speakButton("Silben", syllables, "de-DE", 0.6) : null))),
+  ];
+  if (word.e || word.b) sections.push(el("section", { class: "card" },
+    word.e ? [el("h2", {}, "Was bedeutet das?"), el("p", {}, word.e, " ", speakButton("", word.e, "de-DE", 0.9, true))] : null,
+    word.b ? [el("h2", {}, "Beispielsatz"), el("p", { class: "sentence" }, word.b, " ", speakButton("", word.b, "de-DE", 0.85, true))] : null));
+  if (word.st && word.st.length) sections.push(el("section", { class: "card" }, el("h2", {}, "So schreibst du es richtig"),
+    word.st.map(([name, tip]) => el("div", { class: "strategy" }, el("img", { class: "icon", src: iconUrl(name), alt: "" }),
+      el("div", {}, el("b", {}, el("a", { href: "#/strategie/" + encodeURIComponent(name) }, name)), tip)))));
+  const g = grammar(word);
+  if (g) sections.push(g);
+  if (word.r) sections.push(el("section", { class: "card relations" },
+    Object.entries(REL).filter(([k]) => word.r[k]).map(([k, label]) => [el("h2", {}, label), el("p", {}, word.r[k].map(t => [el("a", { href: link(t) }, t), " "]))])));
+  if (word.t) sections.push(el("section", { class: "card" }, el("details", {}, el("summary", {}, "Übersetzungen"),
+    el("table", { class: "translations" }, word.t.map(([code, text]) => el("tr", {},
+      el("td", {}, (LANGS[code] || [code])[0]),
+      el("td", { dir: code === "ar" ? "rtl" : null, lang: code }, text, " ", LANGS[code] ? speakButton("", text, LANGS[code][1], 0.85, true) : null)))))));
+  return sections;
+}
+function gradeFilter(base, grade) {
+  return el("div", { class: "pills" }, [["", "Alle"], ["1/2", "Klasse 1/2"], ["3/4", "Klasse 3/4"]].map(([value, label]) =>
+    el("a", { class: "pill" + (grade === value ? " active" : ""), href: base + (value ? "?stufe=" + encodeURIComponent(value) : "") }, label)));
+}
+function listCard(title, intro, words, filter) {
+  return el("section", { class: "card" }, el("h1", {}, title), intro ? el("p", { class: "muted" }, intro) : null, filter,
+    el("p", { class: "hint" }, words.length + " Wörter"), el("div", { class: "word-list" }, words.slice(0, 600).map(wordTile)),
+    words.length > 600 ? el("p", { class: "hint" }, "Es werden die ersten 600 Wörter gezeigt. Wähle eine Klassenstufe, um die Liste einzugrenzen.") : null);
+}
+function strategyPage(name, grade) {
+  if (!META.info[name]) return notFound(name);
+  const words = WORDS.filter(w => w.st && w.st.some(([s]) => s === name) && (!grade || w.k === grade));
+  return [el("section", { class: "card hero" }, el("img", { class: "symbol", src: iconUrl(name), alt: "" }), el("div", {}, el("h1", {}, name), el("p", {}, META.info[name]))),
+    listCard("Wörter zum Üben", null, words, gradeFilter("#/strategie/" + encodeURIComponent(name), grade))];
+}
+function abcPage(letter) {
+  const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+  const words = WORDS.filter(w => norm(w.l).startsWith(norm(letter)));
+  return [el("section", { class: "card" }, el("div", { class: "letters" }, letters.map(l => el("a", { href: "#/abc/" + l, class: l === letter ? "active" : null }, l)))),
+    listCard("Wörter mit " + letter, null, words)];
+}
+function gwsPage(grade) {
+  const words = WORDS.filter(w => w.g && (!grade || w.k === grade));
+  return [listCard("Grundwortschatz NRW", "Diese Wörter sollen Kinder bis zum Ende der Grundschule sicher schreiben können.", words, gradeFilter("#/gws", grade))];
+}
+function searchPage(query) {
+  const results = search(query, 60);
+  if (results.length === 1) { location.replace(link(results[0].word.l)); return []; }
+  return [el("section", { class: "card" }, el("h1", {}, "Suche: " + query),
+    results.length ? el("div", { class: "word-list" }, results.map(r => wordTile(r.word))) : el("p", {}, "Dieses Wort ist leider nicht im Wörterbuch."))];
+}
+function infoPage() {
+  return [el("section", { class: "card" }, el("h1", {}, "Hinweise"),
+    el("h2", {}, "Sprachausgabe"),
+    el("p", {}, "Das Wörterbuch liest mit der Stimme vor, die auf dem Gerät installiert ist. Es braucht dafür kein Internet."),
+    el("p", {}, "iPad: Unter Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Deutsch eine Stimme wie „Anna“ oder „Helena“ in der Qualität „Erweitert“ laden. Sie klingt deutlich natürlicher."),
+    el("p", {}, "Falls nichts zu hören ist: Stummschalter und Lautstärke prüfen."),
+    speakButton("Test", "Hallo! So klingt die Sprachausgabe."),
+    el("h2", { style: "margin-top:1rem" }, "Rechtschreibstrategien"),
+    el("p", {}, "Die Strategien folgen FRESCH: " + META.order.join(", ") + "."),
+    el("h2", {}, "Bildnachweis"),
+    el("p", {}, "Symbole von ", el("a", { href: "https://symbole.urff.app/", target: "_blank", rel: "noopener" }, "symbole.urff.app"), ", lizenziert unter ",
+      el("a", { href: "https://creativecommons.org/licenses/by/4.0/deed.de", target: "_blank", rel: "noopener" }, "CC BY 4.0"), ". Für die Offline-Nutzung wurden die Dateien verkleinert (Leerzeichen entfernt)."),
+    el("p", { class: "hint" }, `Stand: ${META.built} · ${META.count} Wörter · ${META.symbols} Symbole`))];
+}
+function notFound(what) {
+  return [el("section", { class: "card" }, el("h1", {}, "Nicht gefunden"), el("p", {}, `„${what}“ ist nicht im Wörterbuch.`), el("a", { href: "#/" }, "Zur Startseite"))];
+}
+function route() {
+  const hash = location.hash.replace(/^#\/?/, "");
+  const [pathPart, queryPart] = hash.split("?");
+  const params = new URLSearchParams(queryPart || "");
+  const [section, ...rest] = pathPart.split("/");
+  const arg = decodeURIComponent(rest.join("/"));
+  const grade = params.get("stufe") || "";
+  document.title = "Grundschul-Wörterbuch";
+  current = []; renderSuggest();
+  let content;
+  if (section === "wort") content = wordPage(arg);
+  else if (section === "strategie") content = strategyPage(arg, grade);
+  else if (section === "abc") content = abcPage(arg || "A");
+  else if (section === "gws") content = gwsPage(grade);
+  else if (section === "suche") content = searchPage(arg);
+  else if (section === "info") content = infoPage();
+  else content = home();
+  view.replaceChildren(...[].concat(content).flat().filter(Boolean));
+  window.scrollTo(0, 0);
+}
+
+// ---------- Start ----------
+(async () => {
+  if (!("DecompressionStream" in window)) {
+    view.replaceChildren(el("div", { class: "card" }, el("h1", {}, "Browser zu alt"), el("p", {}, "Bitte das Gerät aktualisieren (iPadOS 16.4 oder neuer) oder einen aktuellen Browser verwenden.")));
+    return;
+  }
+  try {
+    [WORDS, SVGS] = await Promise.all([unpack("data"), unpack("svgs")]);
+  } catch (error) {
+    view.replaceChildren(el("div", { class: "card" }, el("h1", {}, "Fehler beim Laden"), el("p", {}, String(error))));
+    return;
+  }
+  buildIndex();
+  window.addEventListener("hashchange", route);
+  route();
+})();
+</script>
+</body>
+</html>
