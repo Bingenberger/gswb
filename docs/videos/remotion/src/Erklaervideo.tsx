@@ -1,5 +1,7 @@
 import { loadFont } from "@remotion/google-fonts/SourceSans3";
+import { loadFont as loadFredoka } from "@remotion/google-fonts/Fredoka";
 import React from "react";
+import { Installation } from "./Installation";
 import {
   AbsoluteFill,
   Audio,
@@ -16,22 +18,27 @@ import {
 } from "remotion";
 
 const { fontFamily } = loadFont("normal", { weights: ["400", "600", "700"], subsets: ["latin", "latin-ext"] });
+export const { fontFamily: titelSchrift } = loadFredoka("normal", { weights: ["500", "600", "700"], subsets: ["latin", "latin-ext"] });
+export { fontFamily as textSchrift };
 
-// Farben wie in der App (apps/web/src/styles.css, workspace.css)
+// Farben wie im Wörterbuch (static/css/styles.css)
 export const FARBE = {
-  akzent: "#1f5fbf",
-  akzentDunkel: "#143f80",
-  akzentHell: "#dce7f7",
-  hintergrund: "#f4f5f7",
-  text: "#1a1a1a",
-  koralle: "#ef6f6c",
-  mint: "#47b39d",
+  tinte: "#243042",
+  tinteHell: "#3b4d6b",
+  periwinkle: "#cddafd",
+  periwinkleHell: "#dfe7fd",
+  pfirsich: "#ffd6ba",
+  aprikose: "#fff1e6",
+  papier: "#f0efeb",
+  hintergrund: "#f0efeb",
+  text: "#243042",
   zoomRahmen: "#f5a623",
 };
 
-type Untertitel = { text: string; von: number; bis: number };
-type Block = { id: string; ton: string | null; dauer: number; untertitel: Untertitel[] };
+export type Untertitel = { text: string; von: number; bis: number };
+export type Block = { id: string; ton: string | null; dauer: number; untertitel: Untertitel[] };
 type Szene = Block & {
+  art?: "aufnahme" | "grafik";
   bild: { von: number; laenge: number; tempo?: number; schnitt?: { ab: number; laenge: number } | null };
   zoom: { x: number; y: number; b: number; h: number; ab: number; bis?: number | null } | null;
   blatt?: { datei: string; ab: number } | null;
@@ -40,6 +47,10 @@ export type Plan = {
   name: string;
   nummer: number | string;
   titel: string;
+  untertitel?: string | null;
+  adresse?: string | null;
+  kontakt?: string | null;
+  kapitel?: { titel: string; szene: string; frame: number }[];
   weiter: string;
   hinweis?: string | null;
   video: string;
@@ -50,17 +61,12 @@ export type Plan = {
   dauer: number;
 };
 
-// abgen-Schriftzug wie in der App: „ab“ in Koralle, „gen“ in Mint
-const Logo: React.FC<{ groesse: number }> = ({ groesse }) => (
-  <span style={{ fontSize: groesse, fontWeight: 800, letterSpacing: "-0.04em", lineHeight: 1 }}>
-    <span style={{ color: FARBE.koralle }}>ab</span>
-    <span style={{ color: FARBE.mint }}>gen</span>
-  </span>
+// App-Symbol des Wörterbuchs (scripts/offline/pwa/icon-512.png, von vorbereiten.mjs kopiert)
+export const AppSymbol: React.FC<{ groesse: number }> = ({ groesse }) => (
+  <Img src={staticFile("icon-512.png")} style={{ width: groesse, height: groesse, borderRadius: groesse * 0.22 }} />
 );
 
-// ------------------------------------------------------------------ Untertitel
-
-const Untertitelzeile: React.FC<{ zeilen: Untertitel[] }> = ({ zeilen }) => {
+export const Untertitelzeile: React.FC<{ zeilen: Untertitel[] }> = ({ zeilen }) => {
   const frame = useCurrentFrame();
   const aktiv = zeilen.find((z) => frame >= z.von && frame < z.bis + 6) ?? null;
   if (!aktiv) return null;
@@ -100,7 +106,7 @@ const Titelkarte: React.FC<{ plan: Plan; block: Block; art: "intro" | "outro" }>
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(circle at 25% 20%, #2f74d6 0%, ${FARBE.akzent} 45%, ${FARBE.akzentDunkel} 100%)`,
+        background: `radial-gradient(circle at 25% 20%, ${FARBE.tinteHell} 0%, ${FARBE.tinte} 60%, #1a2333 100%)`,
         fontFamily,
         color: "white",
         justifyContent: "center",
@@ -109,25 +115,64 @@ const Titelkarte: React.FC<{ plan: Plan; block: Block; art: "intro" | "outro" }>
       }}
     >
       <div style={{ transform: `translateY(${y}px)`, opacity: auf }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 24, fontSize: 40, fontWeight: 600 }}>
-          <span style={{ background: "white", borderRadius: 14, padding: "8px 18px" }}>
-            <Logo groesse={52} />
-          </span>
-          <span style={{ opacity: 0.9 }}>Erklärvideo {plan.nummer}</span>
+        <div style={{ display: "flex", alignItems: "center", gap: 28, fontSize: 40, fontWeight: 600 }}>
+          <AppSymbol groesse={110} />
+          <span style={{ opacity: 0.9 }}>Erklärvideo für Lehrkräfte</span>
         </div>
         {art === "intro" ? (
-          <h1 style={{ fontSize: 104, lineHeight: 1.05, margin: "36px 0 0", fontWeight: 700, maxWidth: 1500 }}>{plan.titel}</h1>
+          <>
+            <h1 style={{ fontFamily: titelSchrift, fontSize: 120, lineHeight: 1.05, margin: "40px 0 0", fontWeight: 700, maxWidth: 1600 }}>{plan.titel}</h1>
+            {plan.untertitel && <p style={{ fontSize: 50, margin: "28px 0 0", fontWeight: 600, color: FARBE.pfirsich }}>{plan.untertitel}</p>}
+          </>
         ) : (
           <>
-            <h1 style={{ fontSize: 104, lineHeight: 1.05, margin: "36px 0 0", fontWeight: 700 }}>Geschafft!</h1>
-            <p style={{ fontSize: 56, margin: "32px 0 0", fontWeight: 600, color: FARBE.akzentHell }}>{plan.weiter}</p>
-            <p style={{ fontSize: 38, margin: "56px 0 0", opacity: 0.8 }}>Alles zum Nachlesen: Hilfe (F1) in abgen</p>
-            {plan.hinweis && <p style={{ fontSize: 28, margin: "28px 0 0", opacity: 0.7 }}>{plan.hinweis}</p>}
+            <h1 style={{ fontFamily: titelSchrift, fontSize: 104, lineHeight: 1.05, margin: "36px 0 0", fontWeight: 700 }}>{plan.weiter}</h1>
+            {plan.adresse && <p style={{ fontSize: 64, margin: "40px 0 0", fontWeight: 700, color: FARBE.pfirsich }}>{plan.adresse}</p>}
+            {plan.kontakt && (
+              <p style={{ fontSize: 40, margin: "40px 0 0", opacity: 0.9 }}>
+                Fragen oder einen Fehler gefunden? <b>{plan.kontakt}</b>
+              </p>
+            )}
+            {plan.hinweis && <p style={{ fontSize: 28, margin: "48px 0 0", opacity: 0.7 }}>{plan.hinweis}</p>}
           </>
         )}
       </div>
       {block.ton && <Sequence from={Math.round(0.4 * 30)}><Audio src={staticFile(block.ton)} /></Sequence>}
       <Untertitelzeile zeilen={block.untertitel} />
+    </AbsoluteFill>
+  );
+};
+
+// ------------------------------------------------------------------ Kapitelkarte
+
+// Zu Beginn eines Kapitels: Nummer und Titel groß über dem abgedunkelten Bild, dann ausblenden
+const DAUER_KAPITELKARTE = 55;
+const Kapitelkarte: React.FC<{ nummer: number; titel: string }> = ({ nummer, titel }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  if (frame > DAUER_KAPITELKARTE) return null;
+  const auf = spring({ frame, fps, config: { damping: 200 }, durationInFrames: 14 });
+  const aus = interpolate(frame, [DAUER_KAPITELKARTE - 14, DAUER_KAPITELKARTE], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const k = auf * aus;
+  return (
+    <AbsoluteFill style={{ backgroundColor: `rgba(36, 48, 66, ${0.72 * k})`, justifyContent: "center", alignItems: "center" }}>
+      <div
+        style={{
+          transform: `translateY(${(1 - auf) * 30}px)`,
+          opacity: k,
+          background: FARBE.aprikose,
+          color: FARBE.tinte,
+          borderRadius: 40,
+          padding: "44px 90px",
+          textAlign: "center",
+          boxShadow: "0 30px 80px rgba(0,0,0,.35)",
+        }}
+      >
+        <div style={{ fontFamily, fontSize: 36, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", opacity: 0.7 }}>
+          Kapitel {nummer}
+        </div>
+        <div style={{ fontFamily: titelSchrift, fontSize: 96, fontWeight: 700, marginTop: 10 }}>{titel}</div>
+      </div>
     </AbsoluteFill>
   );
 };
@@ -275,10 +320,13 @@ export const Erklaervideo: React.FC<{ plan: Plan }> = ({ plan }) => {
     </Sequence>,
   );
   von += plan.intro.dauer;
+  const kapitel = plan.kapitel ?? [];
   for (const sz of plan.szenen) {
+    const kNr = kapitel.findIndex((k) => k.szene === sz.id);
     teile.push(
       <Sequence key={sz.id} from={von} durationInFrames={sz.dauer} name={sz.id}>
-        <Bildschirmszene plan={plan} szene={sz} />
+        {sz.art === "grafik" ? <Installation szene={sz} /> : <Bildschirmszene plan={plan} szene={sz} />}
+        {kNr >= 0 && <Kapitelkarte nummer={kNr + 1} titel={kapitel[kNr].titel} />}
       </Sequence>,
     );
     von += sz.dauer;

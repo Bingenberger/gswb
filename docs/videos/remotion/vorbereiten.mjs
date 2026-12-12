@@ -10,7 +10,7 @@ import { execFileSync } from "node:child_process";
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { saetze, vtt } from "./untertitel.mjs";
+import { kapitelmarken, saetze, vtt } from "./untertitel.mjs";
 
 const FPS = 30;
 const HIER = dirname(fileURLToPath(import.meta.url));
@@ -31,6 +31,8 @@ const geraet = JSON.parse(readFileSync(join(ausgabe, "geraet.json"), "utf8"));
 const pub = join(HIER, "public", name);
 mkdirSync(join(pub, "ton"), { recursive: true });
 copyFileSync(join(ausgabe, "aufnahme.mp4"), join(pub, "aufnahme.mp4"));
+// App-Symbol des Wörterbuchs für Titelkarten und Installationsgrafiken
+copyFileSync(join(VIDEOS, "..", "..", "scripts", "offline", "pwa", "icon-512.png"), join(HIER, "public", "icon-512.png"));
 
 function ton(id, satz) {
   const datei = join(pub, "ton", `${id}.wav`);
@@ -63,6 +65,9 @@ const plan = {
   name,
   nummer: text.nummer,
   titel: text.titel,
+  untertitel: text.untertitel ?? null,
+  adresse: text.adresse ?? null,
+  kontakt: text.kontakt ?? null,
   weiter: text.weiter,
   hinweis: text.hinweis ?? null,
   video: `${name}/aufnahme.mp4`,
@@ -91,10 +96,27 @@ const plan = {
       copyFileSync(join(ausgabe, sz.bild.datei), join(pub, sz.bild.datei));
       blatt = { datei: `${name}/${sz.bild.datei}`, ab: anzeige(sz.bild.ab) };
     }
-    return { ...b, bild, zoom, blatt };
+    return { ...b, art: "aufnahme", bild, zoom, blatt };
   }),
   outro: block("outro", text.outro, text.hinweis ? 7 : 5.5),
 };
+// Grafik-Szenen (ohne Aufnahme, z. B. Installationsschritte) hinter die letzte Aufnahmeszene
+// desselben Kapitels (Präfix vor dem ersten Bindestrich) setzen, in der Reihenfolge des Sprechertexts.
+for (const [id, satz] of Object.entries(text.grafiken ?? {})) {
+  const kapitel = id.split("-")[0];
+  let nach = -1;
+  plan.szenen.forEach((sz, i) => { if (sz.id.split("-")[0] === kapitel) nach = i; });
+  if (nach < 0) throw new Error(`Grafik ${id}: keine Aufnahmeszene im Kapitel ${kapitel}`);
+  plan.szenen.splice(nach + 1, 0, { ...block(id, satz, 4), art: "grafik" });
+}
+
+// Kapitel: Startframe der jeweils ersten Szene
+plan.kapitel = (text.kapitel ?? []).map((k) => {
+  const i = plan.szenen.findIndex((sz) => sz.id === k.ab);
+  if (i < 0) throw new Error(`Kapitel „${k.titel}“: Szene ${k.ab} fehlt`);
+  return { titel: k.titel, szene: k.ab, frame: plan.intro.dauer + plan.szenen.slice(0, i).reduce((n, sz) => n + sz.dauer, 0) };
+});
+
 plan.dauer = plan.intro.dauer + plan.szenen.reduce((n, s) => n + s.dauer, 0) + plan.outro.dauer;
 
 const plaene = join(HIER, "src", "plaene");
@@ -112,6 +134,7 @@ writeFileSync(
 
 mkdirSync(join(VIDEOS, "fertig"), { recursive: true });
 writeFileSync(join(VIDEOS, "fertig", `${name}.vtt`), vtt(plan, FPS));
+if (plan.kapitel.length) writeFileSync(join(VIDEOS, "fertig", `${name}-kapitel.txt`), kapitelmarken(plan, FPS));
 
 const geschaetzt = [plan.intro, ...plan.szenen, plan.outro].filter((b) => b.geschaetzt).map((b) => b.id);
 console.log(

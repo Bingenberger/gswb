@@ -63,3 +63,34 @@ def test_herunterladen_woerterbuch(ausgabe):
         datei = a.herunterladen(lambda: a.klick("text=Wörterbuch als Datei herunterladen"))
     assert datei.name == "woerterbuch.html"
     assert datei.stat().st_size > 1_000_000
+
+
+def test_scrollen_zu(ausgabe):
+    with werkzeug.Aufnahme("test-scroll") as a:
+        a.seite.goto(a.basis + "#/wort/Fahrrad")
+        a.seite.get_by_role("heading", name="Fahrrad", exact=True).wait_for()
+        a.start()
+        a.szene("a")
+        a.scrollen_zu(a.karte("Wortfamilie und sinnverwandte Wörter"), oben=100)
+        oben = a.karte("Wortfamilie und sinnverwandte Wörter").bounding_box()["y"]
+    assert abs(oben - 100) < 4
+
+
+def test_bewegungen_dauern_so_lange_wie_angegeben(ausgabe, monkeypatch):
+    """Auch wenn jeder Einzelschritt langsam ist (volle CPU), endet die Bewegung pünktlich."""
+    import time
+    with werkzeug.Aufnahme("test-zeit") as a:
+        a.seite.goto(a.basis + "#/wort/Fahrrad")
+        a.seite.get_by_role("heading", name="Fahrrad", exact=True).wait_for()
+        a.start()
+        a.szene("a")
+        langsam = a.seite.mouse.move
+        monkeypatch.setattr(a.seite.mouse, "move", lambda *args, **kw: (time.sleep(0.05), langsam(*args, **kw)))
+        t = time.time()
+        a.bewegen(900, 600, dauer=0.8)
+        bewegen = time.time() - t
+        t = time.time()
+        a.scrollen_zu(a.karte("Häufige Fehler"), dauer=0.8)
+        scrollen = time.time() - t
+    assert bewegen < 1.6  # vorher: Schrittzahl × Verzögerung, hier über 3 s
+    assert scrollen < 2.2

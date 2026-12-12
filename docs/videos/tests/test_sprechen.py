@@ -9,6 +9,11 @@ def test_sprechtext():
             == "Grundwortschatz N R W, zum Beispiel am P C nach Fresch")
 
 
+def test_sprechtext_adresse():
+    assert (sprechen.sprechtext("unter bingenberger.github.io/gswb.")
+            == "unter bingenberger punkt github punkt io, Schrägstrich g s w b.")
+
+
 def test_sprechtext_mailadresse():
     assert sprechen.sprechtext("Schreib an florian@foerster.rocks.") == "Schreib an florian at förster punkt rocks."
 

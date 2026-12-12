@@ -36,3 +36,16 @@ export function vtt(plan, fps) {
   }
   return zeilen.join("\n");
 }
+
+/** Kapitelmarken für YouTube/Moodle: „MM:SS Titel“ je Zeile, beginnend bei 00:00. */
+export function kapitelmarken(plan, fps) {
+  const marken = plan.kapitel.map((k) => ({ titel: k.titel, frame: k.frame }));
+  if (!marken.length || marken[0].frame > 0) marken.unshift({ titel: "Einstieg", frame: 0 });
+  const p = (n) => String(n).padStart(2, "0");
+  return marken
+    .map(({ titel, frame }) => {
+      const s = Math.floor(frame / fps);
+      return `${p(Math.floor(s / 60))}:${p(s % 60)} ${titel}\n`;
+    })
+    .join("");
+}

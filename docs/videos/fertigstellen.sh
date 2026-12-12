@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Vertont (fehlende Tonspuren), plant und rendert Videos nacheinander.
 #
-#   docs/videos/fertigstellen.sh 01-erstes-blatt 02-texte-gestalten
+#   docs/videos/fertigstellen.sh grundschul-woerterbuch
 #
 # Voraussetzung: Aufnahme liegt in ausgabe/<name>/ (Skripte in aufnahme/), VoiceStudio-App ist offen
-# und die Stimme „Erklaerstimme abgen“ ist angelegt (sprecher/stimme.py).
+# und die Stimme „Erklaerstimme abgen“ ist angelegt (wie in abgen).
 # Bricht beim ersten Fehler ab; schon fertige Tonspuren werden beim nächsten Aufruf nicht neu erzeugt.
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -22,5 +22,5 @@ for name in "$@"; do
   (cd remotion && node vorbereiten.mjs "$name")
   echo "=== $name: Rendern"
   (cd remotion && npx remotion render src/index.ts "video-$name" "../fertig/$name.mp4" --log=error)
-  echo "=== $name: fertig → fertig/$name.mp4, fertig/$name.vtt"
+  echo "=== $name: fertig → fertig/$name.mp4, fertig/$name.vtt, fertig/$name-kapitel.txt"
 done

@@ -67,6 +67,18 @@ ZEIGER_JS = r"""
 
 
 
+def _verlauf(dauer: float, takt: float = 1 / 60):
+    """Fortschritt 0…1 (ease-in-out) nach Uhrzeit; der letzte Wert ist immer 1."""
+    t0 = time.time()
+    while True:
+        t = (time.time() - t0) / dauer
+        if t >= 1:
+            yield 1.0
+            return
+        yield 0.5 - 0.5 * math.cos(math.pi * t)
+        time.sleep(takt)
+
+
 class Aufnahme:
     """``with Aufnahme("grundschul-woerterbuch") as a:`` – baut die Site, startet einen http-Server
     und öffnet die Startseite in einem frischen Browser (leerer Speicher)."""
@@ -199,14 +211,28 @@ class Aufnahme:
         self.seite.wait_for_timeout(int(sek * 1000))
 
     def bewegen(self, x: float, y: float, dauer: float = 0.7) -> None:
-        """Weiche Mausbewegung (ease-in-out), damit der Zeiger nicht springt."""
+        """Weiche Mausbewegung (ease-in-out). Zeitbasiert: dauert ``dauer`` Sekunden, auch wenn
+        einzelne Schritte unter Last länger brauchen (dann eben mit weniger Zwischenbildern)."""
         x0, y0 = self.maus
-        schritte = max(8, int(dauer * 60))
-        for i in range(1, schritte + 1):
-            k = 0.5 - 0.5 * math.cos(math.pi * i / schritte)
+        for k in _verlauf(dauer):
             self.seite.mouse.move(x0 + (x - x0) * k, y0 + (y - y0) * k)
-            self.seite.wait_for_timeout(int(dauer * 1000 / schritte))
         self.maus = (x, y)
+
+    def karte(self, ueberschrift: str):
+        """Karte (section.card) der Seite, die diese Überschrift trägt."""
+        return self.seite.locator("section.card").filter(
+            has=self.seite.get_by_role("heading", name=ueberschrift, exact=True)).first
+
+    def scrollen_zu(self, ziel, oben: float = 90, dauer: float = 1.0) -> None:
+        """Weich scrollen, bis das Ziel oben (Abstand ``oben``) steht – so weit die Seite reicht."""
+        el = self.seite.locator(ziel).first if isinstance(ziel, str) else ziel.first
+        el.wait_for()
+        start = self.seite.evaluate("scrollY")
+        ende = self.seite.evaluate("""([el, oben]) => Math.max(0, Math.min(scrollY + el.getBoundingClientRect().top - oben,
+            document.documentElement.scrollHeight - innerHeight))""", [el.element_handle(), oben])
+        for k in _verlauf(dauer):
+            self.seite.evaluate("y => scrollTo(0, y)", start + (ende - start) * k)
+        self.pause(0.3)
 
     def mitte(self, ziel) -> tuple[float, float]:
         el = self.seite.locator(ziel).first if isinstance(ziel, str) else ziel.first

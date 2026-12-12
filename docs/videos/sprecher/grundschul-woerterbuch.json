@@ -1,0 +1,66 @@
+{
+  "nummer": "",
+  "titel": "Das Grundschul-Wörterbuch",
+  "untertitel": "Alles für den Unterricht – und als App auf jedem Gerät",
+  "adresse": "bingenberger.github.io/gswb",
+  "kontakt": "florian@foerster.rocks",
+  "intro": "Das Grundschul-Wörterbuch ist ein Nachschlagewerk für Kinder der Klassen eins bis vier. Es läuft im Browser, kostenlos, ohne Anmeldung und ohne Werbung. In diesem Video zeige ich dir alles, was es kann, und wie du es als App auf iPads, Tablets und Computern installierst.",
+  "kapitel": [
+    {
+      "titel": "Suchen",
+      "ab": "k2-start"
+    },
+    {
+      "titel": "Die Wortseite",
+      "ab": "k3-start"
+    },
+    {
+      "titel": "Rechtschreibstrategien",
+      "ab": "k4-start"
+    },
+    {
+      "titel": "Grundwortschatz und ABC",
+      "ab": "k5-gws"
+    },
+    {
+      "titel": "Im Unterricht",
+      "ab": "k6-sprachausgabe"
+    },
+    {
+      "titel": "Als App installieren",
+      "ab": "k7-hinweise"
+    }
+  ],
+  "szenen": {
+    "k1-start": "So sieht die Startseite aus. Oben steht das Suchfeld, darunter geht es zu den Rechtschreibstrategien, zum Grundwortschatz NRW, zu allen Wörtern von A bis Z und zu den Hinweisen. Das Wörterbuch speichert nichts über die Kinder und braucht kein Konto.",
+    "k1-wort-des-tages": "Jeden Tag stellt die Startseite ein anderes Wort des Tages vor, mit Bild und kurzer Erklärung. Das eignet sich gut als kleiner Einstieg in die Stunde.",
+    "k2-start": "Die Kinder tippen ein Wort in das Suchfeld. Schon nach wenigen Buchstaben erscheinen Vorschläge. Mehr als fünftausend Wörter sind enthalten.",
+    "k2-meintest": "Kinder schreiben oft so, wie sie hören. Bei Fahrad mit einem r schlägt das Wörterbuch trotzdem das richtige Wort vor: Meintest du Fahrrad?",
+    "k2-grundform": "Auch gebeugte Formen werden gefunden. Wer lief eingibt, landet bei der Grundform laufen.",
+    "k2-kopfzeile": "Auf jeder Seite gibt es oben rechts ein kleines Suchfeld. So kommen die Kinder schnell zum nächsten Wort.",
+    "k3-start": "Jedes Wort hat eine eigene Seite. Ganz oben steht es in der Grundschrift, darunter mit Silbenbögen. Die Farbe zeigt die Wortart. Außerdem siehst du, ab welcher Klasse das Wort meist vorkommt und ob es zum Grundwortschatz gehört.",
+    "k3-hoeren": "Mit Wort und Silben liest das Wörterbuch das Wort vor, als Ganzes oder langsam in Silben. Dafür nutzt es die Stimme, die auf dem Gerät installiert ist, also auch ohne Internet.",
+    "k3-verstehen": "Unter Das Wort verstehen steht eine kindgerechte Erklärung und ein Beispielsatz. Beides lässt sich ebenfalls vorlesen.",
+    "k3-uebersetzungen": "Für Kinder mit anderen Herkunftssprachen gibt es Übersetzungen ins Englische, Französische, Türkische und Arabische, jeweils mit Vorlesen.",
+    "k3-rechtschreibung": "Unter Rechtschreibung stehen die passenden Strategien nach FRESCH, mit den bekannten Symbolen. Darunter erklärt das Wörterbuch für genau dieses Wort, wie man es richtig schreibt. Bei Fahrrad etwa: verlängern, das Dehnungs-h merken und das Wort in Fahr und Rad zerlegen.",
+    "k3-fehler": "Häufige Fehler zeigt typische Falschschreibungen. Die Kinder können überlegen, wo der Fehler steckt.",
+    "k3-wortfamilie": "In der Wortfamilie stehen alle Wörter mit demselben Wortstamm. Jedes Wort ist ein Link, so können die Kinder von Wort zu Wort weiterforschen.",
+    "k3-wortfeld": "Bei laufen gibt es zusätzlich ein Wortfeld. Dort stehen Wörter mit ähnlicher Bedeutung, zum Beispiel gehen und rennen.",
+    "k3-formen": "Ganz unten stehen die Formen des Wortes. Bei Verben sind das Präsens, Präteritum und Perfekt, bei Nomen die Fälle in Einzahl und Mehrzahl.",
+    "k4-start": "Die Rechtschreibstrategien haben eine eigene Übersicht: Mitsprechen, Verlängern, Ableiten, Merken und Zerlegen. Dahinter steht jeweils, wie viele Wörter dazugehören.",
+    "k4-strategie": "Ein Klick auf eine Strategie zeigt eine kurze Erklärung und alle passenden Wörter. Mit dem Filter wählst du Wörter für Klasse eins und zwei oder für Klasse drei und vier. So findest du schnell Übungswörter für deine Lerngruppe.",
+    "k5-gws": "Hier findest du den verbindlichen Grundwortschatz NRW. Auch er lässt sich nach Klassenstufen filtern. Die Einteilung ist eine Empfehlung des Wörterbuchs, keine Vorgabe des Landes.",
+    "k5-abc": "Unter Wörter von A bis Z blättern die Kinder wie in einem gedruckten Wörterbuch, Buchstabe für Buchstabe.",
+    "k6-sprachausgabe": "Auf der Seite Hinweise steht, wie du auf dem iPad eine besonders gute deutsche Stimme lädst. Mit Test hörst du sofort, wie sie klingt.",
+    "k6-datei": "Das ganze Wörterbuch gibt es auch als eine einzige Datei. Du kannst sie in Moodle oder eine andere Lernplattform hochladen oder auf Geräte ohne Internet kopieren. Sie funktioniert überall, wo ein Browser läuft.",
+    "k7-hinweise": "Am bequemsten ist das Wörterbuch als App. Dann liegt es mit eigenem Symbol auf dem Home-Bildschirm und startet nach dem ersten Öffnen auch ohne Internet. Die Anleitung steht auch hier unter Hinweise."
+  },
+  "grafiken": {
+    "k7-pc": "Am PC oder Chromebook öffnest du das Wörterbuch in Chrome oder Edge. Rechts in der Adressleiste erscheint das Symbol Installieren. Ein Klick darauf, dann noch einmal Installieren, und das Wörterbuch öffnet sich in einem eigenen Fenster.",
+    "k7-ipad": "Auf dem iPad öffnest du das Wörterbuch in Safari. Tippe auf Teilen, dann auf Zum Home-Bildschirm und auf Hinzufügen. Jetzt liegt das Wörterbuch als App auf dem Home-Bildschirm.",
+    "k7-android": "Auf Android-Tablets öffnest du es in Chrome. Tippe oben rechts auf die drei Punkte und dann auf App installieren. Fertig."
+  },
+  "outro": "Das war das Grundschul-Wörterbuch. Du findest es unter bingenberger.github.io/gswb. Hast du Fragen oder einen Fehler im Wörterbuch gefunden? Dann schreib an florian@foerster.rocks. Viel Freude beim Nachschlagen!",
+  "weiter": "Viel Freude beim Nachschlagen!",
+  "hinweis": "Bilder: symbole.urff.app (CC BY 4.0) · Schrift: Grundschrift von Christian Urff (CC BY 3.0)"
+}

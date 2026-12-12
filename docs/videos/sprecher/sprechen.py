@@ -35,6 +35,7 @@ GRUNDTON_DATEI = HIER / "referenz" / "grundton.json"
 # Längere Muster zuerst.
 AUSSPRACHE = {
     "florian@foerster.rocks": "florian at förster punkt rocks",
+    "bingenberger.github.io/gswb": "bingenberger punkt github punkt io, Schrägstrich g s w b",
     "z. B.": "zum Beispiel",
     "FRESCH": "Fresch",
     "NRW": "N R W",

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { saetze, vtt } from "./untertitel.mjs";
+import { kapitelmarken, saetze, vtt } from "./untertitel.mjs";
 
 const block = (id, dauer, untertitel) => ({ id, dauer, untertitel });
 const plan = {
@@ -64,4 +64,14 @@ test("saetze teilt an Satzenden", () => {
   assert.equal(s.length, 2);
   assert.deepEqual(s[0], { text: "Eins.", von: 12, bis: 42 });
   assert.equal(s[1].text, "Zwei!");
+});
+
+test("kapitelmarken: Einstieg bei 0, danach je Kapitel MM:SS", () => {
+  const plan = { kapitel: [{ titel: "Suchen", frame: 150 }, { titel: "Wortseite", frame: 2000 }] };
+  assert.equal(kapitelmarken(plan, 30), "00:00 Einstieg\n00:05 Suchen\n01:06 Wortseite\n");
+});
+
+test("kapitelmarken: erstes Kapitel bei 0 ersetzt den Einstieg", () => {
+  const plan = { kapitel: [{ titel: "Los geht's", frame: 0 }, { titel: "Ende", frame: 3600 }] };
+  assert.equal(kapitelmarken(plan, 30), "00:00 Los geht's\n02:00 Ende\n");
 });
