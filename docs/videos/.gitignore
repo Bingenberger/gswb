@@ -1,0 +1,17 @@
+# Videos, Tonspuren, Untertiteldateien und Zwischenstände nie ins Repository
+ausgabe/
+fertig/
+*.mp4
+*.webm
+*.mov
+*.wav
+*.mp3
+*.vtt
+sprecher/referenz/
+remotion/public/
+remotion/node_modules/
+remotion/out/
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
