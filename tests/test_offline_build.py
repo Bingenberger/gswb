@@ -41,12 +41,48 @@ class OfflineBuildTest(unittest.TestCase):
             words.mkdir()
             (words / "Hund.json").write_text(json.dumps({**word("Hund", ["Verlängerungswort"]), "wortart": "Nomen"}), encoding="utf-8")
             out = Path(tmp) / "out.html"
-            args = type("A", (), {"words": str(words), "symbols": str(Path(tmp) / "none.json"), "svg_dir": tmp, "out": str(out), "ohne_bilder": True, "ohne_svgo": True})
+            args = type("A", (), {"words": str(words), "symbols": str(Path(tmp) / "none.json"), "svg_dir": tmp, "out": str(out), "site": None, "ohne_bilder": True, "ohne_svgo": True})
             b.build(args)
             html = out.read_text(encoding="utf-8")
             self.assertIn("DecompressionStream", html)
             self.assertNotIn("__DATA__", html)
             self.assertNotIn("</script>\n</svg", html)
+
+    def _build_site(self, tmp):
+        words = Path(tmp) / "words"
+        words.mkdir()
+        (words / "Hund.json").write_text(json.dumps({**word("Hund", ["Verlängerungswort"]), "wortart": "Nomen"}), encoding="utf-8")
+        site = Path(tmp) / "site"
+        args = type("A", (), {"words": str(words), "symbols": str(Path(tmp) / "none.json"), "svg_dir": tmp, "out": None,
+                              "site": str(site), "ohne_bilder": True, "ohne_svgo": True})
+        b.build(args)
+        return site
+
+    def test_site_contains_pwa_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._build_site(tmp)
+            for name in ["index.html", "woerterbuch.html", "manifest.webmanifest", "sw.js", "icons/icon-192.png",
+                         "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"]:
+                self.assertTrue((site / name).exists(), name)
+            m = json.loads((site / "manifest.webmanifest").read_text(encoding="utf-8"))
+            self.assertEqual((m["name"], m["short_name"], m["start_url"], m["scope"], m["display"], m["lang"]),
+                             ("Grundschul-Wörterbuch", "Wörterbuch", "./", "./", "standalone", "de"))
+            self.assertIn("maskable", [i.get("purpose") for i in m["icons"]])
+            self.assertEqual((site / "index.html").read_bytes(), (site / "woerterbuch.html").read_bytes())
+
+    def test_service_worker_has_build_id(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            site, site2 = Path(tmp) / "a", Path(tmp) / "b"
+            build_id = b.write_site("<html>a</html>", site)
+            sw = (site / "sw.js").read_text(encoding="utf-8")
+            self.assertIn(f"gswb-{build_id}", sw)
+            self.assertNotIn("__BUILD__", sw)
+            self.assertNotIn("__FILES__", sw)
+            self.assertIn("self.location.origin", sw)
+            self.assertIn('"icons/apple-touch-icon.png"', sw)
+            files_line = next(line for line in sw.splitlines() if line.startswith("const FILES"))
+            self.assertNotIn("woerterbuch.html", files_line)
+            self.assertNotEqual(build_id, b.write_site("<html>b</html>", site2))
 
 
 if __name__ == "__main__":

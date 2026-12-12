@@ -11,6 +11,7 @@ Aufruf: python scripts/offline/build_offline.py [--out dist/woerterbuch.html] [-
 import argparse
 import base64
 import gzip
+import hashlib
 import json
 import re
 import shutil
@@ -57,6 +58,26 @@ MERK_FEATURES = {
 DOUBLE = re.compile(r"(ck|tz|bb|dd|ff|gg|ll|mm|nn|pp|rr|ss|tt|kk|zz)")
 QUOTED = re.compile(r"[„\"'‚“]([^„“\"'‚‘’]{1,40})[“\"'‘’]")
 MAX_SVG_BYTES = 40_000
+PWA_DIR = HERE / "pwa"
+ICONS = ["icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"]
+# Was der Service Worker beim Installieren vorlädt (woerterbuch.html ist nur der Download)
+SITE_FILES = ["./", "index.html", "manifest.webmanifest"] + [f"icons/{name}" for name in ICONS]
+MANIFEST = {
+    "name": "Grundschul-Wörterbuch",
+    "short_name": "Wörterbuch",
+    "description": "Wörterbuch für die Grundschule mit Silben, Vorlesen und Rechtschreibstrategien",
+    "lang": "de",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#f0efeb",
+    "theme_color": "#243042",
+    "icons": [
+        {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+        {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+        {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    ],
+}
 REL_KEYS = {"word_family": "fam", "word_field": "fie", "synonym": "syn"}
 
 
@@ -267,6 +288,22 @@ def optimize_svgs(svg_dir, min_dir):
     return min_dir
 
 
+def write_site(html: str, site: Path) -> str:
+    """Schreibt die installierbare Pages-Fassung nach site/ und gibt die Build-Kennung zurück."""
+    site = Path(site)
+    (site / "icons").mkdir(parents=True, exist_ok=True)
+    build_id = hashlib.sha256(html.encode("utf-8")).hexdigest()[:12]
+    for name in ("index.html", "woerterbuch.html"):
+        (site / name).write_text(html, encoding="utf-8")
+    (site / "manifest.webmanifest").write_text(json.dumps(MANIFEST, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    sw = (PWA_DIR / "sw.js").read_text(encoding="utf-8")
+    sw = sw.replace("__BUILD__", build_id).replace("__FILES__", json.dumps(SITE_FILES))
+    (site / "sw.js").write_text(sw, encoding="utf-8")
+    for name in ICONS:
+        shutil.copyfile(PWA_DIR / name, site / "icons" / name)
+    return build_id
+
+
 def build(args):
     words = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(Path(args.words).glob("*.json"))]
     words.sort(key=lambda w: (w["lemma"].lower(), w["lemma"]))
@@ -355,9 +392,14 @@ def build(args):
         .replace("__SVGS__", svg_b64)
         .replace("/*STYLES*/", styles)
     )
-    out = Path(args.out)
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(html, encoding="utf-8")
+    if getattr(args, "site", None):
+        build_id = write_site(html, Path(args.site))
+        out = Path(args.site) / "index.html"
+        print(f"Site {args.site} (Build {build_id})")
+    else:
+        out = Path(args.out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(html, encoding="utf-8")
     print(f"{len(entries)} Wörter, {len(svgs)} Symbole ({len(skipped)} zu groß, ausgelassen)")
     print(f"Daten {data_raw // 1024} KB → {len(data_b64) // 1024} KB, Symbole {svg_raw // 1024} KB → {len(svg_b64) // 1024} KB")
     print(f"{out}: {out.stat().st_size / 1024 / 1024:.1f} MB")
@@ -369,6 +411,7 @@ def main():
     parser.add_argument("--symbols", default=str(ROOT / "data/offline/symbols.json"))
     parser.add_argument("--svg-dir", default=str(ROOT / "data/offline/svg"))
     parser.add_argument("--out", default=str(ROOT / "dist/woerterbuch.html"))
+    parser.add_argument("--site", help="installierbare Fassung in diesen Ordner schreiben (statt --out)")
     parser.add_argument("--ohne-bilder", action="store_true")
     parser.add_argument("--ohne-svgo", action="store_true", help="Symbole nicht mit SVGO verkleinern")
     build(parser.parse_args())
