@@ -1767,3 +1767,14 @@ tr:last-child td {
 .report-table tr.is-done {
     opacity: 0.5;
 }
+
+.site-footer {
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+    padding: 0.5rem 1rem 2rem;
+}
+
+.site-footer a {
+    color: inherit;
+}

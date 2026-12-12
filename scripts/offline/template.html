@@ -44,7 +44,9 @@
 </header>
 <main class="page" id="view"><p class="loading-note">Wörterbuch wird geladen …</p></main>
 <footer class="offline-footer">
-  Symbole: <a href="https://symbole.urff.app/" target="_blank" rel="noopener">symbole.urff.app</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="#/info">Hinweise</a>
+  Bilder: <a href="https://symbole.urff.app/" target="_blank" rel="noopener">symbole.urff.app</a> (<a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a>) ·
+  Schrift: <a href="https://urff.app/grundschrift/" target="_blank" rel="noopener">Grundschrift von Christian Urff</a> (<a href="https://creativecommons.org/licenses/by/3.0/deed.de" target="_blank" rel="noopener">CC BY 3.0</a>) ·
+  <a href="#/info">Hinweise und Lizenzen</a>
 </footer>
 <script id="data" type="application/octet-stream">__DATA__</script>
 <script id="svgs" type="application/octet-stream">__SVGS__</script>
@@ -437,11 +439,19 @@ function infoPage() {
     speech ? el("div", { class: "speak-buttons" }, speakButton("Test", "Hallo! So klingt die Sprachausgabe.", 0.9)) : null,
     el("h3", {}, "Rechtschreibstrategien"),
     el("p", {}, "Die Strategien folgen FRESCH: " + META.order.join(", ") + "."),
-    el("h3", {}, "Bildnachweis"),
-    el("p", {}, "Symbole von ", el("a", { href: "https://symbole.urff.app/", target: "_blank", rel: "noopener" }, "symbole.urff.app"), ", lizenziert unter ",
-      el("a", { href: "https://creativecommons.org/licenses/by/4.0/deed.de", target: "_blank", rel: "noopener" }, "CC BY 4.0"),
-      ". Für die Offline-Nutzung wurden die Dateien verkleinert (Koordinaten gerundet)."),
+    el("h3", {}, "Lizenzen und Quellen"),
+    el("ul", {},
+      el("li", {}, "Bilder zu den Wörtern: ", ext("https://symbole.urff.app/", "symbole.urff.app"), ", Lizenz ",
+        ext("https://creativecommons.org/licenses/by/4.0/deed.de", "CC BY 4.0"), ". Für die Offline-Nutzung verkleinert (Koordinaten gerundet)."),
+      el("li", {}, "Schrift: ", ext("https://urff.app/grundschrift/", "Grundschrift von Christian Urff"), ", Lizenz ",
+        ext("https://creativecommons.org/licenses/by/3.0/deed.de", "CC BY 3.0"), "."),
+      el("li", {}, "Symbole der Rechtschreibstrategien: eigene Gestaltung für dieses Wörterbuch."),
+      el("li", {}, "Schrift Fredoka: ", ext("https://openfontlicense.org/", "SIL Open Font License 1.1"), "; Bedien-Symbole: ",
+        ext("https://phosphoricons.com/", "Phosphor Icons"), " (MIT-Lizenz).")),
     el("p", { class: "muted-hint" }, `Stand: ${META.built} · ${META.count} Wörter · ${META.symbols} Symbole`)));
+}
+function ext(href, text) {
+  return el("a", { href, target: "_blank", rel: "noopener" }, text);
 }
 function notFound(what) {
   return el("article", { class: "word-page" }, el("section", { class: "card detail-card card-accent" },
