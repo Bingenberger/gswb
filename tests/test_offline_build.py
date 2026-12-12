@@ -41,7 +41,7 @@ class OfflineBuildTest(unittest.TestCase):
             words.mkdir()
             (words / "Hund.json").write_text(json.dumps({**word("Hund", ["Verlängerungswort"]), "wortart": "Nomen"}), encoding="utf-8")
             out = Path(tmp) / "out.html"
-            args = type("A", (), {"words": str(words), "symbols": str(Path(tmp) / "none.json"), "svg_dir": tmp, "out": str(out), "ohne_bilder": True})
+            args = type("A", (), {"words": str(words), "symbols": str(Path(tmp) / "none.json"), "svg_dir": tmp, "out": str(out), "ohne_bilder": True, "ohne_svgo": True})
             b.build(args)
             html = out.read_text(encoding="utf-8")
             self.assertIn("DecompressionStream", html)

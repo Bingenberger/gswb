@@ -13,6 +13,9 @@ import base64
 import gzip
 import json
 import re
+import shutil
+import subprocess
+import tempfile
 from datetime import date
 from pathlib import Path
 
@@ -248,6 +251,22 @@ def pack(obj):
     return base64.b64encode(gzip.compress(raw, 9, mtime=0)).decode("ascii"), len(raw)
 
 
+def optimize_svgs(svg_dir, min_dir):
+    """Verkleinert die Symbole mit SVGO (Koordinaten gerundet, ca. 1/3 der Groesse). Ergebnis wird zwischengespeichert."""
+    npx = shutil.which("npx")
+    if not npx:
+        print("Hinweis: npx nicht gefunden, Symbole werden nicht mit SVGO verkleinert.")
+        return svg_dir
+    min_dir.mkdir(parents=True, exist_ok=True)
+    missing = [p for p in svg_dir.glob("*.svg") if not (min_dir / p.name).exists()]
+    if missing:
+        with tempfile.TemporaryDirectory() as tmp:
+            for path in missing:
+                shutil.copy(path, tmp)
+            subprocess.run([npx, "--yes", "svgo@3", "-q", "-f", tmp, "-o", str(min_dir), "--multipass", "--precision=0"], check=True)
+    return min_dir
+
+
 def build(args):
     words = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(Path(args.words).glob("*.json"))]
     words.sort(key=lambda w: (w["lemma"].lower(), w["lemma"]))
@@ -255,8 +274,11 @@ def build(args):
 
     symbols, svg_index, svgs, skipped = {}, {}, [], []
     mapping_path = Path(args.symbols)
+    svg_dir = Path(args.svg_dir)
     if not args.ohne_bilder and mapping_path.exists():
         symbols = json.loads(mapping_path.read_text(encoding="utf-8"))
+        if not args.ohne_svgo:
+            svg_dir = optimize_svgs(svg_dir, svg_dir.parent / (svg_dir.name + "_min"))
 
     entries = []
     for word in words:
@@ -285,7 +307,7 @@ def build(args):
             entry["x"] = word["fehlschreibungen"]
         symbol = symbols.get(word["lemma"])
         if symbol:
-            path = Path(args.svg_dir) / symbol["svg"]
+            path = svg_dir / symbol["svg"]
             if path.exists():
                 if symbol["svg"] not in svg_index:
                     svg = compact_svg(path.read_text(encoding="utf-8"))
@@ -337,6 +359,7 @@ def main():
     parser.add_argument("--svg-dir", default=str(ROOT / "data/offline/svg"))
     parser.add_argument("--out", default=str(ROOT / "dist/woerterbuch.html"))
     parser.add_argument("--ohne-bilder", action="store_true")
+    parser.add_argument("--ohne-svgo", action="store_true", help="Symbole nicht mit SVGO verkleinern")
     build(parser.parse_args())
 
 
