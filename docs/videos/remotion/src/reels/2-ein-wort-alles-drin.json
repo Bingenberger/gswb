@@ -1,0 +1,127 @@
+{
+  "name": "2-ein-wort-alles-drin",
+  "schlagzeile": "Ein Wort – alles drin",
+  "musik": "reels/musik/ikoliks-children-ukulele-upbeat-positive-pop-rock-622115.mp3",
+  "musikAb": 900,
+  "dauer": 701,
+  "takt": {
+    "bpm": 100,
+    "erster": 0.58
+  },
+  "schlaege": [
+    17,
+    35,
+    53,
+    71,
+    89,
+    107,
+    125,
+    143,
+    161,
+    179,
+    197,
+    215,
+    233,
+    251,
+    269,
+    287,
+    305,
+    323,
+    341,
+    359,
+    377,
+    395,
+    413,
+    431,
+    449,
+    467,
+    485,
+    503,
+    521,
+    539,
+    557,
+    575,
+    593,
+    611,
+    629,
+    647,
+    665,
+    683
+  ],
+  "clips": [
+    {
+      "video": "grundschul-woerterbuch/aufnahme.mp4",
+      "von": 1137,
+      "ab": 0,
+      "laenge": 125,
+      "tempo": 1.798,
+      "ausschnitt": {
+        "x": 224,
+        "y": 0,
+        "b": 864,
+        "h": 1080
+      },
+      "zeile": "Silbenbögen und Wortart"
+    },
+    {
+      "video": "grundschul-woerterbuch/aufnahme.mp4",
+      "von": 1362,
+      "ab": 125,
+      "laenge": 126,
+      "tempo": 1.433,
+      "ausschnitt": {
+        "x": 1055,
+        "y": 30,
+        "b": 647,
+        "h": 809
+      },
+      "zeile": "Zum Vorlesen"
+    },
+    {
+      "video": "grundschul-woerterbuch/aufnahme.mp4",
+      "von": 1724,
+      "ab": 251,
+      "laenge": 126,
+      "tempo": 1.283,
+      "ausschnitt": {
+        "x": 200,
+        "y": 130,
+        "b": 760,
+        "h": 950
+      },
+      "zeile": "In vier Sprachen"
+    },
+    {
+      "video": "grundschul-woerterbuch/aufnahme.mp4",
+      "von": 1885,
+      "ab": 377,
+      "laenge": 126,
+      "tempo": 2.018,
+      "ausschnitt": {
+        "x": 220,
+        "y": 130,
+        "b": 760,
+        "h": 950
+      },
+      "zeile": "Rechtschreibstrategien"
+    },
+    {
+      "video": "grundschul-woerterbuch/aufnahme.mp4",
+      "von": 2289,
+      "ab": 503,
+      "laenge": 108,
+      "tempo": 2.121,
+      "ausschnitt": {
+        "x": 528,
+        "y": 0,
+        "b": 864,
+        "h": 1080
+      },
+      "zeile": "Die ganze Wortfamilie"
+    }
+  ],
+  "abspann": {
+    "ab": 611,
+    "laenge": 90
+  }
+}

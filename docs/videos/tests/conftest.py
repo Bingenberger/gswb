@@ -7,6 +7,7 @@ import pytest
 VIDEOS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(VIDEOS / "sprecher"))
 sys.path.insert(0, str(VIDEOS / "aufnahme"))
+sys.path.insert(0, str(VIDEOS / "reels"))
 
 
 def ton(ziel: Path, ausdruck: str, sekunden: float = 2.0) -> Path:

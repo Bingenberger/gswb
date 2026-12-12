@@ -1,8 +1,13 @@
 import React from "react";
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { Erklaervideo, type Plan } from "./Erklaervideo";
 import { Installation } from "./Installation";
 import { alle } from "./plaene/alle";
+import { Reel, type ReelPlan } from "./Reel";
+import { InstaSlide, SLIDES } from "./Slides";
+import { alle as alleReels } from "./reels/alle";
+
+const reels = alleReels as unknown as ReelPlan[];
 
 // Vorschau der Installationsgrafiken ohne Aufnahme und Ton (npx remotion still … grafik-ipad)
 const GRAFIKEN = ["pc", "ipad", "android"];
@@ -26,6 +31,23 @@ export const Root: React.FC = () => (
         height={1080}
         defaultProps={{ plan }}
       />
+    ))}
+    {reels.flatMap((plan) =>
+      [true, false].map((mitMusik) => (
+        <Composition
+          key={`${plan.name}-${mitMusik}`}
+          id={`reel-${plan.name}${mitMusik ? "" : "-ohne-musik"}`}
+          component={Reel}
+          durationInFrames={plan.dauer}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ plan, mitMusik }}
+        />
+      )),
+    )}
+    {SLIDES.map((_, i) => (
+      <Still key={`slide-${i + 1}`} id={`slide-${i + 1}`} component={InstaSlide} width={1080} height={1080} defaultProps={{ nr: i + 1 }} />
     ))}
     {GRAFIKEN.map((id) => (
       <Composition key={id} id={`grafik-${id}`} component={VorschauGrafik} durationInFrames={360} fps={30} width={1920} height={1080}

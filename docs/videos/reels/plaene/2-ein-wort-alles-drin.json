@@ -1,0 +1,51 @@
+{
+  "schlagzeile": "Ein Wort – alles drin",
+  "musik": "ikoliks-children-ukulele-upbeat-positive-pop-rock-622115.mp3",
+  "musikAb": 30,
+  "takt": {
+    "bpm": 100,
+    "erster": 0.58
+  },
+  "clips": [
+    {
+      "video": "grundschul-woerterbuch",
+      "szene": "k3-start",
+      "tempo": 1.8,
+      "zeile": "Silbenbögen und Wortart"
+    },
+    {
+      "video": "grundschul-woerterbuch",
+      "szene": "k3-hoeren",
+      "tempo": 1.5,
+      "zeile": "Zum Vorlesen"
+    },
+    {
+      "video": "grundschul-woerterbuch",
+      "szene": "k3-uebersetzungen",
+      "tempo": 1.3,
+      "zeile": "In vier Sprachen",
+      "ausschnitt": {
+        "x": 200,
+        "y": 130,
+        "b": 760
+      }
+    },
+    {
+      "video": "grundschul-woerterbuch",
+      "szene": "k3-rechtschreibung",
+      "tempo": 2,
+      "zeile": "Rechtschreibstrategien",
+      "ausschnitt": {
+        "x": 220,
+        "y": 130,
+        "b": 760
+      }
+    },
+    {
+      "video": "grundschul-woerterbuch",
+      "szene": "k3-wortfamilie",
+      "tempo": 2,
+      "zeile": "Die ganze Wortfamilie"
+    }
+  ]
+}

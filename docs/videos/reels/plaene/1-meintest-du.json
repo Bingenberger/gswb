@@ -1,0 +1,50 @@
+{
+  "schlagzeile": "Fahrad? Meintest du Fahrrad!",
+  "musik": "ikoliks-children-ukulele-upbeat-positive-pop-rock-622115.mp3",
+  "musikAb": 0,
+  "takt": {
+    "bpm": 100,
+    "erster": 0.58
+  },
+  "clips": [
+    {
+      "video": "grundschul-woerterbuch",
+      "szene": "k2-start",
+      "tempo": 1.5,
+      "zeile": "Wort eintippen",
+      "ausschnitt": {
+        "x": 430,
+        "y": 110,
+        "b": 860
+      }
+    },
+    {
+      "video": "grundschul-woerterbuch",
+      "szene": "k2-meintest",
+      "tempo": 1.2,
+      "zeile": "Falsch geschrieben? Kein Problem",
+      "ausschnitt": {
+        "x": 640,
+        "y": 110,
+        "b": 860
+      }
+    },
+    {
+      "video": "grundschul-woerterbuch",
+      "szene": "k2-grundform",
+      "tempo": 1.5,
+      "zeile": "„lief“ findet „laufen“",
+      "ausschnitt": {
+        "x": 430,
+        "y": 110,
+        "b": 860
+      }
+    },
+    {
+      "video": "grundschul-woerterbuch",
+      "szene": "k3-start",
+      "tempo": 1.2,
+      "zeile": "Alles zum Wort auf einen Blick"
+    }
+  ]
+}

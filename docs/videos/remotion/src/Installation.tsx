@@ -411,3 +411,29 @@ export const Installation: React.FC<{ szene: Block }> = ({ szene }) => {
     </AbsoluteFill>
   );
 };
+
+// Nur das Gerät (ohne Schrittliste), eingepasst in eine Fläche breite × hoehe – für die Reels.
+const GERAET_BEREICH = {
+  pc: { x: 1000, y: 90, b: 880, h: 800 },
+  ipad: { x: 900, y: 90, b: 940, h: 860 },
+  android: { x: 840, y: 30, b: 660, h: 990 },
+} as const;
+
+export const InstallationsGeraet: React.FC<{ art: "pc" | "ipad" | "android"; dauer: number; breite: number; hoehe: number }> = ({
+  art,
+  dauer,
+  breite,
+  hoehe,
+}) => {
+  const r = GERAET_BEREICH[art];
+  const k = Math.min(breite / r.b, hoehe / r.h);
+  const links = (breite - r.b * k) / 2 - r.x * k;
+  const oben = (hoehe - r.h * k) / 2 - r.y * k;
+  return (
+    <div style={{ position: "absolute", left: links, top: oben, width: 1920, height: 1080, transform: `scale(${k})`, transformOrigin: "0 0" }}>
+      {art === "pc" && <PC dauer={dauer} />}
+      {art === "ipad" && <IPad dauer={dauer} />}
+      {art === "android" && <Android dauer={dauer} />}
+    </div>
+  );
+};

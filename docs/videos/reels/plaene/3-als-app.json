@@ -1,0 +1,48 @@
+{
+  "schlagzeile": "Als App – auch ohne Internet",
+  "musik": "ikoliks-children-ukulele-upbeat-positive-pop-rock-622115.mp3",
+  "musikAb": 60,
+  "takt": {
+    "bpm": 100,
+    "erster": 0.58
+  },
+  "clips": [
+    {
+      "video": "grundschul-woerterbuch",
+      "szene": "k7-hinweise",
+      "tempo": 2.5,
+      "zeile": "Anleitung unter „Hinweise“",
+      "ausschnitt": {
+        "x": 220,
+        "y": 130,
+        "b": 760
+      }
+    },
+    {
+      "grafik": "ipad",
+      "dauer": 6,
+      "zeile": "iPad: Zum Home-Bildschirm"
+    },
+    {
+      "grafik": "android",
+      "dauer": 4.5,
+      "zeile": "Android: App installieren"
+    },
+    {
+      "grafik": "pc",
+      "dauer": 4.5,
+      "zeile": "PC: Installieren klicken"
+    },
+    {
+      "video": "grundschul-woerterbuch",
+      "szene": "k6-datei",
+      "tempo": 2.2,
+      "zeile": "Oder als Datei für Moodle",
+      "ausschnitt": {
+        "x": 220,
+        "y": 130,
+        "b": 760
+      }
+    }
+  ]
+}

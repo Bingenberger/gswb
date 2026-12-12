@@ -69,3 +69,30 @@ Vorschau ohne Aufnahme: `npx remotion still src/index.ts grafik-ipad out.png --f
 Ein kurzer Satz braucht normal etwa 20 Sekunden. Dauert er Minuten, läuft der Prozessor gedrosselt
 (`cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_avg_freq` unter Last weit unter 2 GHz) – Leistungsprofil
 prüfen oder neu starten. Nicht gleichzeitig aufnehmen und vertonen.
+
+## Instagram: Reels und Slides
+
+**Reels** (1080×1920, 20–30 s, ohne Sprecherin): geschnitten aus der Aufnahme des Erklärvideos
+(`ausgabe/grundschul-woerterbuch/`) und den Installationsgrafiken. Die Pläne liegen in `reels/plaene/`
+(Schlagzeile, Clips mit Szene, Tempo, Zeile und Ausschnitt; `{"grafik": "ipad"|"android"|"pc"}` für die
+Installationsschritte). Schnitte fallen auf den Takt der Musik. Den Takt erkennt `reels/takt.py`, oder er
+steht fest im Plan (`"takt": {"bpm": 100, "erster": 0.58}` für das Ukulele-Stück, die Erkennung misst nur
+60 s und liegt dort um 0,1 BPM daneben).
+
+```bash
+# Musik nach reels/musik/ legen (nicht im Repository):
+#   ikoliks-children-ukulele-upbeat-positive-pop-rock-622115.mp3 (Pixabay)
+reels/rendern.sh                    # alle Pläne, oder: reels/rendern.sh 1-meintest-du
+```
+
+Ergebnis: `fertig/reels/<plan>.mp4` (mit Musik) und `<plan>-ohne-musik.mp4` (ohne Ton, für Musik aus
+der Instagram-Bibliothek).
+
+**Slides** (Karussell, 1080×1080): Texte in `remotion/src/Slides.tsx`, Bildschirmfotos aus
+`slides/bilder.py`.
+
+```bash
+slides/rendern.sh                   # → fertig/slides/slide-1.png … slide-6.png
+```
+
+Abschlusskarte und letzte Slide nennen `bingenberger.github.io/gswb` und `@herrnfoerster`.
