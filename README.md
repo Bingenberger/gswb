@@ -96,7 +96,7 @@ static/
   images/                 # Wortbilder (*.webp, nicht im Repo)
   audio/                  # Symlink → ../audio/ (nicht im Repo)
   rs_icons/               # SVG-Symbole für Rechtschreibkategorien
-  fonts/                  # Grundschrift, Fredoka
+  fonts/                  # Grundschrift, Fredoka (Lizenzen: LIZENZHINWEISE.md)
   vendor/phosphor/        # Phosphor-Icons
 data/
   import_words/           # JSON-Quelldaten (eine Datei pro Wort)

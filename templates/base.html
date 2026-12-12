@@ -31,6 +31,12 @@
     <main class="page">
         {% block content %}{% endblock %}
     </main>
+    <footer class="site-footer">
+        Schrift: <a href="https://urff.app/grundschrift/" target="_blank" rel="noopener">Grundschrift von Christian Urff</a>
+        (<a href="https://creativecommons.org/licenses/by/3.0/deed.de" target="_blank" rel="noopener">CC BY 3.0</a>)
+        · Symbole der Rechtschreibstrategien: eigene Gestaltung
+        · <a href="https://github.com/Bingenberger/GSWB/blob/main/LIZENZHINWEISE.md" target="_blank" rel="noopener">Lizenzhinweise</a>
+    </footer>
     <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
 </body>
 </html>
