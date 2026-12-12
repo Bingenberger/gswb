@@ -37,9 +37,7 @@ jobs:
       - name: Wörterbuch bauen
         run: |
           set -eu
-          mkdir -p _site
-          python scripts/offline/build_offline.py --svg-dir data/offline/svg_min --ohne-svgo --out _site/index.html
-          cp _site/index.html _site/woerterbuch.html
+          python scripts/offline/build_offline.py --svg-dir data/offline/svg_min --ohne-svgo --site _site
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
