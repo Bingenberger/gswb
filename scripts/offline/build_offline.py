@@ -61,7 +61,7 @@ MAX_SVG_BYTES = 40_000
 PWA_DIR = HERE / "pwa"
 ICONS = ["icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"]
 # Was der Service Worker beim Installieren vorlädt (woerterbuch.html ist nur der Download)
-SITE_FILES = ["./", "index.html", "manifest.webmanifest"] + [f"icons/{name}" for name in ICONS]
+SITE_FILES = ["index.html", "manifest.webmanifest"] + [f"icons/{name}" for name in ICONS]
 MANIFEST = {
     "name": "Grundschul-Wörterbuch",
     "short_name": "Wörterbuch",

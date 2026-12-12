@@ -82,6 +82,7 @@ class OfflineBuildTest(unittest.TestCase):
             self.assertIn('"icons/apple-touch-icon.png"', sw)
             files_line = next(line for line in sw.splitlines() if line.startswith("const FILES"))
             self.assertNotIn("woerterbuch.html", files_line)
+            self.assertNotIn('"./"', files_line)  # die große Seite nur einmal vorladen
             self.assertNotEqual(build_id, b.write_site("<html>b</html>", site2))
 
 
