@@ -76,7 +76,9 @@ python scripts/offline/fetch_symbols.py      # einmalig/bei neuen Wörtern: Symb
 python scripts/offline/build_offline.py      # baut dist/woerterbuch.html (--ohne-bilder für eine kleine Datei)
 ```
 
-Die Zuordnung Wort → Symbol liegt in `data/offline/symbols.json`; die SVG-Dateien selbst (`data/offline/svg/`) und `dist/` sind nicht im Git. Benötigt iPadOS/iOS 16.4 oder einen aktuellen Browser. Auf dem iPad muss die Datei im Browser laufen (z. B. über Moodle oder einen Webserver) – die Vorschau der Dateien-App führt kein JavaScript aus.
+Die Zuordnung Wort → Symbol liegt in `data/offline/symbols.json`, die verkleinerten Symbole in `data/offline/svg_min/` (mit Lizenzhinweis). Die Originale (`data/offline/svg/`) und `dist/` sind nicht im Git.
+
+**GitHub Pages:** Bei jeder Änderung an den Wortdaten oder an `scripts/offline/` auf `main` baut `.github/workflows/pages.yml` die Datei neu und veröffentlicht sie unter https://bingenberger.github.io/GSWB/ (Download als einzelne Datei: https://bingenberger.github.io/GSWB/woerterbuch.html). Neue Symbole vorher lokal mit `fetch_symbols.py` und `build_offline.py` erzeugen und `data/offline/` committen. Benötigt iPadOS/iOS 16.4 oder einen aktuellen Browser. Auf dem iPad muss die Datei im Browser laufen (z. B. über Moodle oder einen Webserver) – die Vorschau der Dateien-App führt kein JavaScript aus.
 - **Wort des Tages** auf der Startseite
 - **Schreibproben-Analyse** – Foto hochladen, Fehler markieren lassen (Gemini Vision)
 - **Suchfeld im Header** auf allen Wortseiten
