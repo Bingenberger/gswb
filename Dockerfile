@@ -8,6 +8,9 @@ COPY grundschul_woerterbuch ./grundschul_woerterbuch
 COPY templates ./templates
 COPY static ./static
 COPY app.py ./
+# Wortdaten als Vorlage: ./install.sh gswb-rebuild bzw. scripts/import_words.py --rebuild
+COPY scripts/import_words.py ./scripts/import_words.py
+COPY data/import_words ./seed/import_words
 RUN mkdir -p /app/data/import_words /app/static/images /app/static/audio /app/static/uploads \
     && chown -R 10001:10001 /app/data /app/static/images /app/static/audio /app/static/uploads
 USER 10001:10001

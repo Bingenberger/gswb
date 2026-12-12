@@ -7,6 +7,9 @@
 !templates/**
 !static/
 !static/**
+!scripts/import_words.py
+!data/import_words/
+!data/import_words/**
 **/__pycache__
 static/images/**
 static/audio/**
