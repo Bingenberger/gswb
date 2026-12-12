@@ -70,6 +70,16 @@ class OfflineBuildTest(unittest.TestCase):
             self.assertIn("maskable", [i.get("purpose") for i in m["icons"]])
             self.assertEqual((site / "index.html").read_bytes(), (site / "woerterbuch.html").read_bytes())
 
+    def test_template_pwa_hooks(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            html = (self._build_site(tmp) / "index.html").read_text(encoding="utf-8")
+        for needle in ['<link rel="manifest" href="manifest.webmanifest">',
+                       '<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">',
+                       '<meta name="theme-color" content="#243042">',
+                       'IS_WEB && "serviceWorker" in navigator', "Als App installieren",
+                       "Wörterbuch als Datei herunterladen"]:
+            self.assertTrue(needle in html, needle)  # assertIn würde die ganze Seite ausgeben
+
     def test_service_worker_has_build_id(self):
         with tempfile.TemporaryDirectory() as tmp:
             site, site2 = Path(tmp) / "a", Path(tmp) / "b"

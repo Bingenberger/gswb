@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Wörterbuch">
+<meta name="theme-color" content="#243042">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>Grundschul-Wörterbuch</title>
 <style>
 /* ---- Stylesheet der Web-Fassung (static/css/styles.css) ---- */
@@ -27,6 +31,9 @@
 .letter-nav { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.6rem 0; }
 .offline-footer { text-align: center; font-size: 0.85rem; color: var(--ink-soft); padding: 1rem 1rem 2rem; }
 .offline-footer a { color: inherit; }
+.install-steps { margin: 0.3rem 0 0.8rem; padding-left: 1.2rem; }
+.install-steps li { margin: 0.25rem 0; }
+.download-button { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; margin: 0.3rem 0 0.8rem; }
 .loading-note { text-align: center; padding: 4rem 1rem; color: var(--ink-soft); }
 .header-suggestions li a, .suggestions li a { flex: 1; }
 .suggestions li.is-active { outline: 2px solid var(--periwinkle-soft, #c7d2fe); }
@@ -120,6 +127,8 @@ function forEachForm(value, fn) {
 document.querySelectorAll("img[data-icon]").forEach(img => { img.src = iconUrl(img.dataset.icon); });
 
 // ---------- Sprachausgabe (Stimmen des Geräts) ----------
+// Nur online (GitHub Pages): installierbar und mit Download; die heruntergeladene Datei bleibt eigenständig.
+const IS_WEB = /^https?:$/.test(location.protocol);
 const speech = "speechSynthesis" in window ? window.speechSynthesis : null;
 if (!speech) document.documentElement.classList.add("no-speech");
 function pickVoice(lang) {
@@ -432,6 +441,19 @@ function searchPage(query) {
 function infoPage() {
   return el("article", { class: "word-page" }, el("section", { class: "card detail-card card-accent" },
     sectionHeading("speaker-high", "Hinweise", "h1", "font-size: 1.6rem;"),
+    el("h3", {}, "Als App installieren"),
+    el("p", {}, "Das Wörterbuch lässt sich wie eine App auf den Home-Bildschirm oder in die App-Liste legen:"),
+    el("ul", { class: "install-steps" },
+      el("li", {}, el("b", {}, "iPad und iPhone: "), "In Safari öffnen, auf Teilen tippen und „Zum Home-Bildschirm“ wählen."),
+      el("li", {}, el("b", {}, "Android: "), "In Chrome öffnen, oben rechts das Menü ⋮ öffnen und „App installieren“ wählen."),
+      el("li", {}, el("b", {}, "PC und Chromebook: "), "In Chrome oder Edge öffnen und rechts in der Adressleiste auf das Symbol „Installieren“ klicken.")),
+    el("p", {}, "Nach dem ersten Öffnen funktioniert die App auch ohne Internet."),
+    IS_WEB ? [
+      el("h3", {}, "Als Datei"),
+      el("p", {}, "Für Moodle, eine Lernplattform oder ein Gerät ohne Internet: eine einzige Datei, die du überall öffnen kannst."),
+      el("a", { class: "primary-button download-button", href: "woerterbuch.html", download: "woerterbuch.html" },
+        el("img", { class: "button-icon", src: iconUrl("book-open-text"), alt: "" }), el("span", {}, "Wörterbuch als Datei herunterladen")),
+    ] : null,
     el("h3", {}, "Sprachausgabe"),
     el("p", {}, "Das Wörterbuch liest mit der Stimme vor, die auf dem Gerät installiert ist. Dafür ist kein Internet nötig."),
     el("p", {}, "iPad: Unter Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Deutsch eine Stimme wie „Anna“ oder „Helena“ in der Qualität „Erweitert“ laden. Sie klingt deutlich natürlicher."),
@@ -496,6 +518,7 @@ function route() {
   attachAutocomplete(headerForm, document.getElementById("header-search-input"), headerForm.querySelector("ul"));
   window.addEventListener("hashchange", route);
   route();
+  if (IS_WEB && "serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
 </script>
 </body>
