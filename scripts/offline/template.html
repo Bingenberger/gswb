@@ -394,7 +394,7 @@ function wordList(words, formOf) {
       !formOf && word.g ? el("span", { class: "level-pill is-basic level-pill-small", title: "Grundwortschatz NRW" }, "GWS") : null);
   }));
 }
-function listPage(icon, title, intro, filter, words, formOf) {
+function listPage(icon, intro, filter, words, formOf) {
   return el("article", { class: "word-page" }, el("section", { class: "card detail-card card-accent" },
     icon, intro, filter, el("p", { class: "muted-hint" }, words.length + " Wörter"), wordList(words, formOf)));
 }
