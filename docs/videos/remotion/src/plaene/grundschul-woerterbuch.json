@@ -15,54 +15,54 @@
   },
   "intro": {
     "id": "intro",
-    "ton": null,
-    "geschaetzt": true,
-    "dauer": 633,
+    "ton": "grundschul-woerterbuch/ton/intro.wav",
+    "geschaetzt": false,
+    "dauer": 507,
     "untertitel": [
       {
         "text": "Das Grundschul-Wörterbuch ist ein Nachschlagewerk für Kinder der Klassen eins bis vier.",
         "von": 12,
-        "bis": 206
+        "bis": 165
       },
       {
         "text": "Es läuft im Browser, kostenlos, ohne Anmeldung und ohne Werbung.",
-        "von": 206,
-        "bis": 349
+        "von": 165,
+        "bis": 278
       },
       {
         "text": "In diesem Video zeige ich dir alles, was es kann, und wie du es als App auf iPads, Tablets und Computern installierst.",
-        "von": 349,
-        "bis": 612
+        "von": 278,
+        "bis": 486
       }
     ]
   },
   "szenen": [
     {
       "id": "k1-start",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 578,
+      "ton": "grundschul-woerterbuch/ton/k1-start.wav",
+      "geschaetzt": false,
+      "dauer": 471,
       "untertitel": [
         {
           "text": "So sieht die Startseite aus.",
           "von": 12,
-          "bis": 74
+          "bis": 62
         },
         {
           "text": "Oben steht das Suchfeld, darunter geht es zu den Rechtschreibstrategien, zum Grundwortschatz NRW, zu allen Wörtern von A bis Z und zu den Hinweisen.",
-          "von": 74,
-          "bis": 401
+          "von": 62,
+          "bis": 324
         },
         {
           "text": "Das Wörterbuch speichert nichts über die Kinder und braucht kein Konto.",
-          "von": 401,
-          "bis": 557
+          "von": 324,
+          "bis": 450
         }
       ],
       "art": "aufnahme",
       "bild": {
         "von": 18,
-        "laenge": 280,
+        "laenge": 275,
         "schnitt": null,
         "tempo": 1
       },
@@ -72,31 +72,31 @@
         "b": 1093,
         "h": 627,
         "ab": 31,
-        "bis": 250
+        "bis": 244
       },
       "blatt": null
     },
     {
       "id": "k1-wort-des-tages",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 388,
+      "ton": "grundschul-woerterbuch/ton/k1-wort-des-tages.wav",
+      "geschaetzt": false,
+      "dauer": 294,
       "untertitel": [
         {
           "text": "Jeden Tag stellt die Startseite ein anderes Wort des Tages vor, mit Bild und kurzer Erklärung.",
           "von": 12,
-          "bis": 236
+          "bis": 177
         },
         {
           "text": "Das eignet sich gut als kleiner Einstieg in die Stunde.",
-          "von": 236,
-          "bis": 367
+          "von": 177,
+          "bis": 273
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 298,
-        "laenge": 138,
+        "von": 293,
+        "laenge": 136,
         "schnitt": null,
         "tempo": 1
       },
@@ -106,35 +106,35 @@
         "b": 1547,
         "h": 314,
         "ab": 0,
-        "bis": 114
+        "bis": 112
       },
       "blatt": null
     },
     {
       "id": "k2-start",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 306,
+      "ton": "grundschul-woerterbuch/ton/k2-start.wav",
+      "geschaetzt": false,
+      "dauer": 273,
       "untertitel": [
         {
           "text": "Die Kinder tippen ein Wort in das Suchfeld.",
           "von": 12,
-          "bis": 97
+          "bis": 87
         },
         {
           "text": "Schon nach wenigen Buchstaben erscheinen Vorschläge.",
-          "von": 97,
-          "bis": 200
+          "von": 87,
+          "bis": 177
         },
         {
           "text": "Mehr als fünftausend Wörter sind enthalten.",
-          "von": 200,
-          "bis": 285
+          "von": 177,
+          "bis": 252
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 436,
+        "von": 429,
         "laenge": 188,
         "schnitt": null,
         "tempo": 1
@@ -151,25 +151,25 @@
     },
     {
       "id": "k2-meintest",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 347,
+      "ton": "grundschul-woerterbuch/ton/k2-meintest.wav",
+      "geschaetzt": false,
+      "dauer": 269,
       "untertitel": [
         {
           "text": "Kinder schreiben oft so, wie sie hören.",
           "von": 12,
-          "bis": 101
+          "bis": 79
         },
         {
           "text": "Bei Fahrad mit einem r schlägt das Wörterbuch trotzdem das richtige Wort vor: Meintest du Fahrrad?",
-          "von": 101,
-          "bis": 326
+          "von": 79,
+          "bis": 248
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 624,
-        "laenge": 142,
+        "von": 617,
+        "laenge": 141,
         "schnitt": null,
         "tempo": 1
       },
@@ -179,31 +179,31 @@
         "b": 1093,
         "h": 787,
         "ab": 10,
-        "bis": 127
+        "bis": 126
       },
       "blatt": null
     },
     {
       "id": "k2-grundform",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 210,
+      "ton": "grundschul-woerterbuch/ton/k2-grundform.wav",
+      "geschaetzt": false,
+      "dauer": 190,
       "untertitel": [
         {
           "text": "Auch gebeugte Formen werden gefunden.",
           "von": 12,
-          "bis": 87
+          "bis": 79
         },
         {
           "text": "Wer lief eingibt, landet bei der Grundform laufen.",
-          "von": 87,
-          "bis": 189
+          "von": 79,
+          "bis": 169
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 766,
-        "laenge": 186,
+        "von": 759,
+        "laenge": 185,
         "schnitt": null,
         "tempo": 1
       },
@@ -212,32 +212,32 @@
         "y": 125,
         "b": 1093,
         "h": 841,
-        "ab": 10,
-        "bis": 171
+        "ab": 9,
+        "bis": 170
       },
       "blatt": null
     },
     {
       "id": "k2-kopfzeile",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 278,
+      "ton": "grundschul-woerterbuch/ton/k2-kopfzeile.wav",
+      "geschaetzt": false,
+      "dauer": 213,
       "untertitel": [
         {
           "text": "Auf jeder Seite gibt es oben rechts ein kleines Suchfeld.",
           "von": 12,
-          "bis": 147
+          "bis": 111
         },
         {
           "text": "So kommen die Kinder schnell zum nächsten Wort.",
-          "von": 147,
-          "bis": 257
+          "von": 111,
+          "bis": 192
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 952,
-        "laenge": 184,
+        "von": 943,
+        "laenge": 193,
         "schnitt": null,
         "tempo": 1
       },
@@ -247,40 +247,40 @@
         "b": 437,
         "h": 306,
         "ab": 0,
-        "bis": 184
+        "bis": 111
       },
       "blatt": null
     },
     {
       "id": "k3-start",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 538,
+      "ton": "grundschul-woerterbuch/ton/k3-start.wav",
+      "geschaetzt": false,
+      "dauer": 433,
       "untertitel": [
         {
           "text": "Jedes Wort hat eine eigene Seite.",
           "von": 12,
-          "bis": 86
+          "bis": 71
         },
         {
           "text": "Ganz oben steht es in der Grundschrift, darunter mit Silbenbögen.",
-          "von": 86,
-          "bis": 232
+          "von": 71,
+          "bis": 186
         },
         {
           "text": "Die Farbe zeigt die Wortart.",
-          "von": 232,
-          "bis": 295
+          "von": 186,
+          "bis": 236
         },
         {
           "text": "Außerdem siehst du, ab welcher Klasse das Wort meist vorkommt und ob es zum Grundwortschatz gehört.",
-          "von": 295,
-          "bis": 517
+          "von": 236,
+          "bis": 412
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 1136,
+        "von": 1137,
         "laenge": 225,
         "schnitt": null,
         "tempo": 1
@@ -297,24 +297,24 @@
     },
     {
       "id": "k3-hoeren",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 456,
+      "ton": "grundschul-woerterbuch/ton/k3-hoeren.wav",
+      "geschaetzt": false,
+      "dauer": 335,
       "untertitel": [
         {
           "text": "Mit Wort und Silben liest das Wörterbuch das Wort vor, als Ganzes oder langsam in Silben.",
           "von": 12,
-          "bis": 227
+          "bis": 166
         },
         {
           "text": "Dafür nutzt es die Stimme, die auf dem Gerät installiert ist, also auch ohne Internet.",
-          "von": 227,
-          "bis": 435
+          "von": 166,
+          "bis": 314
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 1361,
+        "von": 1362,
         "laenge": 181,
         "schnitt": null,
         "tempo": 1
@@ -325,31 +325,31 @@
         "b": 647,
         "h": 625,
         "ab": 0,
-        "bis": 166
+        "bis": 165
       },
       "blatt": null
     },
     {
       "id": "k3-verstehen",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 251,
+      "ton": "grundschul-woerterbuch/ton/k3-verstehen.wav",
+      "geschaetzt": false,
+      "dauer": 245,
       "untertitel": [
         {
           "text": "Unter Das Wort verstehen steht eine kindgerechte Erklärung und ein Beispielsatz.",
           "von": 12,
-          "bis": 161
+          "bis": 157
         },
         {
           "text": "Beides lässt sich ebenfalls vorlesen.",
-          "von": 161,
-          "bis": 230
+          "von": 157,
+          "bis": 224
         }
       ],
       "art": "aufnahme",
       "bild": {
         "von": 1543,
-        "laenge": 182,
+        "laenge": 181,
         "schnitt": null,
         "tempo": 1
       },
@@ -359,26 +359,26 @@
         "b": 1478,
         "h": 237,
         "ab": 49,
-        "bis": 170
+        "bis": 169
       },
       "blatt": null
     },
     {
       "id": "k3-uebersetzungen",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 265,
+      "ton": "grundschul-woerterbuch/ton/k3-uebersetzungen.wav",
+      "geschaetzt": false,
+      "dauer": 281,
       "untertitel": [
         {
           "text": "Für Kinder mit anderen Herkunftssprachen gibt es Übersetzungen ins Englische, Französische, Türkische und Arabische, jeweils mit Vorlesen.",
           "von": 12,
-          "bis": 244
+          "bis": 260
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 1725,
-        "laenge": 163,
+        "von": 1724,
+        "laenge": 162,
         "schnitt": null,
         "tempo": 1
       },
@@ -388,36 +388,36 @@
         "b": 1478,
         "h": 231,
         "ab": 0,
-        "bis": 151
+        "bis": 150
       },
       "blatt": null
     },
     {
       "id": "k3-rechtschreibung",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 578,
+      "ton": "grundschul-woerterbuch/ton/k3-rechtschreibung.wav",
+      "geschaetzt": false,
+      "dauer": 508,
       "untertitel": [
         {
           "text": "Unter Rechtschreibung stehen die passenden Strategien nach FRESCH, mit den bekannten Symbolen.",
           "von": 12,
-          "bis": 204
+          "bis": 179
         },
         {
           "text": "Darunter erklärt das Wörterbuch für genau dieses Wort, wie man es richtig schreibt.",
-          "von": 204,
-          "bis": 374
+          "von": 179,
+          "bis": 327
         },
         {
           "text": "Bei Fahrrad etwa: verlängern, das Dehnungs-h merken und das Wort in Fahr und Rad zerlegen.",
-          "von": 374,
-          "bis": 557
+          "von": 327,
+          "bis": 487
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 1888,
-        "laenge": 255,
+        "von": 1885,
+        "laenge": 254,
         "schnitt": null,
         "tempo": 1
       },
@@ -427,15 +427,15 @@
         "b": 1478,
         "h": 339,
         "ab": 92,
-        "bis": 243
+        "bis": 242
       },
       "blatt": null
     },
     {
       "id": "k3-fehler",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 210,
+      "ton": "grundschul-woerterbuch/ton/k3-fehler.wav",
+      "geschaetzt": false,
+      "dauer": 211,
       "untertitel": [
         {
           "text": "Häufige Fehler zeigt typische Falschschreibungen.",
@@ -445,13 +445,13 @@
         {
           "text": "Die Kinder können überlegen, wo der Fehler steckt.",
           "von": 100,
-          "bis": 189
+          "bis": 190
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 2143,
-        "laenge": 151,
+        "von": 2140,
+        "laenge": 149,
         "schnitt": null,
         "tempo": 1
       },
@@ -460,32 +460,32 @@
         "y": 245,
         "b": 1536,
         "h": 272,
-        "ab": 49,
-        "bis": 139
+        "ab": 47,
+        "bis": 137
       },
       "blatt": null
     },
     {
       "id": "k3-wortfamilie",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 347,
+      "ton": "grundschul-woerterbuch/ton/k3-wortfamilie.wav",
+      "geschaetzt": false,
+      "dauer": 275,
       "untertitel": [
         {
           "text": "In der Wortfamilie stehen alle Wörter mit demselben Wortstamm.",
           "von": 12,
-          "bis": 151
+          "bis": 119
         },
         {
           "text": "Jedes Wort ist ein Link, so können die Kinder von Wort zu Wort weiterforschen.",
-          "von": 151,
-          "bis": 326
+          "von": 119,
+          "bis": 254
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 2294,
-        "laenge": 230,
+        "von": 2289,
+        "laenge": 229,
         "schnitt": null,
         "tempo": 1
       },
@@ -494,25 +494,25 @@
     },
     {
       "id": "k3-wortfeld",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 278,
+      "ton": "grundschul-woerterbuch/ton/k3-wortfeld.wav",
+      "geschaetzt": false,
+      "dauer": 232,
       "untertitel": [
         {
           "text": "Bei laufen gibt es zusätzlich ein Wortfeld.",
           "von": 12,
-          "bis": 102
+          "bis": 85
         },
         {
           "text": "Dort stehen Wörter mit ähnlicher Bedeutung, zum Beispiel gehen und rennen.",
-          "von": 102,
-          "bis": 257
+          "von": 85,
+          "bis": 211
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 2524,
-        "laenge": 196,
+        "von": 2518,
+        "laenge": 186,
         "schnitt": null,
         "tempo": 1
       },
@@ -521,32 +521,32 @@
         "y": 192,
         "b": 1536,
         "h": 888,
-        "ab": 93,
-        "bis": 184
+        "ab": 84,
+        "bis": 174
       },
       "blatt": null
     },
     {
       "id": "k3-formen",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 347,
+      "ton": "grundschul-woerterbuch/ton/k3-formen.wav",
+      "geschaetzt": false,
+      "dauer": 273,
       "untertitel": [
         {
           "text": "Ganz unten stehen die Formen des Wortes.",
           "von": 12,
-          "bis": 104
+          "bis": 82
         },
         {
           "text": "Bei Verben sind das Präsens, Präteritum und Perfekt, bei Nomen die Fälle in Einzahl und Mehrzahl.",
-          "von": 104,
-          "bis": 326
+          "von": 82,
+          "bis": 252
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 2720,
-        "laenge": 258,
+        "von": 2704,
+        "laenge": 250,
         "schnitt": null,
         "tempo": 1
       },
@@ -555,25 +555,25 @@
     },
     {
       "id": "k4-start",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 292,
+      "ton": "grundschul-woerterbuch/ton/k4-start.wav",
+      "geschaetzt": false,
+      "dauer": 330,
       "untertitel": [
         {
           "text": "Die Rechtschreibstrategien haben eine eigene Übersicht: Mitsprechen, Verlängern, Ableiten, Merken und Zerlegen.",
           "von": 12,
-          "bis": 187
+          "bis": 213
         },
         {
           "text": "Dahinter steht jeweils, wie viele Wörter dazugehören.",
-          "von": 187,
-          "bis": 271
+          "von": 213,
+          "bis": 309
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 2978,
-        "laenge": 265,
+        "von": 2954,
+        "laenge": 261,
         "schnitt": null,
         "tempo": 1
       },
@@ -582,37 +582,37 @@
         "y": 274,
         "b": 1489,
         "h": 421,
-        "ab": 148,
-        "bis": 253
+        "ab": 144,
+        "bis": 249
       },
       "blatt": null
     },
     {
       "id": "k4-strategie",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 551,
+      "ton": "grundschul-woerterbuch/ton/k4-strategie.wav",
+      "geschaetzt": false,
+      "dauer": 433,
       "untertitel": [
         {
           "text": "Ein Klick auf eine Strategie zeigt eine kurze Erklärung und alle passenden Wörter.",
           "von": 12,
-          "bis": 201
+          "bis": 158
         },
         {
           "text": "Mit dem Filter wählst du Wörter für Klasse eins und zwei oder für Klasse drei und vier.",
-          "von": 201,
-          "bis": 401
+          "von": 158,
+          "bis": 313
         },
         {
           "text": "So findest du schnell Übungswörter für deine Lerngruppe.",
-          "von": 401,
-          "bis": 530
+          "von": 313,
+          "bis": 412
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 3243,
-        "laenge": 330,
+        "von": 3215,
+        "laenge": 322,
         "schnitt": null,
         "tempo": 1
       },
@@ -621,132 +621,132 @@
         "y": 270,
         "b": 1478,
         "h": 160,
-        "ab": 66,
-        "bis": 141
+        "ab": 60,
+        "bis": 135
       },
       "blatt": null
     },
     {
       "id": "k5-gws",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 374,
+      "ton": "grundschul-woerterbuch/ton/k5-gws.wav",
+      "geschaetzt": false,
+      "dauer": 353,
       "untertitel": [
         {
           "text": "Hier findest du den verbindlichen Grundwortschatz NRW.",
           "von": 12,
-          "bis": 116
+          "bis": 110
         },
         {
           "text": "Auch er lässt sich nach Klassenstufen filtern.",
-          "von": 116,
-          "bis": 205
+          "von": 110,
+          "bis": 193
         },
         {
           "text": "Die Einteilung ist eine Empfehlung des Wörterbuchs, keine Vorgabe des Landes.",
-          "von": 205,
-          "bis": 353
+          "von": 193,
+          "bis": 332
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 3573,
-        "laenge": 393,
+        "von": 3536,
+        "laenge": 344,
         "schnitt": null,
-        "tempo": 1.052
+        "tempo": 1
       },
       "zoom": null,
       "blatt": null
     },
     {
       "id": "k5-abc",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 265,
+      "ton": "grundschul-woerterbuch/ton/k5-abc.wav",
+      "geschaetzt": false,
+      "dauer": 213,
       "untertitel": [
         {
           "text": "Unter Wörter von A bis Z blättern die Kinder wie in einem gedruckten Wörterbuch, Buchstabe für Buchstabe.",
           "von": 12,
-          "bis": 244
+          "bis": 192
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 3967,
-        "laenge": 358,
+        "von": 3880,
+        "laenge": 280,
         "schnitt": null,
-        "tempo": 1.353
+        "tempo": 1.318
       },
       "zoom": {
         "x": 221,
         "y": 233,
         "b": 1478,
         "h": 87,
-        "ab": 107,
-        "bis": 167
+        "ab": 86,
+        "bis": 143
       },
       "blatt": null
     },
     {
       "id": "k6-sprachausgabe",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 360,
+      "ton": "grundschul-woerterbuch/ton/k6-sprachausgabe.wav",
+      "geschaetzt": false,
+      "dauer": 259,
       "untertitel": [
         {
           "text": "Auf der Seite Hinweise steht, wie du auf dem iPad eine besonders gute deutsche Stimme lädst.",
           "von": 12,
-          "bis": 238
+          "bis": 169
         },
         {
           "text": "Mit Test hörst du sofort, wie sie klingt.",
-          "von": 238,
-          "bis": 339
+          "von": 169,
+          "bis": 238
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 4325,
-        "laenge": 423,
+        "von": 4160,
+        "laenge": 338,
         "schnitt": null,
-        "tempo": 1.173
+        "tempo": 1.304
       },
       "zoom": {
         "x": 221,
         "y": 358,
         "b": 1478,
         "h": 201,
-        "ab": 176,
-        "bis": 350
+        "ab": 124,
+        "bis": 250
       },
       "blatt": null
     },
     {
       "id": "k6-datei",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 483,
+      "ton": "grundschul-woerterbuch/ton/k6-datei.wav",
+      "geschaetzt": false,
+      "dauer": 405,
       "untertitel": [
         {
           "text": "Das ganze Wörterbuch gibt es auch als eine einzige Datei.",
           "von": 12,
-          "bis": 135
+          "bis": 114
         },
         {
           "text": "Du kannst sie in Moodle oder eine andere Lernplattform hochladen oder auf Geräte ohne Internet kopieren.",
-          "von": 135,
-          "bis": 360
+          "von": 114,
+          "bis": 300
         },
         {
           "text": "Sie funktioniert überall, wo ein Browser läuft.",
-          "von": 360,
-          "bis": 462
+          "von": 300,
+          "bis": 384
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 4748,
-        "laenge": 294,
+        "von": 4498,
+        "laenge": 267,
         "schnitt": null,
         "tempo": 1
       },
@@ -755,37 +755,37 @@
         "y": 240,
         "b": 1478,
         "h": 246,
-        "ab": 63,
-        "bis": 282
+        "ab": 43,
+        "bis": 255
       },
       "blatt": null
     },
     {
       "id": "k7-hinweise",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 469,
+      "ton": "grundschul-woerterbuch/ton/k7-hinweise.wav",
+      "geschaetzt": false,
+      "dauer": 385,
       "untertitel": [
         {
           "text": "Am bequemsten ist das Wörterbuch als App.",
           "von": 12,
-          "bis": 103
+          "bis": 85
         },
         {
           "text": "Dann liegt es mit eigenem Symbol auf dem Home-Bildschirm und startet nach dem ersten Öffnen auch ohne Internet.",
-          "von": 103,
-          "bis": 349
+          "von": 85,
+          "bis": 284
         },
         {
           "text": "Die Anleitung steht auch hier unter Hinweise.",
-          "von": 349,
-          "bis": 448
+          "von": 284,
+          "bis": 364
         }
       ],
       "art": "aufnahme",
       "bild": {
-        "von": 5042,
-        "laenge": 392,
+        "von": 4765,
+        "laenge": 304,
         "schnitt": null,
         "tempo": 1
       },
@@ -794,79 +794,79 @@
         "y": 186,
         "b": 1478,
         "h": 291,
-        "ab": 84,
-        "bis": 349
+        "ab": 45,
+        "bis": 262
       },
       "blatt": null
     },
     {
       "id": "k7-pc",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 524,
+      "ton": "grundschul-woerterbuch/ton/k7-pc.wav",
+      "geschaetzt": false,
+      "dauer": 452,
       "untertitel": [
         {
           "text": "Am PC oder Chromebook öffnest du das Wörterbuch in Chrome oder Edge.",
           "von": 12,
-          "bis": 155
+          "bis": 134
         },
         {
           "text": "Rechts in der Adressleiste erscheint das Symbol Installieren.",
-          "von": 155,
-          "bis": 283
+          "von": 134,
+          "bis": 243
         },
         {
           "text": "Ein Klick darauf, dann noch einmal Installieren, und das Wörterbuch öffnet sich in einem eigenen Fenster.",
-          "von": 283,
-          "bis": 503
+          "von": 243,
+          "bis": 431
         }
       ],
       "art": "grafik"
     },
     {
       "id": "k7-ipad",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 415,
+      "ton": "grundschul-woerterbuch/ton/k7-ipad.wav",
+      "geschaetzt": false,
+      "dauer": 342,
       "untertitel": [
         {
           "text": "Auf dem iPad öffnest du das Wörterbuch in Safari.",
           "von": 12,
-          "bis": 120
+          "bis": 99
         },
         {
           "text": "Tippe auf Teilen, dann auf Zum Home-Bildschirm und auf Hinzufügen.",
-          "von": 120,
-          "bis": 264
+          "von": 99,
+          "bis": 216
         },
         {
           "text": "Jetzt liegt das Wörterbuch als App auf dem Home-Bildschirm.",
-          "von": 264,
-          "bis": 394
+          "von": 216,
+          "bis": 321
         }
       ],
       "art": "grafik"
     },
     {
       "id": "k7-android",
-      "ton": null,
-      "geschaetzt": true,
-      "dauer": 306,
+      "ton": "grundschul-woerterbuch/ton/k7-android.wav",
+      "geschaetzt": false,
+      "dauer": 244,
       "untertitel": [
         {
           "text": "Auf Android-Tablets öffnest du es in Chrome.",
           "von": 12,
-          "bis": 113
+          "bis": 90
         },
         {
           "text": "Tippe oben rechts auf die drei Punkte und dann auf App installieren.",
-          "von": 113,
-          "bis": 269
+          "von": 90,
+          "bis": 211
         },
         {
           "text": "Fertig.",
-          "von": 269,
-          "bis": 285
+          "von": 211,
+          "bis": 223
         }
       ],
       "art": "grafik"
@@ -874,34 +874,34 @@
   ],
   "outro": {
     "id": "outro",
-    "ton": null,
-    "geschaetzt": true,
-    "dauer": 388,
+    "ton": "grundschul-woerterbuch/ton/outro.wav",
+    "geschaetzt": false,
+    "dauer": 468,
     "untertitel": [
       {
         "text": "Das war das Grundschul-Wörterbuch.",
         "von": 12,
-        "bis": 70
+        "bis": 83
       },
       {
         "text": "Du findest es unter bingenberger.github.io/gswb.",
-        "von": 70,
-        "bis": 152
+        "von": 83,
+        "bis": 184
       },
       {
         "text": "Hast du Fragen oder einen Fehler im Wörterbuch gefunden?",
-        "von": 152,
-        "bis": 248
+        "von": 184,
+        "bis": 302
       },
       {
         "text": "Dann schreib an florian@foerster.rocks.",
-        "von": 248,
-        "bis": 315
+        "von": 302,
+        "bis": 384
       },
       {
         "text": "Viel Freude beim Nachschlagen!",
-        "von": 315,
-        "bis": 367
+        "von": 384,
+        "bis": 447
       }
     ]
   },
@@ -909,33 +909,33 @@
     {
       "titel": "Suchen",
       "szene": "k2-start",
-      "frame": 1599
+      "frame": 1272
     },
     {
       "titel": "Die Wortseite",
       "szene": "k3-start",
-      "frame": 2740
+      "frame": 2217
     },
     {
       "titel": "Rechtschreibstrategien",
       "szene": "k4-start",
-      "frame": 6010
+      "frame": 5010
     },
     {
       "titel": "Grundwortschatz und ABC",
       "szene": "k5-gws",
-      "frame": 6853
+      "frame": 5773
     },
     {
       "titel": "Im Unterricht",
       "szene": "k6-sprachausgabe",
-      "frame": 7492
+      "frame": 6339
     },
     {
       "titel": "Als App installieren",
       "szene": "k7-hinweise",
-      "frame": 8335
+      "frame": 7003
     }
   ],
-  "dauer": 10437
+  "dauer": 8894
 }

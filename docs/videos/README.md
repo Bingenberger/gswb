@@ -1,6 +1,6 @@
 # Erklärvideo zum Grundschul-Wörterbuch
 
-Ein Erklärvideo für Lehrkräfte (8–10 Minuten, mit Kapiteln): alle Funktionen der Pages-Fassung und
+Ein Erklärvideo für Lehrkräfte (etwa 5 Minuten, sieben Kapitel): alle Funktionen der Pages-Fassung und
 die Installation als App. Alles läuft lokal und lässt sich wiederholen: Ändert sich die Oberfläche,
 nimmt man neu auf und rendert. Das Verfahren und die Werkzeuge stammen aus den Erklärvideos von abgen.
 
@@ -54,3 +54,18 @@ uv sync --project docs/videos
 uv run --project docs/videos playwright install chromium
 (cd docs/videos/remotion && npm install)
 ```
+
+## Ergebnis
+
+`fertig/grundschul-woerterbuch.mp4` (1920×1080, 30 fps), `fertig/grundschul-woerterbuch.vtt`
+(Untertitel) und `fertig/grundschul-woerterbuch-kapitel.txt` (Kapitelmarken im Format `MM:SS Titel`,
+passend für YouTube-Beschreibungen oder Moodle). Kontakt im Abspann: siehe `sprecher/grundschul-woerterbuch.json`.
+
+Die Installationsschritte für PC, iPad und Android sind nachgestellte Grafiken (`remotion/src/Installation.tsx`);
+Vorschau ohne Aufnahme: `npx remotion still src/index.ts grafik-ipad out.png --frame=200`.
+
+## Wenn VoiceStudio sehr langsam ist
+
+Ein kurzer Satz braucht normal etwa 20 Sekunden. Dauert er Minuten, läuft der Prozessor gedrosselt
+(`cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_avg_freq` unter Last weit unter 2 GHz) – Leistungsprofil
+prüfen oder neu starten. Nicht gleichzeitig aufnehmen und vertonen.
