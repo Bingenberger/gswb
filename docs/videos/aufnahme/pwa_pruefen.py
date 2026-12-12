@@ -32,7 +32,8 @@ def caches(seite) -> list[str]:
 def main() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         site = site_bau.bauen(Path(tmp) / "site")
-        with site_bau.server(site) as basis, sync_playwright() as pw:
+        zustand = {"wie_pages": True}
+        with site_bau.server(site, zustand) as basis, sync_playwright() as pw:
             browser = pw.chromium.launch()
             ctx = browser.new_context(locale="de-DE")
             seite = ctx.new_page()
@@ -47,6 +48,19 @@ def main() -> None:
             pruefen(not maengel, f"Chrome hält die Seite für installierbar {maengel}")
             erster = caches(seite)
             pruefen(len(erster) == 1, f"ein Cache angelegt ({erster})")
+
+            # Wer das Manifest in einem Tab öffnet, darf damit nicht die gespeicherte Startseite ersetzen
+            tab = ctx.new_page()
+            tab.goto(basis + "manifest.webmanifest")
+            tab.close()
+
+            zustand["haengen"] = 25
+            import time
+            t = time.time()
+            seite.goto(basis)
+            seite.get_by_role("heading", name="Finde ein Wort").wait_for(timeout=60000)
+            pruefen(time.time() - t < 10, f"hängendes WLAN: Start aus dem Speicher nach {time.time() - t:.1f} s")
+            zustand["haengen"] = 0
 
             ctx.set_offline(True)
             seite.reload()
@@ -74,13 +88,16 @@ def main() -> None:
             pruefen("neuer-stand" in html, "neuer Stand kommt an")
             seite.wait_for_function("caches.keys().then(k => k.includes('gswb-neuerstand'))", timeout=30000)
             pruefen(caches(seite) == ["gswb-neuerstand"], f"alter Cache gelöscht ({caches(seite)})")
+            gespeichert = seite.evaluate("caches.open('gswb-neuerstand').then(c => c.match('index.html')).then(r => r.text())")
+            pruefen("neuer-stand" in gespeichert, "neuer Cache enthält den neuen Stand (trotz HTTP-Cache)")
 
             datei = ctx.new_page()
             fehler: list[str] = []
             datei.on("pageerror", lambda e: fehler.append(str(e)))
             datei.goto(f"file://{site}/woerterbuch.html#/info")
-            datei.get_by_text("Als App installieren").wait_for(timeout=60000)
+            datei.get_by_role("heading", name="Hinweise").wait_for(timeout=60000)
             pruefen(datei.get_by_text("Wörterbuch als Datei herunterladen").count() == 0, "Datei: kein Download-Knopf")
+            pruefen(datei.get_by_text("Als App installieren").count() == 0, "Datei: keine Installationsanleitung")
             pruefen(not fehler, f"Datei: keine Skriptfehler {fehler}")
             browser.close()
     print("alles in Ordnung")

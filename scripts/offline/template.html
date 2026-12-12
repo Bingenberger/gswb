@@ -441,13 +441,15 @@ function searchPage(query) {
 function infoPage() {
   return el("article", { class: "word-page" }, el("section", { class: "card detail-card card-accent" },
     sectionHeading("speaker-high", "Hinweise", "h1", "font-size: 1.6rem;"),
-    el("h3", {}, "Als App installieren"),
-    el("p", {}, "Das Wörterbuch lässt sich wie eine App auf den Home-Bildschirm oder in die App-Liste legen:"),
-    el("ul", { class: "install-steps" },
-      el("li", {}, el("b", {}, "iPad und iPhone: "), "In Safari öffnen, auf Teilen tippen und „Zum Home-Bildschirm“ wählen."),
-      el("li", {}, el("b", {}, "Android: "), "In Chrome öffnen, oben rechts das Menü ⋮ öffnen und „App installieren“ wählen."),
-      el("li", {}, el("b", {}, "PC und Chromebook: "), "In Chrome oder Edge öffnen und rechts in der Adressleiste auf das Symbol „Installieren“ klicken.")),
-    el("p", {}, "Nach dem ersten Öffnen funktioniert die App auch ohne Internet."),
+    IS_WEB ? [
+      el("h3", {}, "Als App installieren"),
+      el("p", {}, "Das Wörterbuch lässt sich wie eine App auf den Home-Bildschirm oder in die App-Liste legen:"),
+      el("ul", { class: "install-steps" },
+        el("li", {}, el("b", {}, "iPad und iPhone: "), "In Safari öffnen, auf Teilen tippen und „Zum Home-Bildschirm“ wählen."),
+        el("li", {}, el("b", {}, "Android: "), "In Chrome öffnen, oben rechts das Menü ⋮ öffnen und „App installieren“ wählen."),
+        el("li", {}, el("b", {}, "PC und Chromebook: "), "In Chrome oder Edge öffnen und rechts in der Adressleiste auf das Symbol „Installieren“ klicken.")),
+      el("p", {}, "Nach dem ersten Öffnen funktioniert die App auch ohne Internet."),
+    ] : null,
     IS_WEB ? [
       el("h3", {}, "Als Datei"),
       el("p", {}, "Für Moodle, eine Lernplattform oder ein Gerät ohne Internet: eine einzige Datei, die du überall öffnen kannst."),
