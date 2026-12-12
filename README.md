@@ -61,6 +61,22 @@ docker pull ghcr.io/bingenberger/gswb:0.1.0 && docker tag ghcr.io/bingenberger/g
 - **Üben** (`/ueben`) – drei Übungsarten ohne Anmeldung: Strategie-Lücke (die schwierige Stelle fehlt, z. B. Hun_ → d/t, mit Tipp „Verlängere: Hunde“), Merken und schreiben (anschauen, abdecken, aus dem Kopf schreiben) und Silben zählen; für eine Wortliste, eine Rechtschreibstrategie oder eine Klassenstufe
 - **Material zum Ausdrucken** – auf der Bearbeitungsseite einer Wortliste: Wortkarten mit Silbenbögen und Bild (Schneidegitter), Silbenbögen zeichnen, Lückenwörter mit Strategie-Symbol, Sortierblatt nach Strategien und eine Diktatvorlage aus den Beispielsätzen – jeweils mit Lösungsseite (`/liste/<id>/material/<art>`). Druckoptimiert für A4; im Druckdialog lässt sich auch ein PDF speichern.
 - **Fehler melden** – unter jedem Wort führt „Fehler melden“ zu einem kurzen Formular (Art des Fehlers + Beschreibung, ohne Namen; CSRF-Schutz, Honeypot, höchstens 10 Meldungen pro Sitzung). Die Redaktion sieht die Meldungen nach dem Login unter `/review/meldungen`, kann sie erledigen oder löschen. Die Tabelle `word_reports` entsteht mit `python -m grundschul_woerterbuch.migrate` und bleibt bei `--rebuild` erhalten.
+
+### Offline-Fassung (eine HTML-Datei, z. B. für iPads oder Moodle)
+
+`scripts/offline/` erzeugt das Wörterbuch als einzelne Datei `dist/woerterbuch.html` – ohne Server, ohne Internet:
+
+- Rechtschreibstrategien nach **FRESCH**: Mitsprechen (inkl. Kürzezeichen), Verlängern, Ableiten, Merken (alle „Merkwort mit …“) und Zerlegen (Bausteinwörter), jeweils mit kurzem Tipp zum Wort.
+- **Sprachausgabe** über die Stimme des Geräts (Web Speech API); auf dem iPad am besten eine „erweiterte“ deutsche Stimme laden.
+- **Symbole** von [symbole.urff.app](https://symbole.urff.app/) (CC BY 4.0), gzip-komprimiert eingebettet. Nur exakte Treffer (Beschriftung = Wort), SVGs über 40 KB werden ausgelassen.
+- Suche mit Beugungsformen (lief → laufen) und typischen Fehlschreibungen (Hunt → Hund), Wortseiten, Strategien mit Klassenfilter, A–Z, Grundwortschatz NRW.
+
+```bash
+python scripts/offline/fetch_symbols.py      # einmalig/bei neuen Wörtern: Symbole zuordnen und laden (setzt fort, wo es aufgehört hat)
+python scripts/offline/build_offline.py      # baut dist/woerterbuch.html (--ohne-bilder für eine kleine Datei)
+```
+
+Die Zuordnung Wort → Symbol liegt in `data/offline/symbols.json`; die SVG-Dateien selbst (`data/offline/svg/`) und `dist/` sind nicht im Git. Benötigt iPadOS/iOS 16.4 oder einen aktuellen Browser. Auf dem iPad muss die Datei im Browser laufen (z. B. über Moodle oder einen Webserver) – die Vorschau der Dateien-App führt kein JavaScript aus.
 - **Wort des Tages** auf der Startseite
 - **Schreibproben-Analyse** – Foto hochladen, Fehler markieren lassen (Gemini Vision)
 - **Suchfeld im Header** auf allen Wortseiten
