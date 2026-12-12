@@ -1,0 +1,56 @@
+# Baut die Offline-Fassung des Woerterbuchs (eine HTML-Datei) und veroeffentlicht sie
+# mit GitHub Pages. Nutzt nur Python aus dem Runner und die offiziellen Pages-Actions.
+name: Offline-Wörterbuch auf GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/import_words/**"
+      - "data/offline/**"
+      - "scripts/offline/**"
+      - "static/css/styles.css"
+      - "static/fonts/**"
+      - "static/rs_icons/**"
+      - "static/vendor/phosphor/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Wörterbuch bauen
+        run: |
+          set -eu
+          mkdir -p _site
+          python scripts/offline/build_offline.py --svg-dir data/offline/svg_min --ohne-svgo --out _site/index.html
+          cp _site/index.html _site/woerterbuch.html
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
