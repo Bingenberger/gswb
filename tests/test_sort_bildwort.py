@@ -107,11 +107,20 @@ class LaufTest(unittest.TestCase):
             sb.run(csv, {"Hund"}, ziel, frage, gruppe_groesse=1)  # zweiter Lauf: alles aus dem Zwischenspeicher
             sortierung = json.loads((ziel / "sortierung.json").read_text(encoding="utf-8"))
             aufnehmen = (ziel / "aufnehmen.tsv").read_text(encoding="utf-8")
+            with open(ziel / "BildWort_Woerterbuch_sortiert.csv", encoding="utf-8-sig", newline="") as datei:
+                zeilen = list(__import__("csv").DictReader(datei, delimiter=";"))
         self.assertEqual(aufrufe, [["Deich"], ["Panzerung"]])
         gruppen = {e["wort"]: e["gruppe"] for e in sortierung}
         self.assertEqual(gruppen, {"Hund": "vorhanden", "Aa": "buchstabe", "Deich": "aufnehmen",
                                    "Panzerung": "nicht_geeignet"})
         self.assertIn("Deich\tNomen\t3/4", aufnehmen)
+        self.assertEqual(len(zeilen), 4)
+        self.assertEqual(zeilen[0]["Stichwort"], "Hund")
+        self.assertEqual(zeilen[0]["Gruppe"], "vorhanden")
+        self.assertEqual(zeilen[0]["svgUrl"], "https://bilder.bildwort.app/images/x.svg")
+        deich = zeilen[2]
+        self.assertEqual((deich["Gruppe"], deich["Wortart"], deich["Klassenstufe"], deich["Gewählt"]),
+                         ("aufnehmen", "Nomen", "3/4", "ja"))
         self.assertNotIn("Panzerung", aufnehmen)
 
 

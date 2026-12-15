@@ -14,7 +14,9 @@ weiter. Es wird nichts erzeugt oder importiert.
     python3 scripts/sort_bildwort.py ... --limit 100                                       # Probelauf
 
 Ergebnis in data/bildwort/: sortierung.json (alles), aufnehmen.tsv, nicht_geeignet.tsv, andere_wortart.tsv
-(zum Durchsehen, mit Begründung) und mehrdeutig.tsv (Stichwörter mit mehreren Bildern und der gewählten Bedeutung).
+(zum Durchsehen, mit Begründung), mehrdeutig.tsv (Stichwörter mit mehreren Bildern und der gewählten Bedeutung) und
+BildWort_Woerterbuch_sortiert.csv (der ganze Export mit den Spalten Gruppe, Wortart, Klassenstufe,
+Grundschulgeeignet, Gewählt, Begründung).
 """
 
 from __future__ import annotations
@@ -208,7 +210,32 @@ def run(csv_pfad: Path, vorhanden: set[str], ziel: Path, frage, gruppe_groesse: 
     _tsv(ziel / "mehrdeutig.tsv", ["wort", "gruppe", "gewaehlt", "alle_bedeutungen"],
          [[e["wort"], e["gruppe"], bild(e)["label"] if "bedeutung" in e else "",
            " | ".join(b["label"] for b in e["bedeutungen"])] for e in mehrdeutig])
+    _sortierte_csv(csv_pfad, {e["wort"]: e for e in eintraege}, ziel / "BildWort_Woerterbuch_sortiert.csv")
     return Counter(e["gruppe"] for e in eintraege)
+
+
+NEUE_SPALTEN = ["Gruppe", "Wortart", "Klassenstufe", "Grundschulgeeignet", "Gewählt", "Begründung"]
+
+
+def _sortierte_csv(csv_pfad: Path, nach_wort: dict[str, dict], ziel: Path) -> None:
+    """Der BildWort-Export Zeile für Zeile, ergänzt um das Sortierergebnis (Semikolon, UTF-8 mit BOM für Excel).
+    „Gewählt“: ja bei der Bedeutung, die ins Wörterbuch käme, nein bei den anderen Bedeutungen desselben Stichworts."""
+    with open(csv_pfad, encoding="utf-8-sig", newline="") as quelle:
+        leser = csv.DictReader(quelle, delimiter=";")
+        zeilen = list(leser)
+        spalten = list(leser.fieldnames or []) + NEUE_SPALTEN
+    with open(ziel, "w", encoding="utf-8-sig", newline="") as datei:
+        schreiber = csv.DictWriter(datei, fieldnames=spalten, delimiter=";")
+        schreiber.writeheader()
+        for zeile in zeilen:
+            e = nach_wort.get(zeile["Stichwort"].strip(), {})
+            gewaehlt = ""
+            if "bedeutung" in e:
+                gewaehlt = "ja" if e["bedeutungen"][e["bedeutung"] - 1]["id"] == zeile["id"] else "nein"
+            geeignet = {True: "ja", False: "nein"}.get(e.get("geeignet"), "")
+            schreiber.writerow(zeile | {"Gruppe": e.get("gruppe", ""), "Wortart": e.get("wortart", ""),
+                                        "Klassenstufe": e.get("klassenstufe", ""), "Grundschulgeeignet": geeignet,
+                                        "Gewählt": gewaehlt, "Begründung": e.get("grund", "")})
 
 
 def gemini_frage(args):
