@@ -40,6 +40,8 @@ class VorsortierenTest(unittest.TestCase):
         self.assertEqual(sb.pre_sort("Hund", vorhanden), "vorhanden")
         self.assertEqual(sb.pre_sort("Aa", vorhanden), "buchstabe")
         self.assertEqual(sb.pre_sort("Ää", vorhanden), "buchstabe")
+        self.assertIsNone(sb.pre_sort("Ja", vorhanden))
+        self.assertIsNone(sb.pre_sort("Ah", vorhanden))
         self.assertEqual(sb.pre_sort("3D-Modell", vorhanden), "abkuerzung")
         self.assertEqual(sb.pre_sort("AR-Filter", vorhanden), "abkuerzung")
         self.assertIsNone(sb.pre_sort("Katze", vorhanden))

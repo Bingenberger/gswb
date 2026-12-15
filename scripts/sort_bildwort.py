@@ -92,7 +92,7 @@ def pre_sort(wort: str, vorhanden: set[str]) -> str | None:
     """Gruppe ohne KI, oder None, wenn Gemini einschätzen soll."""
     if wort in vorhanden:
         return "vorhanden"
-    if re.fullmatch(r"[A-ZÄÖÜÅ][a-zäöüåß]", wort):
+    if len(wort) == 2 and wort[0].isupper() and wort[0].lower() == wort[1]:
         return "buchstabe"
     if re.search(r"\d", wort) or re.search(r"[A-ZÄÖÜ]{2}", wort):
         return "abkuerzung"
