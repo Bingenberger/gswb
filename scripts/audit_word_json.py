@@ -55,6 +55,8 @@ CHECK_DESCRIPTIONS = {
     "medien_dateiname": "bild_datei/audio_datei passt nicht zum Lemma",
     "uebersetzung_sprachen": "Uebersetzungen nicht genau en/fr/tr/ar",
     "silben_passen_nicht": "Silben ergeben zusammengesetzt nicht das Lemma",
+    "silben_pf": "Silbe beginnt nach einem Konsonanten mit pf (dämp-fen, nicht däm-pfen)",
+    "nomen_formen_ohne_artikel": "Nomen: singular/plural ohne Artikel (Konvention: 'die Klappe', 'die Klappen')",
     "grammatik_unvollstaendig": "Grammatische Formen unvollstaendig fuer die Wortart",
     "artikel_ungueltig": "Artikel ist nicht der/die/das",
     "deklination_artikel": "Artikel in der Deklination passt nicht zum Genus",
@@ -219,6 +221,8 @@ def audit_file(path, payload):
     silben = str(payload.get("silben", ""))
     if silben and re.sub(r"[-·|\s]", "", silben).lower() != re.sub(r"[-\s]", "", low):
         add("silben_passen_nicht", silben)
+    if re.search(r"[bcdfghjklmnpqrstvwxzß]-pf(e|en|er|ern|el|eln|end|te|ten|ung|ungen)(-|$)", silben.lower()):
+        add("silben_pf", silben)
 
     grammar = payload.get("grammatische_formen") or {}
     if pos == "Nomen":
@@ -232,6 +236,11 @@ def audit_file(path, payload):
             for case in CASES:
                 if not (dek.get(num) or {}).get(case):
                     add("grammatik_unvollstaendig", f"deklination {num} {case}")
+        if art in {"der", "die", "das"} and any(
+            grammar.get(k) and not str(grammar[k]).split(" ")[0] in {"der", "die", "das"}
+            for k in ["singular", "plural"]
+        ):
+            add("nomen_formen_ohne_artikel", f"{grammar.get('singular')} / {grammar.get('plural')}")
         nom = str((dek.get("singular") or {}).get("nominativ", ""))
         if art in {"der", "die", "das"} and nom and not nom.lower().startswith(art + " "):
             add("deklination_artikel", f"artikel '{art}', Nominativ '{nom}'")
