@@ -1,0 +1,71 @@
+{
+  "lemma": "Feueralarm",
+  "wortart": "Nomen",
+  "silben": "Feu-er-alarm",
+  "beispielsatz": "Beim Feueralarm stellen wir uns ruhig auf dem Schulhof auf.",
+  "begriffserklaerung": "Ein Feueralarm ist ein lautes Warnsignal, wenn es brennt. Dann verlassen alle schnell das Gebäude.",
+  "rechtschreibstrategie": "Zerlege das Wort: Feuer + Alarm. Schreibe beide Teile so, wie du sie einzeln schreibst.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "feuer",
+    "alarm"
+  ],
+  "bild_datei": "Feueralarm.webp",
+  "audio_datei": "Feueralarm.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "fire alarm"
+    },
+    {
+      "language_code": "fr",
+      "translation": "alarme incendie"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yangın alarmı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "إِنْذارُ الحَريق"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Feuer"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Alarm"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "Feueralarm",
+    "plural": "Feueralarme",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Feueralarm",
+        "genitiv": "des Feueralarms",
+        "dativ": "dem Feueralarm",
+        "akkusativ": "den Feueralarm"
+      },
+      "plural": {
+        "nominativ": "die Feueralarme",
+        "genitiv": "der Feueralarme",
+        "dativ": "den Feueralarmen",
+        "akkusativ": "die Feueralarme"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Foieralarm",
+    "Feuralarm",
+    "Feueralarn"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "feueralarm"
+}

@@ -1,0 +1,86 @@
+{
+  "lemma": "eintreten",
+  "wortart": "Verb",
+  "silben": "ein-tre-ten",
+  "beispielsatz": "Bitte klopf an, bevor du eintrittst.",
+  "begriffserklaerung": "Eintreten bedeutet, in einen Raum hineingehen.",
+  "rechtschreibstrategie": "Zerlege das Wort: ein + treten. Schreibe beide Teile so, wie du sie einzeln schreibst.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "tret"
+  ],
+  "bild_datei": "eintreten.webp",
+  "audio_datei": "eintreten.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to enter"
+    },
+    {
+      "language_code": "fr",
+      "translation": "entrer"
+    },
+    {
+      "language_code": "tr",
+      "translation": "girmek"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دَخَلَ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "treten"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Eintritt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "hineingehen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "betreten"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "eintreten",
+    "praesens": {
+      "ich": "trete ein",
+      "du": "trittst ein",
+      "er_sie_es": "tritt ein",
+      "wir": "treten ein",
+      "ihr": "tretet ein",
+      "sie": "treten ein"
+    },
+    "praeteritum": {
+      "ich": "trat ein",
+      "du": "tratst ein",
+      "er_sie_es": "trat ein",
+      "wir": "traten ein",
+      "ihr": "tratet ein",
+      "sie": "traten ein"
+    },
+    "perfekt": {
+      "ich": "bin eingetreten",
+      "du": "bist eingetreten",
+      "er_sie_es": "ist eingetreten",
+      "wir": "sind eingetreten",
+      "ihr": "seid eingetreten",
+      "sie": "sind eingetreten"
+    }
+  },
+  "fehlschreibungen": [
+    "eintreeten",
+    "aintreten",
+    "eintretten"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "treten-tuer"
+}

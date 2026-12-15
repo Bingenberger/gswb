@@ -1,0 +1,75 @@
+{
+  "lemma": "Stichwort",
+  "wortart": "Nomen",
+  "silben": "Stich-wort",
+  "beispielsatz": "Schreibe zu jedem Absatz ein Stichwort auf.",
+  "begriffserklaerung": "Ein Stichwort ist ein wichtiges Wort, das kurz sagt, worum es geht. Im Wörterbuch schlägst du Stichwörter nach.",
+  "rechtschreibstrategie": "Zerlege das Wort: Stich + Wort. Schreibe beide Teile so, wie du sie einzeln schreibst.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "stech",
+    "wort"
+  ],
+  "bild_datei": "Stichwort.webp",
+  "audio_datei": "Stichwort.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "keyword"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mot-clé"
+    },
+    {
+      "language_code": "tr",
+      "translation": "anahtar kelime"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كَلِمَةٌ مِفْتاحِيَّة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wörterbuch"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Begriff"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "Stichwort",
+    "plural": "Stichwörter",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Stichwort",
+        "genitiv": "des Stichworts",
+        "dativ": "dem Stichwort",
+        "akkusativ": "das Stichwort"
+      },
+      "plural": {
+        "nominativ": "die Stichwörter",
+        "genitiv": "der Stichwörter",
+        "dativ": "den Stichwörtern",
+        "akkusativ": "die Stichwörter"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Stichword",
+    "Stiechwort",
+    "Stichwohrt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "stichwort"
+}

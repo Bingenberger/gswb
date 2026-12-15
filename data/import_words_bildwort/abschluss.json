@@ -1,0 +1,79 @@
+{
+  "lemma": "Abschluss",
+  "wortart": "Nomen",
+  "silben": "Ab-schluss",
+  "beispielsatz": "Zum Abschluss der Projektwoche feiern wir ein Fest.",
+  "begriffserklaerung": "Ein Abschluss ist das Ende von etwas, zum Beispiel das Ende eines Schuljahres oder eines Projekts.",
+  "rechtschreibstrategie": "Zerlege das Wort: ab + Schluss. Nach dem kurzen u in „Schluss“ schreibst du ss.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "schließ"
+  ],
+  "bild_datei": "Abschluss.webp",
+  "audio_datei": "Abschluss.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "end, conclusion"
+    },
+    {
+      "language_code": "fr",
+      "translation": "conclusion"
+    },
+    {
+      "language_code": "tr",
+      "translation": "bitiş"
+    },
+    {
+      "language_code": "ar",
+      "translation": "خِتام"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schluss"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schließen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "abschließen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ende"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "Abschluss",
+    "plural": "Abschlüsse",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Abschluss",
+        "genitiv": "des Abschlusses",
+        "dativ": "dem Abschluss",
+        "akkusativ": "den Abschluss"
+      },
+      "plural": {
+        "nominativ": "die Abschlüsse",
+        "genitiv": "der Abschlüsse",
+        "dativ": "den Abschlüssen",
+        "akkusativ": "die Abschlüsse"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Apschluss",
+    "Abschlus",
+    "Abschlüss"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "feiern-ende"
+}

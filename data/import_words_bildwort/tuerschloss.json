@@ -1,0 +1,76 @@
+{
+  "lemma": "Türschloss",
+  "wortart": "Nomen",
+  "silben": "Tür-schloss",
+  "beispielsatz": "Mama steckt den Schlüssel ins Türschloss.",
+  "begriffserklaerung": "Ein Türschloss ist das Schloss an einer Tür. Mit dem Schlüssel kann man es auf- und zuschließen.",
+  "rechtschreibstrategie": "Zerlege das Wort: Tür + Schloss. Nach dem kurzen o in „Schloss“ schreibst du ss.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "tür",
+    "schließ"
+  ],
+  "bild_datei": "Türschloss.webp",
+  "audio_datei": "Türschloss.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "door lock"
+    },
+    {
+      "language_code": "fr",
+      "translation": "serrure"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kapı kilidi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قُفْلُ البَاب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tür"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schloss"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schließen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "Türschloss",
+    "plural": "Türschlösser",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Türschloss",
+        "genitiv": "des Türschlosses",
+        "dativ": "dem Türschloss",
+        "akkusativ": "das Türschloss"
+      },
+      "plural": {
+        "nominativ": "die Türschlösser",
+        "genitiv": "der Türschlösser",
+        "dativ": "den Türschlössern",
+        "akkusativ": "die Türschlösser"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Türschlos",
+    "Tührschloss",
+    "Türschlohs"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "schloss-tuer-detail"
+}

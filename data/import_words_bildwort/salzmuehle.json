@@ -1,0 +1,76 @@
+{
+  "lemma": "Salzmühle",
+  "wortart": "Nomen",
+  "silben": "Salz-müh-le",
+  "beispielsatz": "Papa dreht an der Salzmühle, bis Salz auf die Kartoffeln rieselt.",
+  "begriffserklaerung": "Eine Salzmühle ist ein kleines Gerät, mit dem man grobe Salzkörner fein mahlt.",
+  "rechtschreibstrategie": "Zerlege das Wort: Salz + Mühle. In „Mühle“ steht nach dem langen ü ein Dehnungs-h. Das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "salz",
+    "mahl"
+  ],
+  "bild_datei": "Salzmühle.webp",
+  "audio_datei": "Salzmühle.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "salt mill"
+    },
+    {
+      "language_code": "fr",
+      "translation": "moulin à sel"
+    },
+    {
+      "language_code": "tr",
+      "translation": "tuz değirmeni"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مِطْحَنَةُ المِلْح"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Salz"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mühle"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "mahlen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "Salzmühle",
+    "plural": "Salzmühlen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Salzmühle",
+        "genitiv": "der Salzmühle",
+        "dativ": "der Salzmühle",
+        "akkusativ": "die Salzmühle"
+      },
+      "plural": {
+        "nominativ": "die Salzmühlen",
+        "genitiv": "der Salzmühlen",
+        "dativ": "den Salzmühlen",
+        "akkusativ": "die Salzmühlen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Salzmüle",
+    "Salsmühle",
+    "Saltzmühle"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "salzmuehle"
+}

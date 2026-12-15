@@ -1,0 +1,77 @@
+{
+  "lemma": "Kommazahl",
+  "wortart": "Nomen",
+  "silben": "Kom-ma-zahl",
+  "beispielsatz": "Auf dem Preisschild steht eine Kommazahl: 1,99 Euro.",
+  "begriffserklaerung": "Eine Kommazahl ist eine Zahl mit einem Komma, zum Beispiel 2,50 Euro.",
+  "rechtschreibstrategie": "Zerlege das Wort: Komma + Zahl. Nach dem kurzen o steht mm. In „Zahl“ steht ein Dehnungs-h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "komma",
+    "zahl"
+  ],
+  "bild_datei": "Kommazahl.webp",
+  "audio_datei": "Kommazahl.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "decimal number"
+    },
+    {
+      "language_code": "fr",
+      "translation": "nombre décimal"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ondalık sayı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عَدَدٌ عَشْرِيّ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Komma"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zahl"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "zählen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "Kommazahl",
+    "plural": "Kommazahlen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Kommazahl",
+        "genitiv": "der Kommazahl",
+        "dativ": "der Kommazahl",
+        "akkusativ": "die Kommazahl"
+      },
+      "plural": {
+        "nominativ": "die Kommazahlen",
+        "genitiv": "der Kommazahlen",
+        "dativ": "den Kommazahlen",
+        "akkusativ": "die Kommazahlen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Komazahl",
+    "Kommazal",
+    "Kommazahll"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "kommazahl"
+}
