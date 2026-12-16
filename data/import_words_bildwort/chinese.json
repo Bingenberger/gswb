@@ -1,0 +1,76 @@
+{
+  "lemma": "Chinese",
+  "wortart": "Nomen",
+  "silben": "Chi-ne-se",
+  "begriffserklaerung": "Ein Chinese ist ein Mann oder Junge, der aus China kommt oder dort wohnt.",
+  "beispielsatz": "Mein Nachbar ist Chinese und spricht auch gut Deutsch.",
+  "rechtschreibstrategie": "„Chinese“ kommt von „China“. Das „Ch“ klingt wie in „ich“. Das „s“ in der Mitte sprichst du weich.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "china"
+  ],
+  "bild_datei": "Chinese.webp",
+  "audio_datei": "Chinese.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "Chinese man"
+    },
+    {
+      "language_code": "fr",
+      "translation": "Chinois"
+    },
+    {
+      "language_code": "tr",
+      "translation": "Çinli"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صيني"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "China"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Chinesin"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "chinesisch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Chinese",
+    "plural": "die Chinesen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Chinese",
+        "genitiv": "des Chinesen",
+        "dativ": "dem Chinesen",
+        "akkusativ": "den Chinesen"
+      },
+      "plural": {
+        "nominativ": "die Chinesen",
+        "genitiv": "der Chinesen",
+        "dativ": "den Chinesen",
+        "akkusativ": "die Chinesen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Kinese",
+    "Chienese",
+    "Schinese",
+    "Chinehse",
+    "Chinäse"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "person-land-cn-1"
+}

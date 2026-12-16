@@ -1,0 +1,76 @@
+{
+  "lemma": "Bahnreise",
+  "wortart": "Nomen",
+  "silben": "Bahn-rei-se",
+  "begriffserklaerung": "Eine Bahnreise ist eine Reise mit dem Zug.",
+  "beispielsatz": "Unsere Bahnreise zur Oma dauert drei Stunden.",
+  "rechtschreibstrategie": "„Bahnreise“ besteht aus „Bahn“ und „Reise“. In „Bahn“ steht ein h nach dem langen a vor n. „Reise“ schreibst du mit ei.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "bahn",
+    "reise"
+  ],
+  "bild_datei": "Bahnreise.webp",
+  "audio_datei": "Bahnreise.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "train journey"
+    },
+    {
+      "language_code": "fr",
+      "translation": "voyage en train"
+    },
+    {
+      "language_code": "tr",
+      "translation": "tren yolculuğu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "رحلة بالقطار"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bahn"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Reise"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "reisen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Bahnreise",
+    "plural": "die Bahnreisen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Bahnreise",
+        "genitiv": "der Bahnreise",
+        "dativ": "der Bahnreise",
+        "akkusativ": "die Bahnreise"
+      },
+      "plural": {
+        "nominativ": "die Bahnreisen",
+        "genitiv": "der Bahnreisen",
+        "dativ": "den Bahnreisen",
+        "akkusativ": "die Bahnreisen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Banreise",
+    "Bahnraise",
+    "Bahnrese"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "bahnreise"
+}

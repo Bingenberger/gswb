@@ -1,0 +1,71 @@
+{
+  "lemma": "Besitzer",
+  "wortart": "Nomen",
+  "silben": "Be-sit-zer",
+  "begriffserklaerung": "Der Besitzer ist die Person, der etwas gehört, zum Beispiel ein Haus oder ein Hund.",
+  "beispielsatz": "Der Besitzer geht mit seinem Hund spazieren.",
+  "rechtschreibstrategie": "„Besitzer“ kommt von „besitzen“. Nach dem kurzen i schreibst du „tz“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "sitz"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "owner"
+    },
+    {
+      "language_code": "fr",
+      "translation": "propriétaire"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sahip"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مالك"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "besitzen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sitz"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Besitzer",
+    "plural": "die Besitzer",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Besitzer",
+        "genitiv": "des Besitzers",
+        "dativ": "dem Besitzer",
+        "akkusativ": "den Besitzer"
+      },
+      "plural": {
+        "nominativ": "die Besitzer",
+        "genitiv": "der Besitzer",
+        "dativ": "den Besitzern",
+        "akkusativ": "die Besitzer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Besitzar",
+    "Besizer",
+    "Besietzer"
+  ],
+  "klassenstufe": "3/4",
+  "bild_datei": "Besitzer.webp",
+  "audio_datei": "Besitzer.mp3",
+  "bildwort_id": "besitzer"
+}

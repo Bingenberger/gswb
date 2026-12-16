@@ -1,0 +1,87 @@
+{
+  "lemma": "buchen",
+  "wortart": "Verb",
+  "silben": "bu-chen",
+  "begriffserklaerung": "Buchen heißt, einen Platz oder eine Reise im Voraus zu bestellen.",
+  "beispielsatz": "Wir buchen eine Reise ans Meer.",
+  "rechtschreibstrategie": "Sprich in Silben: bu-chen. Nach dem langen „u“ schreibst du „ch“.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "buch"
+  ],
+  "bild_datei": "buchen.webp",
+  "audio_datei": "buchen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to book"
+    },
+    {
+      "language_code": "fr",
+      "translation": "réserver"
+    },
+    {
+      "language_code": "tr",
+      "translation": "rezervasyon yaptırmak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يحجز"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buchung"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buch"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "reservieren"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "reservieren"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "buchen",
+    "praesens": {
+      "ich": "buche",
+      "du": "buchst",
+      "er_sie_es": "bucht",
+      "wir": "buchen",
+      "ihr": "bucht",
+      "sie": "buchen"
+    },
+    "perfekt": {
+      "ich": "habe gebucht",
+      "du": "hast gebucht",
+      "er_sie_es": "hat gebucht",
+      "wir": "haben gebucht",
+      "ihr": "habt gebucht",
+      "sie": "haben gebucht"
+    },
+    "praeteritum": {
+      "ich": "buchte",
+      "du": "buchtest",
+      "er_sie_es": "buchte",
+      "wir": "buchten",
+      "ihr": "buchtet",
+      "sie": "buchten"
+    }
+  },
+  "fehlschreibungen": [
+    "buhen",
+    "bukhen",
+    "buchhen",
+    "puchen"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "buchung-machen"
+}

@@ -1,0 +1,75 @@
+{
+  "lemma": "Auslaut",
+  "wortart": "Nomen",
+  "silben": "Aus-laut",
+  "begriffserklaerung": "Der Laut am Ende eines Wortes. Bei „Hund“ ist es das „t“.",
+  "beispielsatz": "Im Auslaut von „Hund“ hörst du ein t, aber du schreibst ein d.",
+  "rechtschreibstrategie": "„Auslaut“ besteht aus „aus“ und „Laut“. Beide Teile sprichst du so, wie du sie hörst: Aus-laut.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "laut"
+  ],
+  "bild_datei": "Auslaut.webp",
+  "audio_datei": "Auslaut.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "final sound"
+    },
+    {
+      "language_code": "fr",
+      "translation": "son final"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sözcüğün son sesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "الصَوت الأَخير"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Laut"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Anlaut"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Inlaut"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Auslaut",
+    "plural": "die Auslaute",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Auslaut",
+        "genitiv": "des Auslauts",
+        "dativ": "dem Auslaut",
+        "akkusativ": "den Auslaut"
+      },
+      "plural": {
+        "nominativ": "die Auslaute",
+        "genitiv": "der Auslaute",
+        "dativ": "den Auslauten",
+        "akkusativ": "die Auslaute"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Auslaud",
+    "Auslaudt",
+    "Ausslaut",
+    "Auslout"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "laut-auslaut"
+}

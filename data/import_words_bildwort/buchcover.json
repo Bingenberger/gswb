@@ -1,0 +1,77 @@
+{
+  "lemma": "Buchcover",
+  "wortart": "Nomen",
+  "silben": "Buch-co-ver",
+  "begriffserklaerung": "Das Buchcover ist die Vorderseite eines Buches mit Bild und Titel.",
+  "beispielsatz": "Das Buchcover zeigt einen Drachen.",
+  "rechtschreibstrategie": "„Buchcover“ besteht aus „Buch“ und „Cover“. „Cover“ kommt aus dem Englischen: Merke dir das „C“ am Anfang und das „v“ in der Mitte.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit V"
+  ],
+  "wortfamilie_basen": [
+    "buch",
+    "cover"
+  ],
+  "bild_datei": "Buchcover.webp",
+  "audio_datei": "Buchcover.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "book cover"
+    },
+    {
+      "language_code": "fr",
+      "translation": "couverture de livre"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kitap kapağı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غلاف الكتاب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buch"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Umschlag"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Umschlag"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Buchcover",
+    "plural": "die Buchcover",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Buchcover",
+        "genitiv": "des Buchcovers",
+        "dativ": "dem Buchcover",
+        "akkusativ": "das Buchcover"
+      },
+      "plural": {
+        "nominativ": "die Buchcover",
+        "genitiv": "der Buchcover",
+        "dativ": "den Buchcovern",
+        "akkusativ": "die Buchcover"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Buchkover",
+    "Buchkowa",
+    "Buchcowar",
+    "Buchcofer"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "buchcover"
+}

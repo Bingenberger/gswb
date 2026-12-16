@@ -1,0 +1,72 @@
+{
+  "lemma": "Christ",
+  "wortart": "Nomen",
+  "silben": "Christ",
+  "begriffserklaerung": "Ein Christ ist ein Mensch, der an Jesus Christus glaubt.",
+  "beispielsatz": "Christen feiern Weihnachten und Ostern.",
+  "rechtschreibstrategie": "„Christ“ kommt von „Christus“. Das „Ch“ klingt wie „k“. Du schreibst „Christ“ mit „st“ am Ende.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "christ"
+  ],
+  "bild_datei": "Christ.webp",
+  "audio_datei": "Christ.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "Christian"
+    },
+    {
+      "language_code": "fr",
+      "translation": "chrétien"
+    },
+    {
+      "language_code": "tr",
+      "translation": "Hristiyan"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مسيحي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Christentum"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Christkind"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Christ",
+    "plural": "die Christen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Christ",
+        "genitiv": "des Christen",
+        "dativ": "dem Christen",
+        "akkusativ": "den Christen"
+      },
+      "plural": {
+        "nominativ": "die Christen",
+        "genitiv": "der Christen",
+        "dativ": "den Christen",
+        "akkusativ": "die Christen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Krist",
+    "Chrisst",
+    "Kristt",
+    "Chrst",
+    "Chhrist"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "religion-christ-person"
+}

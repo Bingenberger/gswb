@@ -1,0 +1,73 @@
+{
+  "lemma": "Blutdruck",
+  "wortart": "Nomen",
+  "silben": "Blut-druck",
+  "begriffserklaerung": "Der Blutdruck zeigt, wie stark das Blut in deinen Adern drückt. Der Arzt misst ihn am Arm.",
+  "beispielsatz": "Die Ärztin misst meinen Blutdruck.",
+  "rechtschreibstrategie": "„Blutdruck“ besteht aus „Blut“ und „Druck“. „Druck“ hat ein ck nach dem kurzen u.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "blut",
+    "drück"
+  ],
+  "bild_datei": "Blutdruck.webp",
+  "audio_datei": "Blutdruck.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "blood pressure"
+    },
+    {
+      "language_code": "fr",
+      "translation": "tension artérielle"
+    },
+    {
+      "language_code": "tr",
+      "translation": "tansiyon"
+    },
+    {
+      "language_code": "ar",
+      "translation": "ضغط الدم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Blut"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "drücken"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Blutdruck",
+    "plural": "–",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Blutdruck",
+        "genitiv": "des Blutdrucks",
+        "dativ": "dem Blutdruck",
+        "akkusativ": "den Blutdruck"
+      },
+      "plural": {
+        "nominativ": "–",
+        "genitiv": "–",
+        "dativ": "–",
+        "akkusativ": "–"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Blutdruk",
+    "Bluttdruck",
+    "Blutdrug",
+    "Plutdruck"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "blutdruck"
+}

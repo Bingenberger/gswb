@@ -1,0 +1,73 @@
+{
+  "lemma": "Deutschkurs",
+  "wortart": "Nomen",
+  "silben": "Deutsch-kurs",
+  "begriffserklaerung": "In einem Deutschkurs lernen Menschen Deutsch sprechen, lesen und schreiben.",
+  "beispielsatz": "Meine Nachbarin besucht einen Deutschkurs.",
+  "rechtschreibstrategie": "„Deutschkurs“ besteht aus „Deutsch“ und „Kurs“. In „Deutsch“ schreibst du „eu“ und „tsch“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "deutsch",
+    "kurs"
+  ],
+  "bild_datei": "Deutschkurs.webp",
+  "audio_datei": "Deutschkurs.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "German course"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cours d'allemand"
+    },
+    {
+      "language_code": "tr",
+      "translation": "Almanca kursu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دورة لغة ألمانية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Deutsch"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kurs"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Deutschkurs",
+    "plural": "die Deutschkurse",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Deutschkurs",
+        "genitiv": "des Deutschkurses",
+        "dativ": "dem Deutschkurs",
+        "akkusativ": "den Deutschkurs"
+      },
+      "plural": {
+        "nominativ": "die Deutschkurse",
+        "genitiv": "der Deutschkurse",
+        "dativ": "den Deutschkursen",
+        "akkusativ": "die Deutschkurse"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Doitschkurs",
+    "Deutchkurs",
+    "Deutschkuhrs",
+    "Deutschkurz",
+    "Deutshkurs"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "deutsch-kurs"
+}

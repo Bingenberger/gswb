@@ -1,0 +1,73 @@
+{
+  "lemma": "Burgturm",
+  "wortart": "Nomen",
+  "silben": "Burg-turm",
+  "begriffserklaerung": "Ein Burgturm ist ein hoher Turm an einer Burg. Von oben kann man weit sehen.",
+  "beispielsatz": "Vom Burgturm aus sehen wir das ganze Tal.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Burg“ und „Turm“. Verlängere „Burg“ zu „Burgen“, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "burg",
+    "turm"
+  ],
+  "bild_datei": "Burgturm.webp",
+  "audio_datei": "Burgturm.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "castle tower"
+    },
+    {
+      "language_code": "fr",
+      "translation": "tour du château"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kale kulesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "برج القلعة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Burg"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Turm"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Burgturm",
+    "plural": "die Burgtürme",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Burgturm",
+        "genitiv": "des Burgturms",
+        "dativ": "dem Burgturm",
+        "akkusativ": "den Burgturm"
+      },
+      "plural": {
+        "nominativ": "die Burgtürme",
+        "genitiv": "der Burgtürme",
+        "dativ": "den Burgtürmen",
+        "akkusativ": "die Burgtürme"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Burkturm",
+    "Burgtum",
+    "Burgthurm",
+    "Burgdurm"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "burg-turm"
+}

@@ -1,0 +1,72 @@
+{
+  "lemma": "Buchtitel",
+  "wortart": "Nomen",
+  "silben": "Buch-ti-tel",
+  "begriffserklaerung": "Der Buchtitel ist der Name eines Buches.",
+  "beispielsatz": "Der Buchtitel steht groß auf dem Umschlag.",
+  "rechtschreibstrategie": "„Buchtitel“ besteht aus „Buch“ und „Titel“. „Titel“ schreibst du mit „T“ am Anfang und mit „i“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "buch",
+    "titel"
+  ],
+  "bild_datei": "Buchtitel.webp",
+  "audio_datei": "Buchtitel.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "book title"
+    },
+    {
+      "language_code": "fr",
+      "translation": "titre du livre"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kitap adı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عنوان الكتاب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buch"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Titel"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Buchtitel",
+    "plural": "die Buchtitel",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Buchtitel",
+        "genitiv": "des Buchtitels",
+        "dativ": "dem Buchtitel",
+        "akkusativ": "den Buchtitel"
+      },
+      "plural": {
+        "nominativ": "die Buchtitel",
+        "genitiv": "der Buchtitel",
+        "dativ": "den Buchtiteln",
+        "akkusativ": "die Buchtitel"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Buchdidel",
+    "Buchtitl",
+    "Bugtitel",
+    "Buchtittel"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "buchtitel"
+}

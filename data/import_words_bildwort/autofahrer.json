@@ -1,0 +1,77 @@
+{
+  "lemma": "Autofahrer",
+  "wortart": "Nomen",
+  "silben": "Au-to-fah-rer",
+  "begriffserklaerung": "Ein Autofahrer ist ein Mensch, der ein Auto fährt.",
+  "beispielsatz": "Der Autofahrer hält an der roten Ampel.",
+  "rechtschreibstrategie": "„Autofahrer“ besteht aus „Auto“ und „Fahrer“. In „fahren“ steckt ein stummes h. Das Wort endet auf -er.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "auto",
+    "fahr"
+  ],
+  "bild_datei": "Autofahrer.webp",
+  "audio_datei": "Autofahrer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "driver"
+    },
+    {
+      "language_code": "fr",
+      "translation": "automobiliste"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sürücü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سائق السيارة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fahren"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fahrer"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Auto"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Autofahrer",
+    "plural": "die Autofahrer",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Autofahrer",
+        "genitiv": "des Autofahrers",
+        "dativ": "dem Autofahrer",
+        "akkusativ": "den Autofahrer"
+      },
+      "plural": {
+        "nominativ": "die Autofahrer",
+        "genitiv": "der Autofahrer",
+        "dativ": "den Autofahrern",
+        "akkusativ": "die Autofahrer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Autofarer",
+    "Autofahrär",
+    "Autofaarer",
+    "Autofahrr"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "autofahrer"
+}

@@ -1,0 +1,73 @@
+{
+  "lemma": "Autorad",
+  "wortart": "Nomen",
+  "silben": "Au-to-rad",
+  "begriffserklaerung": "Ein Autorad ist ein Rad von einem Auto.",
+  "beispielsatz": "Der Mechaniker wechselt das Autorad.",
+  "rechtschreibstrategie": "„Autorad“ besteht aus „Auto“ und „Rad“. Verlängere „Rad“ zu „Räder“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "auto",
+    "rad"
+  ],
+  "bild_datei": "Autorad.webp",
+  "audio_datei": "Autorad.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "car wheel"
+    },
+    {
+      "language_code": "fr",
+      "translation": "roue de voiture"
+    },
+    {
+      "language_code": "tr",
+      "translation": "araba tekerleği"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عجلة السيارة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Auto"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Rad"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Autorad",
+    "plural": "die Autoräder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Autorad",
+        "genitiv": "des Autorads",
+        "dativ": "dem Autorad",
+        "akkusativ": "das Autorad"
+      },
+      "plural": {
+        "nominativ": "die Autoräder",
+        "genitiv": "der Autoräder",
+        "dativ": "den Autorädern",
+        "akkusativ": "die Autoräder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Autorat",
+    "Autoraad",
+    "Autorhad",
+    "Autoradd"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "rad-am-auto"
+}

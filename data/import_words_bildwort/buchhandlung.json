@@ -1,0 +1,77 @@
+{
+  "lemma": "Buchhandlung",
+  "wortart": "Nomen",
+  "silben": "Buch-hand-lung",
+  "begriffserklaerung": "In einer Buchhandlung kann man Bücher kaufen.",
+  "beispielsatz": "In der Buchhandlung kaufe ich ein neues Buch.",
+  "rechtschreibstrategie": "„Buchhandlung“ besteht aus „Buch“ und „Handlung“. „Buch“ endet mit „ch“, „Handlung“ beginnt mit „h“. Verlängere zu „han-deln“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "buch",
+    "handel"
+  ],
+  "bild_datei": "Buchhandlung.webp",
+  "audio_datei": "Buchhandlung.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "bookshop"
+    },
+    {
+      "language_code": "fr",
+      "translation": "librairie"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kitapçı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مكتبة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buch"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Handlung"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "handeln"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Buchhandlung",
+    "plural": "die Buchhandlungen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Buchhandlung",
+        "genitiv": "der Buchhandlung",
+        "dativ": "der Buchhandlung",
+        "akkusativ": "die Buchhandlung"
+      },
+      "plural": {
+        "nominativ": "die Buchhandlungen",
+        "genitiv": "der Buchhandlungen",
+        "dativ": "den Buchhandlungen",
+        "akkusativ": "die Buchhandlungen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Buchhanlung",
+    "Buchhandlunk",
+    "Buchandlung",
+    "Buchhantlung"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "buchhandlung"
+}

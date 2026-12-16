@@ -1,0 +1,74 @@
+{
+  "lemma": "Backteig",
+  "wortart": "Nomen",
+  "silben": "Back-teig",
+  "begriffserklaerung": "Backteig ist eine weiche Masse aus Mehl, Eiern, Zucker und Milch. Daraus backt man Kuchen oder Plätzchen.",
+  "beispielsatz": "Wir rühren den Backteig mit dem Löffel glatt.",
+  "rechtschreibstrategie": "„Backteig“ besteht aus „back“ und „Teig“. Nach dem kurzen a schreibst du ck. Verlängere „Teig“ zu „Teige“, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "back",
+    "teig"
+  ],
+  "bild_datei": "Backteig.webp",
+  "audio_datei": "Backteig.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "dough"
+    },
+    {
+      "language_code": "fr",
+      "translation": "pâte"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hamur"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عجين"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "backen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Teig"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Backteig",
+    "plural": "die Backteige",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Backteig",
+        "genitiv": "des Backteigs",
+        "dativ": "dem Backteig",
+        "akkusativ": "den Backteig"
+      },
+      "plural": {
+        "nominativ": "die Backteige",
+        "genitiv": "der Backteige",
+        "dativ": "den Backteigen",
+        "akkusativ": "die Backteige"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Bakteig",
+    "Backtaig",
+    "Bagteig",
+    "Backteik"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "backteig"
+}

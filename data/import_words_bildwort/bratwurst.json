@@ -1,0 +1,72 @@
+{
+  "lemma": "Bratwurst",
+  "wortart": "Nomen",
+  "silben": "Brat-wurst",
+  "begriffserklaerung": "Eine Bratwurst ist eine Wurst aus Fleisch, die man in der Pfanne oder auf dem Grill brät.",
+  "beispielsatz": "Beim Grillfest esse ich eine Bratwurst mit Senf.",
+  "rechtschreibstrategie": "„Bratwurst“ besteht aus „braten“ und „Wurst“. Beide Teile schreibst du, wie du sie hörst.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "brat",
+    "wurst"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "bratwurst (fried sausage)"
+    },
+    {
+      "language_code": "fr",
+      "translation": "saucisse grillée"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ızgara sosis"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نقانق مشوية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "braten"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wurst"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Bratwurst",
+    "plural": "die Bratwürste",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Bratwurst",
+        "genitiv": "der Bratwurst",
+        "dativ": "der Bratwurst",
+        "akkusativ": "die Bratwurst"
+      },
+      "plural": {
+        "nominativ": "die Bratwürste",
+        "genitiv": "der Bratwürste",
+        "dativ": "den Bratwürsten",
+        "akkusativ": "die Bratwürste"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Bradwurst",
+    "Bratwust",
+    "Bratvurst",
+    "Bratwurscht"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "bratwurst",
+  "bild_datei": "Bratwurst.webp",
+  "audio_datei": "Bratwurst.mp3"
+}

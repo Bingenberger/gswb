@@ -1,0 +1,80 @@
+{
+  "lemma": "Buchautor",
+  "wortart": "Nomen",
+  "silben": "Buch-au-tor",
+  "begriffserklaerung": "Ein Buchautor ist ein Mensch, der Bücher schreibt.",
+  "beispielsatz": "Der Buchautor liest in der Schule aus seinem Buch vor.",
+  "rechtschreibstrategie": "„Buchautor“ besteht aus „Buch“ und „Autor“. „Autor“ kommt aus einer anderen Sprache, schreibe es mit „au“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "buch",
+    "autor"
+  ],
+  "bild_datei": "Buchautor.webp",
+  "audio_datei": "Buchautor.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "book author"
+    },
+    {
+      "language_code": "fr",
+      "translation": "auteur de livre"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kitap yazarı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مؤلف كتاب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buch"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Autor"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schriftsteller"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Schriftsteller"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Buchautor",
+    "plural": "die Buchautoren",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Buchautor",
+        "genitiv": "des Buchautors",
+        "dativ": "dem Buchautor",
+        "akkusativ": "den Buchautor"
+      },
+      "plural": {
+        "nominativ": "die Buchautoren",
+        "genitiv": "der Buchautoren",
+        "dativ": "den Buchautoren",
+        "akkusativ": "die Buchautoren"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Buchautohr",
+    "Buchauthor",
+    "Buchaudor",
+    "Buchator"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "buchautor"
+}

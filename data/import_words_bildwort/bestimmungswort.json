@@ -1,0 +1,76 @@
+{
+  "lemma": "Bestimmungswort",
+  "wortart": "Nomen",
+  "silben": "Be-stim-mungs-wort",
+  "begriffserklaerung": "Das Bestimmungswort ist der erste Teil eines zusammengesetzten Nomens. Es sagt genauer, um was für ein Ding es geht.",
+  "beispielsatz": "Bei „Apfelbaum“ ist „Apfel“ das Bestimmungswort.",
+  "rechtschreibstrategie": "„Bestimmungswort“ besteht aus „Bestimmung“ und „Wort“. In „stimm“ ist der Vokal kurz, darum schreibst du „mm“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "stimm",
+    "wort"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "modifier (first part of a compound)"
+    },
+    {
+      "language_code": "fr",
+      "translation": "déterminant (d'un mot composé)"
+    },
+    {
+      "language_code": "tr",
+      "translation": "belirten sözcük"
+    },
+    {
+      "language_code": "ar",
+      "translation": "الجزء المحدِّد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stimme"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "bestimmen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Bestimmungswort",
+    "plural": "die Bestimmungswörter",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Bestimmungswort",
+        "genitiv": "des Bestimmungswortes",
+        "dativ": "dem Bestimmungswort",
+        "akkusativ": "das Bestimmungswort"
+      },
+      "plural": {
+        "nominativ": "die Bestimmungswörter",
+        "genitiv": "der Bestimmungswörter",
+        "dativ": "den Bestimmungswörtern",
+        "akkusativ": "die Bestimmungswörter"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Bestimungswort",
+    "Bestimmungswordt",
+    "Bestimmungwort"
+  ],
+  "klassenstufe": "3/4",
+  "bild_datei": "Bestimmungswort.webp",
+  "audio_datei": "Bestimmungswort.mp3",
+  "bildwort_id": "grammatik-bestimmungswort"
+}

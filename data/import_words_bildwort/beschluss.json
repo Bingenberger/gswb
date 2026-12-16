@@ -1,0 +1,79 @@
+{
+  "lemma": "Beschluss",
+  "wortart": "Nomen",
+  "silben": "Be-schluss",
+  "begriffserklaerung": "Ein Beschluss ist eine Entscheidung, die eine Gruppe gemeinsam getroffen hat.",
+  "beispielsatz": "Die Klasse fasst einen Beschluss: Es gibt ein Klassenfest.",
+  "rechtschreibstrategie": "„Beschluss“ hat die Vorsilbe „be-“. In „schluss“ ist der Vokal kurz, darum schreibst du „ss“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "schließ"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "decision"
+    },
+    {
+      "language_code": "fr",
+      "translation": "décision"
+    },
+    {
+      "language_code": "tr",
+      "translation": "karar"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قرار"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "beschließen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schluss"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Entscheidung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Entscheidung"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Beschluss",
+    "plural": "die Beschlüsse",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Beschluss",
+        "genitiv": "des Beschlusses",
+        "dativ": "dem Beschluss",
+        "akkusativ": "den Beschluss"
+      },
+      "plural": {
+        "nominativ": "die Beschlüsse",
+        "genitiv": "der Beschlüsse",
+        "dativ": "den Beschlüssen",
+        "akkusativ": "die Beschlüsse"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Beschlus",
+    "Beschlusz",
+    "Beschlüss"
+  ],
+  "klassenstufe": "3/4",
+  "bild_datei": "Beschluss.webp",
+  "audio_datei": "Beschluss.mp3",
+  "bildwort_id": "beschluss"
+}

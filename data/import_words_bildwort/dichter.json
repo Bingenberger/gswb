@@ -1,0 +1,72 @@
+{
+  "lemma": "Dichter",
+  "wortart": "Nomen",
+  "silben": "Dich-ter",
+  "begriffserklaerung": "Ein Dichter schreibt Gedichte.",
+  "beispielsatz": "Der Dichter liest sein neues Gedicht vor.",
+  "rechtschreibstrategie": "„Dichter“ kommt von „dichten“ und hat die Endung „-er“. Nach „i“ schreibst du „ch“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "gedicht"
+  ],
+  "bild_datei": "Dichter.webp",
+  "audio_datei": "Dichter.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "poet"
+    },
+    {
+      "language_code": "fr",
+      "translation": "poète"
+    },
+    {
+      "language_code": "tr",
+      "translation": "şair"
+    },
+    {
+      "language_code": "ar",
+      "translation": "شاعر"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "dichten"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gedicht"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Dichter",
+    "plural": "die Dichter",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Dichter",
+        "genitiv": "des Dichters",
+        "dativ": "dem Dichter",
+        "akkusativ": "den Dichter"
+      },
+      "plural": {
+        "nominativ": "die Dichter",
+        "genitiv": "der Dichter",
+        "dativ": "den Dichtern",
+        "akkusativ": "die Dichter"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Dihter",
+    "Dichda",
+    "Dickter",
+    "Diechter",
+    "Dichtar"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "buch-dichter"
+}

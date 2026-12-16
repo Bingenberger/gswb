@@ -1,0 +1,75 @@
+{
+  "lemma": "Beispielsatz",
+  "wortart": "Nomen",
+  "silben": "Bei-spiel-satz",
+  "begriffserklaerung": "Ein Beispielsatz zeigt dir, wie man ein Wort in einem Satz benutzt.",
+  "beispielsatz": "Im Wörterbuch steht zu jedem Wort ein Beispielsatz.",
+  "rechtschreibstrategie": "„Beispielsatz“ besteht aus „Beispiel“ und „Satz“. In „Spiel“ schreibst du „ie“. Bei „Satz“ ist der Vokal kurz, darum schreibst du „tz“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "beispiel",
+    "setz"
+  ],
+  "bild_datei": "Beispielsatz.webp",
+  "audio_datei": "Beispielsatz.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "example sentence"
+    },
+    {
+      "language_code": "fr",
+      "translation": "phrase d'exemple"
+    },
+    {
+      "language_code": "tr",
+      "translation": "örnek cümle"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جملة مثال"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Beispiel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Satz"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Beispielsatz",
+    "plural": "die Beispielsätze",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Beispielsatz",
+        "genitiv": "des Beispielsatzes",
+        "dativ": "dem Beispielsatz",
+        "akkusativ": "den Beispielsatz"
+      },
+      "plural": {
+        "nominativ": "die Beispielsätze",
+        "genitiv": "der Beispielsätze",
+        "dativ": "den Beispielsätzen",
+        "akkusativ": "die Beispielsätze"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Beispilsatz",
+    "Beischpielsatz",
+    "Beispielzatz",
+    "Baispielsatz",
+    "Beispielsaz"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "beispielsatz"
+}

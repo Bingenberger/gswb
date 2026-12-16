@@ -1,0 +1,74 @@
+{
+  "lemma": "Bahnsteig",
+  "wortart": "Nomen",
+  "silben": "Bahn-steig",
+  "begriffserklaerung": "Der Bahnsteig ist der erhöhte Weg am Gleis, auf dem man auf den Zug wartet und einsteigt.",
+  "beispielsatz": "Wir warten auf dem Bahnsteig auf den Zug.",
+  "rechtschreibstrategie": "„Bahnsteig“ besteht aus „Bahn“ und „Steig“. In „Bahn“ steht ein h nach dem langen a. Verlängere zu „Bahnsteige“, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "bahn",
+    "steig"
+  ],
+  "bild_datei": "Bahnsteig.webp",
+  "audio_datei": "Bahnsteig.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "platform"
+    },
+    {
+      "language_code": "fr",
+      "translation": "quai"
+    },
+    {
+      "language_code": "tr",
+      "translation": "peron"
+    },
+    {
+      "language_code": "ar",
+      "translation": "رصيف القطار"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bahn"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "steigen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Bahnsteig",
+    "plural": "die Bahnsteige",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Bahnsteig",
+        "genitiv": "des Bahnsteigs",
+        "dativ": "dem Bahnsteig",
+        "akkusativ": "den Bahnsteig"
+      },
+      "plural": {
+        "nominativ": "die Bahnsteige",
+        "genitiv": "der Bahnsteige",
+        "dativ": "den Bahnsteigen",
+        "akkusativ": "die Bahnsteige"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Bansteig",
+    "Bahnstaig",
+    "Bahnsteik",
+    "Bahnstaik"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "bahnsteig"
+}

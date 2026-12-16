@@ -1,0 +1,72 @@
+{
+  "lemma": "Automarke",
+  "wortart": "Nomen",
+  "silben": "Au-to-mar-ke",
+  "begriffserklaerung": "Die Automarke sagt, welche Firma ein Auto gebaut hat.",
+  "beispielsatz": "Welche Automarke hat euer Auto?",
+  "rechtschreibstrategie": "„Automarke“ besteht aus „Auto“ und „Marke“. Sprich in Silben: Au-to-mar-ke.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "auto",
+    "marke"
+  ],
+  "bild_datei": "Automarke.webp",
+  "audio_datei": "Automarke.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "car brand"
+    },
+    {
+      "language_code": "fr",
+      "translation": "marque de voiture"
+    },
+    {
+      "language_code": "tr",
+      "translation": "araba markası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "ماركة السيارة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Auto"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Marke"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Automarke",
+    "plural": "die Automarken",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Automarke",
+        "genitiv": "der Automarke",
+        "dativ": "der Automarke",
+        "akkusativ": "die Automarke"
+      },
+      "plural": {
+        "nominativ": "die Automarken",
+        "genitiv": "der Automarken",
+        "dativ": "den Automarken",
+        "akkusativ": "die Automarken"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Automarcke",
+    "Autommarke",
+    "Automarge",
+    "Auttomarke"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "automarke"
+}
