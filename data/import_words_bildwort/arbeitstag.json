@@ -1,0 +1,77 @@
+{
+  "lemma": "Arbeitstag",
+  "wortart": "Nomen",
+  "silben": "Ar-beits-tag",
+  "begriffserklaerung": "Ein Arbeitstag ist ein Tag, an dem man zur Arbeit geht und arbeitet.",
+  "beispielsatz": "Nach einem langen Arbeitstag ist Mama müde.",
+  "rechtschreibstrategie": "„Arbeitstag“ besteht aus „Arbeit“, „s“ und „Tag“. Verlängere „Tag“ zu „Tage“, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "arbeit",
+    "tag"
+  ],
+  "bild_datei": "Arbeitstag.webp",
+  "audio_datei": "Arbeitstag.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "working day"
+    },
+    {
+      "language_code": "fr",
+      "translation": "jour de travail"
+    },
+    {
+      "language_code": "tr",
+      "translation": "iş günü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يوم عمل"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Arbeit"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "arbeiten"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tag"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Arbeitstag",
+    "plural": "die Arbeitstage",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Arbeitstag",
+        "genitiv": "des Arbeitstags",
+        "dativ": "dem Arbeitstag",
+        "akkusativ": "den Arbeitstag"
+      },
+      "plural": {
+        "nominativ": "die Arbeitstage",
+        "genitiv": "der Arbeitstage",
+        "dativ": "den Arbeitstagen",
+        "akkusativ": "die Arbeitstage"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Arbeitstak",
+    "Arbeitztag",
+    "Arbeitstach",
+    "Arbaitstag"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "arbeitstag"
+}

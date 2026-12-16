@@ -1,0 +1,83 @@
+{
+  "lemma": "aufrunden",
+  "wortart": "Verb",
+  "silben": "auf-run-den",
+  "begriffserklaerung": "Eine Zahl aufrunden heißt: Du machst sie größer, bis sie zum nächsten Zehner passt. Aus 38 wird 40.",
+  "beispielsatz": "Ich runde die 38 auf 40 auf.",
+  "rechtschreibstrategie": "„aufrunden“ besteht aus „auf“ und „runden“. Es kommt von „rund“. Sprich deutlich: run-den, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "rund"
+  ],
+  "bild_datei": "aufrunden.webp",
+  "audio_datei": "aufrunden.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to round up"
+    },
+    {
+      "language_code": "fr",
+      "translation": "arrondir au supérieur"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yukarı yuvarlamak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يُقَرِّب إلى الأعلى"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "rund"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Runde"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "abrunden"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "aufrunden",
+    "praesens": {
+      "ich": "runde auf",
+      "du": "rundest auf",
+      "er_sie_es": "rundet auf",
+      "wir": "runden auf",
+      "ihr": "rundet auf",
+      "sie": "runden auf"
+    },
+    "perfekt": {
+      "ich": "habe aufgerundet",
+      "du": "hast aufgerundet",
+      "er_sie_es": "hat aufgerundet",
+      "wir": "haben aufgerundet",
+      "ihr": "habt aufgerundet",
+      "sie": "haben aufgerundet"
+    },
+    "praeteritum": {
+      "ich": "rundete auf",
+      "du": "rundetest auf",
+      "er_sie_es": "rundete auf",
+      "wir": "rundeten auf",
+      "ihr": "rundetet auf",
+      "sie": "rundeten auf"
+    }
+  },
+  "fehlschreibungen": [
+    "afrunden",
+    "aufrunnen",
+    "aufrunten",
+    "aufrundn"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "mathe-aufrunden"
+}

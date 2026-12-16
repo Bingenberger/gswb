@@ -237,7 +237,7 @@ def audit_file(path, payload):
                 if not (dek.get(num) or {}).get(case):
                     add("grammatik_unvollstaendig", f"deklination {num} {case}")
         if art in {"der", "die", "das"} and any(
-            grammar.get(k) and not str(grammar[k]).split(" ")[0] in {"der", "die", "das"}
+            grammar.get(k) and grammar[k] != "–" and not str(grammar[k]).split(" ")[0] in {"der", "die", "das"}
             for k in ["singular", "plural"]
         ):
             add("nomen_formen_ohne_artikel", f"{grammar.get('singular')} / {grammar.get('plural')}")

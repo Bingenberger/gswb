@@ -1,0 +1,71 @@
+{
+  "lemma": "Angehörige",
+  "wortart": "Nomen",
+  "silben": "An-ge-hö-ri-ge",
+  "begriffserklaerung": "Angehörige sind die Menschen, die zu deiner Familie gehören, zum Beispiel Eltern, Oma und Opa.",
+  "beispielsatz": "Zur Feier kamen alle Angehörigen der Familie.",
+  "rechtschreibstrategie": "Das Wort besteht aus „an“, „gehör“ und „-ige“. Es kommt von „gehören“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "hör"
+  ],
+  "bild_datei": "Angehörige.webp",
+  "audio_datei": "Angehörige.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "relatives"
+    },
+    {
+      "language_code": "fr",
+      "translation": "proches"
+    },
+    {
+      "language_code": "tr",
+      "translation": "akrabalar"
+    },
+    {
+      "language_code": "ar",
+      "translation": "أقارب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "gehören"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "hören"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Angehörige",
+    "plural": "die Angehörigen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Angehörige",
+        "genitiv": "der Angehörigen",
+        "dativ": "der Angehörigen",
+        "akkusativ": "die Angehörige"
+      },
+      "plural": {
+        "nominativ": "die Angehörigen",
+        "genitiv": "der Angehörigen",
+        "dativ": "den Angehörigen",
+        "akkusativ": "die Angehörigen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Angehörrige",
+    "Angehörike",
+    "Angehörieg",
+    "Angeheörige"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "angehoerige-familie"
+}

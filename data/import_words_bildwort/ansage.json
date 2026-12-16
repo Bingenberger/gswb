@@ -1,0 +1,75 @@
+{
+  "lemma": "Ansage",
+  "wortart": "Nomen",
+  "silben": "An-sa-ge",
+  "begriffserklaerung": "Eine Ansage ist eine Mitteilung, die man laut hört, zum Beispiel aus einem Lautsprecher im Zug oder am Bahnhof.",
+  "beispielsatz": "Die Ansage im Zug nennt die nächste Haltestelle.",
+  "rechtschreibstrategie": "„Ansage“ kommt von „ansagen“. Vorne steht der Baustein „an“, dann kommt „sagen“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "sag"
+  ],
+  "bild_datei": "Ansage.webp",
+  "audio_datei": "Ansage.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "announcement"
+    },
+    {
+      "language_code": "fr",
+      "translation": "annonce"
+    },
+    {
+      "language_code": "tr",
+      "translation": "anons"
+    },
+    {
+      "language_code": "ar",
+      "translation": "إعلان صوتي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "ansagen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Durchsage"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Ansage",
+    "plural": "die Ansagen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Ansage",
+        "genitiv": "der Ansage",
+        "dativ": "der Ansage",
+        "akkusativ": "die Ansage"
+      },
+      "plural": {
+        "nominativ": "die Ansagen",
+        "genitiv": "der Ansagen",
+        "dativ": "den Ansagen",
+        "akkusativ": "die Ansagen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Ansahge",
+    "Ansake",
+    "Anzage",
+    "Ansaage"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "ansage-lautsprecher"
+}

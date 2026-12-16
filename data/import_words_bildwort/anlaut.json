@@ -1,0 +1,71 @@
+{
+  "lemma": "Anlaut",
+  "wortart": "Nomen",
+  "silben": "An-laut",
+  "begriffserklaerung": "Der Anlaut ist der erste Laut in einem Wort. Bei „Mond“ ist es das M.",
+  "beispielsatz": "Der Anlaut von „Sonne“ ist S.",
+  "rechtschreibstrategie": "„Anlaut“ besteht aus „an“ und „Laut“. Merke dir „au“ in „Laut“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "laut"
+  ],
+  "bild_datei": "Anlaut.webp",
+  "audio_datei": "Anlaut.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "initial sound"
+    },
+    {
+      "language_code": "fr",
+      "translation": "son initial"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ilk ses"
+    },
+    {
+      "language_code": "ar",
+      "translation": "الصوت الأول"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Laut"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Auslaut"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Anlaut",
+    "plural": "die Anlaute",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Anlaut",
+        "genitiv": "des Anlauts",
+        "dativ": "dem Anlaut",
+        "akkusativ": "den Anlaut"
+      },
+      "plural": {
+        "nominativ": "die Anlaute",
+        "genitiv": "der Anlaute",
+        "dativ": "den Anlauten",
+        "akkusativ": "die Anlaute"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Anlaud",
+    "Anlaot",
+    "Anlaudt",
+    "Anlauut"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "laut-anlaut"
+}

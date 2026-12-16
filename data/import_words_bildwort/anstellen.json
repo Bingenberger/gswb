@@ -1,0 +1,88 @@
+{
+  "lemma": "anstellen",
+  "wortart": "Verb",
+  "silben": "an-stel-len",
+  "begriffserklaerung": "Du schaltest ein Gerät ein, damit es läuft, zum Beispiel das Radio oder den Fernseher.",
+  "beispielsatz": "Papa stellt das Radio an.",
+  "rechtschreibstrategie": "„anstellen“ besteht aus „an“ und „stellen“. In „stellen“ hörst du ein kurzes „e“, darum schreibst du „ll“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "stell"
+  ],
+  "bild_datei": "anstellen.webp",
+  "audio_datei": "anstellen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to turn on"
+    },
+    {
+      "language_code": "fr",
+      "translation": "allumer"
+    },
+    {
+      "language_code": "tr",
+      "translation": "açmak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يُشغّل"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "stellen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Anstellung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "einschalten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "einschalten"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "anstellen",
+    "praesens": {
+      "ich": "stelle an",
+      "du": "stellst an",
+      "er_sie_es": "stellt an",
+      "wir": "stellen an",
+      "ihr": "stellt an",
+      "sie": "stellen an"
+    },
+    "perfekt": {
+      "ich": "habe angestellt",
+      "du": "hast angestellt",
+      "er_sie_es": "hat angestellt",
+      "wir": "haben angestellt",
+      "ihr": "habt angestellt",
+      "sie": "haben angestellt"
+    },
+    "praeteritum": {
+      "ich": "stellte an",
+      "du": "stelltest an",
+      "er_sie_es": "stellte an",
+      "wir": "stellten an",
+      "ihr": "stelltet an",
+      "sie": "stellten an"
+    }
+  },
+  "fehlschreibungen": [
+    "anstelen",
+    "anschtellen",
+    "ahnstellen",
+    "anstellem"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "anstellen-einschalten"
+}

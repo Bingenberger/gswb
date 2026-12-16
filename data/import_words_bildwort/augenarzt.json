@@ -1,0 +1,76 @@
+{
+  "lemma": "Augenarzt",
+  "wortart": "Nomen",
+  "silben": "Au-gen-arzt",
+  "begriffserklaerung": "Ein Augenarzt ist ein Arzt, der deine Augen untersucht und dir bei schlechtem Sehen hilft.",
+  "beispielsatz": "Ich gehe zum Augenarzt, weil ich eine Brille brauche.",
+  "rechtschreibstrategie": "„Augenarzt“ besteht aus „Augen“ und „Arzt“. Beim Arzt schreibst du rzt. Im Plural heißt es „Ärzte“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "auge",
+    "arzt"
+  ],
+  "bild_datei": "Augenarzt.webp",
+  "audio_datei": "Augenarzt.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "eye doctor"
+    },
+    {
+      "language_code": "fr",
+      "translation": "ophtalmologue"
+    },
+    {
+      "language_code": "tr",
+      "translation": "göz doktoru"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طَبيب عُيون"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Auge"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Arzt"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Augenlid"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Augenarzt",
+    "plural": "die Augenärzte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Augenarzt",
+        "genitiv": "des Augenarztes",
+        "dativ": "dem Augenarzt",
+        "akkusativ": "den Augenarzt"
+      },
+      "plural": {
+        "nominativ": "die Augenärzte",
+        "genitiv": "der Augenärzte",
+        "dativ": "den Augenärzten",
+        "akkusativ": "die Augenärzte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Augenartz",
+    "Augenarst",
+    "Augenazt",
+    "Aukenarzt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "augenarzt"
+}

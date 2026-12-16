@@ -1,0 +1,76 @@
+{
+  "lemma": "Abflug",
+  "wortart": "Nomen",
+  "silben": "Ab-flug",
+  "begriffserklaerung": "Beim Abflug hebt ein Flugzeug ab und fliegt los.",
+  "beispielsatz": "Der Abflug des Flugzeugs ist um zehn Uhr.",
+  "rechtschreibstrategie": "„Abflug“ besteht aus „ab“ und „Flug“. Am Ende hörst du ein k, aber verlängere: Flüge. Dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "flieg"
+  ],
+  "bild_datei": "Abflug.webp",
+  "audio_datei": "Abflug.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "departure (flight)"
+    },
+    {
+      "language_code": "fr",
+      "translation": "décollage"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kalkış"
+    },
+    {
+      "language_code": "ar",
+      "translation": "إقلاع"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fliegen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Flug"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Flugzeug"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Abflug",
+    "plural": "die Abflüge",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Abflug",
+        "genitiv": "des Abflugs",
+        "dativ": "dem Abflug",
+        "akkusativ": "den Abflug"
+      },
+      "plural": {
+        "nominativ": "die Abflüge",
+        "genitiv": "der Abflüge",
+        "dativ": "den Abflügen",
+        "akkusativ": "die Abflüge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Abfluk",
+    "Apflug",
+    "Abflugg",
+    "Abfluch"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "abflug"
+}

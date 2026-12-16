@@ -35,6 +35,11 @@ class AuditErgaenzungenTest(unittest.TestCase):
             "artikel": "die", "singular": "die Klappe", "plural": "die Klappen"}}
         self.assertNotIn("nomen_formen_ohne_artikel", checks(payload, "klappe.json"))
 
+    def test_nomen_ohne_plural_kein_befund(self):
+        payload = {"lemma": "Abitur", "wortart": "Nomen", "grammatische_formen": {
+            "artikel": "das", "singular": "das Abitur", "plural": "–"}}
+        self.assertNotIn("nomen_formen_ohne_artikel", checks(payload, "abitur.json"))
+
 
 if __name__ == "__main__":
     unittest.main()

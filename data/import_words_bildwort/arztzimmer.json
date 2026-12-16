@@ -1,0 +1,73 @@
+{
+  "lemma": "Arztzimmer",
+  "wortart": "Nomen",
+  "silben": "Arzt-zim-mer",
+  "begriffserklaerung": "Das Arztzimmer ist der Raum, in dem die Ärztin oder der Arzt die Kranken untersucht.",
+  "beispielsatz": "Die Schwester ruft mich ins Arztzimmer.",
+  "rechtschreibstrategie": "„Arztzimmer“ besteht aus „Arzt“ und „Zimmer“. In „Zimmer“ ist das i kurz, deshalb schreibst du mm.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "arzt",
+    "zimmer"
+  ],
+  "bild_datei": "Arztzimmer.webp",
+  "audio_datei": "Arztzimmer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "doctor's office"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cabinet médical"
+    },
+    {
+      "language_code": "tr",
+      "translation": "doktor odası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غرفة الطبيب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Arzt"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zimmer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Arztzimmer",
+    "plural": "die Arztzimmer",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Arztzimmer",
+        "genitiv": "des Arztzimmers",
+        "dativ": "dem Arztzimmer",
+        "akkusativ": "das Arztzimmer"
+      },
+      "plural": {
+        "nominativ": "die Arztzimmer",
+        "genitiv": "der Arztzimmer",
+        "dativ": "den Arztzimmern",
+        "akkusativ": "die Arztzimmer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Arztzimer",
+    "Arzzimmer",
+    "Arztzimmar",
+    "Arztsimmer"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "arztzimmer"
+}

@@ -1,0 +1,77 @@
+{
+  "lemma": "Amtsgebäude",
+  "wortart": "Nomen",
+  "silben": "Amts-ge-bäu-de",
+  "begriffserklaerung": "Ein Amtsgebäude ist ein Haus, in dem eine Behörde arbeitet, zum Beispiel das Rathaus.",
+  "beispielsatz": "Im Amtsgebäude kann man einen neuen Ausweis beantragen.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Amt“ und „Gebäude“. Leite ab: „Gebäude“ mit „äu“ kommt von „Bau“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Ableitungswort"
+  ],
+  "wortfamilie_basen": [
+    "amt",
+    "bau"
+  ],
+  "bild_datei": "Amtsgebäude.webp",
+  "audio_datei": "Amtsgebäude.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "government building"
+    },
+    {
+      "language_code": "fr",
+      "translation": "bâtiment administratif"
+    },
+    {
+      "language_code": "tr",
+      "translation": "resmi daire binası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مبنى حكومي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Amt"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gebäude"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "bauen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Amtsgebäude",
+    "plural": "die Amtsgebäude",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Amtsgebäude",
+        "genitiv": "des Amtsgebäudes",
+        "dativ": "dem Amtsgebäude",
+        "akkusativ": "das Amtsgebäude"
+      },
+      "plural": {
+        "nominativ": "die Amtsgebäude",
+        "genitiv": "der Amtsgebäude",
+        "dativ": "den Amtsgebäuden",
+        "akkusativ": "die Amtsgebäude"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Amtsgebeude",
+    "Amtgebäude",
+    "Amtsgebäute",
+    "Amtsgebeide"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "amtsgebaeude"
+}
