@@ -1,0 +1,73 @@
+{
+  "lemma": "Fensterbrett",
+  "wortart": "Nomen",
+  "silben": "Fens-ter-brett",
+  "begriffserklaerung": "Das Fensterbrett ist das Brett unten am Fenster. Dort stehen oft Blumen.",
+  "beispielsatz": "Die Katze sitzt auf dem Fensterbrett.",
+  "rechtschreibstrategie": "„Fensterbrett“ besteht aus „Fenster“ und „Brett“. Bei „Brett“ hörst du den kurzen Vokal und schreibst „tt“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "fenster",
+    "brett"
+  ],
+  "bild_datei": "Fensterbrett.webp",
+  "audio_datei": "Fensterbrett.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "windowsill"
+    },
+    {
+      "language_code": "fr",
+      "translation": "rebord de fenêtre"
+    },
+    {
+      "language_code": "tr",
+      "translation": "pencere kenarı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عتبة النافذة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fenster"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Brett"
+    }
+  ],
+  "fehlschreibungen": [
+    "Fensterbret",
+    "Fensabrett",
+    "Fensterbredt",
+    "Fenstabrett"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "fensterbrett",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Fensterbrett",
+    "plural": "die Fensterbretter",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Fensterbrett",
+        "genitiv": "des Fensterbretts",
+        "dativ": "dem Fensterbrett",
+        "akkusativ": "das Fensterbrett"
+      },
+      "plural": {
+        "nominativ": "die Fensterbretter",
+        "genitiv": "der Fensterbretter",
+        "dativ": "den Fensterbrettern",
+        "akkusativ": "die Fensterbretter"
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "lemma": "Festsaal",
+  "wortart": "Nomen",
+  "silben": "Fest-saal",
+  "begriffserklaerung": "Ein Festsaal ist ein großer, schöner Raum, in dem Feiern stattfinden.",
+  "beispielsatz": "Die Hochzeit findet im Festsaal statt.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Fest“ und „Saal“. In „Saal“ schreibst du „aa“, das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit doppeltem Vokal"
+  ],
+  "wortfamilie_basen": [
+    "fest",
+    "saal"
+  ],
+  "bild_datei": "Festsaal.webp",
+  "audio_datei": "Festsaal.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "banquet hall"
+    },
+    {
+      "language_code": "fr",
+      "translation": "salle des fêtes"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kutlama salonu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قاعة احتفالات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fest"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Saal"
+    }
+  ],
+  "fehlschreibungen": [
+    "Festsal",
+    "Festsahl",
+    "Festzaal",
+    "Fessaal"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "festsaal",
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Festsaal",
+    "plural": "die Festsäle",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Festsaal",
+        "genitiv": "des Festsaals",
+        "dativ": "dem Festsaal",
+        "akkusativ": "den Festsaal"
+      },
+      "plural": {
+        "nominativ": "die Festsäle",
+        "genitiv": "der Festsäle",
+        "dativ": "den Festsälen",
+        "akkusativ": "die Festsäle"
+      }
+    }
+  }
+}

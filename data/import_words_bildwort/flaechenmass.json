@@ -1,0 +1,78 @@
+{
+  "lemma": "Flächenmaß",
+  "wortart": "Nomen",
+  "silben": "Flä-chen-maß",
+  "begriffserklaerung": "Ein Flächenmaß sagt, wie groß eine Fläche ist, zum Beispiel Quadratmeter.",
+  "beispielsatz": "Ein Quadratmeter ist ein Flächenmaß.",
+  "rechtschreibstrategie": "Leite ab: „Fläche“ kommt von „flach“, darum ä. „Maß“ schreibst du mit ß, weil das a lang ist.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Ableitungswort",
+    "Merkwort mit ß"
+  ],
+  "wortfamilie_basen": [
+    "flach",
+    "mess"
+  ],
+  "bild_datei": "Flächenmaß.webp",
+  "audio_datei": "Flächenmaß.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "unit of area"
+    },
+    {
+      "language_code": "fr",
+      "translation": "unité de surface"
+    },
+    {
+      "language_code": "tr",
+      "translation": "alan ölçü birimi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "وحدة مساحة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fläche"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "flach"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Maß"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Flächenmaß",
+    "plural": "die Flächenmaße",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Flächenmaß",
+        "genitiv": "des Flächenmaßes",
+        "dativ": "dem Flächenmaß",
+        "akkusativ": "das Flächenmaß"
+      },
+      "plural": {
+        "nominativ": "die Flächenmaße",
+        "genitiv": "der Flächenmaße",
+        "dativ": "den Flächenmaßen",
+        "akkusativ": "die Flächenmaße"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Flechenmaß",
+    "Flächenmas",
+    "Flächenmahß",
+    "Flachenmaß"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "mathe-flaechenmass"
+}

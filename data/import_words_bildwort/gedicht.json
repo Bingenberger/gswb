@@ -1,0 +1,71 @@
+{
+  "lemma": "Gedicht",
+  "wortart": "Nomen",
+  "silben": "Ge-dicht",
+  "begriffserklaerung": "Ein Gedicht ist ein kurzer Text in Zeilen, die sich oft reimen.",
+  "beispielsatz": "Ich lerne ein Gedicht für die Feier auswendig.",
+  "rechtschreibstrategie": "„Gedicht“ hat die Vorsilbe „Ge-“ und kommt von „dichten“. Am Ende schreibst du cht.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "dicht"
+  ],
+  "bild_datei": "Gedicht.webp",
+  "audio_datei": "Gedicht.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "poem"
+    },
+    {
+      "language_code": "fr",
+      "translation": "poème"
+    },
+    {
+      "language_code": "tr",
+      "translation": "şiir"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قصيدة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "dichten"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Dichter"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Gedicht",
+    "plural": "die Gedichte",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Gedicht",
+        "genitiv": "des Gedichts",
+        "dativ": "dem Gedicht",
+        "akkusativ": "das Gedicht"
+      },
+      "plural": {
+        "nominativ": "die Gedichte",
+        "genitiv": "der Gedichte",
+        "dativ": "den Gedichten",
+        "akkusativ": "die Gedichte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gedigt",
+    "Gedischt",
+    "Gedikt",
+    "Kedicht"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "gedicht"
+}

@@ -1,0 +1,77 @@
+{
+  "lemma": "Endstation",
+  "wortart": "Nomen",
+  "silben": "End-sta-ti-on",
+  "begriffserklaerung": "Die Endstation ist die letzte Haltestelle von Bus oder Bahn. Hier steigen alle aus.",
+  "beispielsatz": "An der Endstation müssen alle aussteigen.",
+  "rechtschreibstrategie": "„Endstation“ besteht aus „End“ und „Station“. Verlängere „End“ zu „Ende“, dann hörst du das d. „ti“ sprichst du wie „zi“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "end",
+    "station"
+  ],
+  "bild_datei": "Endstation.webp",
+  "audio_datei": "Endstation.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "terminus"
+    },
+    {
+      "language_code": "fr",
+      "translation": "terminus"
+    },
+    {
+      "language_code": "tr",
+      "translation": "son durak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "المحطة الأخيرة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ende"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "enden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Station"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Endstation",
+    "plural": "die Endstationen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Endstation",
+        "genitiv": "der Endstation",
+        "dativ": "der Endstation",
+        "akkusativ": "die Endstation"
+      },
+      "plural": {
+        "nominativ": "die Endstationen",
+        "genitiv": "der Endstationen",
+        "dativ": "den Endstationen",
+        "akkusativ": "die Endstationen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Entstation",
+    "Endstazion",
+    "Endstatsion",
+    "Endstazjon"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "von-endstation"
+}

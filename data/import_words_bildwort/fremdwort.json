@@ -1,0 +1,73 @@
+{
+  "lemma": "Fremdwort",
+  "wortart": "Nomen",
+  "silben": "Fremd-wort",
+  "begriffserklaerung": "Ein Fremdwort ist ein Wort, das aus einer anderen Sprache kommt, zum Beispiel „Computer“.",
+  "beispielsatz": "Im Wörterbuch steht, aus welcher Sprache ein Fremdwort stammt.",
+  "rechtschreibstrategie": "„Fremdwort“ besteht aus „fremd“ und „Wort“. Verlängere „fremd“ zu „fremde“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "fremd",
+    "wort"
+  ],
+  "bild_datei": "Fremdwort.webp",
+  "audio_datei": "Fremdwort.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "foreign word"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mot étranger"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yabancı sözcük"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كلمة أجنبية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fremd"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Fremdwort",
+    "plural": "die Fremdwörter",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Fremdwort",
+        "genitiv": "des Fremdworts",
+        "dativ": "dem Fremdwort",
+        "akkusativ": "das Fremdwort"
+      },
+      "plural": {
+        "nominativ": "die Fremdwörter",
+        "genitiv": "der Fremdwörter",
+        "dativ": "den Fremdwörtern",
+        "akkusativ": "die Fremdwörter"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Fremtwort",
+    "Fremdwordt",
+    "Fremwort",
+    "Fremdword"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wort-fremdwort"
+}

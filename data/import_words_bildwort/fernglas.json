@@ -1,0 +1,72 @@
+{
+  "lemma": "Fernglas",
+  "wortart": "Nomen",
+  "silben": "Fern-glas",
+  "begriffserklaerung": "Mit einem Fernglas kannst du weit entfernte Dinge ganz nah sehen. Es hat zwei Rohre zum Hindurchschauen.",
+  "beispielsatz": "Mit dem Fernglas beobachten wir die Vögel am See.",
+  "rechtschreibstrategie": "Das Wort besteht aus „fern“ und „Glas“. Am Ende von „Glas“ schreibst du nur ein „s“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "fern",
+    "glas"
+  ],
+  "bild_datei": "Fernglas.webp",
+  "audio_datei": "Fernglas.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "binoculars"
+    },
+    {
+      "language_code": "fr",
+      "translation": "jumelles"
+    },
+    {
+      "language_code": "tr",
+      "translation": "dürbün"
+    },
+    {
+      "language_code": "ar",
+      "translation": "منظار"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fern"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Glas"
+    }
+  ],
+  "fehlschreibungen": [
+    "Fernklas",
+    "Fernglaz",
+    "Ferenglas",
+    "Fehrnglas"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "fernglas",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Fernglas",
+    "plural": "die Ferngläser",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Fernglas",
+        "genitiv": "des Fernglases",
+        "dativ": "dem Fernglas",
+        "akkusativ": "das Fernglas"
+      },
+      "plural": {
+        "nominativ": "die Ferngläser",
+        "genitiv": "der Ferngläser",
+        "dativ": "den Ferngläsern",
+        "akkusativ": "die Ferngläser"
+      }
+    }
+  }
+}

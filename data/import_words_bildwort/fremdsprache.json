@@ -1,0 +1,77 @@
+{
+  "lemma": "Fremdsprache",
+  "wortart": "Nomen",
+  "silben": "Fremd-spra-che",
+  "begriffserklaerung": "Eine Fremdsprache ist eine Sprache, die nicht deine Muttersprache ist und die du neu lernst, zum Beispiel Englisch.",
+  "beispielsatz": "In der dritten Klasse lernen wir Englisch als Fremdsprache.",
+  "rechtschreibstrategie": "„Fremdsprache“ besteht aus „fremd“ und „Sprache“. Verlängere „fremd“ zu „fremde“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "fremd",
+    "sprech"
+  ],
+  "bild_datei": "Fremdsprache.webp",
+  "audio_datei": "Fremdsprache.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "foreign language"
+    },
+    {
+      "language_code": "fr",
+      "translation": "langue étrangère"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yabancı dil"
+    },
+    {
+      "language_code": "ar",
+      "translation": "لغة أجنبية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fremd"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sprechen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sprache"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Fremdsprache",
+    "plural": "die Fremdsprachen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Fremdsprache",
+        "genitiv": "der Fremdsprache",
+        "dativ": "der Fremdsprache",
+        "akkusativ": "die Fremdsprache"
+      },
+      "plural": {
+        "nominativ": "die Fremdsprachen",
+        "genitiv": "der Fremdsprachen",
+        "dativ": "den Fremdsprachen",
+        "akkusativ": "die Fremdsprachen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Fremtsprache",
+    "Fremdschprache",
+    "Fremsprache",
+    "Fremdspraache"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "fremdsprache"
+}

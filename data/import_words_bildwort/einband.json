@@ -1,0 +1,76 @@
+{
+  "lemma": "Einband",
+  "wortart": "Nomen",
+  "silben": "Ein-band",
+  "begriffserklaerung": "Der Einband ist die feste Hülle um ein Buch. Er schützt die Seiten.",
+  "beispielsatz": "Der Einband meines Lieblingsbuches ist blau.",
+  "rechtschreibstrategie": "„Einband“ besteht aus „ein“ und „Band“. Verlängere: „die Einbände“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "bind"
+  ],
+  "bild_datei": "Einband.webp",
+  "audio_datei": "Einband.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "book cover"
+    },
+    {
+      "language_code": "fr",
+      "translation": "reliure"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kitap kabı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غلاف الكتاب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "binden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Band"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Buchdeckel"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Einband",
+    "plural": "die Einbände",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Einband",
+        "genitiv": "des Einbands",
+        "dativ": "dem Einband",
+        "akkusativ": "den Einband"
+      },
+      "plural": {
+        "nominativ": "die Einbände",
+        "genitiv": "der Einbände",
+        "dativ": "den Einbänden",
+        "akkusativ": "die Einbände"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Einbant",
+    "Ainband",
+    "Einbahnd",
+    "Eimband"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "einband"
+}

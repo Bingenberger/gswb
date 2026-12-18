@@ -1,0 +1,73 @@
+{
+  "lemma": "Fehlerwort",
+  "wortart": "Nomen",
+  "silben": "Feh-ler-wort",
+  "begriffserklaerung": "Ein Fehlerwort ist ein Wort, das du falsch geschrieben hast und noch einmal üben sollst.",
+  "beispielsatz": "Ich schreibe jedes Fehlerwort dreimal ab.",
+  "rechtschreibstrategie": "„Fehlerwort“ besteht aus „Fehler“ und „Wort“. „Fehler“ schreibst du mit stummem „h“ vor dem „l“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "fehl",
+    "wort"
+  ],
+  "bild_datei": "Fehlerwort.webp",
+  "audio_datei": "Fehlerwort.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "misspelled word"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mot mal orthographié"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yanlış yazılmış kelime"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كلمة مكتوبة خطأ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fehler"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    }
+  ],
+  "fehlschreibungen": [
+    "Felerwort",
+    "Fehlawort",
+    "Fehlerwot",
+    "Fehlerwordt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "fehlerwort",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Fehlerwort",
+    "plural": "die Fehlerwörter",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Fehlerwort",
+        "genitiv": "des Fehlerworts",
+        "dativ": "dem Fehlerwort",
+        "akkusativ": "das Fehlerwort"
+      },
+      "plural": {
+        "nominativ": "die Fehlerwörter",
+        "genitiv": "der Fehlerwörter",
+        "dativ": "den Fehlerwörtern",
+        "akkusativ": "die Fehlerwörter"
+      }
+    }
+  }
+}

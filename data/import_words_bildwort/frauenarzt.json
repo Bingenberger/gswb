@@ -1,0 +1,72 @@
+{
+  "lemma": "Frauenarzt",
+  "wortart": "Nomen",
+  "silben": "Frau-en-arzt",
+  "begriffserklaerung": "Ein Frauenarzt ist ein Arzt, der Frauen untersucht und ihnen bei Fragen zur Gesundheit hilft.",
+  "beispielsatz": "Meine Tante geht zum Frauenarzt, weil sie ein Baby bekommt.",
+  "rechtschreibstrategie": "„Frauenarzt“ besteht aus „Frau“, „-en“ und „Arzt“. Beim Zusammensetzen bleiben alle Buchstaben stehen.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "frau",
+    "arzt"
+  ],
+  "bild_datei": "Frauenarzt.webp",
+  "audio_datei": "Frauenarzt.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "gynecologist"
+    },
+    {
+      "language_code": "fr",
+      "translation": "gynécologue"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kadın doğum doktoru"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طبيب نسائي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Frau"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Arzt"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Frauenarzt",
+    "plural": "die Frauenärzte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Frauenarzt",
+        "genitiv": "des Frauenarztes",
+        "dativ": "dem Frauenarzt",
+        "akkusativ": "den Frauenarzt"
+      },
+      "plural": {
+        "nominativ": "die Frauenärzte",
+        "genitiv": "der Frauenärzte",
+        "dativ": "den Frauenärzten",
+        "akkusativ": "die Frauenärzte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Frauenarz",
+    "Frauenarst",
+    "Frauenartzt",
+    "Fraunarzt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "frauenarzt"
+}

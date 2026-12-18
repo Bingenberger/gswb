@@ -1,0 +1,77 @@
+{
+  "lemma": "Gefrierpunkt",
+  "wortart": "Nomen",
+  "silben": "Ge-frier-punkt",
+  "begriffserklaerung": "Der Gefrierpunkt ist die Temperatur, bei der Wasser zu Eis wird, nämlich null Grad.",
+  "beispielsatz": "Im Winter sinkt die Temperatur unter den Gefrierpunkt.",
+  "rechtschreibstrategie": "„Gefrierpunkt“ besteht aus „gefrier(en)“ und „Punkt“. In „frier“ schreibst du ie.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "frier",
+    "punkt"
+  ],
+  "bild_datei": "Gefrierpunkt.webp",
+  "audio_datei": "Gefrierpunkt.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "freezing point"
+    },
+    {
+      "language_code": "fr",
+      "translation": "point de congélation"
+    },
+    {
+      "language_code": "tr",
+      "translation": "donma noktası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نقطة التجمد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "frieren"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "gefrieren"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Punkt"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Gefrierpunkt",
+    "plural": "die Gefrierpunkte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Gefrierpunkt",
+        "genitiv": "des Gefrierpunkts",
+        "dativ": "dem Gefrierpunkt",
+        "akkusativ": "den Gefrierpunkt"
+      },
+      "plural": {
+        "nominativ": "die Gefrierpunkte",
+        "genitiv": "der Gefrierpunkte",
+        "dativ": "den Gefrierpunkten",
+        "akkusativ": "die Gefrierpunkte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gefrirpunkt",
+    "Gefrierpungt",
+    "Gefrierbunkt",
+    "Gefrierpunk"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "physik-gefrierpunkt"
+}

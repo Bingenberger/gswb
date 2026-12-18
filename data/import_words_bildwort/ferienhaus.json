@@ -1,0 +1,72 @@
+{
+  "lemma": "Ferienhaus",
+  "wortart": "Nomen",
+  "silben": "Fe-ri-en-haus",
+  "begriffserklaerung": "Ein Ferienhaus ist ein Haus, in dem man im Urlaub wohnt.",
+  "beispielsatz": "Im Sommer mieten wir ein Ferienhaus am See.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Ferien“ und „Haus“. Sprich beide Bausteine deutlich: Fe-ri-en-haus.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "ferien",
+    "haus"
+  ],
+  "bild_datei": "Ferienhaus.webp",
+  "audio_datei": "Ferienhaus.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "holiday home"
+    },
+    {
+      "language_code": "fr",
+      "translation": "maison de vacances"
+    },
+    {
+      "language_code": "tr",
+      "translation": "tatil evi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "بيت العطلة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ferien"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Haus"
+    }
+  ],
+  "fehlschreibungen": [
+    "Ferinhaus",
+    "Ferienhous",
+    "Ferienhaos",
+    "Fehrienhaus"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "ferienhaus",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Ferienhaus",
+    "plural": "die Ferienhäuser",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Ferienhaus",
+        "genitiv": "des Ferienhauses",
+        "dativ": "dem Ferienhaus",
+        "akkusativ": "das Ferienhaus"
+      },
+      "plural": {
+        "nominativ": "die Ferienhäuser",
+        "genitiv": "der Ferienhäuser",
+        "dativ": "den Ferienhäusern",
+        "akkusativ": "die Ferienhäuser"
+      }
+    }
+  }
+}

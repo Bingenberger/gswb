@@ -1,0 +1,78 @@
+{
+  "lemma": "Federmessgerät",
+  "wortart": "Nomen",
+  "silben": "Fe-der-mess-ge-rät",
+  "begriffserklaerung": "Ein Federmessgerät ist ein Gerät mit einer Feder, mit dem man misst, wie stark eine Kraft zieht.",
+  "beispielsatz": "Mit dem Federmessgerät messen wir das Gewicht des Steins.",
+  "rechtschreibstrategie": "Das Wort hat drei Bausteine: „Feder“, „mess“ und „Gerät“. Bei „mess“ hörst du den kurzen Vokal, darum „ss“. „Gerät“ mit „ä“ musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Merkwort mit ä"
+  ],
+  "wortfamilie_basen": [
+    "feder",
+    "mess",
+    "gerät"
+  ],
+  "bild_datei": "Federmessgerät.webp",
+  "audio_datei": "Federmessgerät.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "spring scale"
+    },
+    {
+      "language_code": "fr",
+      "translation": "dynamomètre"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yaylı kuvvet ölçer"
+    },
+    {
+      "language_code": "ar",
+      "translation": "ميزان نابض"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Feder"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "messen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gerät"
+    }
+  ],
+  "fehlschreibungen": [
+    "Federmesgerät",
+    "Federmesgerat",
+    "Federmessgerad"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "federmessgeraet",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Federmessgerät",
+    "plural": "die Federmessgeräte",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Federmessgerät",
+        "genitiv": "des Federmessgeräts",
+        "dativ": "dem Federmessgerät",
+        "akkusativ": "das Federmessgerät"
+      },
+      "plural": {
+        "nominativ": "die Federmessgeräte",
+        "genitiv": "der Federmessgeräte",
+        "dativ": "den Federmessgeräten",
+        "akkusativ": "die Federmessgeräte"
+      }
+    }
+  }
+}

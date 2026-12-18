@@ -1,0 +1,78 @@
+{
+  "lemma": "Eismann",
+  "wortart": "Nomen",
+  "silben": "Eis-mann",
+  "begriffserklaerung": "Der Eismann verkauft Eis, oft aus einem kleinen Wagen.",
+  "beispielsatz": "Wenn der Eismann klingelt, rennen alle Kinder los.",
+  "rechtschreibstrategie": "„Eismann“ besteht aus „Eis“ und „Mann“. Nach dem kurzen „a“ schreibst du zwei n.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "eis",
+    "mann"
+  ],
+  "bild_datei": "Eismann.webp",
+  "audio_datei": "Eismann.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "ice cream man"
+    },
+    {
+      "language_code": "fr",
+      "translation": "marchand de glaces"
+    },
+    {
+      "language_code": "tr",
+      "translation": "dondurmacı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "بائع آيس كريم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Eis"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mann"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Eisverkäufer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Eismann",
+    "plural": "die Eismänner",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Eismann",
+        "genitiv": "des Eismanns",
+        "dativ": "dem Eismann",
+        "akkusativ": "den Eismann"
+      },
+      "plural": {
+        "nominativ": "die Eismänner",
+        "genitiv": "der Eismänner",
+        "dativ": "den Eismännern",
+        "akkusativ": "die Eismänner"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Eisman",
+    "Aismann",
+    "Eismahn",
+    "Eissmann",
+    "Eismanm"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "eismann"
+}

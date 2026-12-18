@@ -1,0 +1,76 @@
+{
+  "lemma": "Geburtsdatum",
+  "wortart": "Nomen",
+  "silben": "Ge-burts-da-tum",
+  "begriffserklaerung": "Das Geburtsdatum ist der Tag, der Monat und das Jahr, an dem du geboren wurdest.",
+  "beispielsatz": "Auf dem Formular musst du dein Geburtsdatum eintragen.",
+  "rechtschreibstrategie": "„Geburtsdatum“ ist aus „Geburt“ und „Datum“ zusammengesetzt. Dazwischen steht ein Fugen-s.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "gebär",
+    "datum"
+  ],
+  "bild_datei": "Geburtsdatum.webp",
+  "audio_datei": "Geburtsdatum.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "date of birth"
+    },
+    {
+      "language_code": "fr",
+      "translation": "date de naissance"
+    },
+    {
+      "language_code": "tr",
+      "translation": "doğum tarihi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "تاريخ الميلاد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Geburt"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Geburtstag"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Datum"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Geburtsdatum",
+    "plural": "die Geburtsdaten",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Geburtsdatum",
+        "genitiv": "des Geburtsdatums",
+        "dativ": "dem Geburtsdatum",
+        "akkusativ": "das Geburtsdatum"
+      },
+      "plural": {
+        "nominativ": "die Geburtsdaten",
+        "genitiv": "der Geburtsdaten",
+        "dativ": "den Geburtsdaten",
+        "akkusativ": "die Geburtsdaten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gebursdatum",
+    "Geburtdatum",
+    "Geburtsdadum",
+    "Gepurtsdatum"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "zeit-geburtsdatum"
+}

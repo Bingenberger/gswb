@@ -1,0 +1,73 @@
+{
+  "lemma": "Fernsehraum",
+  "wortart": "Nomen",
+  "silben": "Fern-seh-raum",
+  "begriffserklaerung": "Der Fernsehraum ist ein Zimmer, in dem man gemeinsam fernsieht.",
+  "beispielsatz": "Im Ferienlager gibt es einen Fernsehraum.",
+  "rechtschreibstrategie": "Das Wort besteht aus „fern“, „seh“ und „Raum“. In „seh“ steht ein „h“ wie in „sehen“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "fern",
+    "seh",
+    "raum"
+  ],
+  "bild_datei": "Fernsehraum.webp",
+  "audio_datei": "Fernsehraum.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "TV room"
+    },
+    {
+      "language_code": "fr",
+      "translation": "salle de télévision"
+    },
+    {
+      "language_code": "tr",
+      "translation": "televizyon odası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غرفة التلفاز"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fernsehen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Raum"
+    }
+  ],
+  "fehlschreibungen": [
+    "Fernseraum",
+    "Fernsehroum",
+    "Fernsehraun",
+    "Fernseeraum"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "fernsehraum",
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Fernsehraum",
+    "plural": "die Fernsehräume",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Fernsehraum",
+        "genitiv": "des Fernsehraums",
+        "dativ": "dem Fernsehraum",
+        "akkusativ": "den Fernsehraum"
+      },
+      "plural": {
+        "nominativ": "die Fernsehräume",
+        "genitiv": "der Fernsehräume",
+        "dativ": "den Fernsehräumen",
+        "akkusativ": "die Fernsehräume"
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "lemma": "Elternteil",
+  "wortart": "Nomen",
+  "silben": "El-tern-teil",
+  "begriffserklaerung": "Ein Elternteil ist die Mutter oder der Vater eines Kindes.",
+  "beispielsatz": "Ein Elternteil muss den Zettel unterschreiben.",
+  "rechtschreibstrategie": "„Elternteil“ besteht aus „Eltern“ und „Teil“. Schreibe „ei“ in „Teil“, nicht „ie“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "eltern",
+    "teil"
+  ],
+  "bild_datei": "Elternteil.webp",
+  "audio_datei": "Elternteil.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "parent"
+    },
+    {
+      "language_code": "fr",
+      "translation": "parent"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ebeveyn"
+    },
+    {
+      "language_code": "ar",
+      "translation": "أحد الوالدين"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Eltern"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Teil"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Elternteil",
+    "plural": "die Elternteile",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Elternteil",
+        "genitiv": "des Elternteils",
+        "dativ": "dem Elternteil",
+        "akkusativ": "den Elternteil"
+      },
+      "plural": {
+        "nominativ": "die Elternteile",
+        "genitiv": "der Elternteile",
+        "dativ": "den Elternteilen",
+        "akkusativ": "die Elternteile"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Elternteill",
+    "Elterteil",
+    "Elterntail",
+    "Elternteihl"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "elternteil"
+}

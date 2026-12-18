@@ -1,0 +1,78 @@
+{
+  "lemma": "Fahrplan",
+  "wortart": "Nomen",
+  "silben": "Fahr-plan",
+  "begriffserklaerung": "Der Fahrplan zeigt dir, wann Busse oder Bahnen abfahren.",
+  "beispielsatz": "Ich lese im Fahrplan, wann der nächste Bus kommt.",
+  "rechtschreibstrategie": "„Fahrplan“ besteht aus „fahr“ und „Plan“. In „fahr“ steht ein stummes h vor dem r. Der Plural heißt „Fahrpläne“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "fahr",
+    "plan"
+  ],
+  "bild_datei": "Fahrplan.webp",
+  "audio_datei": "Fahrplan.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "timetable"
+    },
+    {
+      "language_code": "fr",
+      "translation": "horaire"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sefer tarifesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جدول المواعيد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fahren"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Plan"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fahrer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Fahrplan",
+    "plural": "die Fahrpläne",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Fahrplan",
+        "genitiv": "des Fahrplans",
+        "dativ": "dem Fahrplan",
+        "akkusativ": "der Fahrplan"
+      },
+      "plural": {
+        "nominativ": "die Fahrpläne",
+        "genitiv": "der Fahrpläne",
+        "dativ": "den Fahrplänen",
+        "akkusativ": "die Fahrpläne"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Farplan",
+    "Fahrblan",
+    "Fahrplahn",
+    "Fahrplam",
+    "Fahplan"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "fahrplan"
+}

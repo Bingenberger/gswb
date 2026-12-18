@@ -1,0 +1,69 @@
+{
+  "lemma": "Erdkunde",
+  "wortart": "Nomen",
+  "silben": "Erd-kun-de",
+  "begriffserklaerung": "Erdkunde ist ein Schulfach. Du lernst dort etwas über Länder, Berge, Flüsse und Karten.",
+  "beispielsatz": "In Erdkunde zeichnen wir eine Karte von Deutschland.",
+  "rechtschreibstrategie": "„Erdkunde“ besteht aus „Erde“ und „Kunde“. Verlängere „Erd“ zu „Erde“, dann hörst du das „d“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "erd",
+    "kund"
+  ],
+  "bild_datei": "Erdkunde.webp",
+  "audio_datei": "Erdkunde.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "geography"
+    },
+    {
+      "language_code": "fr",
+      "translation": "géographie"
+    },
+    {
+      "language_code": "tr",
+      "translation": "coğrafya"
+    },
+    {
+      "language_code": "ar",
+      "translation": "الجغرافيا"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Erde"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Erdkunde",
+    "plural": "–",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Erdkunde",
+        "genitiv": "der Erdkunde",
+        "dativ": "der Erdkunde",
+        "akkusativ": "die Erdkunde"
+      },
+      "plural": {
+        "nominativ": "–",
+        "genitiv": "–",
+        "dativ": "–",
+        "akkusativ": "–"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Ärdkunde",
+    "Erdkunte",
+    "Erdkunda",
+    "Erdkuhnde"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "erdkunde-schulfach"
+}

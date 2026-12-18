@@ -1,0 +1,76 @@
+{
+  "lemma": "Federtasche",
+  "wortart": "Nomen",
+  "silben": "Fe-der-ta-sche",
+  "begriffserklaerung": "In der Federtasche hast du alle Stifte für die Schule dabei.",
+  "beispielsatz": "Ich habe meine Federtasche in der Schule vergessen.",
+  "rechtschreibstrategie": "„Federtasche“ besteht aus „Feder“ und „Tasche“. Bei „Tasche“ schreibst du „sch“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "feder",
+    "tasche"
+  ],
+  "bild_datei": "Federtasche.webp",
+  "audio_datei": "Federtasche.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "pencil case"
+    },
+    {
+      "language_code": "fr",
+      "translation": "trousse"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kalem çantası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مقلمة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Feder"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tasche"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Federmäppchen"
+    }
+  ],
+  "fehlschreibungen": [
+    "Federtasse",
+    "Federtashe",
+    "Fedatasche",
+    "Federdasche"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "federtasche",
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Federtasche",
+    "plural": "die Federtaschen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Federtasche",
+        "genitiv": "der Federtasche",
+        "dativ": "der Federtasche",
+        "akkusativ": "die Federtasche"
+      },
+      "plural": {
+        "nominativ": "die Federtaschen",
+        "genitiv": "der Federtaschen",
+        "dativ": "den Federtaschen",
+        "akkusativ": "die Federtaschen"
+      }
+    }
+  }
+}

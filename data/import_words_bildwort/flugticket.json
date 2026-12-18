@@ -1,0 +1,78 @@
+{
+  "lemma": "Flugticket",
+  "wortart": "Nomen",
+  "silben": "Flug-ti-cket",
+  "begriffserklaerung": "Ein Flugticket ist die Karte, mit der du in ein Flugzeug einsteigen darfst.",
+  "beispielsatz": "Papa hat die Flugtickets für den Urlaub gekauft.",
+  "rechtschreibstrategie": "„Flugticket“ besteht aus „Flug“ und „Ticket“. „Ticket“ kommt aus dem Englischen, du musst dir das „ck“ merken. Verlängere „Flug“ zu „Flüge“, dann hörst du das „g“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "flieg",
+    "ticket"
+  ],
+  "bild_datei": "Flugticket.webp",
+  "audio_datei": "Flugticket.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "plane ticket"
+    },
+    {
+      "language_code": "fr",
+      "translation": "billet d'avion"
+    },
+    {
+      "language_code": "tr",
+      "translation": "uçak bileti"
+    },
+    {
+      "language_code": "ar",
+      "translation": "تذكرة طيران"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Flug"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fliegen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ticket"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Flugticket",
+    "plural": "die Flugtickets",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Flugticket",
+        "genitiv": "des Flugtickets",
+        "dativ": "dem Flugticket",
+        "akkusativ": "das Flugticket"
+      },
+      "plural": {
+        "nominativ": "die Flugtickets",
+        "genitiv": "der Flugtickets",
+        "dativ": "den Flugtickets",
+        "akkusativ": "die Flugtickets"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Flugtiket",
+    "Flugtickät",
+    "Flugtikket",
+    "Flukticket"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "flugticket"
+}

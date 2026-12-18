@@ -1,0 +1,72 @@
+{
+  "lemma": "Federball",
+  "wortart": "Nomen",
+  "silben": "Fe-der-ball",
+  "begriffserklaerung": "Beim Federball schlagen zwei Spieler mit Schlägern einen leichten Ball mit Federn hin und her.",
+  "beispielsatz": "Im Garten spielen wir Federball.",
+  "rechtschreibstrategie": "„Federball“ besteht aus „Feder“ und „Ball“. In „Ball“ hörst du den kurzen Vokal und schreibst deshalb „ll“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "feder",
+    "ball"
+  ],
+  "bild_datei": "Federball.webp",
+  "audio_datei": "Federball.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "badminton"
+    },
+    {
+      "language_code": "fr",
+      "translation": "badminton"
+    },
+    {
+      "language_code": "tr",
+      "translation": "badminton"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كرة الريشة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Feder"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ball"
+    }
+  ],
+  "fehlschreibungen": [
+    "Federbal",
+    "Fedaball",
+    "Federbahl"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "federball",
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Federball",
+    "plural": "die Federbälle",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Federball",
+        "genitiv": "des Federballs",
+        "dativ": "dem Federball",
+        "akkusativ": "den Federball"
+      },
+      "plural": {
+        "nominativ": "die Federbälle",
+        "genitiv": "der Federbälle",
+        "dativ": "den Federbällen",
+        "akkusativ": "die Federbälle"
+      }
+    }
+  }
+}

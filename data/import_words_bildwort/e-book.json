@@ -1,0 +1,69 @@
+{
+  "lemma": "E-Book",
+  "wortart": "Nomen",
+  "silben": "E-Book",
+  "begriffserklaerung": "Ein E-Book ist ein Buch, das du auf einem Bildschirm liest, zum Beispiel auf dem Tablet.",
+  "beispielsatz": "Ich habe ein E-Book auf meinem Tablet gelesen.",
+  "rechtschreibstrategie": "Das „E“ steht für „elektronisch“. „Book“ kommt aus dem Englischen und hat zwei o. Das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Merkwort mit doppeltem Vokal",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "elektro",
+    "book"
+  ],
+  "bild_datei": "E-Book.webp",
+  "audio_datei": "E-Book.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "e-book"
+    },
+    {
+      "language_code": "fr",
+      "translation": "livre numérique"
+    },
+    {
+      "language_code": "tr",
+      "translation": "e-kitap"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كتاب إلكتروني"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "E-Book-Reader"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das E-Book",
+    "plural": "die E-Books",
+    "deklination": {
+      "singular": {
+        "nominativ": "das E-Book",
+        "genitiv": "des E-Books",
+        "dativ": "dem E-Book",
+        "akkusativ": "das E-Book"
+      },
+      "plural": {
+        "nominativ": "die E-Books",
+        "genitiv": "der E-Books",
+        "dativ": "den E-Books",
+        "akkusativ": "die E-Books"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "E-Bok",
+    "E-Buk",
+    "E-Bock",
+    "E-Bukk"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "ebook"
+}

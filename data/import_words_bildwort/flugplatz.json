@@ -1,0 +1,78 @@
+{
+  "lemma": "Flugplatz",
+  "wortart": "Nomen",
+  "silben": "Flug-platz",
+  "begriffserklaerung": "Ein Flugplatz ist ein Gelände mit Start- und Landebahn für Flugzeuge.",
+  "beispielsatz": "Am Flugplatz landen kleine Flugzeuge.",
+  "rechtschreibstrategie": "„Flugplatz“ besteht aus „Flug“ und „Platz“. Verlängere „Flug“ zu „Flüge“, dann hörst du das „g“. Nach dem kurzen „a“ schreibst du „tz“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "flieg",
+    "platz"
+  ],
+  "bild_datei": "Flugplatz.webp",
+  "audio_datei": "Flugplatz.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "airfield"
+    },
+    {
+      "language_code": "fr",
+      "translation": "aérodrome"
+    },
+    {
+      "language_code": "tr",
+      "translation": "küçük havaalanı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مطار صغير"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Flug"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fliegen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Platz"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Flugplatz",
+    "plural": "die Flugplätze",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Flugplatz",
+        "genitiv": "des Flugplatzes",
+        "dativ": "dem Flugplatz",
+        "akkusativ": "den Flugplatz"
+      },
+      "plural": {
+        "nominativ": "die Flugplätze",
+        "genitiv": "der Flugplätze",
+        "dativ": "den Flugplätzen",
+        "akkusativ": "die Flugplätze"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Flukplatz",
+    "Flugplaz",
+    "Flugblatz",
+    "Flugplats"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "flughafen-flugplatz"
+}

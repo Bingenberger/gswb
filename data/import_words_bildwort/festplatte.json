@@ -1,0 +1,73 @@
+{
+  "lemma": "Festplatte",
+  "wortart": "Nomen",
+  "silben": "Fest-plat-te",
+  "begriffserklaerung": "Die Festplatte ist der Speicher im Computer, auf dem Programme, Bilder und Dateien gesichert werden.",
+  "beispielsatz": "Mein Foto ist auf der Festplatte gespeichert.",
+  "rechtschreibstrategie": "Das Wort besteht aus „fest“ und „Platte“. Bei „Platte“ hörst du den kurzen Vokal und schreibst „tt“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "fest",
+    "platte"
+  ],
+  "bild_datei": "Festplatte.webp",
+  "audio_datei": "Festplatte.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "hard drive"
+    },
+    {
+      "language_code": "fr",
+      "translation": "disque dur"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sabit disk"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قرص صلب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fest"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Platte"
+    }
+  ],
+  "fehlschreibungen": [
+    "Festplate",
+    "Festblatte",
+    "Festplatde",
+    "Fesplatte"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "festplatte",
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Festplatte",
+    "plural": "die Festplatten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Festplatte",
+        "genitiv": "der Festplatte",
+        "dativ": "der Festplatte",
+        "akkusativ": "die Festplatte"
+      },
+      "plural": {
+        "nominativ": "die Festplatten",
+        "genitiv": "der Festplatten",
+        "dativ": "den Festplatten",
+        "akkusativ": "die Festplatten"
+      }
+    }
+  }
+}

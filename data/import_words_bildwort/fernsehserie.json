@@ -1,0 +1,73 @@
+{
+  "lemma": "Fernsehserie",
+  "wortart": "Nomen",
+  "silben": "Fern-seh-se-ri-e",
+  "begriffserklaerung": "Eine Fernsehserie ist eine Geschichte im Fernsehen, die in vielen Folgen erzählt wird.",
+  "beispielsatz": "Jeden Samstag schauen wir eine neue Folge unserer Fernsehserie.",
+  "rechtschreibstrategie": "Das Wort besteht aus „fern“, „seh“ und „Serie“. „Serie“ kommt aus einer anderen Sprache, das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "fern",
+    "seh",
+    "serie"
+  ],
+  "bild_datei": "Fernsehserie.webp",
+  "audio_datei": "Fernsehserie.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "TV series"
+    },
+    {
+      "language_code": "fr",
+      "translation": "série télévisée"
+    },
+    {
+      "language_code": "tr",
+      "translation": "dizi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مسلسل تلفزيوني"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fernsehen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Serie"
+    }
+  ],
+  "fehlschreibungen": [
+    "Fernseserie",
+    "Fernsehserrie",
+    "Fernsehserije",
+    "Fernsehseri"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "fernsehserie",
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Fernsehserie",
+    "plural": "die Fernsehserien",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Fernsehserie",
+        "genitiv": "der Fernsehserie",
+        "dativ": "der Fernsehserie",
+        "akkusativ": "die Fernsehserie"
+      },
+      "plural": {
+        "nominativ": "die Fernsehserien",
+        "genitiv": "der Fernsehserien",
+        "dativ": "den Fernsehserien",
+        "akkusativ": "die Fernsehserien"
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "lemma": "Einkaufszettel",
+  "wortart": "Nomen",
+  "silben": "Ein-kaufs-zet-tel",
+  "begriffserklaerung": "Auf einem Einkaufszettel schreibst du auf, was du beim Einkaufen kaufen möchtest.",
+  "beispielsatz": "Mama schreibt Milch und Eier auf den Einkaufszettel.",
+  "rechtschreibstrategie": "„Einkaufszettel“ besteht aus „Einkauf“ und „Zettel“. Nach dem kurzen e schreibst du tt: Zet-tel.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "kauf",
+    "zettel"
+  ],
+  "bild_datei": "Einkaufszettel.webp",
+  "audio_datei": "Einkaufszettel.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "shopping list"
+    },
+    {
+      "language_code": "fr",
+      "translation": "liste de courses"
+    },
+    {
+      "language_code": "tr",
+      "translation": "alışveriş listesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قائمة تسوق"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "kaufen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zettel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Einkauf"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Einkaufszettel",
+    "plural": "die Einkaufszettel",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Einkaufszettel",
+        "genitiv": "des Einkaufszettels",
+        "dativ": "dem Einkaufszettel",
+        "akkusativ": "den Einkaufszettel"
+      },
+      "plural": {
+        "nominativ": "die Einkaufszettel",
+        "genitiv": "der Einkaufszettel",
+        "dativ": "den Einkaufszetteln",
+        "akkusativ": "die Einkaufszettel"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Einkaufszetel",
+    "Einkaufzettel",
+    "Einkaufszätel",
+    "Ainkaufszettel"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "einkaufszettel"
+}

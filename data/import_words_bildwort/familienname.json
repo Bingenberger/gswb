@@ -1,0 +1,73 @@
+{
+  "lemma": "Familienname",
+  "wortart": "Nomen",
+  "silben": "Fa-mi-li-en-na-me",
+  "begriffserklaerung": "Der Familienname ist der Name, den alle in einer Familie gemeinsam haben, zum Beispiel Müller.",
+  "beispielsatz": "Mein Vorname ist Lena, mein Familienname ist Schmidt.",
+  "rechtschreibstrategie": "„Familienname“ besteht aus „Familien“ und „Name“. Darum stehen in der Mitte zwei n. „Name“ hat ein langes a, aber kein h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "familie",
+    "nenn"
+  ],
+  "bild_datei": "Familienname.webp",
+  "audio_datei": "Familienname.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "surname"
+    },
+    {
+      "language_code": "fr",
+      "translation": "nom de famille"
+    },
+    {
+      "language_code": "tr",
+      "translation": "soyadı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "اسم العائلة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Familie"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Name"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Familienname",
+    "plural": "die Familiennamen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Familienname",
+        "genitiv": "des Familiennamens",
+        "dativ": "dem Familiennamen",
+        "akkusativ": "den Familiennamen"
+      },
+      "plural": {
+        "nominativ": "die Familiennamen",
+        "genitiv": "der Familiennamen",
+        "dativ": "den Familiennamen",
+        "akkusativ": "die Familiennamen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Famielienname",
+    "Familinname",
+    "Familiename",
+    "Familiennahme",
+    "Famillienname"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "name-familie"
+}

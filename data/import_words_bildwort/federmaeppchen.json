@@ -1,0 +1,78 @@
+{
+  "lemma": "Federmäppchen",
+  "wortart": "Nomen",
+  "silben": "Fe-der-mäpp-chen",
+  "begriffserklaerung": "Im Federmäppchen bewahrst du deine Stifte, den Radiergummi und den Spitzer auf.",
+  "beispielsatz": "Mein Federmäppchen ist voller bunter Stifte.",
+  "rechtschreibstrategie": "Leite ab: „Mäppchen“ kommt von „Mappe“, darum „ä“. Bei „Mapp“ hörst du den kurzen Vokal und schreibst „pp“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Ableitungswort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "feder",
+    "mappe"
+  ],
+  "bild_datei": "Federmäppchen.webp",
+  "audio_datei": "Federmäppchen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "pencil case"
+    },
+    {
+      "language_code": "fr",
+      "translation": "trousse"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kalem kutusu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مقلمة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Feder"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mappe"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Federtasche"
+    }
+  ],
+  "fehlschreibungen": [
+    "Federmepchen",
+    "Federmäpchen",
+    "Fedamäppchen",
+    "Federmäppchn"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "federmaeppchen",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Federmäppchen",
+    "plural": "die Federmäppchen",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Federmäppchen",
+        "genitiv": "des Federmäppchens",
+        "dativ": "dem Federmäppchen",
+        "akkusativ": "das Federmäppchen"
+      },
+      "plural": {
+        "nominativ": "die Federmäppchen",
+        "genitiv": "der Federmäppchen",
+        "dativ": "den Federmäppchen",
+        "akkusativ": "die Federmäppchen"
+      }
+    }
+  }
+}

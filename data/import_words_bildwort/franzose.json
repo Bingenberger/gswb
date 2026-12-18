@@ -1,0 +1,71 @@
+{
+  "lemma": "Franzose",
+  "wortart": "Nomen",
+  "silben": "Fran-zo-se",
+  "begriffserklaerung": "Ein Franzose ist ein Mann oder Junge, der aus Frankreich kommt.",
+  "beispielsatz": "Der Franzose spricht mit uns Französisch.",
+  "rechtschreibstrategie": "Sprich laut: Fran-zo-se. Das z klingt wie ts, das s in der Mitte klingt weich.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "franzos"
+  ],
+  "bild_datei": "Franzose.webp",
+  "audio_datei": "Franzose.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "Frenchman"
+    },
+    {
+      "language_code": "fr",
+      "translation": "Français"
+    },
+    {
+      "language_code": "tr",
+      "translation": "Fransız (erkek)"
+    },
+    {
+      "language_code": "ar",
+      "translation": "فرنسي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Französin"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "französisch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Franzose",
+    "plural": "die Franzosen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Franzose",
+        "genitiv": "des Franzosen",
+        "dativ": "dem Franzosen",
+        "akkusativ": "den Franzosen"
+      },
+      "plural": {
+        "nominativ": "die Franzosen",
+        "genitiv": "der Franzosen",
+        "dativ": "den Franzosen",
+        "akkusativ": "die Franzosen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Franzoze",
+    "Frantzose",
+    "Franzohse",
+    "Franzosse"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "person-land-fr-1"
+}

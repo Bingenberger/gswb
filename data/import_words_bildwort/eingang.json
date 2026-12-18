@@ -1,0 +1,75 @@
+{
+  "lemma": "Eingang",
+  "wortart": "Nomen",
+  "silben": "Ein-gang",
+  "begriffserklaerung": "Der Eingang ist die Stelle, durch die du in ein Haus oder einen Raum hineingehst.",
+  "beispielsatz": "Wir treffen uns vor dem Eingang der Schule.",
+  "rechtschreibstrategie": "„Eingang“ besteht aus dem Baustein „ein“ und „Gang“. „Gang“ gehört zu „gehen“. Am Ende schreibst du ng.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "geh"
+  ],
+  "bild_datei": "Eingang.webp",
+  "audio_datei": "Eingang.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "entrance"
+    },
+    {
+      "language_code": "fr",
+      "translation": "entrée"
+    },
+    {
+      "language_code": "tr",
+      "translation": "giriş"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مدخل"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "gehen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gang"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Zugang"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Eingang",
+    "plural": "die Eingänge",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Eingang",
+        "genitiv": "des Eingangs",
+        "dativ": "dem Eingang",
+        "akkusativ": "den Eingang"
+      },
+      "plural": {
+        "nominativ": "die Eingänge",
+        "genitiv": "der Eingänge",
+        "dativ": "den Eingängen",
+        "akkusativ": "die Eingänge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Einggang",
+    "Ainsgang",
+    "Eingank",
+    "Einganng"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "eingang"
+}

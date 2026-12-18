@@ -1,0 +1,72 @@
+{
+  "lemma": "Einstellung",
+  "wortart": "Nomen",
+  "silben": "Ein-stel-lung",
+  "begriffserklaerung": "Das, was man bei einem Gerät festgelegt hat, zum Beispiel die Lautstärke oder die Helligkeit.",
+  "beispielsatz": "In den Einstellungen am Tablet kannst du die Schrift größer machen.",
+  "rechtschreibstrategie": "„Einstellung“ besteht aus „ein“, „stell“ und „-ung“. Nach dem kurzen „e“ schreibst du zwei l.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "stell"
+  ],
+  "bild_datei": "Einstellung.webp",
+  "audio_datei": "Einstellung.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "setting"
+    },
+    {
+      "language_code": "fr",
+      "translation": "réglage"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ayar"
+    },
+    {
+      "language_code": "ar",
+      "translation": "إعداد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "stellen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "einstellen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Einstellung",
+    "plural": "die Einstellungen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Einstellung",
+        "genitiv": "der Einstellung",
+        "dativ": "der Einstellung",
+        "akkusativ": "die Einstellung"
+      },
+      "plural": {
+        "nominativ": "die Einstellungen",
+        "genitiv": "der Einstellungen",
+        "dativ": "den Einstellungen",
+        "akkusativ": "die Einstellungen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Einstelung",
+    "Einschtellung",
+    "Einstellug",
+    "Einstälung"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "einstellung-geraet"
+}

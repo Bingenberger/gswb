@@ -1,0 +1,73 @@
+{
+  "lemma": "Fernrohr",
+  "wortart": "Nomen",
+  "silben": "Fern-rohr",
+  "begriffserklaerung": "Ein Fernrohr ist eine lange Röhre mit Gläsern, durch die man weit entfernte Dinge groß sieht.",
+  "beispielsatz": "Der Pirat schaut durch das Fernrohr aufs Meer.",
+  "rechtschreibstrategie": "Das Wort besteht aus „fern“ und „Rohr“. „Rohr“ schreibst du mit stummem „h“ vor dem „r“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "fern",
+    "rohr"
+  ],
+  "bild_datei": "Fernrohr.webp",
+  "audio_datei": "Fernrohr.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "telescope"
+    },
+    {
+      "language_code": "fr",
+      "translation": "longue-vue"
+    },
+    {
+      "language_code": "tr",
+      "translation": "dürbün"
+    },
+    {
+      "language_code": "ar",
+      "translation": "تلسكوب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fern"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Rohr"
+    }
+  ],
+  "fehlschreibungen": [
+    "Fernror",
+    "Fernrorr",
+    "Ferrnrohr",
+    "Fehrnrohr"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "fernrohr",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Fernrohr",
+    "plural": "die Fernrohre",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Fernrohr",
+        "genitiv": "des Fernrohrs",
+        "dativ": "dem Fernrohr",
+        "akkusativ": "das Fernrohr"
+      },
+      "plural": {
+        "nominativ": "die Fernrohre",
+        "genitiv": "der Fernrohre",
+        "dativ": "den Fernrohren",
+        "akkusativ": "die Fernrohre"
+      }
+    }
+  }
+}

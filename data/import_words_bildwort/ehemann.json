@@ -1,0 +1,77 @@
+{
+  "lemma": "Ehemann",
+  "wortart": "Nomen",
+  "silben": "E-he-mann",
+  "begriffserklaerung": "Der Ehemann ist der Mann, der mit einer Frau verheiratet ist.",
+  "beispielsatz": "Frau Meier fährt mit ihrem Ehemann in den Urlaub.",
+  "rechtschreibstrategie": "„Ehemann“ besteht aus „Ehe“ und „Mann“. Nach dem kurzen „a“ steht „nn“. In „Ehe“ trennt das „h“ die Silben.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "ehe",
+    "mann"
+  ],
+  "bild_datei": "Ehemann.webp",
+  "audio_datei": "Ehemann.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "husband"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mari"
+    },
+    {
+      "language_code": "tr",
+      "translation": "koca"
+    },
+    {
+      "language_code": "ar",
+      "translation": "زوج"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ehe"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mann"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ehefrau"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Ehemann",
+    "plural": "die Ehemänner",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Ehemann",
+        "genitiv": "des Ehemanns",
+        "dativ": "dem Ehemann",
+        "akkusativ": "der Ehemann"
+      },
+      "plural": {
+        "nominativ": "die Ehemänner",
+        "genitiv": "der Ehemänner",
+        "dativ": "den Ehemännern",
+        "akkusativ": "die Ehemänner"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Ehemam",
+    "Ehemahn",
+    "Eemann",
+    "Ehemannn"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "ehemann"
+}

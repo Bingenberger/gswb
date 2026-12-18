@@ -1,0 +1,78 @@
+{
+  "lemma": "Einzahl",
+  "wortart": "Nomen",
+  "silben": "Ein-zahl",
+  "begriffserklaerung": "Die Einzahl zeigt, dass es nur eine Sache oder ein Lebewesen gibt, zum Beispiel „der Hund“.",
+  "beispielsatz": "„Kind“ steht in der Einzahl, „Kinder“ steht in der Mehrzahl.",
+  "rechtschreibstrategie": "„Einzahl“ besteht aus „ein“ und „Zahl“. In „Zahl“ ist ein „h“ nach dem langen „a“, das du nicht hörst.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "ein",
+    "zahl"
+  ],
+  "bild_datei": "Einzahl.webp",
+  "audio_datei": "Einzahl.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "singular"
+    },
+    {
+      "language_code": "fr",
+      "translation": "singulier"
+    },
+    {
+      "language_code": "tr",
+      "translation": "tekil"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مفرد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zahl"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "zählen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Singular"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Einzahl",
+    "plural": "–",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Einzahl",
+        "genitiv": "der Einzahl",
+        "dativ": "der Einzahl",
+        "akkusativ": "die Einzahl"
+      },
+      "plural": {
+        "nominativ": "–",
+        "genitiv": "–",
+        "dativ": "–",
+        "akkusativ": "–"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Einzal",
+    "Eintzahl",
+    "Einzahll",
+    "Einzaal",
+    "Eynzahl"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "einzahl"
+}

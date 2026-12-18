@@ -1,0 +1,77 @@
+{
+  "lemma": "Fragesatz",
+  "wortart": "Nomen",
+  "silben": "Fra-ge-satz",
+  "begriffserklaerung": "Ein Fragesatz ist ein Satz, mit dem du etwas wissen willst. Am Ende steht ein Fragezeichen.",
+  "beispielsatz": "„Wie heißt du?“ ist ein Fragesatz.",
+  "rechtschreibstrategie": "„Fragesatz“ besteht aus „Frage“ und „Satz“. In „Satz“ schreibst du tz nach dem kurzen a (Kürzezeichen).",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "frag",
+    "setz"
+  ],
+  "bild_datei": "Fragesatz.webp",
+  "audio_datei": "Fragesatz.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "question (sentence)"
+    },
+    {
+      "language_code": "fr",
+      "translation": "phrase interrogative"
+    },
+    {
+      "language_code": "tr",
+      "translation": "soru cümlesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جملة استفهامية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fragen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Frage"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Satz"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Fragesatz",
+    "plural": "die Fragesätze",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Fragesatz",
+        "genitiv": "des Fragesatzes",
+        "dativ": "dem Fragesatz",
+        "akkusativ": "den Fragesatz"
+      },
+      "plural": {
+        "nominativ": "die Fragesätze",
+        "genitiv": "der Fragesätze",
+        "dativ": "den Fragesätzen",
+        "akkusativ": "die Fragesätze"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Fragesaz",
+    "Fragsatz",
+    "Fragesatss",
+    "Fragesazt"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "fragesatz"
+}

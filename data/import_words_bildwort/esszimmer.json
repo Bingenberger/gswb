@@ -1,0 +1,74 @@
+{
+  "lemma": "Esszimmer",
+  "wortart": "Nomen",
+  "silben": "Ess-zim-mer",
+  "begriffserklaerung": "Das Esszimmer ist der Raum in der Wohnung, in dem die Familie am Tisch isst.",
+  "beispielsatz": "Abends sitzen wir alle im Esszimmer am Tisch.",
+  "rechtschreibstrategie": "„Esszimmer“ besteht aus „ess“ und „Zimmer“. „ss“ und „mm“ stehen nach kurzem Vokal.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "ess",
+    "zimmer"
+  ],
+  "bild_datei": "Esszimmer.webp",
+  "audio_datei": "Esszimmer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "dining room"
+    },
+    {
+      "language_code": "fr",
+      "translation": "salle à manger"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yemek odası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غرفة الطعام"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "essen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zimmer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Esszimmer",
+    "plural": "die Esszimmer",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Esszimmer",
+        "genitiv": "des Esszimmers",
+        "dativ": "dem Esszimmer",
+        "akkusativ": "das Esszimmer"
+      },
+      "plural": {
+        "nominativ": "die Esszimmer",
+        "genitiv": "der Esszimmer",
+        "dativ": "den Esszimmern",
+        "akkusativ": "die Esszimmer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Eszimmer",
+    "Esszimer",
+    "Esszimmmer",
+    "Esstzimmer",
+    "Ezzimmer"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "esszimmer"
+}
