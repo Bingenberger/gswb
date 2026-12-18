@@ -1,0 +1,75 @@
+{
+  "lemma": "Satzglied",
+  "wortart": "Nomen",
+  "silben": "Satz-glied",
+  "begriffserklaerung": "Ein Satzglied ist ein Teil eines Satzes, den du beim Umstellen nur zusammen verschieben kannst.",
+  "beispielsatz": "Bei der Umstellprobe verschieben wir ein Satzglied nach vorn.",
+  "rechtschreibstrategie": "„Satz“ schreibst du mit „tz“ nach kurzem „a“. In „Glied“ hörst du langes „i“, du schreibst „ie“. Verlängere: die Glieder, dann hörst du das „d“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Merkwort mit ie",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "satz",
+    "glied"
+  ],
+  "bild_datei": "Satzglied.webp",
+  "audio_datei": "Satzglied.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "sentence part"
+    },
+    {
+      "language_code": "fr",
+      "translation": "constituant de la phrase"
+    },
+    {
+      "language_code": "tr",
+      "translation": "cümle öğesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عضو الجملة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Satz"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Glied"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Satzglied",
+    "plural": "die Satzglieder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Satzglied",
+        "genitiv": "des Satzglieds",
+        "dativ": "dem Satzglied",
+        "akkusativ": "das Satzglied"
+      },
+      "plural": {
+        "nominativ": "die Satzglieder",
+        "genitiv": "der Satzglieder",
+        "dativ": "den Satzgliedern",
+        "akkusativ": "die Satzglieder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Satzglit",
+    "Sazglied",
+    "Satzgliet",
+    "Satzglid"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "satzglied"
+}

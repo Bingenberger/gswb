@@ -1,0 +1,71 @@
+{
+  "lemma": "Spalte",
+  "wortart": "Nomen",
+  "silben": "Spal-te",
+  "begriffserklaerung": "Eine Spalte ist in einer Tabelle eine Reihe von Feldern, die von oben nach unten läuft.",
+  "beispielsatz": "In der ersten Spalte stehen die Namen der Kinder.",
+  "rechtschreibstrategie": "Sprich das Wort deutlich: Spal-te. Du hörst alle Buchstaben.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "spalte"
+  ],
+  "bild_datei": "Spalte.webp",
+  "audio_datei": "Spalte.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "column"
+    },
+    {
+      "language_code": "fr",
+      "translation": "colonne"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sütun"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عمود"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "spalten"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Spalt"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Spalte",
+    "plural": "die Spalten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Spalte",
+        "genitiv": "der Spalte",
+        "dativ": "der Spalte",
+        "akkusativ": "die Spalte"
+      },
+      "plural": {
+        "nominativ": "die Spalten",
+        "genitiv": "der Spalten",
+        "dativ": "den Spalten",
+        "akkusativ": "die Spalten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Spallte",
+    "Schpalte",
+    "Spalde",
+    "Spalthe"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "mathe-spalte"
+}

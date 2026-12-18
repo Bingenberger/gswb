@@ -1,0 +1,86 @@
+{
+  "lemma": "Speisesaal",
+  "wortart": "Nomen",
+  "silben": "Spei-se-saal",
+  "begriffserklaerung": "Der Speisesaal ist ein großer Raum, in dem viele Menschen gemeinsam essen.",
+  "beispielsatz": "Im Speisesaal des Ferienlagers gibt es lange Tische.",
+  "rechtschreibstrategie": "„Speisesaal“ besteht aus „Speise“ und „Saal“. In „Saal“ schreibst du aa, ein doppeltes a. Das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit doppeltem Vokal"
+  ],
+  "wortfamilie_basen": [
+    "speis",
+    "saal"
+  ],
+  "bild_datei": "Speisesaal.webp",
+  "audio_datei": "Speisesaal.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "dining hall"
+    },
+    {
+      "language_code": "fr",
+      "translation": "réfectoire"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yemekhane"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قاعة الطعام"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Speise"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "speisen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Saal"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Speiseraum"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Speiseraum"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Speisesaal",
+    "plural": "die Speisesäle",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Speisesaal",
+        "genitiv": "des Speisesaals",
+        "dativ": "dem Speisesaal",
+        "akkusativ": "den Speisesaal"
+      },
+      "plural": {
+        "nominativ": "die Speisesäle",
+        "genitiv": "der Speisesäle",
+        "dativ": "den Speisesälen",
+        "akkusativ": "die Speisesäle"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Speisesal",
+    "Spaisesaal",
+    "Speissaal",
+    "Schpeisesaal",
+    "Speisesahl"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "speisesaal"
+}

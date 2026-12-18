@@ -1,0 +1,77 @@
+{
+  "lemma": "Schrittfolge",
+  "wortart": "Nomen",
+  "silben": "Schritt-fol-ge",
+  "begriffserklaerung": "Eine Schrittfolge sagt dir, in welcher Reihenfolge du etwas machen sollst, zum Beispiel in einer Anleitung.",
+  "beispielsatz": "Die Schrittfolge in der Anleitung hilft mir beim Basteln.",
+  "rechtschreibstrategie": "„Schrittfolge“ besteht aus „Schritt“ und „Folge“. Nach dem kurzen „i“ in „Schritt“ schreibst du „tt“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "schreit",
+    "folg"
+  ],
+  "bild_datei": "Schrittfolge.webp",
+  "audio_datei": "Schrittfolge.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "sequence of steps"
+    },
+    {
+      "language_code": "fr",
+      "translation": "suite d'étapes"
+    },
+    {
+      "language_code": "tr",
+      "translation": "adım sırası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "تسلسل الخطوات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schritt"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "folgen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Reihenfolge"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Schrittfolge",
+    "plural": "die Schrittfolgen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Schrittfolge",
+        "genitiv": "der Schrittfolge",
+        "dativ": "der Schrittfolge",
+        "akkusativ": "die Schrittfolge"
+      },
+      "plural": {
+        "nominativ": "die Schrittfolgen",
+        "genitiv": "der Schrittfolgen",
+        "dativ": "den Schrittfolgen",
+        "akkusativ": "die Schrittfolgen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schritfolge",
+    "Schrittvolge",
+    "Shrittfolge",
+    "Schrittfolke"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "schrittfolge-anleitung"
+}

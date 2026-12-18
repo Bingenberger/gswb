@@ -1,0 +1,73 @@
+{
+  "lemma": "Spannweite",
+  "wortart": "Nomen",
+  "silben": "Spann-wei-te",
+  "begriffserklaerung": "Die Spannweite ist der Unterschied zwischen dem größten und dem kleinsten Wert einer Reihe von Zahlen.",
+  "beispielsatz": "Der kleinste Wert ist 3, der größte ist 9, also ist die Spannweite 6.",
+  "rechtschreibstrategie": "Nach dem kurzen a in „Spann“ steht ein Kürzezeichen: zwei n. Das Wort besteht aus „spann“ und „Weite“.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "spann",
+    "weit"
+  ],
+  "bild_datei": "Spannweite.webp",
+  "audio_datei": "Spannweite.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "range"
+    },
+    {
+      "language_code": "fr",
+      "translation": "étendue"
+    },
+    {
+      "language_code": "tr",
+      "translation": "değişim aralığı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "المدى"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "spannen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "weit"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Spannweite",
+    "plural": "die Spannweiten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Spannweite",
+        "genitiv": "der Spannweite",
+        "dativ": "der Spannweite",
+        "akkusativ": "die Spannweite"
+      },
+      "plural": {
+        "nominativ": "die Spannweiten",
+        "genitiv": "der Spannweiten",
+        "dativ": "den Spannweiten",
+        "akkusativ": "die Spannweiten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Spanweite",
+    "Spannwaite",
+    "Schpannweite",
+    "Spannweide"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "mathe-spannweite"
+}

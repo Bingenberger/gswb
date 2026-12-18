@@ -1,0 +1,71 @@
+{
+  "lemma": "Schnur",
+  "wortart": "Nomen",
+  "silben": "Schnur",
+  "begriffserklaerung": "Eine Schnur ist ein dünner, fester Faden, mit dem man etwas zusammenbindet.",
+  "beispielsatz": "Ich binde das Paket mit einer Schnur zu.",
+  "rechtschreibstrategie": "Sprich „Schnur“ deutlich mit langem u. Das Wort beginnt mit „schn“. Im Plural „Schnüre“ hörst du das ü.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "schnur"
+  ],
+  "bild_datei": "Schnur.webp",
+  "audio_datei": "Schnur.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "string"
+    },
+    {
+      "language_code": "fr",
+      "translation": "ficelle"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ip"
+    },
+    {
+      "language_code": "ar",
+      "translation": "خيط"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schnüren"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Faden"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Schnur",
+    "plural": "die Schnüre",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Schnur",
+        "genitiv": "der Schnur",
+        "dativ": "der Schnur",
+        "akkusativ": "die Schnur"
+      },
+      "plural": {
+        "nominativ": "die Schnüre",
+        "genitiv": "der Schnüre",
+        "dativ": "den Schnüren",
+        "akkusativ": "die Schnüre"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schnuhr",
+    "Schnuer",
+    "Schnor",
+    "Snur"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "schnur"
+}

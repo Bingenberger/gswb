@@ -1,0 +1,78 @@
+{
+  "lemma": "Satzlänge",
+  "wortart": "Nomen",
+  "silben": "Satz-län-ge",
+  "begriffserklaerung": "Die Satzlänge sagt, wie lang ein Satz ist, also aus wie vielen Wörtern er besteht.",
+  "beispielsatz": "Schreibe kurze Sätze, dann ist die Satzlänge nicht zu groß.",
+  "rechtschreibstrategie": "Leite ab: „Länge“ kommt von „lang“, darum schreibst du „ä“. „Satz“ hat „tz“ nach kurzem „a“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Ableitungswort"
+  ],
+  "wortfamilie_basen": [
+    "satz",
+    "lang"
+  ],
+  "bild_datei": "Satzlänge.webp",
+  "audio_datei": "Satzlänge.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "sentence length"
+    },
+    {
+      "language_code": "fr",
+      "translation": "longueur de phrase"
+    },
+    {
+      "language_code": "tr",
+      "translation": "cümle uzunluğu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طول الجملة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Satz"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "lang"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Länge"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Satzlänge",
+    "plural": "die Satzlängen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Satzlänge",
+        "genitiv": "der Satzlänge",
+        "dativ": "der Satzlänge",
+        "akkusativ": "die Satzlänge"
+      },
+      "plural": {
+        "nominativ": "die Satzlängen",
+        "genitiv": "der Satzlängen",
+        "dativ": "den Satzlängen",
+        "akkusativ": "die Satzlängen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Satzlenge",
+    "Sazlänge",
+    "Satzlähnge",
+    "Satzlenke"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "satzlaenge"
+}

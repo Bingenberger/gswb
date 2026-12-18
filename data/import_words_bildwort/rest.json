@@ -1,0 +1,71 @@
+{
+  "lemma": "Rest",
+  "wortart": "Nomen",
+  "silben": "Rest",
+  "begriffserklaerung": "Der Rest ist die Zahl, die übrig bleibt, wenn eine Teilungsaufgabe nicht genau aufgeht.",
+  "beispielsatz": "Sieben geteilt durch zwei ist drei Rest eins.",
+  "rechtschreibstrategie": "Sprich genau: R-e-s-t. Am Ende hörst du st.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "rest"
+  ],
+  "bild_datei": "Rest.webp",
+  "audio_datei": "Rest.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "remainder"
+    },
+    {
+      "language_code": "fr",
+      "translation": "reste"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kalan"
+    },
+    {
+      "language_code": "ar",
+      "translation": "باقي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Restholz"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Restmüll"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Rest",
+    "plural": "die Reste",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Rest",
+        "genitiv": "des Rests",
+        "dativ": "dem Rest",
+        "akkusativ": "den Rest"
+      },
+      "plural": {
+        "nominativ": "die Reste",
+        "genitiv": "der Reste",
+        "dativ": "den Resten",
+        "akkusativ": "die Reste"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Räst",
+    "Resst",
+    "Rets",
+    "Reist"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "rest-mathe"
+}

@@ -1,0 +1,78 @@
+{
+  "lemma": "Schutzschild",
+  "wortart": "Nomen",
+  "silben": "Schutz-schild",
+  "begriffserklaerung": "Ein Schutzschild ist ein Schild, hinter dem man sich vor Schlägen oder Pfeilen schützt.",
+  "beispielsatz": "Der Ritter hält sein Schutzschild vor sich.",
+  "rechtschreibstrategie": "In „Schutz“ schreibst du tz nach kurzem „u“. Verlängere „Schild“ zu „Schilde“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "schutz",
+    "schild"
+  ],
+  "bild_datei": "Schutzschild.webp",
+  "audio_datei": "Schutzschild.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "shield"
+    },
+    {
+      "language_code": "fr",
+      "translation": "bouclier"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kalkan"
+    },
+    {
+      "language_code": "ar",
+      "translation": "درع"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schützen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schutz"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schild"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schutzschild",
+    "plural": "die Schutzschilde",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schutzschild",
+        "genitiv": "des Schutzschilds",
+        "dativ": "dem Schutzschild",
+        "akkusativ": "den Schutzschild"
+      },
+      "plural": {
+        "nominativ": "die Schutzschilde",
+        "genitiv": "der Schutzschilde",
+        "dativ": "den Schutzschilden",
+        "akkusativ": "die Schutzschilde"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schuzschild",
+    "Schutzschilt",
+    "Schutsschild",
+    "Schutzchild"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "schutzschild"
+}

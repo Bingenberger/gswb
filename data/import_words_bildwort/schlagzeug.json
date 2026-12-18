@@ -1,0 +1,77 @@
+{
+  "lemma": "Schlagzeug",
+  "wortart": "Nomen",
+  "silben": "Schlag-zeug",
+  "begriffserklaerung": "Das Schlagzeug ist ein Musikinstrument aus mehreren Trommeln und Becken, auf die man mit Stöcken schlägt.",
+  "beispielsatz": "Unser Lehrer spielt in der Band Schlagzeug.",
+  "rechtschreibstrategie": "„Schlagzeug“ besteht aus „Schlag“ und „Zeug“. Verlängere „Schlag“ zu „Schläge“ und „Schlagzeug“ zu „Schlagzeuge“, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "schlag",
+    "zeug"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "drums"
+    },
+    {
+      "language_code": "fr",
+      "translation": "batterie"
+    },
+    {
+      "language_code": "tr",
+      "translation": "davul seti"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طقم طبول"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schlagen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schlag"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schlagzeuger"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Schlagzeug",
+    "plural": "die Schlagzeuge",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Schlagzeug",
+        "genitiv": "des Schlagzeugs",
+        "dativ": "dem Schlagzeug",
+        "akkusativ": "das Schlagzeug"
+      },
+      "plural": {
+        "nominativ": "die Schlagzeuge",
+        "genitiv": "der Schlagzeuge",
+        "dativ": "den Schlagzeugen",
+        "akkusativ": "die Schlagzeuge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schlagzeuk",
+    "Schlakzeug",
+    "Schlagzoig",
+    "Schlagzeig"
+  ],
+  "klassenstufe": "3/4",
+  "bild_datei": "Schlagzeug.webp",
+  "audio_datei": "Schlagzeug.mp3",
+  "bildwort_id": "schlagzeug"
+}

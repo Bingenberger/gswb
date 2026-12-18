@@ -1,0 +1,78 @@
+{
+  "lemma": "Schulzahnarzt",
+  "wortart": "Nomen",
+  "silben": "Schul-zahn-arzt",
+  "begriffserklaerung": "Der Schulzahnarzt kommt in die Schule und schaut, ob deine Zähne gesund sind.",
+  "beispielsatz": "Der Schulzahnarzt untersucht unsere Zähne.",
+  "rechtschreibstrategie": "„Schulzahnarzt“ besteht aus „Schule“, „Zahn“ und „Arzt“. Das „h“ in „Zahn“ steht vor „n“ und bleibt stumm.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "schule",
+    "zahn",
+    "arzt"
+  ],
+  "bild_datei": "Schulzahnarzt.webp",
+  "audio_datei": "Schulzahnarzt.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "school dentist"
+    },
+    {
+      "language_code": "fr",
+      "translation": "dentiste scolaire"
+    },
+    {
+      "language_code": "tr",
+      "translation": "okul diş hekimi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طبيب أسنان المدرسة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schule"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zahn"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Arzt"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schulzahnarzt",
+    "plural": "die Schulzahnärzte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schulzahnarzt",
+        "genitiv": "des Schulzahnarztes",
+        "dativ": "dem Schulzahnarzt",
+        "akkusativ": "den Schulzahnarzt"
+      },
+      "plural": {
+        "nominativ": "die Schulzahnärzte",
+        "genitiv": "der Schulzahnärzte",
+        "dativ": "den Schulzahnärzten",
+        "akkusativ": "die Schulzahnärzte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schulzanarzt",
+    "Schulzahnarst",
+    "Schulzahnartz",
+    "Schulzaanarzt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "schulzahnarzt-besuch"
+}

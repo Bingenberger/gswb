@@ -1,0 +1,79 @@
+{
+  "lemma": "Spielfeld",
+  "wortart": "Nomen",
+  "silben": "Spiel-feld",
+  "begriffserklaerung": "Das Spielfeld ist bei einem Brettspiel die Fläche mit den Feldern, auf denen du deine Figur weiterziehst.",
+  "beispielsatz": "Meine Figur steht schon fast am Ende des Spielfelds.",
+  "rechtschreibstrategie": "In „Spiel“ schreibst du ie. Verlängere „Feld“ zu „Felder“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "spiel",
+    "feld"
+  ],
+  "bild_datei": "Spielfeld.webp",
+  "audio_datei": "Spielfeld.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "game board"
+    },
+    {
+      "language_code": "fr",
+      "translation": "plateau de jeu"
+    },
+    {
+      "language_code": "tr",
+      "translation": "oyun tahtası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "لوحة اللعب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "spielen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Spiel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Feld"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Spielfeld",
+    "plural": "die Spielfelder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Spielfeld",
+        "genitiv": "des Spielfelds",
+        "dativ": "dem Spielfeld",
+        "akkusativ": "das Spielfeld"
+      },
+      "plural": {
+        "nominativ": "die Spielfelder",
+        "genitiv": "der Spielfelder",
+        "dativ": "den Spielfeldern",
+        "akkusativ": "die Spielfelder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Spilfeld",
+    "Spielfelt",
+    "Schpielfeld",
+    "Spielfeeld",
+    "Spielfäld"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "spielfeld-brettspiel"
+}

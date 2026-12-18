@@ -1,0 +1,82 @@
+{
+  "lemma": "Spielstein",
+  "wortart": "Nomen",
+  "silben": "Spiel-stein",
+  "begriffserklaerung": "Ein Spielstein ist ein kleines Stück bei einem Brettspiel. Man bewegt ihn von Feld zu Feld.",
+  "beispielsatz": "Ich würfle eine Sechs und ziehe meinen Spielstein weiter.",
+  "rechtschreibstrategie": "In „Spiel“ schreibst du ie. In „Stein“ hörst du ei und schreibst auch ei.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "spiel",
+    "stein"
+  ],
+  "bild_datei": "Spielstein.webp",
+  "audio_datei": "Spielstein.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "game piece"
+    },
+    {
+      "language_code": "fr",
+      "translation": "pion"
+    },
+    {
+      "language_code": "tr",
+      "translation": "oyun taşı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حجر اللعب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "spielen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Spiel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stein"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Spielfigur"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Spielstein",
+    "plural": "die Spielsteine",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Spielstein",
+        "genitiv": "des Spielsteins",
+        "dativ": "dem Spielstein",
+        "akkusativ": "den Spielstein"
+      },
+      "plural": {
+        "nominativ": "die Spielsteine",
+        "genitiv": "der Spielsteine",
+        "dativ": "den Spielsteinen",
+        "akkusativ": "die Spielsteine"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Spielstain",
+    "Spilstein",
+    "Schpielstein",
+    "Spielschtein",
+    "Spielsteen"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "spielstein"
+}

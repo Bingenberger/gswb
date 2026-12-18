@@ -1,0 +1,78 @@
+{
+  "lemma": "Schneehöhe",
+  "wortart": "Nomen",
+  "silben": "Schnee-hö-he",
+  "begriffserklaerung": "Die Schneehöhe sagt, wie hoch der Schnee auf dem Boden liegt.",
+  "beispielsatz": "Die Schneehöhe beträgt heute dreißig Zentimeter.",
+  "rechtschreibstrategie": "Leite ab: „Höhe“ kommt von „hoch“. „Schnee“ schreibst du mit „ee“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Ableitungswort",
+    "Merkwort mit doppeltem Vokal"
+  ],
+  "wortfamilie_basen": [
+    "schnee",
+    "hoch"
+  ],
+  "bild_datei": "Schneehöhe.webp",
+  "audio_datei": "Schneehöhe.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "snow depth"
+    },
+    {
+      "language_code": "fr",
+      "translation": "hauteur de neige"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kar kalınlığı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "ارتفاع الثلج"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schnee"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "hoch"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Höhe"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Schneehöhe",
+    "plural": "die Schneehöhen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Schneehöhe",
+        "genitiv": "der Schneehöhe",
+        "dativ": "der Schneehöhe",
+        "akkusativ": "die Schneehöhe"
+      },
+      "plural": {
+        "nominativ": "die Schneehöhen",
+        "genitiv": "der Schneehöhen",
+        "dativ": "den Schneehöhen",
+        "akkusativ": "die Schneehöhen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schneehöe",
+    "Schneeheohe",
+    "Schneehehe",
+    "Shneehöhe"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "schneehoehe"
+}

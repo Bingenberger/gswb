@@ -1,0 +1,77 @@
+{
+  "lemma": "Speiseplan",
+  "wortart": "Nomen",
+  "silben": "Spei-se-plan",
+  "begriffserklaerung": "Der Speiseplan zeigt, was es an welchem Tag zu essen gibt, zum Beispiel in der Schule oder in der Kita.",
+  "beispielsatz": "Am Montag steht Nudelauflauf auf dem Speiseplan.",
+  "rechtschreibstrategie": "„Speiseplan“ besteht aus „Speise“ und „Plan“. Du hörst „ei“ und schreibst „ei“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "speis",
+    "plan"
+  ],
+  "bild_datei": "Speiseplan.webp",
+  "audio_datei": "Speiseplan.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "meal plan"
+    },
+    {
+      "language_code": "fr",
+      "translation": "menu de la semaine"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yemek listesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جدول الوجبات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Speise"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "speisen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Plan"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Speiseplan",
+    "plural": "die Speisepläne",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Speiseplan",
+        "genitiv": "des Speiseplans",
+        "dativ": "dem Speiseplan",
+        "akkusativ": "den Speiseplan"
+      },
+      "plural": {
+        "nominativ": "die Speisepläne",
+        "genitiv": "der Speisepläne",
+        "dativ": "den Speiseplänen",
+        "akkusativ": "die Speisepläne"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Speiseplahn",
+    "Spaiseplan",
+    "Speisplan",
+    "Schpeiseplan",
+    "Speiseblan"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "speiseplan"
+}

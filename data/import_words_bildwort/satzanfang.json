@@ -1,0 +1,77 @@
+{
+  "lemma": "Satzanfang",
+  "wortart": "Nomen",
+  "silben": "Satz-an-fang",
+  "begriffserklaerung": "Der Satzanfang ist das erste Wort in einem Satz. Es wird immer großgeschrieben.",
+  "beispielsatz": "Am Satzanfang schreibst du immer einen großen Buchstaben.",
+  "rechtschreibstrategie": "„Satz“ schreibst du mit „tz“ nach dem kurzen „a“. „Anfang“ gehört zu „anfangen“. Beide Teile fügst du zusammen.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "satz",
+    "fang"
+  ],
+  "bild_datei": "Satzanfang.webp",
+  "audio_datei": "Satzanfang.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "beginning of a sentence"
+    },
+    {
+      "language_code": "fr",
+      "translation": "début de phrase"
+    },
+    {
+      "language_code": "tr",
+      "translation": "cümle başı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "بداية الجملة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Satz"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "anfangen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Anfang"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Satzanfang",
+    "plural": "die Satzanfänge",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Satzanfang",
+        "genitiv": "des Satzanfangs",
+        "dativ": "dem Satzanfang",
+        "akkusativ": "den Satzanfang"
+      },
+      "plural": {
+        "nominativ": "die Satzanfänge",
+        "genitiv": "der Satzanfänge",
+        "dativ": "den Satzanfängen",
+        "akkusativ": "die Satzanfänge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Sazanfang",
+    "Satzanfank",
+    "Satzamfang",
+    "Satsanfang"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "satzanfang"
+}

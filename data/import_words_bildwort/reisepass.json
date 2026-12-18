@@ -1,0 +1,73 @@
+{
+  "lemma": "Reisepass",
+  "wortart": "Nomen",
+  "silben": "Rei-se-pass",
+  "begriffserklaerung": "Ein Reisepass ist ein Ausweis, den du brauchst, wenn du in ein anderes Land reist.",
+  "beispielsatz": "Vor dem Urlaub schaut Mama nach, ob ihr Reisepass noch gültig ist.",
+  "rechtschreibstrategie": "„Reisepass“ besteht aus „Reise“ und „Pass“. Nach dem kurzen a in „Pass“ schreibst du ss.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "reise",
+    "pass"
+  ],
+  "bild_datei": "Reisepass.webp",
+  "audio_datei": "Reisepass.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "passport"
+    },
+    {
+      "language_code": "fr",
+      "translation": "passeport"
+    },
+    {
+      "language_code": "tr",
+      "translation": "pasaport"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جواز سفر"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Reise"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "reisen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Reisepass",
+    "plural": "die Reisepässe",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Reisepass",
+        "genitiv": "des Reisepasses",
+        "dativ": "dem Reisepass",
+        "akkusativ": "den Reisepass"
+      },
+      "plural": {
+        "nominativ": "die Reisepässe",
+        "genitiv": "der Reisepässe",
+        "dativ": "den Reisepässen",
+        "akkusativ": "die Reisepässe"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Reisepas",
+    "Raisepass",
+    "Reisepasss",
+    "Reisebass"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "reisepass"
+}

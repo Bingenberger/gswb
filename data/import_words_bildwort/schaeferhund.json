@@ -1,0 +1,74 @@
+{
+  "lemma": "Schäferhund",
+  "wortart": "Nomen",
+  "silben": "Schä-fer-hund",
+  "begriffserklaerung": "Ein Schäferhund ist ein großer, kluger Hund, der oft als Wachhund oder Polizeihund arbeitet.",
+  "beispielsatz": "Der Schäferhund passt gut auf den Hof auf.",
+  "rechtschreibstrategie": "Leite ab: „Schäfer“ kommt von „Schaf“, deshalb „ä“. Verlängere „Hund“ zu „Hunde“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Ableitungswort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "schaf",
+    "hund"
+  ],
+  "bild_datei": "Schäferhund.webp",
+  "audio_datei": "Schäferhund.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "German shepherd"
+    },
+    {
+      "language_code": "fr",
+      "translation": "berger allemand"
+    },
+    {
+      "language_code": "tr",
+      "translation": "Alman çoban köpeği"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كلب راعي ألماني"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schaf"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Hund"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schäferhund",
+    "plural": "die Schäferhunde",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schäferhund",
+        "genitiv": "des Schäferhunds",
+        "dativ": "dem Schäferhund",
+        "akkusativ": "den Schäferhund"
+      },
+      "plural": {
+        "nominativ": "die Schäferhunde",
+        "genitiv": "der Schäferhunde",
+        "dativ": "den Schäferhunden",
+        "akkusativ": "die Schäferhunde"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Scheferhund",
+    "Schäferhunt",
+    "Schäfahund",
+    "Schäferund"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "schaeferhund"
+}

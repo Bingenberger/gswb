@@ -1,0 +1,72 @@
+{
+  "lemma": "Schlossturm",
+  "wortart": "Nomen",
+  "silben": "Schloss-turm",
+  "begriffserklaerung": "Der Schlossturm ist ein hoher Turm an einem Schloss.",
+  "beispielsatz": "Die Prinzessin schaut aus dem Fenster im Schlossturm.",
+  "rechtschreibstrategie": "„Schlossturm“ besteht aus „Schloss“ und „Turm“. Nach dem kurzen o in „Schloss“ schreibst du „ss“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "schließ",
+    "turm"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "castle tower"
+    },
+    {
+      "language_code": "fr",
+      "translation": "tour du château"
+    },
+    {
+      "language_code": "tr",
+      "translation": "şato kulesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "برج القلعة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schloss"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Turm"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schlossturm",
+    "plural": "die Schlosstürme",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schlossturm",
+        "genitiv": "des Schlossturms",
+        "dativ": "dem Schlossturm",
+        "akkusativ": "den Schlossturm"
+      },
+      "plural": {
+        "nominativ": "die Schlosstürme",
+        "genitiv": "der Schlosstürme",
+        "dativ": "den Schlosstürmen",
+        "akkusativ": "die Schlosstürme"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schlosturm",
+    "Schlossdurm",
+    "Schlosstuhm"
+  ],
+  "klassenstufe": "3/4",
+  "bild_datei": "Schlossturm.webp",
+  "audio_datei": "Schlossturm.mp3",
+  "bildwort_id": "schlossturm"
+}

@@ -1,0 +1,73 @@
+{
+  "lemma": "Schienenbus",
+  "wortart": "Nomen",
+  "silben": "Schie-nen-bus",
+  "begriffserklaerung": "Ein Schienenbus ist ein kleiner Zug, der wie ein Bus aussieht und auf Schienen fährt.",
+  "beispielsatz": "Der Schienenbus fährt von Dorf zu Dorf.",
+  "rechtschreibstrategie": "„Schienenbus“ besteht aus „Schiene“ und „Bus“. In „Schie“ schreibst du ie.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "schiene",
+    "bus"
+  ],
+  "bild_datei": "Schienenbus.webp",
+  "audio_datei": "Schienenbus.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "railbus"
+    },
+    {
+      "language_code": "fr",
+      "translation": "autorail"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ray otobüsü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حافلة سكة حديدية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schiene"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bus"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schienenbus",
+    "plural": "die Schienenbusse",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schienenbus",
+        "genitiv": "des Schienenbusses",
+        "dativ": "dem Schienenbus",
+        "akkusativ": "den Schienenbus"
+      },
+      "plural": {
+        "nominativ": "die Schienenbusse",
+        "genitiv": "der Schienenbusse",
+        "dativ": "den Schienenbussen",
+        "akkusativ": "die Schienenbusse"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schinenbus",
+    "Schienenbuz",
+    "Schienembus",
+    "Schienenpus"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "schienenbus"
+}

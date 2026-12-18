@@ -1,0 +1,71 @@
+{
+  "lemma": "Schulfach",
+  "wortart": "Nomen",
+  "silben": "Schul-fach",
+  "begriffserklaerung": "Ein Schulfach ist ein Bereich, den ihr in der Schule lernt, zum Beispiel Mathe oder Deutsch.",
+  "beispielsatz": "Mein liebstes Schulfach ist Sport.",
+  "rechtschreibstrategie": "„Schulfach“ besteht aus „Schule“ und „Fach“. Am Ende von „Fach“ schreibst du ch.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "schule",
+    "fach"
+  ],
+  "bild_datei": "Schulfach.webp",
+  "audio_datei": "Schulfach.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "school subject"
+    },
+    {
+      "language_code": "fr",
+      "translation": "matière scolaire"
+    },
+    {
+      "language_code": "tr",
+      "translation": "okul dersi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مادة دراسية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schule"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fach"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Schulfach",
+    "plural": "die Schulfächer",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Schulfach",
+        "genitiv": "des Schulfachs",
+        "dativ": "dem Schulfach",
+        "akkusativ": "das Schulfach"
+      },
+      "plural": {
+        "nominativ": "die Schulfächer",
+        "genitiv": "der Schulfächer",
+        "dativ": "den Schulfächern",
+        "akkusativ": "die Schulfächer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schulfag",
+    "Schulvach",
+    "Schuhlfach"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "schulfach"
+}

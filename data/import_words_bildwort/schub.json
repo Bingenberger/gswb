@@ -1,0 +1,71 @@
+{
+  "lemma": "Schub",
+  "wortart": "Nomen",
+  "silben": "Schub",
+  "begriffserklaerung": "Ein Schub ist ein kräftiger Stoß, der etwas in Bewegung bringt.",
+  "beispielsatz": "Mit einem kräftigen Schub bewegt Tim den schweren Karton.",
+  "rechtschreibstrategie": "Verlängere „Schub“ zu „Schübe“, dann hörst du das „b“ am Ende.",
+  "rechtschreibkategorien": [
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "schieb"
+  ],
+  "bild_datei": "Schub.webp",
+  "audio_datei": "Schub.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "push"
+    },
+    {
+      "language_code": "fr",
+      "translation": "poussée"
+    },
+    {
+      "language_code": "tr",
+      "translation": "itme"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دفعة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schieben"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Stoß"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schub",
+    "plural": "die Schübe",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schub",
+        "genitiv": "des Schubs",
+        "dativ": "dem Schub",
+        "akkusativ": "den Schub"
+      },
+      "plural": {
+        "nominativ": "die Schübe",
+        "genitiv": "der Schübe",
+        "dativ": "den Schüben",
+        "akkusativ": "die Schübe"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schup",
+    "Schuub",
+    "Shub",
+    "Schupp"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "schub-bewegung"
+}

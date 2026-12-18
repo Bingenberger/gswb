@@ -1,0 +1,74 @@
+{
+  "lemma": "Schneeball",
+  "wortart": "Nomen",
+  "silben": "Schnee-ball",
+  "begriffserklaerung": "Ein Schneeball ist eine Kugel aus festem Schnee, die man werfen kann.",
+  "beispielsatz": "Ich werfe einen Schneeball auf den Baum.",
+  "rechtschreibstrategie": "„Schneeball“ besteht aus „Schnee“ und „Ball“. „Schnee“ schreibst du mit „ee“, „Ball“ mit „ll“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit doppeltem Vokal",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "schnee",
+    "ball"
+  ],
+  "bild_datei": "Schneeball.webp",
+  "audio_datei": "Schneeball.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "snowball"
+    },
+    {
+      "language_code": "fr",
+      "translation": "boule de neige"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kartopu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كرة ثلج"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schnee"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ball"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schneeball",
+    "plural": "die Schneebälle",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schneeball",
+        "genitiv": "des Schneeballs",
+        "dativ": "dem Schneeball",
+        "akkusativ": "den Schneeball"
+      },
+      "plural": {
+        "nominativ": "die Schneebälle",
+        "genitiv": "der Schneebälle",
+        "dativ": "den Schneebällen",
+        "akkusativ": "die Schneebälle"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schneball",
+    "Schneebal",
+    "Shneeball",
+    "Schneballl"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "schneeball"
+}

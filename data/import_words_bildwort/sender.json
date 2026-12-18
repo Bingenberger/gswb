@@ -1,0 +1,70 @@
+{
+  "lemma": "Sender",
+  "wortart": "Nomen",
+  "silben": "Sen-der",
+  "begriffserklaerung": "Ein Sender ist ein Fernsehkanal, der Sendungen zeigt. Man schaltet ihn mit der Fernbedienung ein.",
+  "beispielsatz": "Welchen Sender möchtest du sehen?",
+  "rechtschreibstrategie": "„Sender“ kommt von „senden“. Du hörst und schreibst „d“, am Ende steht die Nachsilbe „er“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "send"
+  ],
+  "bild_datei": "Sender.webp",
+  "audio_datei": "Sender.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "channel"
+    },
+    {
+      "language_code": "fr",
+      "translation": "chaîne"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kanal"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قناة تلفزيونية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "senden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sendung"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Sender",
+    "plural": "die Sender",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Sender",
+        "genitiv": "des Senders",
+        "dativ": "dem Sender",
+        "akkusativ": "den Sender"
+      },
+      "plural": {
+        "nominativ": "die Sender",
+        "genitiv": "der Sender",
+        "dativ": "den Sendern",
+        "akkusativ": "die Sender"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zender",
+    "Sänder",
+    "Sendar"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "tv-sender"
+}

@@ -1,0 +1,71 @@
+{
+  "lemma": "Seitenleiste",
+  "wortart": "Nomen",
+  "silben": "Sei-ten-leis-te",
+  "begriffserklaerung": "Die Seitenleiste ist ein Streifen am Rand eines Bildschirms oder einer App. Dort findest du Knöpfe und Menüs.",
+  "beispielsatz": "In der Seitenleiste kannst du auf „Hilfe“ klicken.",
+  "rechtschreibstrategie": "„Seitenleiste“ besteht aus „Seite“ und „Leiste“. Schreibe beide Bausteine ganz aus.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "seite",
+    "leiste"
+  ],
+  "bild_datei": "Seitenleiste.webp",
+  "audio_datei": "Seitenleiste.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "sidebar"
+    },
+    {
+      "language_code": "fr",
+      "translation": "barre latérale"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kenar çubuğu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "شريط جانبي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Seite"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Leiste"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Seitenleiste",
+    "plural": "die Seitenleisten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Seitenleiste",
+        "genitiv": "der Seitenleiste",
+        "dativ": "der Seitenleiste",
+        "akkusativ": "die Seitenleiste"
+      },
+      "plural": {
+        "nominativ": "die Seitenleisten",
+        "genitiv": "der Seitenleisten",
+        "dativ": "den Seitenleisten",
+        "akkusativ": "die Seitenleisten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Seitenleißte",
+    "Zeitenleiste",
+    "Seitenlaiste"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "app-seitenleiste"
+}

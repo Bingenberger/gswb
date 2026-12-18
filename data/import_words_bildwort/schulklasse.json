@@ -1,0 +1,72 @@
+{
+  "lemma": "Schulklasse",
+  "wortart": "Nomen",
+  "silben": "Schul-klas-se",
+  "begriffserklaerung": "Eine Schulklasse ist eine Gruppe von Kindern, die zusammen unterrichtet wird.",
+  "beispielsatz": "Unsere Schulklasse macht morgen einen Ausflug.",
+  "rechtschreibstrategie": "In „Klasse“ spricht man das „a“ kurz, darum schreibst du ss. „Schulklasse“ besteht aus „Schule“ und „Klasse“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "schule",
+    "klasse"
+  ],
+  "bild_datei": "Schulklasse.webp",
+  "audio_datei": "Schulklasse.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "school class"
+    },
+    {
+      "language_code": "fr",
+      "translation": "classe"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sınıf"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صف مدرسي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schule"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Klasse"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Schulklasse",
+    "plural": "die Schulklassen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Schulklasse",
+        "genitiv": "der Schulklasse",
+        "dativ": "der Schulklasse",
+        "akkusativ": "die Schulklasse"
+      },
+      "plural": {
+        "nominativ": "die Schulklassen",
+        "genitiv": "der Schulklassen",
+        "dativ": "den Schulklassen",
+        "akkusativ": "die Schulklassen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schulklase",
+    "Schulklasße",
+    "Schulkklasse"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "schulklasse"
+}

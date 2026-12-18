@@ -1,0 +1,76 @@
+{
+  "lemma": "Seitenlänge",
+  "wortart": "Nomen",
+  "silben": "Sei-ten-län-ge",
+  "begriffserklaerung": "Die Seitenlänge ist die Länge einer Seite, zum Beispiel bei einem Quadrat. Man misst sie mit dem Lineal.",
+  "beispielsatz": "Die Seitenlänge des Quadrats beträgt fünf Zentimeter.",
+  "rechtschreibstrategie": "Leite ab: „Länge“ kommt von „lang“, darum schreibst du ä. „Seitenlänge“ besteht aus „Seite“ und „Länge“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Ableitungswort"
+  ],
+  "wortfamilie_basen": [
+    "seite",
+    "lang"
+  ],
+  "bild_datei": "Seitenlänge.webp",
+  "audio_datei": "Seitenlänge.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "side length"
+    },
+    {
+      "language_code": "fr",
+      "translation": "longueur du côté"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kenar uzunluğu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طول الضلع"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Seite"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "lang"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Länge"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Seitenlänge",
+    "plural": "die Seitenlängen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Seitenlänge",
+        "genitiv": "der Seitenlänge",
+        "dativ": "der Seitenlänge",
+        "akkusativ": "die Seitenlänge"
+      },
+      "plural": {
+        "nominativ": "die Seitenlängen",
+        "genitiv": "der Seitenlängen",
+        "dativ": "den Seitenlängen",
+        "akkusativ": "die Seitenlängen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Seitenlenge",
+    "Zeitenlänge",
+    "Seitenlänke"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "seitenlaenge"
+}

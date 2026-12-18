@@ -1,0 +1,71 @@
+{
+  "lemma": "Schulplan",
+  "wortart": "Nomen",
+  "silben": "Schul-plan",
+  "begriffserklaerung": "Der Schulplan zeigt, welche Fächer und Zeiten es in der Schule gibt.",
+  "beispielsatz": "Ich schaue auf den Schulplan, welche Stunde jetzt kommt.",
+  "rechtschreibstrategie": "„Schulplan“ besteht aus „Schule“ und „Plan“. Das „a“ in „Plan“ ist lang, es hat kein h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "schule",
+    "plan"
+  ],
+  "bild_datei": "Schulplan.webp",
+  "audio_datei": "Schulplan.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "school schedule"
+    },
+    {
+      "language_code": "fr",
+      "translation": "emploi du temps de l'école"
+    },
+    {
+      "language_code": "tr",
+      "translation": "okul programı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جدول المدرسة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schule"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Plan"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schulplan",
+    "plural": "die Schulpläne",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schulplan",
+        "genitiv": "des Schulplans",
+        "dativ": "dem Schulplan",
+        "akkusativ": "den Schulplan"
+      },
+      "plural": {
+        "nominativ": "die Schulpläne",
+        "genitiv": "der Schulpläne",
+        "dativ": "den Schulplänen",
+        "akkusativ": "die Schulpläne"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schulplahn",
+    "Schulblan",
+    "Schulplann"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "schulplan"
+}

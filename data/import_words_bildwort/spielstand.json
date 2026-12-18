@@ -1,0 +1,79 @@
+{
+  "lemma": "Spielstand",
+  "wortart": "Nomen",
+  "silben": "Spiel-stand",
+  "begriffserklaerung": "Der Spielstand zeigt, wie viele Tore oder Punkte jede Mannschaft gerade hat.",
+  "beispielsatz": "Der Spielstand lautet drei zu zwei.",
+  "rechtschreibstrategie": "In „Spiel“ schreibst du ie. Verlängere „Stand“ zu „Stände“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "spiel",
+    "steh"
+  ],
+  "bild_datei": "Spielstand.webp",
+  "audio_datei": "Spielstand.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "score"
+    },
+    {
+      "language_code": "fr",
+      "translation": "score"
+    },
+    {
+      "language_code": "tr",
+      "translation": "skor"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نتيجة المباراة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "spielen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Spiel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "stehen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Spielstand",
+    "plural": "die Spielstände",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Spielstand",
+        "genitiv": "des Spielstands",
+        "dativ": "dem Spielstand",
+        "akkusativ": "den Spielstand"
+      },
+      "plural": {
+        "nominativ": "die Spielstände",
+        "genitiv": "der Spielstände",
+        "dativ": "den Spielständen",
+        "akkusativ": "die Spielstände"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Spielstant",
+    "Spilstand",
+    "Schpielstand",
+    "Spielschtand",
+    "Spielstandt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "spielstand"
+}

@@ -1,0 +1,71 @@
+{
+  "lemma": "Rente",
+  "wortart": "Nomen",
+  "silben": "Ren-te",
+  "begriffserklaerung": "Die Rente ist das Geld, das ältere Menschen jeden Monat bekommen, wenn sie nicht mehr arbeiten.",
+  "beispielsatz": "Meine Oma bekommt jeden Monat ihre Rente.",
+  "rechtschreibstrategie": "Sprich in Silben: Ren-te. Du hörst alle Buchstaben.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "rente"
+  ],
+  "bild_datei": "Rente.webp",
+  "audio_datei": "Rente.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "pension"
+    },
+    {
+      "language_code": "fr",
+      "translation": "retraite"
+    },
+    {
+      "language_code": "tr",
+      "translation": "emekli maaşı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "معاش التقاعد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Rentner"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Rentnerin"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Rente",
+    "plural": "die Renten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Rente",
+        "genitiv": "der Rente",
+        "dativ": "der Rente",
+        "akkusativ": "die Rente"
+      },
+      "plural": {
+        "nominativ": "die Renten",
+        "genitiv": "der Renten",
+        "dativ": "den Renten",
+        "akkusativ": "die Renten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Rende",
+    "Renthe",
+    "Ränte",
+    "Renta"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "rente"
+}

@@ -1,0 +1,73 @@
+{
+  "lemma": "Silbenkönig",
+  "wortart": "Nomen",
+  "silben": "Sil-ben-kö-nig",
+  "begriffserklaerung": "Der Silbenkönig ist der Selbstlaut in einer Silbe, zum Beispiel das „a“ in „Ball“. Jede Silbe hat einen Silbenkönig.",
+  "beispielsatz": "In der Silbe „Mond“ ist das „o“ der Silbenkönig.",
+  "rechtschreibstrategie": "„Silbenkönig“ besteht aus „Silbe“ und „König“. Verlängere „König“ zu „Könige“, dann hörst du das „g“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "silbe",
+    "könig"
+  ],
+  "bild_datei": "Silbenkönig.webp",
+  "audio_datei": "Silbenkönig.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "syllable king (vowel)"
+    },
+    {
+      "language_code": "fr",
+      "translation": "roi de la syllabe (voyelle)"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hece kralı (ünlü harf)"
+    },
+    {
+      "language_code": "ar",
+      "translation": "ملك المقطع (حرف العلة)"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Silbe"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "König"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Silbenkönig",
+    "plural": "die Silbenkönige",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Silbenkönig",
+        "genitiv": "des Silbenkönigs",
+        "dativ": "dem Silbenkönig",
+        "akkusativ": "den Silbenkönig"
+      },
+      "plural": {
+        "nominativ": "die Silbenkönige",
+        "genitiv": "der Silbenkönige",
+        "dativ": "den Silbenkönigen",
+        "akkusativ": "die Silbenkönige"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Silbenkönik",
+    "Silbenkönich",
+    "Silbenkonig",
+    "Zilbenkönig"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "silbenkoenig"
+}

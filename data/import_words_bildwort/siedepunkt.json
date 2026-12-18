@@ -1,0 +1,73 @@
+{
+  "lemma": "Siedepunkt",
+  "wortart": "Nomen",
+  "silben": "Sie-de-punkt",
+  "begriffserklaerung": "Der Siedepunkt ist die Temperatur, bei der eine Flüssigkeit zu kochen beginnt. Bei Wasser sind das 100 Grad.",
+  "beispielsatz": "Der Siedepunkt von Wasser liegt bei 100 Grad.",
+  "rechtschreibstrategie": "„Siedepunkt“ besteht aus „siede(n)“ und „Punkt“. „sieden“ schreibst du mit „ie“, weil du ein langes „i“ sprichst.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "sied",
+    "punkt"
+  ],
+  "bild_datei": "Siedepunkt.webp",
+  "audio_datei": "Siedepunkt.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "boiling point"
+    },
+    {
+      "language_code": "fr",
+      "translation": "point d'ébullition"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kaynama noktası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نقطة الغليان"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sieden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Punkt"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Siedepunkt",
+    "plural": "die Siedepunkte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Siedepunkt",
+        "genitiv": "des Siedepunkts",
+        "dativ": "dem Siedepunkt",
+        "akkusativ": "den Siedepunkt"
+      },
+      "plural": {
+        "nominativ": "die Siedepunkte",
+        "genitiv": "der Siedepunkte",
+        "dativ": "den Siedepunkten",
+        "akkusativ": "die Siedepunkte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Sidepunkt",
+    "Siedepunk",
+    "Siedepunckt",
+    "Siedepunkd"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "physik-siedepunkt"
+}

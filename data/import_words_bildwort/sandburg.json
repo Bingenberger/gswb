@@ -1,0 +1,73 @@
+{
+  "lemma": "Sandburg",
+  "wortart": "Nomen",
+  "silben": "Sand-burg",
+  "begriffserklaerung": "Eine Sandburg ist eine Burg aus nassem Sand, die du am Strand oder im Sandkasten baust.",
+  "beispielsatz": "Wir bauen am Strand eine große Sandburg.",
+  "rechtschreibstrategie": "„Sandburg“ besteht aus „Sand“ und „Burg“. Verlängere beide: „Sande“ und „Burgen“, dann hörst du d und g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "sand",
+    "burg"
+  ],
+  "bild_datei": "Sandburg.webp",
+  "audio_datei": "Sandburg.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "sandcastle"
+    },
+    {
+      "language_code": "fr",
+      "translation": "château de sable"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kum kalesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قلعة رملية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sand"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Burg"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Sandburg",
+    "plural": "die Sandburgen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Sandburg",
+        "genitiv": "der Sandburg",
+        "dativ": "der Sandburg",
+        "akkusativ": "die Sandburg"
+      },
+      "plural": {
+        "nominativ": "die Sandburgen",
+        "genitiv": "der Sandburgen",
+        "dativ": "den Sandburgen",
+        "akkusativ": "die Sandburgen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Santburg",
+    "Sandburk",
+    "Sandbuhrg",
+    "Sandburch"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "sandburg"
+}

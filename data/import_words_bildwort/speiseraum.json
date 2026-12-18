@@ -1,0 +1,85 @@
+{
+  "lemma": "Speiseraum",
+  "wortart": "Nomen",
+  "silben": "Spei-se-raum",
+  "begriffserklaerung": "Der Speiseraum ist ein Raum, in dem viele Menschen zusammen essen, zum Beispiel in der Schule oder im Heim.",
+  "beispielsatz": "Um zwölf Uhr gehen wir in den Speiseraum.",
+  "rechtschreibstrategie": "„Speiseraum“ besteht aus „Speise“ und „Raum“. Du hörst „ei“ und schreibst „ei“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "speis",
+    "raum"
+  ],
+  "bild_datei": "Speiseraum.webp",
+  "audio_datei": "Speiseraum.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "dining room"
+    },
+    {
+      "language_code": "fr",
+      "translation": "salle à manger"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yemek odası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غرفة الطعام"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Speise"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "speisen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Raum"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Speisesaal"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Speisesaal"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Speiseraum",
+    "plural": "die Speiseräume",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Speiseraum",
+        "genitiv": "des Speiseraums",
+        "dativ": "dem Speiseraum",
+        "akkusativ": "den Speiseraum"
+      },
+      "plural": {
+        "nominativ": "die Speiseräume",
+        "genitiv": "der Speiseräume",
+        "dativ": "den Speiseräumen",
+        "akkusativ": "die Speiseräume"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Speiseraun",
+    "Spaiseraum",
+    "Speisraum",
+    "Schpeiseraum",
+    "Speiseraumm"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "raumschild-speiseraum"
+}

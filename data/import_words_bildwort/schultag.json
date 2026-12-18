@@ -1,0 +1,73 @@
+{
+  "lemma": "Schultag",
+  "wortart": "Nomen",
+  "silben": "Schul-tag",
+  "begriffserklaerung": "Ein Schultag ist ein Tag, an dem du zur Schule gehst.",
+  "beispielsatz": "Heute ist ein langer Schultag.",
+  "rechtschreibstrategie": "„Schultag“ besteht aus „Schule“ und „Tag“. Verlängere „Tag“ zu „Tage“, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "schule",
+    "tag"
+  ],
+  "bild_datei": "Schultag.webp",
+  "audio_datei": "Schultag.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "school day"
+    },
+    {
+      "language_code": "fr",
+      "translation": "jour d'école"
+    },
+    {
+      "language_code": "tr",
+      "translation": "okul günü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يوم دراسي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schule"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tag"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schultag",
+    "plural": "die Schultage",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schultag",
+        "genitiv": "des Schultags",
+        "dativ": "dem Schultag",
+        "akkusativ": "den Schultag"
+      },
+      "plural": {
+        "nominativ": "die Schultage",
+        "genitiv": "der Schultage",
+        "dativ": "den Schultagen",
+        "akkusativ": "die Schultage"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schultak",
+    "Schultach",
+    "Schultagg",
+    "Schuhltag"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "schultag"
+}

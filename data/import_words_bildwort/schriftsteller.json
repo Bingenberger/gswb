@@ -1,0 +1,81 @@
+{
+  "lemma": "Schriftsteller",
+  "wortart": "Nomen",
+  "silben": "Schrift-stel-ler",
+  "begriffserklaerung": "Ein Schriftsteller schreibt Bücher, zum Beispiel Romane oder Geschichten.",
+  "beispielsatz": "Der Schriftsteller liest in der Bibliothek aus seinem neuen Buch vor.",
+  "rechtschreibstrategie": "„Schriftsteller“ besteht aus „Schrift“ und „Steller“. Nach dem kurzen „e“ schreibst du „ll“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "schreib",
+    "stell"
+  ],
+  "bild_datei": "Schriftsteller.webp",
+  "audio_datei": "Schriftsteller.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "writer"
+    },
+    {
+      "language_code": "fr",
+      "translation": "écrivain"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yazar"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كاتب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schrift"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schriftstellerin"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Autor"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Autor"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schriftsteller",
+    "plural": "die Schriftsteller",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schriftsteller",
+        "genitiv": "des Schriftstellers",
+        "dativ": "dem Schriftsteller",
+        "akkusativ": "den Schriftsteller"
+      },
+      "plural": {
+        "nominativ": "die Schriftsteller",
+        "genitiv": "der Schriftsteller",
+        "dativ": "den Schriftstellern",
+        "akkusativ": "die Schriftsteller"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schriftsteler",
+    "Schrifsteller",
+    "Shriftsteller",
+    "Schriftställer"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "schriftsteller-auswahl-brille"
+}

@@ -1,0 +1,77 @@
+{
+  "lemma": "Schuhband",
+  "wortart": "Nomen",
+  "silben": "Schuh-band",
+  "begriffserklaerung": "Ein Schuhband ist ein langes, schmales Band. Du bindest es zu einer Schleife, damit der Schuh am Fuß hält.",
+  "beispielsatz": "Ich kann mein Schuhband schon alleine binden.",
+  "rechtschreibstrategie": "„Schuhband“ besteht aus „Schuh“ und „Band“. Verlängere „Band“ zu „Bänder“, dann hörst du das „d“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "schuh",
+    "bind"
+  ],
+  "bild_datei": "Schuhband.webp",
+  "audio_datei": "Schuhband.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "shoelace"
+    },
+    {
+      "language_code": "fr",
+      "translation": "lacet"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ayakkabı bağı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "رباط الحذاء"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schuh"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "binden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Schnürsenkel"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Schuhband",
+    "plural": "die Schuhbänder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Schuhband",
+        "genitiv": "des Schuhbands",
+        "dativ": "dem Schuhband",
+        "akkusativ": "das Schuhband"
+      },
+      "plural": {
+        "nominativ": "die Schuhbänder",
+        "genitiv": "der Schuhbänder",
+        "dativ": "den Schuhbändern",
+        "akkusativ": "die Schuhbänder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schubband",
+    "Schuband",
+    "Schuhbant",
+    "Shuhband"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "schuhband"
+}

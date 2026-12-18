@@ -1,0 +1,78 @@
+{
+  "lemma": "Schlaganfall",
+  "wortart": "Nomen",
+  "silben": "Schlag-an-fall",
+  "begriffserklaerung": "Bei einem Schlaganfall bekommt ein Teil vom Gehirn plötzlich zu wenig Blut. Dann muss man sofort einen Arzt rufen.",
+  "beispielsatz": "Opa hatte einen Schlaganfall und lag im Krankenhaus.",
+  "rechtschreibstrategie": "„Schlaganfall“ besteht aus „Schlag“, „an“ und „Fall“. Verlängere „Schlag“ zu „Schläge“, dann hörst du das g. In „Fall“ schreibst du zwei l.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "schlag",
+    "fall"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "stroke"
+    },
+    {
+      "language_code": "fr",
+      "translation": "accident vasculaire cérébral"
+    },
+    {
+      "language_code": "tr",
+      "translation": "felç"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سكتة دماغية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schlagen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fallen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Anfall"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schlaganfall",
+    "plural": "die Schlaganfälle",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schlaganfall",
+        "genitiv": "des Schlaganfalls",
+        "dativ": "dem Schlaganfall",
+        "akkusativ": "den Schlaganfall"
+      },
+      "plural": {
+        "nominativ": "die Schlaganfälle",
+        "genitiv": "der Schlaganfälle",
+        "dativ": "den Schlaganfällen",
+        "akkusativ": "die Schlaganfälle"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schlagantfall",
+    "Schlaganfal",
+    "Schlakanfall",
+    "Schlaaganfall"
+  ],
+  "klassenstufe": "3/4",
+  "bild_datei": "Schlaganfall.webp",
+  "audio_datei": "Schlaganfall.mp3",
+  "bildwort_id": "schlaganfall"
+}

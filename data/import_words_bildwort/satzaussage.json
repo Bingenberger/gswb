@@ -1,0 +1,77 @@
+{
+  "lemma": "Satzaussage",
+  "wortart": "Nomen",
+  "silben": "Satz-aus-sa-ge",
+  "begriffserklaerung": "Die Satzaussage ist das Verb im Satz. Sie sagt, was jemand tut oder was geschieht.",
+  "beispielsatz": "In dem Satz „Der Hund bellt“ ist „bellt“ die Satzaussage.",
+  "rechtschreibstrategie": "„Satz“ schreibst du mit „tz“ nach kurzem „a“. „Aussage“ besteht aus „aus“ und „sage“ und kommt von „sagen“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "satz",
+    "sag"
+  ],
+  "bild_datei": "Satzaussage.webp",
+  "audio_datei": "Satzaussage.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "predicate"
+    },
+    {
+      "language_code": "fr",
+      "translation": "prédicat"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yüklem"
+    },
+    {
+      "language_code": "ar",
+      "translation": "المسند (فعل الجملة)"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Satz"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Aussage"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sagen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Satzaussage",
+    "plural": "die Satzaussagen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Satzaussage",
+        "genitiv": "der Satzaussage",
+        "dativ": "der Satzaussage",
+        "akkusativ": "die Satzaussage"
+      },
+      "plural": {
+        "nominativ": "die Satzaussagen",
+        "genitiv": "der Satzaussagen",
+        "dativ": "den Satzaussagen",
+        "akkusativ": "die Satzaussagen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Sazaussage",
+    "Satzausage",
+    "Satzaussahge",
+    "Satzausaage"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "satzaussage"
+}
