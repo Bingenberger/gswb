@@ -1,0 +1,75 @@
+{
+  "lemma": "Onlinekurs",
+  "wortart": "Nomen",
+  "silben": "On-line-kurs",
+  "begriffserklaerung": "Ein Onlinekurs ist ein Kurs, bei dem man im Internet lernt, zum Beispiel am Computer oder Tablet.",
+  "beispielsatz": "Meine Mama lernt in einem Onlinekurs Spanisch.",
+  "rechtschreibstrategie": "„Onlinekurs“ besteht aus „online“ und „Kurs“. „online“ ist ein englisches Wort: Du hörst „lain“, schreibst aber „line“. Das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "kurs"
+  ],
+  "bild_datei": "Onlinekurs.webp",
+  "audio_datei": "Onlinekurs.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "online course"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cours en ligne"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çevrimiçi kurs"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دَوْرة عَبْرَ الإنترنت"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "online"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kurs"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Unterricht"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Onlinekurs",
+    "plural": "die Onlinekurse",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Onlinekurs",
+        "genitiv": "des Onlinekurses",
+        "dativ": "dem Onlinekurs",
+        "akkusativ": "den Onlinekurs"
+      },
+      "plural": {
+        "nominativ": "die Onlinekurse",
+        "genitiv": "der Onlinekurse",
+        "dativ": "den Onlinekursen",
+        "akkusativ": "die Onlinekurse"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Onlainkurs",
+    "Onleinkurs",
+    "Onlinekuhrs",
+    "Onlinkurs"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "onlinekurs"
+}

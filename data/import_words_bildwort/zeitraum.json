@@ -1,0 +1,80 @@
+{
+  "lemma": "Zeitraum",
+  "wortart": "Nomen",
+  "silben": "Zeit-raum",
+  "begriffserklaerung": "Ein Zeitraum ist eine Zeit mit Anfang und Ende, zum Beispiel eine Woche.",
+  "beispielsatz": "In diesem Zeitraum sind Ferien.",
+  "rechtschreibstrategie": "„Zeitraum“ besteht aus „Zeit“ und „Raum“. Die zwei Bausteine schreibst du zusammen. In beiden hörst du einen Zwielaut: „ei“ und „au“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "zeit",
+    "raum"
+  ],
+  "bild_datei": "Zeitraum.webp",
+  "audio_datei": "Zeitraum.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "period of time"
+    },
+    {
+      "language_code": "fr",
+      "translation": "période"
+    },
+    {
+      "language_code": "tr",
+      "translation": "zaman dilimi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "فترة زمنية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zeit"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Raum"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Zeitspanne"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Zeitspanne"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Zeitraum",
+    "plural": "die Zeiträume",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Zeitraum",
+        "genitiv": "des Zeitraums",
+        "dativ": "dem Zeitraum",
+        "akkusativ": "den Zeitraum"
+      },
+      "plural": {
+        "nominativ": "die Zeiträume",
+        "genitiv": "der Zeiträume",
+        "dativ": "den Zeiträumen",
+        "akkusativ": "die Zeiträume"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zeitraun",
+    "Zaitraum",
+    "Zeitrahm",
+    "Zeitraumm"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "zeitraum"
+}

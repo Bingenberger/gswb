@@ -1,0 +1,80 @@
+{
+  "lemma": "Wesen",
+  "wortart": "Nomen",
+  "silben": "We-sen",
+  "begriffserklaerung": "Ein Wesen ist ein Lebewesen. In Fantasiegeschichten gibt es zum Beispiel Zauberwesen oder Wesen von anderen Sternen.",
+  "beispielsatz": "In dem Märchen lebt ein freundliches Wesen im Wald.",
+  "rechtschreibstrategie": "„Wesen“ schreibst du mit einem „e“. Sprich es in Silben: We-sen. Das s klingt weich.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "wes"
+  ],
+  "bild_datei": "Wesen.webp",
+  "audio_datei": "Wesen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "creature, being"
+    },
+    {
+      "language_code": "fr",
+      "translation": "être, créature"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yaratık"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كائن"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Lebewesen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "wesentlich"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Kreatur"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Geschöpf"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Wesen",
+    "plural": "die Wesen",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Wesen",
+        "genitiv": "des Wesens",
+        "dativ": "dem Wesen",
+        "akkusativ": "das Wesen"
+      },
+      "plural": {
+        "nominativ": "die Wesen",
+        "genitiv": "der Wesen",
+        "dativ": "den Wesen",
+        "akkusativ": "die Wesen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wesn",
+    "Weesen",
+    "Wehsen",
+    "Wäsen",
+    "Wessen"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wesen-fantasie"
+}

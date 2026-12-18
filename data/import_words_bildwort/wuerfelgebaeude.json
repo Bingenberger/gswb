@@ -1,0 +1,77 @@
+{
+  "lemma": "Würfelgebäude",
+  "wortart": "Nomen",
+  "silben": "Wür-fel-ge-bäu-de",
+  "begriffserklaerung": "Ein Würfelgebäude ist ein Bauwerk, das aus vielen Würfeln zusammengesetzt ist.",
+  "beispielsatz": "Wie viele Würfel brauchst du für dieses Würfelgebäude?",
+  "rechtschreibstrategie": "Leite ab: „Gebäude“ kommt von „bauen“, darum schreibst du äu. „Würfelgebäude“ besteht aus „Würfel“ und „Gebäude“.",
+  "rechtschreibkategorien": [
+    "Ableitungswort",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "würfel",
+    "bau"
+  ],
+  "bild_datei": "Würfelgebäude.webp",
+  "audio_datei": "Würfelgebäude.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "cube building"
+    },
+    {
+      "language_code": "fr",
+      "translation": "bâtiment en cubes"
+    },
+    {
+      "language_code": "tr",
+      "translation": "küp bina"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مبنى من مكعبات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Würfel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gebäude"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "bauen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Würfelgebäude",
+    "plural": "die Würfelgebäude",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Würfelgebäude",
+        "genitiv": "des Würfelgebäudes",
+        "dativ": "dem Würfelgebäude",
+        "akkusativ": "das Würfelgebäude"
+      },
+      "plural": {
+        "nominativ": "die Würfelgebäude",
+        "genitiv": "der Würfelgebäude",
+        "dativ": "den Würfelgebäuden",
+        "akkusativ": "die Würfelgebäude"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Würfelgebeude",
+    "Würfelgebäute",
+    "Würfelgebeute",
+    "Würfelgebaude"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wuerfelgebaeude"
+}

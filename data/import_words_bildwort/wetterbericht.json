@@ -1,0 +1,81 @@
+{
+  "lemma": "Wetterbericht",
+  "wortart": "Nomen",
+  "silben": "Wet-ter-be-richt",
+  "begriffserklaerung": "Im Wetterbericht hörst oder siehst du, wie das Wetter heute und morgen wird.",
+  "beispielsatz": "Im Wetterbericht sagen sie für morgen Regen voraus.",
+  "rechtschreibstrategie": "„Wetter“ hat zwei t nach dem kurzen e. „Wetterbericht“ ist aus „Wetter“ und „Bericht“ zusammengesetzt.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "wetter",
+    "richt"
+  ],
+  "bild_datei": "Wetterbericht.webp",
+  "audio_datei": "Wetterbericht.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "weather report"
+    },
+    {
+      "language_code": "fr",
+      "translation": "bulletin météo"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hava durumu raporu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نشرة الطقس"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wetter"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wetterkarte"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "berichten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Wettervorhersage"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wetterbericht",
+    "plural": "die Wetterberichte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wetterbericht",
+        "genitiv": "des Wetterberichts",
+        "dativ": "dem Wetterbericht",
+        "akkusativ": "den Wetterbericht"
+      },
+      "plural": {
+        "nominativ": "die Wetterberichte",
+        "genitiv": "der Wetterberichte",
+        "dativ": "den Wetterberichten",
+        "akkusativ": "die Wetterberichte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Weterbericht",
+    "Wetterberick",
+    "Wetterberich",
+    "Wedderbericht"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wetterbericht"
+}

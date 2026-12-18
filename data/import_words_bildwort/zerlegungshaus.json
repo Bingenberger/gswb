@@ -1,0 +1,72 @@
+{
+  "lemma": "Zerlegungshaus",
+  "wortart": "Nomen",
+  "silben": "Zer-le-gungs-haus",
+  "begriffserklaerung": "Im Zerlegungshaus siehst du, wie du eine Zahl in zwei Zahlen zerlegen kannst.",
+  "beispielsatz": "Im Zerlegungshaus steht oben die 8, unten stehen 3 und 5.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Zerlegung“ und „Haus“ mit einem „s“ dazwischen. „Zerlegung“ hat die Vorsilbe „zer-“ und die Nachsilbe „-ung“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "leg",
+    "haus"
+  ],
+  "bild_datei": "Zerlegungshaus.webp",
+  "audio_datei": "Zerlegungshaus.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "number bond house"
+    },
+    {
+      "language_code": "fr",
+      "translation": "maison des nombres"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sayı evi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "بيت تحليل الأعداد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "zerlegen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Haus"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Zerlegungshaus",
+    "plural": "die Zerlegungshäuser",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Zerlegungshaus",
+        "genitiv": "des Zerlegungshauses",
+        "dativ": "dem Zerlegungshaus",
+        "akkusativ": "das Zerlegungshaus"
+      },
+      "plural": {
+        "nominativ": "die Zerlegungshäuser",
+        "genitiv": "der Zerlegungshäuser",
+        "dativ": "den Zerlegungshäusern",
+        "akkusativ": "die Zerlegungshäuser"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zerlegungshuas",
+    "Zerlegunghaus",
+    "Zerlägungshaus",
+    "Zerlegungshaos"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "mathe-zerlegungshaus"
+}

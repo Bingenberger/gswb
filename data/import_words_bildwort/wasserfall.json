@@ -1,0 +1,77 @@
+{
+  "lemma": "Wasserfall",
+  "wortart": "Nomen",
+  "silben": "Was-ser-fall",
+  "begriffserklaerung": "Ein Wasserfall ist eine Stelle, an der Wasser von einem Felsen in die Tiefe stürzt.",
+  "beispielsatz": "Das Wasser des Wasserfalls rauschte laut ins Tal.",
+  "rechtschreibstrategie": "„Wasserfall“ besteht aus „Wasser“ und „Fall“. In „Wasser“ und „Fall“ klingt der Vokal kurz, darum ss und ll.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "wasser",
+    "fall"
+  ],
+  "bild_datei": "Wasserfall.webp",
+  "audio_datei": "Wasserfall.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "waterfall"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cascade"
+    },
+    {
+      "language_code": "tr",
+      "translation": "şelale"
+    },
+    {
+      "language_code": "ar",
+      "translation": "شلال"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wasser"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fallen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fall"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wasserfall",
+    "plural": "die Wasserfälle",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wasserfall",
+        "genitiv": "des Wasserfalls",
+        "dativ": "dem Wasserfall",
+        "akkusativ": "den Wasserfall"
+      },
+      "plural": {
+        "nominativ": "die Wasserfälle",
+        "genitiv": "der Wasserfälle",
+        "dativ": "den Wasserfällen",
+        "akkusativ": "die Wasserfälle"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Waserfall",
+    "Wasserfal",
+    "Wasserfahl",
+    "Wasserfaal"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "wasserfall"
+}

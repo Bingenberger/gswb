@@ -1,0 +1,73 @@
+{
+  "lemma": "Wörtertraining",
+  "wortart": "Nomen",
+  "silben": "Wör-ter-trai-ning",
+  "begriffserklaerung": "Beim Wörtertraining übst du Wörter immer wieder, damit du sie richtig schreiben kannst.",
+  "beispielsatz": "Jeden Tag machen wir ein kurzes Wörtertraining.",
+  "rechtschreibstrategie": "Leite ab: „Wörter“ gehört zu „Wort“, darum schreibst du ö. „Training“ kommt aus dem Englischen. Das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Ableitungswort",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "wort",
+    "train"
+  ],
+  "bild_datei": "Wörtertraining.webp",
+  "audio_datei": "Wörtertraining.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "word training"
+    },
+    {
+      "language_code": "fr",
+      "translation": "entraînement aux mots"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelime çalışması"
+    },
+    {
+      "language_code": "ar",
+      "translation": "تدريب على الكلمات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "trainieren"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Wörtertraining",
+    "plural": "die Wörtertrainings",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Wörtertraining",
+        "genitiv": "des Wörtertrainings",
+        "dativ": "dem Wörtertraining",
+        "akkusativ": "das Wörtertraining"
+      },
+      "plural": {
+        "nominativ": "die Wörtertrainings",
+        "genitiv": "der Wörtertrainings",
+        "dativ": "den Wörtertrainings",
+        "akkusativ": "die Wörtertrainings"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wörtertreining",
+    "Wörtertrening",
+    "Wertertraining",
+    "Wörtertraiining"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "woertertraining"
+}

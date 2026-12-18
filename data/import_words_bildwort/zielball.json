@@ -1,0 +1,78 @@
+{
+  "lemma": "Zielball",
+  "wortart": "Nomen",
+  "silben": "Ziel-ball",
+  "begriffserklaerung": "Beim Boccia ist der Zielball die kleine Kugel, auf die du mit den anderen Kugeln zielst.",
+  "beispielsatz": "Meine Kugel liegt ganz nah am Zielball.",
+  "rechtschreibstrategie": "„Zielball“ besteht aus „Ziel“ und „Ball“. In „Ziel“ hörst du ein langes „i“, du schreibst „ie“. „Ball“ hat ein kurzes „a“, darum „ll“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "ziel",
+    "ball"
+  ],
+  "bild_datei": "Zielball.webp",
+  "audio_datei": "Zielball.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "jack (target ball in boccia)"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cochonnet"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hedef topu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كرة الهدف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ziel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ball"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "zielen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Zielball",
+    "plural": "die Zielbälle",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Zielball",
+        "genitiv": "des Zielballs",
+        "dativ": "dem Zielball",
+        "akkusativ": "den Zielball"
+      },
+      "plural": {
+        "nominativ": "die Zielbälle",
+        "genitiv": "der Zielbälle",
+        "dativ": "den Zielbällen",
+        "akkusativ": "die Zielbälle"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zilball",
+    "Zielbal",
+    "Zielpall",
+    "Zihlball"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "boccia-zielball"
+}

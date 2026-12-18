@@ -1,0 +1,73 @@
+{
+  "lemma": "Waschmittel",
+  "wortart": "Nomen",
+  "silben": "Wasch-mit-tel",
+  "begriffserklaerung": "Ein Waschmittel ist ein Stoff, mit dem man Wäsche sauber wäscht.",
+  "beispielsatz": "Mama kauft neues Waschmittel für die Waschmaschine.",
+  "rechtschreibstrategie": "„Waschmittel“ besteht aus „waschen“ und „Mittel“. Nach dem kurzen i in „Mit-tel“ steht ein doppeltes t.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "wasch",
+    "mittel"
+  ],
+  "bild_datei": "Waschmittel.webp",
+  "audio_datei": "Waschmittel.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "detergent"
+    },
+    {
+      "language_code": "fr",
+      "translation": "lessive"
+    },
+    {
+      "language_code": "tr",
+      "translation": "deterjan"
+    },
+    {
+      "language_code": "ar",
+      "translation": "منظف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "waschen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Waschmaschine"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Waschmittel",
+    "plural": "die Waschmittel",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Waschmittel",
+        "genitiv": "des Waschmittels",
+        "dativ": "dem Waschmittel",
+        "akkusativ": "das Waschmittel"
+      },
+      "plural": {
+        "nominativ": "die Waschmittel",
+        "genitiv": "der Waschmittel",
+        "dativ": "den Waschmitteln",
+        "akkusativ": "die Waschmittel"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Waschmitel",
+    "Waschmittl",
+    "Waschmitell",
+    "Waschmitttel"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "waschmittel"
+}

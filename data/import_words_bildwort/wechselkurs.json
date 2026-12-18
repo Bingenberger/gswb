@@ -1,0 +1,77 @@
+{
+  "lemma": "Wechselkurs",
+  "wortart": "Nomen",
+  "silben": "Wech-sel-kurs",
+  "begriffserklaerung": "Der Wechselkurs sagt, wie viel Geld aus einem anderen Land du für dein Geld bekommst.",
+  "beispielsatz": "Der Wechselkurs zwischen Euro und Dollar ändert sich täglich.",
+  "rechtschreibstrategie": "„Wechsel“ schreibst du mit chs, das klingt wie ks. „Kurs“ endet auf s.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X"
+  ],
+  "wortfamilie_basen": [
+    "wechsel",
+    "kurs"
+  ],
+  "bild_datei": "Wechselkurs.webp",
+  "audio_datei": "Wechselkurs.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "exchange rate"
+    },
+    {
+      "language_code": "fr",
+      "translation": "taux de change"
+    },
+    {
+      "language_code": "tr",
+      "translation": "döviz kuru"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سعر الصرف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "wechseln"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wechsel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kurs"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wechselkurs",
+    "plural": "die Wechselkurse",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wechselkurs",
+        "genitiv": "des Wechselkurses",
+        "dativ": "dem Wechselkurs",
+        "akkusativ": "den Wechselkurs"
+      },
+      "plural": {
+        "nominativ": "die Wechselkurse",
+        "genitiv": "der Wechselkurse",
+        "dativ": "den Wechselkursen",
+        "akkusativ": "die Wechselkurse"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wexelkurs",
+    "Wechselkurz",
+    "Weckselkurs",
+    "Wechselcurs"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "geld-wechselkurs"
+}

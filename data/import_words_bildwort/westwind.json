@@ -1,0 +1,78 @@
+{
+  "lemma": "Westwind",
+  "wortart": "Nomen",
+  "silben": "West-wind",
+  "begriffserklaerung": "Der Westwind ist ein Wind, der aus dem Westen weht.",
+  "beispielsatz": "Der Westwind bringt oft Regen.",
+  "rechtschreibstrategie": "„Westwind“ besteht aus „West“ und „Wind“. Das d hörst du beim Verlängern: „Win-de“. „Wind“ schreibst du mit „w“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "west",
+    "wind"
+  ],
+  "bild_datei": "Westwind.webp",
+  "audio_datei": "Westwind.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "west wind"
+    },
+    {
+      "language_code": "fr",
+      "translation": "vent d'ouest"
+    },
+    {
+      "language_code": "tr",
+      "translation": "batı rüzgârı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "رياح غربية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Westen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wind"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Westküste"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Westwind",
+    "plural": "die Westwinde",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Westwind",
+        "genitiv": "des Westwinds",
+        "dativ": "dem Westwind",
+        "akkusativ": "den Westwind"
+      },
+      "plural": {
+        "nominativ": "die Westwinde",
+        "genitiv": "der Westwinde",
+        "dativ": "den Westwinden",
+        "akkusativ": "die Westwinde"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Westvind",
+    "Wästwind",
+    "Westwint",
+    "Westwin",
+    "Westwindt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wetter-westwind"
+}

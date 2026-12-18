@@ -1,0 +1,72 @@
+{
+  "lemma": "Wortkarte",
+  "wortart": "Nomen",
+  "silben": "Wort-kar-te",
+  "begriffserklaerung": "Eine Wortkarte ist eine kleine Karte, auf der ein Wort steht.",
+  "beispielsatz": "Ich schreibe das neue Wort auf eine Wortkarte.",
+  "rechtschreibstrategie": "„Wortkarte“ besteht aus „Wort“ und „Karte“. Sprich „Kar-te“ deutlich mit.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "wort",
+    "karte"
+  ],
+  "bild_datei": "Wortkarte.webp",
+  "audio_datei": "Wortkarte.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "word card"
+    },
+    {
+      "language_code": "fr",
+      "translation": "carte de mot"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelime kartı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "بطاقة كلمة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Karte"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Wortkarte",
+    "plural": "die Wortkarten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Wortkarte",
+        "genitiv": "der Wortkarte",
+        "dativ": "der Wortkarte",
+        "akkusativ": "die Wortkarte"
+      },
+      "plural": {
+        "nominativ": "die Wortkarten",
+        "genitiv": "der Wortkarten",
+        "dativ": "den Wortkarten",
+        "akkusativ": "die Wortkarten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wortkate",
+    "Wordkarte",
+    "Wortcarte",
+    "Wortkahrte"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "wortkarte"
+}

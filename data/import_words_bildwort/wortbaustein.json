@@ -1,0 +1,77 @@
+{
+  "lemma": "Wortbaustein",
+  "wortart": "Nomen",
+  "silben": "Wort-bau-stein",
+  "begriffserklaerung": "Ein Wortbaustein ist ein Teil, aus dem Wörter gebaut sind, zum Beispiel „Fahr“ und „-er“ in „Fahrer“.",
+  "beispielsatz": "„Un-“ ist ein Wortbaustein, den man vor viele Wörter setzen kann.",
+  "rechtschreibstrategie": "„Wortbaustein“ besteht aus „Wort“, „Bau“ und „Stein“. Beachte das „ei“ in „Stein“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "wort",
+    "bau",
+    "stein"
+  ],
+  "bild_datei": "Wortbaustein.webp",
+  "audio_datei": "Wortbaustein.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "word building block"
+    },
+    {
+      "language_code": "fr",
+      "translation": "élément de mot"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelime parçası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جزء من الكلمة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "bauen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stein"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wortbaustein",
+    "plural": "die Wortbausteine",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wortbaustein",
+        "genitiv": "des Wortbausteins",
+        "dativ": "dem Wortbaustein",
+        "akkusativ": "den Wortbaustein"
+      },
+      "plural": {
+        "nominativ": "die Wortbausteine",
+        "genitiv": "der Wortbausteine",
+        "dativ": "den Wortbausteinen",
+        "akkusativ": "die Wortbausteine"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wortbaustain",
+    "Wortbauschtein",
+    "Wordbaustein",
+    "Wortbaustien"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wortbaustein"
+}

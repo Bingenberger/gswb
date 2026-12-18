@@ -1,0 +1,76 @@
+{
+  "lemma": "Wortfamilie",
+  "wortart": "Nomen",
+  "silben": "Wort-fa-mi-lie",
+  "begriffserklaerung": "Eine Wortfamilie sind Wörter mit demselben Wortstamm, zum Beispiel „fahren“, „Fahrer“ und „Fahrt“.",
+  "beispielsatz": "Zur Wortfamilie „lesen“ gehören „Leser“ und „vorlesen“.",
+  "rechtschreibstrategie": "„Wortfamilie“ besteht aus „Wort“ und „Familie“. Das Wort „Familie“ kommt aus einer anderen Sprache, merke dir „ie“ am Ende.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "wort",
+    "familie"
+  ],
+  "bild_datei": "Wortfamilie.webp",
+  "audio_datei": "Wortfamilie.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "word family"
+    },
+    {
+      "language_code": "fr",
+      "translation": "famille de mots"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelime ailesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عائلة الكلمات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Familie"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wortstamm"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Wortfamilie",
+    "plural": "die Wortfamilien",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Wortfamilie",
+        "genitiv": "der Wortfamilie",
+        "dativ": "der Wortfamilie",
+        "akkusativ": "die Wortfamilie"
+      },
+      "plural": {
+        "nominativ": "die Wortfamilien",
+        "genitiv": "der Wortfamilien",
+        "dativ": "den Wortfamilien",
+        "akkusativ": "die Wortfamilien"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wortfamielie",
+    "Wortfamilje",
+    "Wordfamilie",
+    "Wortvamilie"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wortfamilie"
+}

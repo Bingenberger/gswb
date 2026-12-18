@@ -1,0 +1,73 @@
+{
+  "lemma": "Vokabeltest",
+  "wortart": "Nomen",
+  "silben": "Vo-ka-bel-test",
+  "begriffserklaerung": "Bei einem Vokabeltest prüft die Lehrerin, ob du die neuen Wörter einer Fremdsprache kannst.",
+  "beispielsatz": "Morgen schreiben wir einen Vokabeltest in Englisch.",
+  "rechtschreibstrategie": "„Vokabeltest“ besteht aus „Vokabel“ und „Test“. Am Anfang steht „V“, obwohl du „W“ sprichst. Beide Teile kommen aus anderen Sprachen.",
+  "rechtschreibkategorien": [
+    "Merkwort mit V",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "vokabel",
+    "test"
+  ],
+  "bild_datei": "Vokabeltest.webp",
+  "audio_datei": "Vokabeltest.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "vocabulary test"
+    },
+    {
+      "language_code": "fr",
+      "translation": "test de vocabulaire"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelime sınavı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "اختبار مفردات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Vokabel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Test"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Vokabeltest",
+    "plural": "die Vokabeltests",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Vokabeltest",
+        "genitiv": "des Vokabeltests",
+        "dativ": "dem Vokabeltest",
+        "akkusativ": "den Vokabeltest"
+      },
+      "plural": {
+        "nominativ": "die Vokabeltests",
+        "genitiv": "der Vokabeltests",
+        "dativ": "den Vokabeltests",
+        "akkusativ": "die Vokabeltests"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wokabeltest",
+    "Vokabeltäst",
+    "Vokabeltes",
+    "Fokabeltest"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "vokabeltest"
+}

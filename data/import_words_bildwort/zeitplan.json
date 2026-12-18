@@ -1,0 +1,76 @@
+{
+  "lemma": "Zeitplan",
+  "wortart": "Nomen",
+  "silben": "Zeit-plan",
+  "begriffserklaerung": "Ein Zeitplan zeigt, was du zu welcher Zeit machen willst oder musst.",
+  "beispielsatz": "Unser Zeitplan sagt, dass die Pause um zehn Uhr beginnt.",
+  "rechtschreibstrategie": "„Zeitplan“ besteht aus „Zeit“ und „Plan“. Die zwei Bausteine schreibst du zusammen. Am Anfang von „Plan“ hörst du ein deutliches „p“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "zeit",
+    "plan"
+  ],
+  "bild_datei": "Zeitplan.webp",
+  "audio_datei": "Zeitplan.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "schedule"
+    },
+    {
+      "language_code": "fr",
+      "translation": "emploi du temps"
+    },
+    {
+      "language_code": "tr",
+      "translation": "zaman çizelgesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جدول زمني"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zeit"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Plan"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "planen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Zeitplan",
+    "plural": "die Zeitpläne",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Zeitplan",
+        "genitiv": "des Zeitplans",
+        "dativ": "dem Zeitplan",
+        "akkusativ": "den Zeitplan"
+      },
+      "plural": {
+        "nominativ": "die Zeitpläne",
+        "genitiv": "der Zeitpläne",
+        "dativ": "den Zeitplänen",
+        "akkusativ": "die Zeitpläne"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zeitblan",
+    "Zeitplahn",
+    "Zaitplan",
+    "Zeitplann"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "zeitplan"
+}

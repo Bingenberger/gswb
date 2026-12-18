@@ -1,0 +1,78 @@
+{
+  "lemma": "Übungstext",
+  "wortart": "Nomen",
+  "silben": "Ü-bungs-text",
+  "begriffserklaerung": "Ein Übungstext ist ein Text, mit dem du etwas übst, zum Beispiel Lesen oder Rechtschreiben.",
+  "beispielsatz": "Die Lehrerin verteilt einen Übungstext zum Abschreiben.",
+  "rechtschreibstrategie": "„Übungstext“ besteht aus „üb“, „-ung“, „s“ und „Text“. Das ist ein Bausteinwort. Das x in „Text“ musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X"
+  ],
+  "wortfamilie_basen": [
+    "üb",
+    "text"
+  ],
+  "bild_datei": "Übungstext.webp",
+  "audio_datei": "Übungstext.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "practice text"
+    },
+    {
+      "language_code": "fr",
+      "translation": "texte d'exercice"
+    },
+    {
+      "language_code": "tr",
+      "translation": "alıştırma metni"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نص تدريبي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "üben"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Übung"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Text"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Übungstext",
+    "plural": "die Übungstexte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Übungstext",
+        "genitiv": "des Übungstexts/Übungstextes",
+        "dativ": "dem Übungstext",
+        "akkusativ": "den Übungstext"
+      },
+      "plural": {
+        "nominativ": "die Übungstexte",
+        "genitiv": "der Übungstexte",
+        "dativ": "den Übungstexten",
+        "akkusativ": "die Übungstexte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Übungstekst",
+    "Übungstegst",
+    "Übungtext",
+    "Übunstext",
+    "Übungsteks"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "uebungstext"
+}

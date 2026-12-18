@@ -1,0 +1,77 @@
+{
+  "lemma": "Zahlwort",
+  "wortart": "Nomen",
+  "silben": "Zahl-wort",
+  "begriffserklaerung": "Ein Zahlwort ist eine Zahl, die man mit Buchstaben schreibt, zum Beispiel „drei“ oder „zwanzig“.",
+  "beispielsatz": "Schreibe die Zahl 12 als Zahlwort.",
+  "rechtschreibstrategie": "In „Zahl“ steht ein stummes h. „Zahlwort“ besteht aus „Zahl“ und „Wort“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "zahl",
+    "wort"
+  ],
+  "bild_datei": "Zahlwort.webp",
+  "audio_datei": "Zahlwort.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "number word"
+    },
+    {
+      "language_code": "fr",
+      "translation": "nom de nombre"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sayı sözcüğü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "اسم العدد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zahl"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "zählen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Zahlwort",
+    "plural": "die Zahlwörter",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Zahlwort",
+        "genitiv": "des Zahlworts",
+        "dativ": "dem Zahlwort",
+        "akkusativ": "das Zahlwort"
+      },
+      "plural": {
+        "nominativ": "die Zahlwörter",
+        "genitiv": "der Zahlwörter",
+        "dativ": "den Zahlwörtern",
+        "akkusativ": "die Zahlwörter"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zalwort",
+    "Zahlwordt",
+    "Zahlwart",
+    "Zahlwoort"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "zahlwort"
+}

@@ -1,0 +1,76 @@
+{
+  "lemma": "Wortspeicher",
+  "wortart": "Nomen",
+  "silben": "Wort-spei-cher",
+  "begriffserklaerung": "Ein Wortspeicher ist eine Sammlung von Wörtern, die dir beim Schreiben helfen.",
+  "beispielsatz": "Wenn ich ein Wort nicht weiß, schaue ich in den Wortspeicher.",
+  "rechtschreibstrategie": "„Wortspeicher“ besteht aus „Wort“ und „Speicher“. In „Speicher“ schreibst du „ei“ und am Ende „-cher“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "wort",
+    "speicher"
+  ],
+  "bild_datei": "Wortspeicher.webp",
+  "audio_datei": "Wortspeicher.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "word bank"
+    },
+    {
+      "language_code": "fr",
+      "translation": "réserve de mots"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelime deposu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مخزن الكلمات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "speichern"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Speicher"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wortspeicher",
+    "plural": "die Wortspeicher",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wortspeicher",
+        "genitiv": "des Wortspeichers",
+        "dativ": "dem Wortspeicher",
+        "akkusativ": "den Wortspeicher"
+      },
+      "plural": {
+        "nominativ": "die Wortspeicher",
+        "genitiv": "der Wortspeicher",
+        "dativ": "den Wortspeichern",
+        "akkusativ": "die Wortspeicher"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wortschpeicher",
+    "Wortspaicher",
+    "Wordspeicher",
+    "Wortspeiger"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wortspeicher"
+}

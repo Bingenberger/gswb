@@ -1,0 +1,77 @@
+{
+  "lemma": "Wahlkreis",
+  "wortart": "Nomen",
+  "silben": "Wahl-kreis",
+  "begriffserklaerung": "Ein Wahlkreis ist ein Gebiet, in dem die Menschen gemeinsam eine Person ins Parlament wählen.",
+  "beispielsatz": "In unserem Wahlkreis gibt es drei Kandidaten.",
+  "rechtschreibstrategie": "„Wahlkreis“ besteht aus „Wahl“ und „Kreis“. In „Wahl“ steht ein stummes h vor dem l.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "wähl",
+    "kreis"
+  ],
+  "bild_datei": "Wahlkreis.webp",
+  "audio_datei": "Wahlkreis.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "constituency"
+    },
+    {
+      "language_code": "fr",
+      "translation": "circonscription"
+    },
+    {
+      "language_code": "tr",
+      "translation": "seçim bölgesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دائرة انتخابية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "wählen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wahl"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kreis"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wahlkreis",
+    "plural": "die Wahlkreise",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wahlkreis",
+        "genitiv": "des Wahlkreises",
+        "dativ": "dem Wahlkreis",
+        "akkusativ": "den Wahlkreis"
+      },
+      "plural": {
+        "nominativ": "die Wahlkreise",
+        "genitiv": "der Wahlkreise",
+        "dativ": "den Wahlkreisen",
+        "akkusativ": "die Wahlkreise"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Walkreis",
+    "Wahlkrais",
+    "Wahlgreis",
+    "Wahlkreiß"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "politik-wahlkreis"
+}

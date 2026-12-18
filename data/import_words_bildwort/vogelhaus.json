@@ -1,0 +1,73 @@
+{
+  "lemma": "Vogelhaus",
+  "wortart": "Nomen",
+  "silben": "Vo-gel-haus",
+  "begriffserklaerung": "Ein Vogelhaus ist ein kleines Haus, in dem Vögel im Winter Futter finden.",
+  "beispielsatz": "Im Winter füllen wir das Vogelhaus mit Körnern.",
+  "rechtschreibstrategie": "„Vogelhaus“ besteht aus „Vogel“ und „Haus“. Das „V“ klingt wie „f“, du musst es dir merken. Der Zwielaut ist „au“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit V"
+  ],
+  "wortfamilie_basen": [
+    "vogel",
+    "haus"
+  ],
+  "bild_datei": "Vogelhaus.webp",
+  "audio_datei": "Vogelhaus.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "bird feeder"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mangeoire pour oiseaux"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kuş evi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "بيت للطيور"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Vogel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Haus"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Vogelhaus",
+    "plural": "die Vogelhäuser",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Vogelhaus",
+        "genitiv": "des Vogelhauses",
+        "dativ": "dem Vogelhaus",
+        "akkusativ": "das Vogelhaus"
+      },
+      "plural": {
+        "nominativ": "die Vogelhäuser",
+        "genitiv": "der Vogelhäuser",
+        "dativ": "den Vogelhäusern",
+        "akkusativ": "die Vogelhäuser"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Fogelhaus",
+    "Vogelhaos",
+    "Vogelhous",
+    "Vogelhouse"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "vogelhaus"
+}

@@ -1,0 +1,73 @@
+{
+  "lemma": "Wortschatz",
+  "wortart": "Nomen",
+  "silben": "Wort-schatz",
+  "begriffserklaerung": "Dein Wortschatz sind alle Wörter, die du kennst und benutzen kannst.",
+  "beispielsatz": "Beim Lesen wächst dein Wortschatz jeden Tag.",
+  "rechtschreibstrategie": "„Wortschatz“ besteht aus „Wort“ und „Schatz“. Nach dem kurzen a schreibst du tz.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "wort",
+    "schatz"
+  ],
+  "bild_datei": "Wortschatz.webp",
+  "audio_datei": "Wortschatz.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "vocabulary"
+    },
+    {
+      "language_code": "fr",
+      "translation": "vocabulaire"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelime hazinesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حصيلة المفردات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schatz"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wortschatz",
+    "plural": "die Wortschätze",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wortschatz",
+        "genitiv": "des Wortschatzes",
+        "dativ": "dem Wortschatz",
+        "akkusativ": "den Wortschatz"
+      },
+      "plural": {
+        "nominativ": "die Wortschätze",
+        "genitiv": "der Wortschätze",
+        "dativ": "den Wortschätzen",
+        "akkusativ": "die Wortschätze"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wortschaz",
+    "Wortschats",
+    "Wordschatz",
+    "Wortshatz"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wortschatz"
+}

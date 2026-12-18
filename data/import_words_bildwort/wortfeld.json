@@ -1,0 +1,73 @@
+{
+  "lemma": "Wortfeld",
+  "wortart": "Nomen",
+  "silben": "Wort-feld",
+  "begriffserklaerung": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel „gehen“, „laufen“ und „rennen“.",
+  "beispielsatz": "Zum Wortfeld „sagen“ gehören „rufen“ und „flüstern“.",
+  "rechtschreibstrategie": "„Wortfeld“ besteht aus „Wort“ und „Feld“. Verlängere „Feld“ zu „Felder“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "wort",
+    "feld"
+  ],
+  "bild_datei": "Wortfeld.webp",
+  "audio_datei": "Wortfeld.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "word field"
+    },
+    {
+      "language_code": "fr",
+      "translation": "champ lexical"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sözcük alanı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حقل دلالي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Feld"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Wortfeld",
+    "plural": "die Wortfelder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Wortfeld",
+        "genitiv": "des Wortfeldes",
+        "dativ": "dem Wortfeld",
+        "akkusativ": "das Wortfeld"
+      },
+      "plural": {
+        "nominativ": "die Wortfelder",
+        "genitiv": "der Wortfelder",
+        "dativ": "den Wortfeldern",
+        "akkusativ": "die Wortfelder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wortfelt",
+    "Wordfeld",
+    "Wortveld",
+    "Wortfäld"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wort-wortfeld"
+}

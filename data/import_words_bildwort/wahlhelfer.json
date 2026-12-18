@@ -1,0 +1,81 @@
+{
+  "lemma": "Wahlhelfer",
+  "wortart": "Nomen",
+  "silben": "Wahl-hel-fer",
+  "begriffserklaerung": "Ein Wahlhelfer hilft am Wahltag im Wahllokal und zählt später die Stimmen mit.",
+  "beispielsatz": "Mein Onkel ist Wahlhelfer und zählt die Stimmen.",
+  "rechtschreibstrategie": "„Wahlhelfer“ besteht aus „Wahl“ und „Helfer“. In „Wahl“ steht ein stummes h vor dem l.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "wähl",
+    "helf"
+  ],
+  "bild_datei": "Wahlhelfer.webp",
+  "audio_datei": "Wahlhelfer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "election helper"
+    },
+    {
+      "language_code": "fr",
+      "translation": "assesseur"
+    },
+    {
+      "language_code": "tr",
+      "translation": "seçim görevlisi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مساعد انتخابات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "wählen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wahl"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "helfen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Helfer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wahlhelfer",
+    "plural": "die Wahlhelfer",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wahlhelfer",
+        "genitiv": "des Wahlhelfers",
+        "dativ": "dem Wahlhelfer",
+        "akkusativ": "den Wahlhelfer"
+      },
+      "plural": {
+        "nominativ": "die Wahlhelfer",
+        "genitiv": "der Wahlhelfer",
+        "dativ": "den Wahlhelfern",
+        "akkusativ": "die Wahlhelfer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Walhelfer",
+    "Wahlhelffer",
+    "Wahlhälfer",
+    "Wahlhelfa"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "politik-wahlhelfer"
+}

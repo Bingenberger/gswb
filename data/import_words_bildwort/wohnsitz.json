@@ -1,0 +1,75 @@
+{
+  "lemma": "Wohnsitz",
+  "wortart": "Nomen",
+  "silben": "Wohn-sitz",
+  "begriffserklaerung": "Dein Wohnsitz ist der Ort, an dem du wohnst. Dort bist du mit deiner Adresse gemeldet.",
+  "beispielsatz": "Mein Wohnsitz ist in Köln.",
+  "rechtschreibstrategie": "„Wohnsitz“ besteht aus „wohn“ und „Sitz“. In „Wohn“ ist das h ein Dehnungs-h. Nach dem kurzen i schreibst du in „Sitz“ tz.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "wohn",
+    "sitz"
+  ],
+  "bild_datei": "Wohnsitz.webp",
+  "audio_datei": "Wohnsitz.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "place of residence"
+    },
+    {
+      "language_code": "fr",
+      "translation": "domicile"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ikametgâh"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مكان الإقامة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "wohnen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sitzen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wohnsitz",
+    "plural": "die Wohnsitze",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wohnsitz",
+        "genitiv": "des Wohnsitzes",
+        "dativ": "dem Wohnsitz",
+        "akkusativ": "den Wohnsitz"
+      },
+      "plural": {
+        "nominativ": "die Wohnsitze",
+        "genitiv": "der Wohnsitze",
+        "dativ": "den Wohnsitzen",
+        "akkusativ": "die Wohnsitze"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wonsitz",
+    "Wohnsiz",
+    "Wohnzitz",
+    "Wohnsits",
+    "Wohnsiez"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wohnsitz"
+}

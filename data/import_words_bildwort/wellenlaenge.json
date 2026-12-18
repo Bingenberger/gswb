@@ -1,0 +1,79 @@
+{
+  "lemma": "Wellenlänge",
+  "wortart": "Nomen",
+  "silben": "Wel-len-län-ge",
+  "begriffserklaerung": "Die Wellenlänge ist der Abstand von einem Wellenberg bis zum nächsten Wellenberg.",
+  "beispielsatz": "Licht und Schall haben verschiedene Wellenlängen.",
+  "rechtschreibstrategie": "Leite ab: „Länge“ kommt von „lang“, darum schreibst du ä. In „Welle“ ist der Vokal kurz, darum steht ll.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Ableitungswort"
+  ],
+  "wortfamilie_basen": [
+    "welle",
+    "lang"
+  ],
+  "bild_datei": "Wellenlänge.webp",
+  "audio_datei": "Wellenlänge.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "wavelength"
+    },
+    {
+      "language_code": "fr",
+      "translation": "longueur d'onde"
+    },
+    {
+      "language_code": "tr",
+      "translation": "dalga boyu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "الطول الموجي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Welle"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "lang"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Länge"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Wellenlänge",
+    "plural": "die Wellenlängen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Wellenlänge",
+        "genitiv": "der Wellenlänge",
+        "dativ": "der Wellenlänge",
+        "akkusativ": "die Wellenlänge"
+      },
+      "plural": {
+        "nominativ": "die Wellenlängen",
+        "genitiv": "der Wellenlängen",
+        "dativ": "den Wellenlängen",
+        "akkusativ": "die Wellenlängen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Welenlänge",
+    "Wellenlenge",
+    "Wellenlänke",
+    "Wellenlängge",
+    "Wällenlänge"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "physik-wellenlaenge"
+}

@@ -1,0 +1,76 @@
+{
+  "lemma": "Wortbildung",
+  "wortart": "Nomen",
+  "silben": "Wort-bil-dung",
+  "begriffserklaerung": "Wortbildung heißt, dass man aus Wörtern oder Wortbausteinen neue Wörter macht.",
+  "beispielsatz": "Bei der Wortbildung wird aus „Haus“ und „Tür“ die „Haustür“.",
+  "rechtschreibstrategie": "„Wortbildung“ besteht aus „Wort“, „Bild“ und der Nachsilbe „-ung“. Sprich in Silben: Wort-bil-dung.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "wort",
+    "bild"
+  ],
+  "bild_datei": "Wortbildung.webp",
+  "audio_datei": "Wortbildung.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "word formation"
+    },
+    {
+      "language_code": "fr",
+      "translation": "formation des mots"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelime türetme"
+    },
+    {
+      "language_code": "ar",
+      "translation": "تكوين الكلمات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "bilden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bild"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Wortbildung",
+    "plural": "die Wortbildungen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Wortbildung",
+        "genitiv": "der Wortbildung",
+        "dativ": "der Wortbildung",
+        "akkusativ": "die Wortbildung"
+      },
+      "plural": {
+        "nominativ": "die Wortbildungen",
+        "genitiv": "der Wortbildungen",
+        "dativ": "den Wortbildungen",
+        "akkusativ": "die Wortbildungen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wortbilldung",
+    "Wortbiltung",
+    "Wordbildung",
+    "Wortbildug"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wort-wortbildung"
+}

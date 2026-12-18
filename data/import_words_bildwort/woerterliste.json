@@ -1,0 +1,73 @@
+{
+  "lemma": "Wörterliste",
+  "wortart": "Nomen",
+  "silben": "Wör-ter-lis-te",
+  "begriffserklaerung": "Eine Wörterliste ist eine Liste mit Wörtern, die man üben oder nachschlagen kann.",
+  "beispielsatz": "Ich lerne die Wörter von der Wörterliste für das Diktat.",
+  "rechtschreibstrategie": "Leite ab: „Wörter“ gehört zu „Wort“, darum schreibst du ö. „Wörterliste“ besteht aus „Wörter“ und „Liste“.",
+  "rechtschreibkategorien": [
+    "Ableitungswort",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "wort",
+    "liste"
+  ],
+  "bild_datei": "Wörterliste.webp",
+  "audio_datei": "Wörterliste.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "word list"
+    },
+    {
+      "language_code": "fr",
+      "translation": "liste de mots"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelime listesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قائمة كلمات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wörterbuch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Wörterliste",
+    "plural": "die Wörterlisten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Wörterliste",
+        "genitiv": "der Wörterliste",
+        "dativ": "der Wörterliste",
+        "akkusativ": "die Wörterliste"
+      },
+      "plural": {
+        "nominativ": "die Wörterlisten",
+        "genitiv": "der Wörterlisten",
+        "dativ": "den Wörterlisten",
+        "akkusativ": "die Wörterlisten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wörterlischte",
+    "Wörterlist",
+    "Wöhrterliste",
+    "Wörtaliste"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "woerterliste"
+}

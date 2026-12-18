@@ -1,0 +1,76 @@
+{
+  "lemma": "Zeitpunkt",
+  "wortart": "Nomen",
+  "silben": "Zeit-punkt",
+  "begriffserklaerung": "Ein Zeitpunkt ist ein ganz bestimmter Moment, zum Beispiel drei Uhr.",
+  "beispielsatz": "Zu diesem Zeitpunkt war ich schon zu Hause.",
+  "rechtschreibstrategie": "„Zeitpunkt“ besteht aus „Zeit“ und „Punkt“. Die zwei Bausteine schreibst du zusammen. Am Ende von „Punkt“ schreibst du „nkt“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "zeit",
+    "punkt"
+  ],
+  "bild_datei": "Zeitpunkt.webp",
+  "audio_datei": "Zeitpunkt.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "point in time"
+    },
+    {
+      "language_code": "fr",
+      "translation": "moment"
+    },
+    {
+      "language_code": "tr",
+      "translation": "an"
+    },
+    {
+      "language_code": "ar",
+      "translation": "لحظة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zeit"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Punkt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Moment"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Zeitpunkt",
+    "plural": "die Zeitpunkte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Zeitpunkt",
+        "genitiv": "des Zeitpunkts",
+        "dativ": "dem Zeitpunkt",
+        "akkusativ": "den Zeitpunkt"
+      },
+      "plural": {
+        "nominativ": "die Zeitpunkte",
+        "genitiv": "der Zeitpunkte",
+        "dativ": "den Zeitpunkten",
+        "akkusativ": "die Zeitpunkte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zeitpunk",
+    "Zeitpunckt",
+    "Zaitpunkt",
+    "Zeitpungt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "zeitpunkt"
+}

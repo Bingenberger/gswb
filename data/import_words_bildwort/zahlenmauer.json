@@ -1,0 +1,77 @@
+{
+  "lemma": "Zahlenmauer",
+  "wortart": "Nomen",
+  "silben": "Zah-len-mau-er",
+  "begriffserklaerung": "Eine Zahlenmauer ist eine Rechenaufgabe aus Steinen. Jeder Stein ist die Summe der zwei Steine darunter.",
+  "beispielsatz": "In der Zahlenmauer fehlt oben eine Zahl.",
+  "rechtschreibstrategie": "In „Zahl“ steht ein stummes h. „Zahlenmauer“ besteht aus „Zahl“ und „Mauer“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "zahl",
+    "mauer"
+  ],
+  "bild_datei": "Zahlenmauer.webp",
+  "audio_datei": "Zahlenmauer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "number wall"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mur de nombres"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sayı duvarı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جدار الأعداد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zahl"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "zählen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mauer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Zahlenmauer",
+    "plural": "die Zahlenmauern",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Zahlenmauer",
+        "genitiv": "der Zahlenmauer",
+        "dativ": "der Zahlenmauer",
+        "akkusativ": "die Zahlenmauer"
+      },
+      "plural": {
+        "nominativ": "die Zahlenmauern",
+        "genitiv": "der Zahlenmauern",
+        "dativ": "den Zahlenmauern",
+        "akkusativ": "die Zahlenmauern"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zalenmauer",
+    "Zahlenmaure",
+    "Zahlenmaur",
+    "Zahlenmawer"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "zahlenmauer"
+}

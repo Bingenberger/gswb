@@ -1,0 +1,78 @@
+{
+  "lemma": "Wettervorhersage",
+  "wortart": "Nomen",
+  "silben": "Wet-ter-vor-her-sa-ge",
+  "begriffserklaerung": "Eine Wettervorhersage sagt dir vorher, wie das Wetter in den nächsten Tagen wird.",
+  "beispielsatz": "Die Wettervorhersage verspricht für das Wochenende Sonne.",
+  "rechtschreibstrategie": "„Wetter“ hat zwei t nach dem kurzen e. „vor“ schreibst du mit v. „Wettervorhersage“ besteht aus „Wetter“, „vorher“ und „sagen“.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen",
+    "Bausteinwort",
+    "Merkwort mit V"
+  ],
+  "wortfamilie_basen": [
+    "wetter",
+    "sag"
+  ],
+  "bild_datei": "Wettervorhersage.webp",
+  "audio_datei": "Wettervorhersage.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "weather forecast"
+    },
+    {
+      "language_code": "fr",
+      "translation": "prévisions météo"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hava tahmini"
+    },
+    {
+      "language_code": "ar",
+      "translation": "توقعات الطقس"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wetter"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sagen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Wetterbericht"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Wettervorhersage",
+    "plural": "die Wettervorhersagen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Wettervorhersage",
+        "genitiv": "der Wettervorhersage",
+        "dativ": "der Wettervorhersage",
+        "akkusativ": "die Wettervorhersage"
+      },
+      "plural": {
+        "nominativ": "die Wettervorhersagen",
+        "genitiv": "der Wettervorhersagen",
+        "dativ": "den Wettervorhersagen",
+        "akkusativ": "die Wettervorhersagen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Weterforhersage",
+    "Wetterforhersage",
+    "Wettervorhersaage",
+    "Wedderforhersage"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "vorhersage-wetter"
+}

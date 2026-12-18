@@ -1,0 +1,78 @@
+{
+  "lemma": "Wäschekorb",
+  "wortart": "Nomen",
+  "silben": "Wä-sche-korb",
+  "begriffserklaerung": "Ein Wäschekorb ist ein Korb, in den man schmutzige oder saubere Wäsche legt.",
+  "beispielsatz": "Ich trage den vollen Wäschekorb in den Keller.",
+  "rechtschreibstrategie": "Leite ab: „Wäsche“ kommt von „waschen“, darum schreibst du ä. Verlängere „Korb“ zu „Körbe“, dann hörst du das b.",
+  "rechtschreibkategorien": [
+    "Ableitungswort",
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "wasch",
+    "korb"
+  ],
+  "bild_datei": "Wäschekorb.webp",
+  "audio_datei": "Wäschekorb.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "laundry basket"
+    },
+    {
+      "language_code": "fr",
+      "translation": "panier à linge"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çamaşır sepeti"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سلة الغسيل"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "waschen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wäsche"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Korb"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wäschekorb",
+    "plural": "die Wäschekörbe",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wäschekorb",
+        "genitiv": "des Wäschekorbs",
+        "dativ": "dem Wäschekorb",
+        "akkusativ": "den Wäschekorb"
+      },
+      "plural": {
+        "nominativ": "die Wäschekörbe",
+        "genitiv": "der Wäschekörbe",
+        "dativ": "den Wäschekörben",
+        "akkusativ": "die Wäschekörbe"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Weschekorb",
+    "Wäschekorp",
+    "Wäschkorb",
+    "Wäschekorbb"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "waeschekorb"
+}

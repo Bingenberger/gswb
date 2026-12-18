@@ -1,0 +1,77 @@
+{
+  "lemma": "Wortstamm",
+  "wortart": "Nomen",
+  "silben": "Wort-stamm",
+  "begriffserklaerung": "Der Wortstamm ist der Teil, der in allen Wörtern einer Wortfamilie gleich bleibt, zum Beispiel „fahr“ in „fahren“ und „Fahrer“.",
+  "beispielsatz": "Den Wortstamm kannst du markieren, wenn du Wörter vergleichst.",
+  "rechtschreibstrategie": "„Wortstamm“ besteht aus „Wort“ und „Stamm“. In „Stamm“ hörst du ein kurzes a, darum schreibst du mm.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "wort",
+    "stamm"
+  ],
+  "bild_datei": "Wortstamm.webp",
+  "audio_datei": "Wortstamm.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "word stem"
+    },
+    {
+      "language_code": "fr",
+      "translation": "radical"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelime kökü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جذر الكلمة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stamm"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wortfamilie"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wortstamm",
+    "plural": "die Wortstämme",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wortstamm",
+        "genitiv": "des Wortstamms",
+        "dativ": "dem Wortstamm",
+        "akkusativ": "den Wortstamm"
+      },
+      "plural": {
+        "nominativ": "die Wortstämme",
+        "genitiv": "der Wortstämme",
+        "dativ": "den Wortstämmen",
+        "akkusativ": "die Wortstämme"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wortstam",
+    "Wortschtamm",
+    "Wordstamm",
+    "Wortstanm"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wortstamm"
+}

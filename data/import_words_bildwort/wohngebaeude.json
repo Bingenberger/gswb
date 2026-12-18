@@ -1,0 +1,83 @@
+{
+  "lemma": "Wohngebäude",
+  "wortart": "Nomen",
+  "silben": "Wohn-ge-bäu-de",
+  "begriffserklaerung": "Ein Wohngebäude ist ein Haus, in dem Menschen wohnen. Das kann ein Einfamilienhaus oder ein Hochhaus mit vielen Wohnungen sein.",
+  "beispielsatz": "In diesem Wohngebäude leben zwanzig Familien.",
+  "rechtschreibstrategie": "Leite ab: „Gebäude“ kommt von „Bau“, darum schreibst du äu. In „Wohn“ ist das h ein Dehnungs-h, es steht vor dem n.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Ableitungswort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "wohn",
+    "bau"
+  ],
+  "bild_datei": "Wohngebäude.webp",
+  "audio_datei": "Wohngebäude.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "residential building"
+    },
+    {
+      "language_code": "fr",
+      "translation": "bâtiment d'habitation"
+    },
+    {
+      "language_code": "tr",
+      "translation": "konut binası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مبنى سكني"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "wohnen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wohnung"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gebäude"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "bauen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Wohngebäude",
+    "plural": "die Wohngebäude",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Wohngebäude",
+        "genitiv": "des Wohngebäudes",
+        "dativ": "dem Wohngebäude",
+        "akkusativ": "das Wohngebäude"
+      },
+      "plural": {
+        "nominativ": "die Wohngebäude",
+        "genitiv": "der Wohngebäude",
+        "dativ": "den Wohngebäuden",
+        "akkusativ": "die Wohngebäude"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wohngebeude",
+    "Wongebäude",
+    "Wohngebäute",
+    "Wohngebeute",
+    "Wohnggebäude"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wohngebaeude"
+}

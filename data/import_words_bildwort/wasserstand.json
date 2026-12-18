@@ -1,0 +1,78 @@
+{
+  "lemma": "Wasserstand",
+  "wortart": "Nomen",
+  "silben": "Was-ser-stand",
+  "begriffserklaerung": "Der Wasserstand zeigt, wie hoch das Wasser steht, zum Beispiel in einem Fluss.",
+  "beispielsatz": "Nach dem Regen stieg der Wasserstand im Fluss.",
+  "rechtschreibstrategie": "„Wasserstand“ besteht aus „Wasser“ und „Stand“. Verlängere „Stand“ zu „Stände“, dann hörst du das d. In „Wasser“ klingt das a kurz, darum ss.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "wasser",
+    "steh"
+  ],
+  "bild_datei": "Wasserstand.webp",
+  "audio_datei": "Wasserstand.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "water level"
+    },
+    {
+      "language_code": "fr",
+      "translation": "niveau d'eau"
+    },
+    {
+      "language_code": "tr",
+      "translation": "su seviyesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مستوى الماء"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wasser"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "stehen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stand"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wasserstand",
+    "plural": "die Wasserstände",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wasserstand",
+        "genitiv": "des Wasserstands",
+        "dativ": "dem Wasserstand",
+        "akkusativ": "den Wasserstand"
+      },
+      "plural": {
+        "nominativ": "die Wasserstände",
+        "genitiv": "der Wasserstände",
+        "dativ": "den Wasserständen",
+        "akkusativ": "die Wasserstände"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Waserstand",
+    "Wasserstant",
+    "Wasserstad",
+    "Wasserschtand"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wasserstand"
+}

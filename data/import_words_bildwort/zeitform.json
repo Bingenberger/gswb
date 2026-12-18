@@ -1,0 +1,72 @@
+{
+  "lemma": "Zeitform",
+  "wortart": "Nomen",
+  "silben": "Zeit-form",
+  "begriffserklaerung": "Die Zeitform eines Verbs zeigt, ob etwas jetzt, früher oder später geschieht. Es gibt zum Beispiel Gegenwart und Vergangenheit.",
+  "beispielsatz": "Im Satz „Ich spielte“ steht das Verb in der Vergangenheit, das ist eine Zeitform.",
+  "rechtschreibstrategie": "„Zeitform“ besteht aus „Zeit“ und „Form“. „Zeit“ schreibst du mit ei.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "zeit",
+    "form"
+  ],
+  "bild_datei": "Zeitform.webp",
+  "audio_datei": "Zeitform.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "tense"
+    },
+    {
+      "language_code": "fr",
+      "translation": "temps (verbal)"
+    },
+    {
+      "language_code": "tr",
+      "translation": "fiil zamanı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "زمن الفعل"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zeit"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Form"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Zeitform",
+    "plural": "die Zeitformen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Zeitform",
+        "genitiv": "der Zeitform",
+        "dativ": "der Zeitform",
+        "akkusativ": "die Zeitform"
+      },
+      "plural": {
+        "nominativ": "die Zeitformen",
+        "genitiv": "der Zeitformen",
+        "dativ": "den Zeitformen",
+        "akkusativ": "die Zeitformen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zeitfom",
+    "Zeitforn",
+    "Zaitform",
+    "Zeidform"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "zeitform"
+}

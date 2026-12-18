@@ -1,0 +1,76 @@
+{
+  "lemma": "Zahlung",
+  "wortart": "Nomen",
+  "silben": "Zah-lung",
+  "begriffserklaerung": "Eine Zahlung ist das Geld, das man für etwas gibt, das man kauft.",
+  "beispielsatz": "Bei der Zahlung an der Kasse benutzt Mama ihre Karte.",
+  "rechtschreibstrategie": "In „Zahl“ steht ein stummes h. „Zahlung“ hat den Baustein „-ung“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "zahl"
+  ],
+  "bild_datei": "Zahlung.webp",
+  "audio_datei": "Zahlung.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "payment"
+    },
+    {
+      "language_code": "fr",
+      "translation": "paiement"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ödeme"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دفع"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "zahlen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "bezahlen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zahl"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Zahlung",
+    "plural": "die Zahlungen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Zahlung",
+        "genitiv": "der Zahlung",
+        "dativ": "der Zahlung",
+        "akkusativ": "die Zahlung"
+      },
+      "plural": {
+        "nominativ": "die Zahlungen",
+        "genitiv": "der Zahlungen",
+        "dativ": "den Zahlungen",
+        "akkusativ": "die Zahlungen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zalung",
+    "Zahlunk",
+    "Zahlug",
+    "Zaalung"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "zahlung"
+}

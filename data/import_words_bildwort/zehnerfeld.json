@@ -1,0 +1,74 @@
+{
+  "lemma": "Zehnerfeld",
+  "wortart": "Nomen",
+  "silben": "Zeh-ner-feld",
+  "begriffserklaerung": "Das Zehnerfeld ist ein Rechenhilfsmittel mit zehn Kästchen in zwei Reihen. Darauf legst du Plättchen.",
+  "beispielsatz": "Ich lege sieben Plättchen auf das Zehnerfeld.",
+  "rechtschreibstrategie": "„Zehnerfeld“ besteht aus „Zehner“ und „Feld“. Verlängere „Feld“: die Felder. Dann hörst du das d. Bei „Zehn“ merkst du dir das h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "zehn",
+    "feld"
+  ],
+  "bild_datei": "Zehnerfeld.webp",
+  "audio_datei": "Zehnerfeld.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "ten frame"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cadre de dix"
+    },
+    {
+      "language_code": "tr",
+      "translation": "on kutusu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "إطار العشرة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "zehn"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Feld"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Zehnerfeld",
+    "plural": "die Zehnerfelder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Zehnerfeld",
+        "genitiv": "des Zehnerfelds",
+        "dativ": "dem Zehnerfeld",
+        "akkusativ": "das Zehnerfeld"
+      },
+      "plural": {
+        "nominativ": "die Zehnerfelder",
+        "genitiv": "der Zehnerfelder",
+        "dativ": "den Zehnerfeldern",
+        "akkusativ": "die Zehnerfelder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zenerfeld",
+    "Zehnerfelt",
+    "Zehnerfeeld",
+    "Zehnafeld"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "mathe-zehnerfeld"
+}

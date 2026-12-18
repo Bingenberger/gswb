@@ -1,0 +1,73 @@
+{
+  "lemma": "Vorgänger",
+  "wortart": "Nomen",
+  "silben": "Vor-gän-ger",
+  "begriffserklaerung": "Der Vorgänger einer Zahl ist die Zahl, die direkt davor steht.",
+  "beispielsatz": "Der Vorgänger von 8 ist 7.",
+  "rechtschreibstrategie": "Leite ab: „Vorgänger“ kommt von „Gang“ und „gehen“, darum schreibst du ä. Am Anfang steht „V“.",
+  "rechtschreibkategorien": [
+    "Merkwort mit V",
+    "Bausteinwort",
+    "Ableitungswort"
+  ],
+  "wortfamilie_basen": [
+    "geh"
+  ],
+  "bild_datei": "Vorgänger.webp",
+  "audio_datei": "Vorgänger.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "predecessor"
+    },
+    {
+      "language_code": "fr",
+      "translation": "prédécesseur"
+    },
+    {
+      "language_code": "tr",
+      "translation": "önceki sayı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "العدد السابق"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "gehen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gang"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Vorgänger",
+    "plural": "die Vorgänger",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Vorgänger",
+        "genitiv": "des Vorgängers",
+        "dativ": "dem Vorgänger",
+        "akkusativ": "den Vorgänger"
+      },
+      "plural": {
+        "nominativ": "die Vorgänger",
+        "genitiv": "der Vorgänger",
+        "dativ": "den Vorgängern",
+        "akkusativ": "die Vorgänger"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Forgänger",
+    "Vorgenger",
+    "Vorgänga",
+    "Vorgängher"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "zahlenvorgaenger"
+}

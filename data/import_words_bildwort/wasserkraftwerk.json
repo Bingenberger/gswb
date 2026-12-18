@@ -1,0 +1,78 @@
+{
+  "lemma": "Wasserkraftwerk",
+  "wortart": "Nomen",
+  "silben": "Was-ser-kraft-werk",
+  "begriffserklaerung": "Ein Wasserkraftwerk macht aus der Kraft von fließendem Wasser Strom.",
+  "beispielsatz": "Am Stausee steht ein großes Wasserkraftwerk.",
+  "rechtschreibstrategie": "„Wasserkraftwerk“ besteht aus „Wasser“, „Kraft“ und „Werk“. In „Wasser“ klingt das a kurz, darum ss. Das k am Ende von „Werk“ hörst du.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "wasser",
+    "kraft",
+    "werk"
+  ],
+  "bild_datei": "Wasserkraftwerk.webp",
+  "audio_datei": "Wasserkraftwerk.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "hydroelectric power plant"
+    },
+    {
+      "language_code": "fr",
+      "translation": "centrale hydroélectrique"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hidroelektrik santrali"
+    },
+    {
+      "language_code": "ar",
+      "translation": "محطة طاقة كهرومائية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wasser"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kraft"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Werk"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Wasserkraftwerk",
+    "plural": "die Wasserkraftwerke",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Wasserkraftwerk",
+        "genitiv": "des Wasserkraftwerks",
+        "dativ": "dem Wasserkraftwerk",
+        "akkusativ": "das Wasserkraftwerk"
+      },
+      "plural": {
+        "nominativ": "die Wasserkraftwerke",
+        "genitiv": "der Wasserkraftwerke",
+        "dativ": "den Wasserkraftwerken",
+        "akkusativ": "die Wasserkraftwerke"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Waserkraftwerk",
+    "Wasserkrafwerk",
+    "Wasserkraftwerg",
+    "Wasserkraftwärk"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wasserkraftwerk"
+}

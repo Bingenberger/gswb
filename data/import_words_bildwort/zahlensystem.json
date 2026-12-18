@@ -1,0 +1,73 @@
+{
+  "lemma": "Zahlensystem",
+  "wortart": "Nomen",
+  "silben": "Zah-len-sys-tem",
+  "begriffserklaerung": "Ein Zahlensystem sagt, wie man Zahlen schreibt und ordnet, zum Beispiel mit Einern, Zehnern und Hundertern.",
+  "beispielsatz": "Im Zahlensystem steht jede Ziffer an einem festen Platz.",
+  "rechtschreibstrategie": "In „Zahl“ steht ein stummes h. „System“ kommt aus einer anderen Sprache. Das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "zahl",
+    "system"
+  ],
+  "bild_datei": "Zahlensystem.webp",
+  "audio_datei": "Zahlensystem.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "number system"
+    },
+    {
+      "language_code": "fr",
+      "translation": "système de numération"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sayı sistemi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نظام الأعداد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zahl"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "zählen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Zahlensystem",
+    "plural": "die Zahlensysteme",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Zahlensystem",
+        "genitiv": "des Zahlensystems",
+        "dativ": "dem Zahlensystem",
+        "akkusativ": "das Zahlensystem"
+      },
+      "plural": {
+        "nominativ": "die Zahlensysteme",
+        "genitiv": "der Zahlensysteme",
+        "dativ": "den Zahlensystemen",
+        "akkusativ": "die Zahlensysteme"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zalensystem",
+    "Zahlensistem",
+    "Zahlensüstem",
+    "Zahlensystehm"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "mathe-zahlensystem"
+}

@@ -1,0 +1,74 @@
+{
+  "lemma": "Zwielaut",
+  "wortart": "Nomen",
+  "silben": "Zwie-laut",
+  "begriffserklaerung": "Ein Zwielaut ist ein Laut aus zwei Vokalen, die du schnell hintereinander sprichst, zum Beispiel „au“ oder „ei“.",
+  "beispielsatz": "In dem Wort „Haus“ hörst du den Zwielaut „au“.",
+  "rechtschreibstrategie": "„Zwielaut“ besteht aus „zwie“ und „Laut“. Du schreibst „ie“, das musst du dir merken. „Laut“ schreibst du mit „au“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "zwie",
+    "laut"
+  ],
+  "bild_datei": "Zwielaut.webp",
+  "audio_datei": "Zwielaut.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "diphthong"
+    },
+    {
+      "language_code": "fr",
+      "translation": "diphtongue"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çift ünlü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صوت مزدوج"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Laut"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "lauten"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Zwielaut",
+    "plural": "die Zwielaute",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Zwielaut",
+        "genitiv": "des Zwielauts",
+        "dativ": "dem Zwielaut",
+        "akkusativ": "den Zwielaut"
+      },
+      "plural": {
+        "nominativ": "die Zwielaute",
+        "genitiv": "der Zwielaute",
+        "dativ": "den Zwielauten",
+        "akkusativ": "die Zwielaute"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zwilaut",
+    "Zwielaud",
+    "Zwielaot",
+    "Zwielout",
+    "Zwiellaut"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "zwielaut"
+}

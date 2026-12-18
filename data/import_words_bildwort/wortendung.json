@@ -1,0 +1,76 @@
+{
+  "lemma": "Wortendung",
+  "wortart": "Nomen",
+  "silben": "Wort-en-dung",
+  "begriffserklaerung": "Die Wortendung ist der Teil am Ende eines Wortes, der sich ändern kann. Bei „spielen“ und „spielt“ sind es „-en“ und „-t“.",
+  "beispielsatz": "Bei jeder Wortendung muss ich genau hinschauen.",
+  "rechtschreibstrategie": "„Wortendung“ besteht aus „Wort“ und „Endung“. Die Nachsilbe „-ung“ schreibst du immer mit ung.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "wort",
+    "ende"
+  ],
+  "bild_datei": "Wortendung.webp",
+  "audio_datei": "Wortendung.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "word ending"
+    },
+    {
+      "language_code": "fr",
+      "translation": "terminaison"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kelime eki"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نهاية الكلمة (لاحقة)"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ende"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "enden"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Wortendung",
+    "plural": "die Wortendungen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Wortendung",
+        "genitiv": "der Wortendung",
+        "dativ": "der Wortendung",
+        "akkusativ": "die Wortendung"
+      },
+      "plural": {
+        "nominativ": "die Wortendungen",
+        "genitiv": "der Wortendungen",
+        "dativ": "den Wortendungen",
+        "akkusativ": "die Wortendungen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wortentung",
+    "Wortendug",
+    "Wordendung",
+    "Wortändung"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wort-endung"
+}

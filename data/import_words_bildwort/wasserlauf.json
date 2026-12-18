@@ -1,0 +1,77 @@
+{
+  "lemma": "Wasserlauf",
+  "wortart": "Nomen",
+  "silben": "Was-ser-lauf",
+  "begriffserklaerung": "Ein Wasserlauf ist ein Bach oder Fluss, in dem das Wasser fließt.",
+  "beispielsatz": "Am Wasserlauf im Wald kann man Frösche beobachten.",
+  "rechtschreibstrategie": "„Wasserlauf“ besteht aus „Wasser“ und „Lauf“. In „Wasser“ klingt das a kurz, darum ss.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "wasser",
+    "lauf"
+  ],
+  "bild_datei": "Wasserlauf.webp",
+  "audio_datei": "Wasserlauf.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "watercourse"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cours d'eau"
+    },
+    {
+      "language_code": "tr",
+      "translation": "akarsu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مجرى مائي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wasser"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "laufen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Lauf"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wasserlauf",
+    "plural": "die Wasserläufe",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wasserlauf",
+        "genitiv": "des Wasserlaufs",
+        "dativ": "dem Wasserlauf",
+        "akkusativ": "den Wasserlauf"
+      },
+      "plural": {
+        "nominativ": "die Wasserläufe",
+        "genitiv": "der Wasserläufe",
+        "dativ": "den Wasserläufen",
+        "akkusativ": "die Wasserläufe"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Waserlauf",
+    "Wasserlauff",
+    "Wasserlauv",
+    "Wasserlouf"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wasserlauf"
+}

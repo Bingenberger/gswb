@@ -1,0 +1,77 @@
+{
+  "lemma": "Wohnwagen",
+  "wortart": "Nomen",
+  "silben": "Wohn-wa-gen",
+  "begriffserklaerung": "Ein Wohnwagen ist ein Anhänger, in dem man schlafen, kochen und wohnen kann. Man zieht ihn mit dem Auto.",
+  "beispielsatz": "In den Ferien fahren wir mit dem Wohnwagen ans Meer.",
+  "rechtschreibstrategie": "„Wohnwagen“ besteht aus „wohnen“ und „Wagen“. In „Wohn“ steht ein stummes h nach dem o.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "wohn",
+    "wagen"
+  ],
+  "bild_datei": "Wohnwagen.webp",
+  "audio_datei": "Wohnwagen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "caravan"
+    },
+    {
+      "language_code": "fr",
+      "translation": "caravane"
+    },
+    {
+      "language_code": "tr",
+      "translation": "karavan"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مقطورة سكنية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "wohnen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wagen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wohnung"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wohnwagen",
+    "plural": "die Wohnwagen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wohnwagen",
+        "genitiv": "des Wohnwagens",
+        "dativ": "dem Wohnwagen",
+        "akkusativ": "den Wohnwagen"
+      },
+      "plural": {
+        "nominativ": "die Wohnwagen",
+        "genitiv": "der Wohnwagen",
+        "dativ": "den Wohnwagen",
+        "akkusativ": "die Wohnwagen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wonwagen",
+    "Wohnwaagen",
+    "Wohnwargen",
+    "Wohnwagn"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "wohnwagen"
+}
