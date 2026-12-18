@@ -1,0 +1,76 @@
+{
+  "lemma": "Telefonbuch",
+  "wortart": "Nomen",
+  "silben": "Te-le-fon-buch",
+  "begriffserklaerung": "Ein Telefonbuch ist ein dickes Buch, in dem die Namen und Telefonnummern von vielen Leuten stehen.",
+  "beispielsatz": "Im Telefonbuch suche ich die Nummer vom Zahnarzt.",
+  "rechtschreibstrategie": "„Telefon“ kommt aus einer anderen Sprache, das musst du dir merken. Dazu kommt „Buch“, in der Mehrzahl „Bücher“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "telefon",
+    "buch"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "telephone directory"
+    },
+    {
+      "language_code": "fr",
+      "translation": "annuaire téléphonique"
+    },
+    {
+      "language_code": "tr",
+      "translation": "telefon rehberi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دليل الهاتف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Telefon"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buch"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "telefonieren"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Telefonbuch",
+    "plural": "die Telefonbücher",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Telefonbuch",
+        "genitiv": "des Telefonbuchs",
+        "dativ": "dem Telefonbuch",
+        "akkusativ": "das Telefonbuch"
+      },
+      "plural": {
+        "nominativ": "die Telefonbücher",
+        "genitiv": "der Telefonbücher",
+        "dativ": "den Telefonbüchern",
+        "akkusativ": "die Telefonbücher"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Telefohnbuch",
+    "Telephonbuch",
+    "Telefonbuck",
+    "Telefonbuh"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "telefonbuch",
+  "bild_datei": "Telefonbuch.webp",
+  "audio_datei": "Telefonbuch.mp3"
+}

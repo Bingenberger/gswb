@@ -1,0 +1,80 @@
+{
+  "lemma": "summen",
+  "wortart": "Verb",
+  "silben": "sum-men",
+  "begriffserklaerung": "Eine Biene summt, wenn sie fliegt. Dabei macht sie ein leises, gleichmäßiges Geräusch.",
+  "beispielsatz": "Die Biene summt von Blume zu Blume.",
+  "rechtschreibstrategie": "Das u ist kurz, darum schreibst du mm: sum-men.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "summ"
+  ],
+  "bild_datei": "summen.webp",
+  "audio_datei": "summen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to buzz"
+    },
+    {
+      "language_code": "fr",
+      "translation": "bourdonner"
+    },
+    {
+      "language_code": "tr",
+      "translation": "vızıldamak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يَطِنّ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "brummen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "surren"
+    }
+  ],
+  "fehlschreibungen": [
+    "sumen",
+    "schummen",
+    "summmen",
+    "sunmen",
+    "zummen"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "tierlaut-summen-biene",
+  "grammatische_formen": {
+    "infinitiv": "summen",
+    "praesens": {
+      "ich": "summe",
+      "du": "summst",
+      "er_sie_es": "summt",
+      "wir": "summen",
+      "ihr": "summt",
+      "sie": "summen"
+    },
+    "perfekt": {
+      "ich": "habe gesummt",
+      "du": "hast gesummt",
+      "er_sie_es": "hat gesummt",
+      "wir": "haben gesummt",
+      "ihr": "habt gesummt",
+      "sie": "haben gesummt"
+    },
+    "praeteritum": {
+      "ich": "summte",
+      "du": "summtest",
+      "er_sie_es": "summte",
+      "wir": "summten",
+      "ihr": "summtet",
+      "sie": "summten"
+    }
+  }
+}

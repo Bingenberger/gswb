@@ -1,0 +1,79 @@
+{
+  "lemma": "stöhnen",
+  "wortart": "Verb",
+  "silben": "stöh-nen",
+  "begriffserklaerung": "Wer stöhnt, gibt einen tiefen, lauten Ton von sich, zum Beispiel weil etwas wehtut oder anstrengend ist.",
+  "beispielsatz": "Papa stöhnt, als er die schwere Kiste trägt.",
+  "rechtschreibstrategie": "In „stöhnen“ hörst du kein h, aber du schreibst eins nach dem ö. Das ist ein Dehnungs-h.",
+  "rechtschreibkategorien": [
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "stöhn"
+  ],
+  "bild_datei": "stöhnen.webp",
+  "audio_datei": "stöhnen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to groan"
+    },
+    {
+      "language_code": "fr",
+      "translation": "gémir"
+    },
+    {
+      "language_code": "tr",
+      "translation": "inlemek"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يَئِنّ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "seufzen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "jammern"
+    }
+  ],
+  "fehlschreibungen": [
+    "stönen",
+    "schtöhnen",
+    "stöenen",
+    "stöhnnen"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "stoehnen",
+  "grammatische_formen": {
+    "infinitiv": "stöhnen",
+    "praesens": {
+      "ich": "stöhne",
+      "du": "stöhnst",
+      "er_sie_es": "stöhnt",
+      "wir": "stöhnen",
+      "ihr": "stöhnt",
+      "sie": "stöhnen"
+    },
+    "perfekt": {
+      "ich": "habe gestöhnt",
+      "du": "hast gestöhnt",
+      "er_sie_es": "hat gestöhnt",
+      "wir": "haben gestöhnt",
+      "ihr": "habt gestöhnt",
+      "sie": "haben gestöhnt"
+    },
+    "praeteritum": {
+      "ich": "stöhnte",
+      "du": "stöhntest",
+      "er_sie_es": "stöhnte",
+      "wir": "stöhnten",
+      "ihr": "stöhntet",
+      "sie": "stöhnten"
+    }
+  }
+}

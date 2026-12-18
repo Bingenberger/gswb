@@ -1,0 +1,72 @@
+{
+  "lemma": "Symbolleiste",
+  "wortart": "Nomen",
+  "silben": "Sym-bol-leis-te",
+  "begriffserklaerung": "Die Symbolleiste ist ein Streifen am Rand des Bildschirms mit vielen kleinen Bildchen zum Anklicken.",
+  "beispielsatz": "In der Symbolleiste klicke ich auf den Drucker.",
+  "rechtschreibstrategie": "„Symbolleiste“ besteht aus „Symbol“ und „Leiste“. Das Wort „Symbol“ kommt aus einer anderen Sprache. Weil Symbol auf l endet und Leiste mit l beginnt, schreibst du ll.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "symbol",
+    "leiste"
+  ],
+  "bild_datei": "Symbolleiste.webp",
+  "audio_datei": "Symbolleiste.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "toolbar"
+    },
+    {
+      "language_code": "fr",
+      "translation": "barre d'outils"
+    },
+    {
+      "language_code": "tr",
+      "translation": "araç çubuğu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "شريط الأدوات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Symbol"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Leiste"
+    }
+  ],
+  "fehlschreibungen": [
+    "Simbolleiste",
+    "Sümbolleiste",
+    "Symbolleißte",
+    "Symboleiste"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "symbolleiste",
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Symbolleiste",
+    "plural": "die Symbolleisten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Symbolleiste",
+        "genitiv": "der Symbolleiste",
+        "dativ": "der Symbolleiste",
+        "akkusativ": "die Symbolleiste"
+      },
+      "plural": {
+        "nominativ": "die Symbolleisten",
+        "genitiv": "der Symbolleisten",
+        "dativ": "den Symbolleisten",
+        "akkusativ": "die Symbolleisten"
+      }
+    }
+  }
+}

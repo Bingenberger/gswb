@@ -1,0 +1,76 @@
+{
+  "lemma": "Sprachenraum",
+  "wortart": "Nomen",
+  "silben": "Spra-chen-raum",
+  "begriffserklaerung": "Ein Sprachenraum ist ein Raum in der Schule, in dem man Sprachen lernt.",
+  "beispielsatz": "Im Sprachenraum lernen wir heute ein paar englische Wörter.",
+  "rechtschreibstrategie": "„Sprachenraum“ besteht aus „Sprachen“ und „Raum“. „Sprache“ gehört zu „sprechen“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "sprech",
+    "raum"
+  ],
+  "bild_datei": "Sprachenraum.webp",
+  "audio_datei": "Sprachenraum.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "language room"
+    },
+    {
+      "language_code": "fr",
+      "translation": "salle de langues"
+    },
+    {
+      "language_code": "tr",
+      "translation": "dil odası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غرفة اللغات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sprache"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Raum"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sprechen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Sprachenraum",
+    "plural": "die Sprachenräume",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Sprachenraum",
+        "genitiv": "des Sprachenraums",
+        "dativ": "dem Sprachenraum",
+        "akkusativ": "den Sprachenraum"
+      },
+      "plural": {
+        "nominativ": "die Sprachenräume",
+        "genitiv": "der Sprachenräume",
+        "dativ": "den Sprachenräumen",
+        "akkusativ": "die Sprachenräume"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schprachenraum",
+    "Sprahenraum",
+    "Sprachenraun",
+    "Sprachenrom"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "sprachenraum"
+}

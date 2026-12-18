@@ -1,0 +1,78 @@
+{
+  "lemma": "Uhrzeiger",
+  "wortart": "Nomen",
+  "silben": "Uhr-zei-ger",
+  "begriffserklaerung": "Der Uhrzeiger ist der Stab auf dem Zifferblatt einer Uhr. Er zeigt dir, wie spät es ist.",
+  "beispielsatz": "Der kleine Uhrzeiger steht auf der Drei.",
+  "rechtschreibstrategie": "„Uhrzeiger“ besteht aus „Uhr“ und „Zeiger“. In „Uhr“ steht ein Dehnungs-h vor dem r. „Zeiger“ gehört zu „zeigen“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "uhr",
+    "zeig"
+  ],
+  "bild_datei": "Uhrzeiger.webp",
+  "audio_datei": "Uhrzeiger.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "clock hand"
+    },
+    {
+      "language_code": "fr",
+      "translation": "aiguille"
+    },
+    {
+      "language_code": "tr",
+      "translation": "saat ibresi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عقرب الساعة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Uhr"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "zeigen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zeiger"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Uhrzeiger",
+    "plural": "die Uhrzeiger",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Uhrzeiger",
+        "genitiv": "des Uhrzeigers",
+        "dativ": "dem Uhrzeiger",
+        "akkusativ": "den Uhrzeiger"
+      },
+      "plural": {
+        "nominativ": "die Uhrzeiger",
+        "genitiv": "der Uhrzeiger",
+        "dativ": "den Uhrzeigern",
+        "akkusativ": "die Uhrzeiger"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Urzeiger",
+    "Uhrzeiker",
+    "Uhrzaiger",
+    "Uhrzeigar",
+    "Uhrzeiga"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "zeit-uhrzeiger"
+}

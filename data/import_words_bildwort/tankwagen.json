@@ -1,0 +1,76 @@
+{
+  "lemma": "Tankwagen",
+  "wortart": "Nomen",
+  "silben": "Tank-wa-gen",
+  "begriffserklaerung": "Ein Tankwagen ist ein Fahrzeug mit einem großen Tank. Damit fährt man Flüssigkeiten wie Benzin oder Wasser.",
+  "beispielsatz": "Der Tankwagen bringt Heizöl zu unserem Haus.",
+  "rechtschreibstrategie": "„Tankwagen“ besteht aus „Tank“ und „Wagen“. Schreibe beide Teile zusammen.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "tank",
+    "wagen"
+  ],
+  "bild_datei": "Tankwagen.webp",
+  "audio_datei": "Tankwagen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "tank truck"
+    },
+    {
+      "language_code": "fr",
+      "translation": "camion-citerne"
+    },
+    {
+      "language_code": "tr",
+      "translation": "tanker"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صهريج"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tank"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wagen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Tanklaster"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Tankwagen",
+    "plural": "die Tankwagen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Tankwagen",
+        "genitiv": "des Tankwagens",
+        "dativ": "dem Tankwagen",
+        "akkusativ": "den Tankwagen"
+      },
+      "plural": {
+        "nominativ": "die Tankwagen",
+        "genitiv": "der Tankwagen",
+        "dativ": "den Tankwagen",
+        "akkusativ": "die Tankwagen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tangwagen",
+    "Tankwahgen",
+    "Tankwagn",
+    "Tankwaagen"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "tankwagen"
+}

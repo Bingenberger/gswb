@@ -1,0 +1,77 @@
+{
+  "lemma": "Suchfeld",
+  "wortart": "Nomen",
+  "silben": "Such-feld",
+  "begriffserklaerung": "Das Suchfeld ist ein leeres Feld auf dem Bildschirm. Dort tippst du ein, wonach du suchen willst.",
+  "beispielsatz": "Ich tippe das Wort in das Suchfeld und drücke die Eingabetaste.",
+  "rechtschreibstrategie": "„Suchfeld“ besteht aus „such“ und „Feld“. Verlängere „Feld“ zu „Felder“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "such",
+    "feld"
+  ],
+  "bild_datei": "Suchfeld.webp",
+  "audio_datei": "Suchfeld.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "search box"
+    },
+    {
+      "language_code": "fr",
+      "translation": "champ de recherche"
+    },
+    {
+      "language_code": "tr",
+      "translation": "arama kutusu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مربع البحث"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "suchen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Suche"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Feld"
+    }
+  ],
+  "fehlschreibungen": [
+    "Suchfeldt",
+    "Suchfelt",
+    "Sufeld",
+    "Suchfäld"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "app-suchfeld",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Suchfeld",
+    "plural": "die Suchfelder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Suchfeld",
+        "genitiv": "des Suchfelds",
+        "dativ": "dem Suchfeld",
+        "akkusativ": "das Suchfeld"
+      },
+      "plural": {
+        "nominativ": "die Suchfelder",
+        "genitiv": "der Suchfelder",
+        "dativ": "den Suchfeldern",
+        "akkusativ": "die Suchfelder"
+      }
+    }
+  }
+}

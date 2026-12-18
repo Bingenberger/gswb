@@ -1,0 +1,72 @@
+{
+  "lemma": "Tagebuch",
+  "wortart": "Nomen",
+  "silben": "Ta-ge-buch",
+  "begriffserklaerung": "Ein Tagebuch ist ein Heft, in das du aufschreibst, was du erlebt und gedacht hast.",
+  "beispielsatz": "Abends schreibe ich in mein Tagebuch.",
+  "rechtschreibstrategie": "„Tagebuch“ besteht aus „Tag“ und „Buch“, dazwischen steht ein e: Ta-ge-buch. „ch“ bleibt zusammen.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "tag",
+    "buch"
+  ],
+  "bild_datei": "Tagebuch.webp",
+  "audio_datei": "Tagebuch.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "diary"
+    },
+    {
+      "language_code": "fr",
+      "translation": "journal intime"
+    },
+    {
+      "language_code": "tr",
+      "translation": "günlük"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مذكرات يومية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tag"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Tagebuch",
+    "plural": "die Tagebücher",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Tagebuch",
+        "genitiv": "des Tagebuches",
+        "dativ": "dem Tagebuch",
+        "akkusativ": "das Tagebuch"
+      },
+      "plural": {
+        "nominativ": "die Tagebücher",
+        "genitiv": "der Tagebücher",
+        "dativ": "den Tagebüchern",
+        "akkusativ": "die Tagebücher"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tagebuh",
+    "Takebuch",
+    "Tagebuck",
+    "Tagebuuch"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "tagebuch"
+}

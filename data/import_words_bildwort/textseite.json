@@ -1,0 +1,73 @@
+{
+  "lemma": "Textseite",
+  "wortart": "Nomen",
+  "silben": "Text-sei-te",
+  "begriffserklaerung": "Eine Textseite ist eine Seite in einem Buch oder Heft, auf der Text steht.",
+  "beispielsatz": "Auf dieser Textseite gibt es kein einziges Bild.",
+  "rechtschreibstrategie": "„Textseite“ besteht aus „Text“ und „Seite“. „Text“ schreibst du mit x. Die „Seite“ schreibst du mit ei.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X"
+  ],
+  "wortfamilie_basen": [
+    "text",
+    "seite"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "page of text"
+    },
+    {
+      "language_code": "fr",
+      "translation": "page de texte"
+    },
+    {
+      "language_code": "tr",
+      "translation": "metin sayfası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صفحة نصية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Text"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Seite"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Textseite",
+    "plural": "die Textseiten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Textseite",
+        "genitiv": "der Textseite",
+        "dativ": "der Textseite",
+        "akkusativ": "die Textseite"
+      },
+      "plural": {
+        "nominativ": "die Textseiten",
+        "genitiv": "der Textseiten",
+        "dativ": "den Textseiten",
+        "akkusativ": "die Textseiten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tekstseite",
+    "Textseide",
+    "Textsaite",
+    "Textzeite"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "textseite",
+  "bild_datei": "Textseite.webp",
+  "audio_datei": "Textseite.mp3"
+}

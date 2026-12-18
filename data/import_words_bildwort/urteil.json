@@ -1,0 +1,76 @@
+{
+  "lemma": "Urteil",
+  "wortart": "Nomen",
+  "silben": "Ur-teil",
+  "begriffserklaerung": "Ein Urteil ist die Entscheidung eines Gerichts, ob jemand schuldig ist und welche Strafe er bekommt.",
+  "beispielsatz": "Der Richter verkündet das Urteil.",
+  "rechtschreibstrategie": "„Urteil“ besteht aus „Ur-“ und „Teil“. „Teil“ schreibst du mit „ei“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "teil"
+  ],
+  "bild_datei": "Urteil.webp",
+  "audio_datei": "Urteil.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "verdict"
+    },
+    {
+      "language_code": "fr",
+      "translation": "jugement"
+    },
+    {
+      "language_code": "tr",
+      "translation": "karar"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حكم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "urteilen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Teil"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Vorurteil"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Urteil",
+    "plural": "die Urteile",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Urteil",
+        "genitiv": "des Urteils",
+        "dativ": "dem Urteil",
+        "akkusativ": "das Urteil"
+      },
+      "plural": {
+        "nominativ": "die Urteile",
+        "genitiv": "der Urteile",
+        "dativ": "den Urteilen",
+        "akkusativ": "die Urteile"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Urtail",
+    "Uhrteil",
+    "Urteill",
+    "Urtell",
+    "Urdeil"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "gericht-urteil"
+}

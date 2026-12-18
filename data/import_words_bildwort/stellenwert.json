@@ -1,0 +1,77 @@
+{
+  "lemma": "Stellenwert",
+  "wortart": "Nomen",
+  "silben": "Stel-len-wert",
+  "begriffserklaerung": "Der Stellenwert zeigt, wie viel eine Ziffer in einer Zahl wert ist, je nachdem, an welcher Stelle sie steht. In 52 hat die 5 den Wert 50.",
+  "beispielsatz": "In der Zahl 345 hat die 3 den Stellenwert 300.",
+  "rechtschreibstrategie": "„Stellenwert“ besteht aus „Stelle“ und „Wert“. In „Stelle“ ist das „e“ kurz, darum schreibst du „ll“. Am Ende schreibst du „t“, so wie in „wertvoll“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "stell",
+    "wert"
+  ],
+  "bild_datei": "Stellenwert.webp",
+  "audio_datei": "Stellenwert.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "place value"
+    },
+    {
+      "language_code": "fr",
+      "translation": "valeur de position"
+    },
+    {
+      "language_code": "tr",
+      "translation": "basamak değeri"
+    },
+    {
+      "language_code": "ar",
+      "translation": "القيمَة المَنزِلِيَّة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stelle"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "stellen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wert"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Stellenwert",
+    "plural": "die Stellenwerte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Stellenwert",
+        "genitiv": "des Stellenwerts",
+        "dativ": "dem Stellenwert",
+        "akkusativ": "den Stellenwert"
+      },
+      "plural": {
+        "nominativ": "die Stellenwerte",
+        "genitiv": "der Stellenwerte",
+        "dativ": "den Stellenwerten",
+        "akkusativ": "die Stellenwerte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Stelenwert",
+    "Stellenwärt",
+    "Schtellenwert",
+    "Stellenwerd"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "stellenwert"
+}

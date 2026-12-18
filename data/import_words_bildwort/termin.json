@@ -1,0 +1,67 @@
+{
+  "lemma": "Termin",
+  "wortart": "Nomen",
+  "silben": "Ter-min",
+  "begriffserklaerung": "Ein Termin ist eine feste Zeit, zu der du irgendwo sein sollst, zum Beispiel beim Arzt.",
+  "beispielsatz": "Ich habe morgen einen Termin beim Zahnarzt.",
+  "rechtschreibstrategie": "„Termin“ kommt aus einer anderen Sprache. Sprich es in Silben mit: Ter-min.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "termin"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "appointment"
+    },
+    {
+      "language_code": "fr",
+      "translation": "rendez-vous"
+    },
+    {
+      "language_code": "tr",
+      "translation": "randevu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "موعد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Verabredung"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Termin",
+    "plural": "die Termine",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Termin",
+        "genitiv": "des Termins",
+        "dativ": "dem Termin",
+        "akkusativ": "den Termin"
+      },
+      "plural": {
+        "nominativ": "die Termine",
+        "genitiv": "der Termine",
+        "dativ": "den Terminen",
+        "akkusativ": "die Termine"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Termien",
+    "Dermin",
+    "Termihn",
+    "Tärmin"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "termin",
+  "bild_datei": "Termin.webp",
+  "audio_datei": "Termin.mp3"
+}

@@ -1,0 +1,78 @@
+{
+  "lemma": "Textstelle",
+  "wortart": "Nomen",
+  "silben": "Text-stel-le",
+  "begriffserklaerung": "Eine Textstelle ist ein bestimmter Platz in einem Text, den man genau meint.",
+  "beispielsatz": "Zeig mir die Textstelle, in der der Wolf auftaucht.",
+  "rechtschreibstrategie": "„Textstelle“ besteht aus „Text“ und „Stelle“. „Text“ schreibst du mit x. In „Stelle“ hörst du ein kurzes e, darum schreibst du ll.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "text",
+    "stell"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "passage"
+    },
+    {
+      "language_code": "fr",
+      "translation": "passage du texte"
+    },
+    {
+      "language_code": "tr",
+      "translation": "metin bölümü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "موضع في النص"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Text"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stelle"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "stellen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Textstelle",
+    "plural": "die Textstellen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Textstelle",
+        "genitiv": "der Textstelle",
+        "dativ": "der Textstelle",
+        "akkusativ": "die Textstelle"
+      },
+      "plural": {
+        "nominativ": "die Textstellen",
+        "genitiv": "der Textstellen",
+        "dativ": "den Textstellen",
+        "akkusativ": "die Textstellen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tekststelle",
+    "Textstele",
+    "Textschtelle",
+    "Texstelle"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "textstelle",
+  "bild_datei": "Textstelle.webp",
+  "audio_datei": "Textstelle.mp3"
+}

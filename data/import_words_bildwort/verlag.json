@@ -1,0 +1,73 @@
+{
+  "lemma": "Verlag",
+  "wortart": "Nomen",
+  "silben": "Ver-lag",
+  "begriffserklaerung": "Ein Verlag ist eine Firma, die Bücher und Zeitungen herausbringt und verkauft.",
+  "beispielsatz": "Der Verlag bringt jedes Jahr viele neue Kinderbücher heraus.",
+  "rechtschreibstrategie": "Das Wort hat die Bausteine „Ver“ und „Lag“. Am Ende hörst du k, du schreibst g. Verlängere: die Verlage.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit V",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "leg"
+  ],
+  "bild_datei": "Verlag.webp",
+  "audio_datei": "Verlag.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "publisher"
+    },
+    {
+      "language_code": "fr",
+      "translation": "maison d'édition"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yayınevi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دار نشر"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "verlegen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "legen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Verlag",
+    "plural": "die Verlage",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Verlag",
+        "genitiv": "des Verlags",
+        "dativ": "dem Verlag",
+        "akkusativ": "den Verlag"
+      },
+      "plural": {
+        "nominativ": "die Verlage",
+        "genitiv": "der Verlage",
+        "dativ": "den Verlagen",
+        "akkusativ": "die Verlage"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Ferlag",
+    "Verlak",
+    "Verlach",
+    "Verlahg"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "verlag"
+}

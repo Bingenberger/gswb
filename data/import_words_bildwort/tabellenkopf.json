@@ -1,0 +1,73 @@
+{
+  "lemma": "Tabellenkopf",
+  "wortart": "Nomen",
+  "silben": "Ta-bel-len-kopf",
+  "begriffserklaerung": "Der Tabellenkopf ist die oberste Zeile einer Tabelle. Dort steht, was in jeder Spalte steht.",
+  "beispielsatz": "Im Tabellenkopf steht über jeder Spalte eine Überschrift.",
+  "rechtschreibstrategie": "„Tabellenkopf“ besteht aus „Tabelle“, „n“ und „Kopf“. In „Tabelle“ steht nach dem kurzen e ein doppeltes l.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "tabelle",
+    "kopf"
+  ],
+  "bild_datei": "Tabellenkopf.webp",
+  "audio_datei": "Tabellenkopf.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "table header"
+    },
+    {
+      "language_code": "fr",
+      "translation": "en-tête de tableau"
+    },
+    {
+      "language_code": "tr",
+      "translation": "tablo başlığı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "رأس الجدول"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tabelle"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kopf"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Tabellenkopf",
+    "plural": "die Tabellenköpfe",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Tabellenkopf",
+        "genitiv": "des Tabellenkopfs",
+        "dativ": "dem Tabellenkopf",
+        "akkusativ": "den Tabellenkopf"
+      },
+      "plural": {
+        "nominativ": "die Tabellenköpfe",
+        "genitiv": "der Tabellenköpfe",
+        "dativ": "den Tabellenköpfen",
+        "akkusativ": "die Tabellenköpfe"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tabelenkopf",
+    "Tabellenkof",
+    "Tabbellenkopf",
+    "Tabellenkopv"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "mathe-tabellenkopf"
+}

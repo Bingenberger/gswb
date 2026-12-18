@@ -1,0 +1,78 @@
+{
+  "lemma": "Suchverlauf",
+  "wortart": "Nomen",
+  "silben": "Such-ver-lauf",
+  "begriffserklaerung": "Der Suchverlauf zeigt dir, wonach du im Internet schon gesucht hast.",
+  "beispielsatz": "Ich lösche den Suchverlauf auf dem Tablet.",
+  "rechtschreibstrategie": "„Suchverlauf“ besteht aus „such“, „ver“ und „Lauf“. Den Baustein „ver-“ schreibst du immer mit v.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit V"
+  ],
+  "wortfamilie_basen": [
+    "such",
+    "lauf"
+  ],
+  "bild_datei": "Suchverlauf.webp",
+  "audio_datei": "Suchverlauf.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "search history"
+    },
+    {
+      "language_code": "fr",
+      "translation": "historique de recherche"
+    },
+    {
+      "language_code": "tr",
+      "translation": "arama geçmişi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سجل البحث"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "suchen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Verlauf"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "laufen"
+    }
+  ],
+  "fehlschreibungen": [
+    "Suchverlauff",
+    "Sucherlauf",
+    "Suchferlauf",
+    "Suchverlaf",
+    "Suchverlauv"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "suchverlauf",
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Suchverlauf",
+    "plural": "die Suchverläufe",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Suchverlauf",
+        "genitiv": "des Suchverlaufs",
+        "dativ": "dem Suchverlauf",
+        "akkusativ": "den Suchverlauf"
+      },
+      "plural": {
+        "nominativ": "die Suchverläufe",
+        "genitiv": "der Suchverläufe",
+        "dativ": "den Suchverläufen",
+        "akkusativ": "die Suchverläufe"
+      }
+    }
+  }
+}

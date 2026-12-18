@@ -1,0 +1,77 @@
+{
+  "lemma": "Stromstärke",
+  "wortart": "Nomen",
+  "silben": "Strom-stär-ke",
+  "begriffserklaerung": "Die Stromstärke sagt, wie viel elektrischer Strom durch eine Leitung fließt.",
+  "beispielsatz": "Je größer die Stromstärke ist, desto heller leuchtet die Lampe.",
+  "rechtschreibstrategie": "Leite ab: „Stärke“ gehört zu „stark“, darum schreibst du ä.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Ableitungswort"
+  ],
+  "wortfamilie_basen": [
+    "strom",
+    "stark"
+  ],
+  "bild_datei": "Stromstärke.webp",
+  "audio_datei": "Stromstärke.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "current strength"
+    },
+    {
+      "language_code": "fr",
+      "translation": "intensité du courant"
+    },
+    {
+      "language_code": "tr",
+      "translation": "akım şiddeti"
+    },
+    {
+      "language_code": "ar",
+      "translation": "شدة التيار"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Strom"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "stark"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stärke"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Stromstärke",
+    "plural": "die Stromstärken",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Stromstärke",
+        "genitiv": "der Stromstärke",
+        "dativ": "der Stromstärke",
+        "akkusativ": "die Stromstärke"
+      },
+      "plural": {
+        "nominativ": "die Stromstärken",
+        "genitiv": "der Stromstärken",
+        "dativ": "den Stromstärken",
+        "akkusativ": "die Stromstärken"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Stromsterke",
+    "Stromstärcke",
+    "Schtromstärke",
+    "Stromstärge"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "stromstaerke"
+}

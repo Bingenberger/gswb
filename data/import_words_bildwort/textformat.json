@@ -1,0 +1,73 @@
+{
+  "lemma": "Textformat",
+  "wortart": "Nomen",
+  "silben": "Text-for-mat",
+  "begriffserklaerung": "Das Textformat sagt, wie ein Text aussieht, zum Beispiel welche Schrift und Größe er hat.",
+  "beispielsatz": "Ich ändere das Textformat, damit die Schrift größer wird.",
+  "rechtschreibstrategie": "„Textformat“ besteht aus „Text“ und „Format“. „Text“ schreibst du mit x.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X"
+  ],
+  "wortfamilie_basen": [
+    "text",
+    "format"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "text format"
+    },
+    {
+      "language_code": "fr",
+      "translation": "format de texte"
+    },
+    {
+      "language_code": "tr",
+      "translation": "metin biçimi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "تنسيق النص"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Text"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Format"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Textformat",
+    "plural": "die Textformate",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Textformat",
+        "genitiv": "des Textformats",
+        "dativ": "dem Textformat",
+        "akkusativ": "das Textformat"
+      },
+      "plural": {
+        "nominativ": "die Textformate",
+        "genitiv": "der Textformate",
+        "dativ": "den Textformaten",
+        "akkusativ": "die Textformate"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tekstformat",
+    "Textformad",
+    "Textformaat",
+    "Textfohrmat"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "textformat",
+  "bild_datei": "Textformat.webp",
+  "audio_datei": "Textformat.mp3"
+}

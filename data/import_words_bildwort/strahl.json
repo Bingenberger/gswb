@@ -1,0 +1,71 @@
+{
+  "lemma": "Strahl",
+  "wortart": "Nomen",
+  "silben": "Strahl",
+  "begriffserklaerung": "Eine gerade Linie, die an einem Punkt anfängt und in eine Richtung endlos weitergeht.",
+  "beispielsatz": "Zeichne einen Strahl, der am Punkt A beginnt.",
+  "rechtschreibstrategie": "In „Strahl“ ist das „a“ lang, danach schreibst du ein „h“ vor dem „l“. Das Dehnungs-h musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "strahl"
+  ],
+  "bild_datei": "Strahl.webp",
+  "audio_datei": "Strahl.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "ray (geometry)"
+    },
+    {
+      "language_code": "fr",
+      "translation": "demi-droite"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ışın"
+    },
+    {
+      "language_code": "ar",
+      "translation": "شعاع"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "strahlen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Strahlung"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Strahl",
+    "plural": "die Strahlen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Strahl",
+        "genitiv": "des Strahls",
+        "dativ": "dem Strahl",
+        "akkusativ": "den Strahl"
+      },
+      "plural": {
+        "nominativ": "die Strahlen",
+        "genitiv": "der Strahlen",
+        "dativ": "den Strahlen",
+        "akkusativ": "die Strahlen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schtrahl",
+    "Stral",
+    "Strahll",
+    "Strahel"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "strahl-geometrie"
+}

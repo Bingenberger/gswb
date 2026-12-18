@@ -1,0 +1,73 @@
+{
+  "lemma": "Textzeile",
+  "wortart": "Nomen",
+  "silben": "Text-zei-le",
+  "begriffserklaerung": "Eine Textzeile ist eine einzelne Zeile in einem Text.",
+  "beispielsatz": "Die Textzeile am Ende der Seite ist sehr kurz.",
+  "rechtschreibstrategie": "„Textzeile“ besteht aus „Text“ und „Zeile“. „Text“ schreibst du mit x. „Zeile“ schreibst du mit ei.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X"
+  ],
+  "wortfamilie_basen": [
+    "text",
+    "zeile"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "line of text"
+    },
+    {
+      "language_code": "fr",
+      "translation": "ligne de texte"
+    },
+    {
+      "language_code": "tr",
+      "translation": "metin satırı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سطر من النص"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Text"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zeile"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Textzeile",
+    "plural": "die Textzeilen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Textzeile",
+        "genitiv": "der Textzeile",
+        "dativ": "der Textzeile",
+        "akkusativ": "die Textzeile"
+      },
+      "plural": {
+        "nominativ": "die Textzeilen",
+        "genitiv": "der Textzeilen",
+        "dativ": "den Textzeilen",
+        "akkusativ": "die Textzeilen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tekstzeile",
+    "Textzaile",
+    "Textseile",
+    "Textzeille"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "textzeile",
+  "bild_datei": "Textzeile.webp",
+  "audio_datei": "Textzeile.mp3"
+}

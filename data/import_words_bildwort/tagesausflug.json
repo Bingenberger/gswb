@@ -1,0 +1,77 @@
+{
+  "lemma": "Tagesausflug",
+  "wortart": "Nomen",
+  "silben": "Ta-ges-aus-flug",
+  "begriffserklaerung": "Ein Tagesausflug ist eine Reise, die nur einen Tag dauert. Am Abend bist du wieder zu Hause.",
+  "beispielsatz": "Am Sonntag machen wir einen Tagesausflug an den See.",
+  "rechtschreibstrategie": "„Tagesausflug“ besteht aus „Tag“, „es“, „aus“ und „Flug“. Das g am Ende hörst du beim Verlängern: „Flüge“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "tag",
+    "flieg"
+  ],
+  "bild_datei": "Tagesausflug.webp",
+  "audio_datei": "Tagesausflug.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "day trip"
+    },
+    {
+      "language_code": "fr",
+      "translation": "excursion d'une journée"
+    },
+    {
+      "language_code": "tr",
+      "translation": "günübirlik gezi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "رحلة ليوم واحد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tag"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ausflug"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fliegen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Tagesausflug",
+    "plural": "die Tagesausflüge",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Tagesausflug",
+        "genitiv": "des Tagesausflugs",
+        "dativ": "dem Tagesausflug",
+        "akkusativ": "den Tagesausflug"
+      },
+      "plural": {
+        "nominativ": "die Tagesausflüge",
+        "genitiv": "der Tagesausflüge",
+        "dativ": "den Tagesausflügen",
+        "akkusativ": "die Tagesausflüge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tagesausfluk",
+    "Tagesausflog",
+    "Tackesausflug",
+    "Tagesausfluch"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "tagesausflug"
+}

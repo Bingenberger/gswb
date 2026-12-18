@@ -1,0 +1,78 @@
+{
+  "lemma": "Textabschnitt",
+  "wortart": "Nomen",
+  "silben": "Text-ab-schnitt",
+  "begriffserklaerung": "Ein Textabschnitt ist ein Stück aus einem Text, das meist mit einer neuen Zeile beginnt.",
+  "beispielsatz": "Lies bitte den ersten Textabschnitt noch einmal vor.",
+  "rechtschreibstrategie": "„Textabschnitt“ besteht aus „Text“, „ab“ und „Schnitt“. „Text“ schreibst du mit x. In „Schnitt“ hörst du ein kurzes i, darum schreibst du tt.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "text",
+    "schneid"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "section of text"
+    },
+    {
+      "language_code": "fr",
+      "translation": "paragraphe"
+    },
+    {
+      "language_code": "tr",
+      "translation": "metin bölümü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "فقرة من النص"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Text"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Abschnitt"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schneiden"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Textabschnitt",
+    "plural": "die Textabschnitte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Textabschnitt",
+        "genitiv": "des Textabschnitts",
+        "dativ": "dem Textabschnitt",
+        "akkusativ": "den Textabschnitt"
+      },
+      "plural": {
+        "nominativ": "die Textabschnitte",
+        "genitiv": "der Textabschnitte",
+        "dativ": "den Textabschnitten",
+        "akkusativ": "die Textabschnitte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tekstabschnitt",
+    "Textabschnit",
+    "Textabschnid",
+    "Tecksabschnitt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "textabschnitt",
+  "bild_datei": "Textabschnitt.webp",
+  "audio_datei": "Textabschnitt.mp3"
+}

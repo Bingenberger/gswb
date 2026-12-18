@@ -1,0 +1,77 @@
+{
+  "lemma": "Telefonnummer",
+  "wortart": "Nomen",
+  "silben": "Te-le-fon-num-mer",
+  "begriffserklaerung": "Eine Telefonnummer ist eine Reihe von Zahlen. Mit ihr rufst du jemanden an.",
+  "beispielsatz": "Ich kenne die Telefonnummer von Oma auswendig.",
+  "rechtschreibstrategie": "„Telefonnummer“ besteht aus „Telefon“ und „Nummer“. In „Nummer“ hörst du ein kurzes u, darum schreibst du zwei m.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "telefon",
+    "nummer"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "telephone number"
+    },
+    {
+      "language_code": "fr",
+      "translation": "numéro de téléphone"
+    },
+    {
+      "language_code": "tr",
+      "translation": "telefon numarası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "رقم الهاتف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Telefon"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Nummer"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "telefonieren"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Telefonnummer",
+    "plural": "die Telefonnummern",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Telefonnummer",
+        "genitiv": "der Telefonnummer",
+        "dativ": "der Telefonnummer",
+        "akkusativ": "die Telefonnummer"
+      },
+      "plural": {
+        "nominativ": "die Telefonnummern",
+        "genitiv": "der Telefonnummern",
+        "dativ": "den Telefonnummern",
+        "akkusativ": "die Telefonnummern"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Telefonnumer",
+    "Telefohnnummer",
+    "Telefonnumma",
+    "Telefonnummmer"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "telefonnummer",
+  "bild_datei": "Telefonnummer.webp",
+  "audio_datei": "Telefonnummer.mp3"
+}

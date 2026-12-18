@@ -1,0 +1,73 @@
+{
+  "lemma": "Textmarker",
+  "wortart": "Nomen",
+  "silben": "Text-mar-ker",
+  "begriffserklaerung": "Ein Textmarker ist ein dicker Stift mit leuchtender Farbe. Damit streichst du wichtige Stellen im Text an.",
+  "beispielsatz": "Mit dem gelben Textmarker streiche ich die Namen an.",
+  "rechtschreibstrategie": "„Textmarker“ besteht aus „Text“ und „Marker“. „Text“ schreibst du mit x.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X"
+  ],
+  "wortfamilie_basen": [
+    "text",
+    "mark"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "highlighter"
+    },
+    {
+      "language_code": "fr",
+      "translation": "surligneur"
+    },
+    {
+      "language_code": "tr",
+      "translation": "fosforlu kalem"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قلم تمييز"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Text"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "markieren"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Textmarker",
+    "plural": "die Textmarker",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Textmarker",
+        "genitiv": "des Textmarkers",
+        "dativ": "dem Textmarker",
+        "akkusativ": "den Textmarker"
+      },
+      "plural": {
+        "nominativ": "die Textmarker",
+        "genitiv": "der Textmarker",
+        "dativ": "den Textmarkern",
+        "akkusativ": "die Textmarker"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tekstmarker",
+    "Textmarcker",
+    "Textmarka",
+    "Textmarkär"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "textmarker-stift",
+  "bild_datei": "Textmarker.webp",
+  "audio_datei": "Textmarker.mp3"
+}

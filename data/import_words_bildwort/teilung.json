@@ -1,0 +1,75 @@
+{
+  "lemma": "Teilung",
+  "wortart": "Nomen",
+  "silben": "Tei-lung",
+  "begriffserklaerung": "Bei einer Teilung wird etwas in gleiche oder verschiedene Teile geteilt.",
+  "beispielsatz": "Bei der Teilung der Pizza bekommt jeder ein Stück.",
+  "rechtschreibstrategie": "„Teilung“ kommt von „teilen“ und hat die Endung „-ung“. Das „ei“ schreibst du wie in „Teil“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "teil"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "division"
+    },
+    {
+      "language_code": "fr",
+      "translation": "division"
+    },
+    {
+      "language_code": "tr",
+      "translation": "bölme"
+    },
+    {
+      "language_code": "ar",
+      "translation": "تقسيم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "teilen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Teil"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Teiler"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Teilung",
+    "plural": "die Teilungen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Teilung",
+        "genitiv": "der Teilung",
+        "dativ": "der Teilung",
+        "akkusativ": "die Teilung"
+      },
+      "plural": {
+        "nominativ": "die Teilungen",
+        "genitiv": "der Teilungen",
+        "dativ": "den Teilungen",
+        "akkusativ": "die Teilungen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Teilunk",
+    "Teillung",
+    "Deilung",
+    "Teilug"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "teil-aufteilen",
+  "bild_datei": "Teilung.webp",
+  "audio_datei": "Teilung.mp3"
+}

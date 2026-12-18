@@ -1,0 +1,72 @@
+{
+  "lemma": "Spruch",
+  "wortart": "Nomen",
+  "silben": "Spruch",
+  "begriffserklaerung": "Ein Spruch ist ein kurzer Satz, den man sich gut merken kann.",
+  "beispielsatz": "Auf der Karte stand ein lustiger Spruch.",
+  "rechtschreibstrategie": "Das „ch“ in „Spruch“ schreibst du zusammen. Am Anfang hörst du „schpr“, schreibst aber „spr“. Verwandt ist „sprechen“.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "sprech"
+  ],
+  "bild_datei": "Spruch.webp",
+  "audio_datei": "Spruch.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "saying"
+    },
+    {
+      "language_code": "fr",
+      "translation": "dicton"
+    },
+    {
+      "language_code": "tr",
+      "translation": "özlü söz"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قول مأثور"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sprechen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sprichwort"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Spruch",
+    "plural": "die Sprüche",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Spruch",
+        "genitiv": "des Spruchs",
+        "dativ": "dem Spruch",
+        "akkusativ": "den Spruch"
+      },
+      "plural": {
+        "nominativ": "die Sprüche",
+        "genitiv": "der Sprüche",
+        "dativ": "den Sprüchen",
+        "akkusativ": "die Sprüche"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schpruch",
+    "Spruck",
+    "Spruh",
+    "Sprux",
+    "Sproch"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "spruch-kurz"
+}

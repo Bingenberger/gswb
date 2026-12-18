@@ -1,0 +1,73 @@
+{
+  "lemma": "Textdokument",
+  "wortart": "Nomen",
+  "silben": "Text-do-ku-ment",
+  "begriffserklaerung": "Ein Textdokument ist eine Datei am Computer, in der Text steht.",
+  "beispielsatz": "Ich speichere meine Geschichte als Textdokument.",
+  "rechtschreibstrategie": "„Textdokument“ besteht aus „Text“ und „Dokument“. „Text“ schreibst du mit x. „Dokument“ kommt aus einer anderen Sprache, das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X"
+  ],
+  "wortfamilie_basen": [
+    "text",
+    "dokument"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "text document"
+    },
+    {
+      "language_code": "fr",
+      "translation": "document texte"
+    },
+    {
+      "language_code": "tr",
+      "translation": "metin belgesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مستند نصي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Text"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Dokument"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Textdokument",
+    "plural": "die Textdokumente",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Textdokument",
+        "genitiv": "des Textdokuments",
+        "dativ": "dem Textdokument",
+        "akkusativ": "das Textdokument"
+      },
+      "plural": {
+        "nominativ": "die Textdokumente",
+        "genitiv": "der Textdokumente",
+        "dativ": "den Textdokumenten",
+        "akkusativ": "die Textdokumente"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tekstdokument",
+    "Textdokumänt",
+    "Textdokuhment",
+    "Textdokumend"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "textdokument",
+  "bild_datei": "Textdokument.webp",
+  "audio_datei": "Textdokument.mp3"
+}

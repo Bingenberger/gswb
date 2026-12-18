@@ -1,0 +1,85 @@
+{
+  "lemma": "summieren",
+  "wortart": "Verb",
+  "silben": "sum-mie-ren",
+  "begriffserklaerung": "Zahlen summieren heißt, sie zusammenzählen.",
+  "beispielsatz": "Ich summiere alle Zahlen und bekomme zwanzig.",
+  "rechtschreibstrategie": "In „summieren“ ist das u kurz, darum schreibst du mm. Das ie sprichst du lang.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "summe"
+  ],
+  "bild_datei": "summieren.webp",
+  "audio_datei": "summieren.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to add up"
+    },
+    {
+      "language_code": "fr",
+      "translation": "additionner"
+    },
+    {
+      "language_code": "tr",
+      "translation": "toplamak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يَجمَع"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Summe"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "addieren"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "addieren"
+    }
+  ],
+  "fehlschreibungen": [
+    "sumieren",
+    "summiren",
+    "schummieren",
+    "summiehren",
+    "sumiren"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "summieren",
+  "grammatische_formen": {
+    "infinitiv": "summieren",
+    "praesens": {
+      "ich": "summiere",
+      "du": "summierst",
+      "er_sie_es": "summiert",
+      "wir": "summieren",
+      "ihr": "summiert",
+      "sie": "summieren"
+    },
+    "perfekt": {
+      "ich": "habe summiert",
+      "du": "hast summiert",
+      "er_sie_es": "hat summiert",
+      "wir": "haben summiert",
+      "ihr": "habt summiert",
+      "sie": "haben summiert"
+    },
+    "praeteritum": {
+      "ich": "summierte",
+      "du": "summiertest",
+      "er_sie_es": "summierte",
+      "wir": "summierten",
+      "ihr": "summiertet",
+      "sie": "summierten"
+    }
+  }
+}

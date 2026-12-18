@@ -1,0 +1,77 @@
+{
+  "lemma": "Titelbild",
+  "wortart": "Nomen",
+  "silben": "Ti-tel-bild",
+  "begriffserklaerung": "Das Titelbild ist das Bild auf dem Umschlag eines Buches oder einer Zeitschrift.",
+  "beispielsatz": "Auf dem Titelbild des Buches sieht man einen Drachen.",
+  "rechtschreibstrategie": "„Titelbild“ besteht aus „Titel“ und „Bild“. Verlängere „Bild“ zu „Bilder“, dann hörst du das „d“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "titel",
+    "bild"
+  ],
+  "bild_datei": "Titelbild.webp",
+  "audio_datei": "Titelbild.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "cover picture"
+    },
+    {
+      "language_code": "fr",
+      "translation": "image de couverture"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kapak resmi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صورة الغلاف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Titel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bild"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "bilden"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Titelbild",
+    "plural": "die Titelbilder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Titelbild",
+        "genitiv": "des Titelbilds",
+        "dativ": "dem Titelbild",
+        "akkusativ": "das Titelbild"
+      },
+      "plural": {
+        "nominativ": "die Titelbilder",
+        "genitiv": "der Titelbilder",
+        "dativ": "den Titelbildern",
+        "akkusativ": "die Titelbilder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Titelbilt",
+    "Dittelbild",
+    "Titelpild",
+    "Titelbidl"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "titelbild"
+}

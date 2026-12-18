@@ -1,0 +1,71 @@
+{
+  "lemma": "Taufe",
+  "wortart": "Nomen",
+  "silben": "Tau-fe",
+  "begriffserklaerung": "Bei der Taufe wird ein Kind in die Kirche aufgenommen. Es bekommt dabei etwas Wasser auf den Kopf.",
+  "beispielsatz": "Zur Taufe von meiner Cousine kommt die ganze Familie.",
+  "rechtschreibstrategie": "Sprich das Wort laut: Tau-fe. Du schreibst, was du hörst. Das Wort „taufen“ hat denselben Stamm.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "tauf"
+  ],
+  "bild_datei": "Taufe.webp",
+  "audio_datei": "Taufe.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "baptism"
+    },
+    {
+      "language_code": "fr",
+      "translation": "baptême"
+    },
+    {
+      "language_code": "tr",
+      "translation": "vaftiz"
+    },
+    {
+      "language_code": "ar",
+      "translation": "معمودية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "taufen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Täufling"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Taufe",
+    "plural": "die Taufen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Taufe",
+        "genitiv": "der Taufe",
+        "dativ": "der Taufe",
+        "akkusativ": "die Taufe"
+      },
+      "plural": {
+        "nominativ": "die Taufen",
+        "genitiv": "der Taufen",
+        "dativ": "den Taufen",
+        "akkusativ": "die Taufen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Daufe",
+    "Taufa",
+    "Tauffe",
+    "Toufe"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "taufe"
+}

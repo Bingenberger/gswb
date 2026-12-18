@@ -1,0 +1,73 @@
+{
+  "lemma": "Textsorte",
+  "wortart": "Nomen",
+  "silben": "Text-sor-te",
+  "begriffserklaerung": "Eine Textsorte ist eine Art von Text, zum Beispiel ein Märchen, ein Brief oder ein Gedicht.",
+  "beispielsatz": "Ein Brief ist eine andere Textsorte als ein Gedicht.",
+  "rechtschreibstrategie": "„Textsorte“ besteht aus „Text“ und „Sorte“. „Text“ schreibst du mit x.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X"
+  ],
+  "wortfamilie_basen": [
+    "text",
+    "sorte"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "text type"
+    },
+    {
+      "language_code": "fr",
+      "translation": "type de texte"
+    },
+    {
+      "language_code": "tr",
+      "translation": "metin türü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نوع النص"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Text"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sorte"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Textsorte",
+    "plural": "die Textsorten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Textsorte",
+        "genitiv": "der Textsorte",
+        "dativ": "der Textsorte",
+        "akkusativ": "die Textsorte"
+      },
+      "plural": {
+        "nominativ": "die Textsorten",
+        "genitiv": "der Textsorten",
+        "dativ": "den Textsorten",
+        "akkusativ": "die Textsorten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tekstsorte",
+    "Textsorta",
+    "Textsorde",
+    "Textsorrte"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "textsorte",
+  "bild_datei": "Textsorte.webp",
+  "audio_datei": "Textsorte.mp3"
+}

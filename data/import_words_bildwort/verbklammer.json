@@ -1,0 +1,76 @@
+{
+  "lemma": "Verbklammer",
+  "wortart": "Nomen",
+  "silben": "Verb-klam-mer",
+  "begriffserklaerung": "Die Verbklammer gibt es in manchen Sätzen. Die zwei Teile des Verbs stehen dann weit auseinander, und dazwischen stehen andere Wörter.",
+  "beispielsatz": "In „Ich habe gestern Fußball gespielt“ bilden „habe“ und „gespielt“ eine Verbklammer.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Verb“ und „Klammer“. „Verb“ schreibst du mit v. Verlängere es zu „Verben“, dann hörst du das b, und in „Klammer“ stehen zwei m nach kurzem a.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Verlängerungswort",
+    "Merkwort mit V"
+  ],
+  "wortfamilie_basen": [
+    "verb",
+    "klammer"
+  ],
+  "bild_datei": "Verbklammer.webp",
+  "audio_datei": "Verbklammer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "verb bracket"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cadre verbal"
+    },
+    {
+      "language_code": "tr",
+      "translation": "fiil çerçevesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "إطار الفعل"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Verb"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Klammer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Verbklammer",
+    "plural": "die Verbklammern",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Verbklammer",
+        "genitiv": "der Verbklammer",
+        "dativ": "der Verbklammer",
+        "akkusativ": "die Verbklammer"
+      },
+      "plural": {
+        "nominativ": "die Verbklammern",
+        "genitiv": "der Verbklammern",
+        "dativ": "den Verbklammern",
+        "akkusativ": "die Verbklammern"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Verpklammer",
+    "Verbklamer",
+    "Ferbklammer",
+    "Verbglammer",
+    "Verbklammmer"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "grammatik-verbklammer"
+}

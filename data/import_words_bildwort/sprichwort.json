@@ -1,0 +1,77 @@
+{
+  "lemma": "Sprichwort",
+  "wortart": "Nomen",
+  "silben": "Sprich-wort",
+  "begriffserklaerung": "Ein Sprichwort ist ein kurzer, bekannter Satz, der eine Lebensweisheit sagt.",
+  "beispielsatz": "„Aller Anfang ist schwer“ ist ein bekanntes Sprichwort.",
+  "rechtschreibstrategie": "„Sprichwort“ besteht aus „sprich“ und „Wort“. Das „ch“ schreibst du zusammen. In der Mehrzahl wird aus „Wort“ „Wörter“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "sprech",
+    "wort"
+  ],
+  "bild_datei": "Sprichwort.webp",
+  "audio_datei": "Sprichwort.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "proverb"
+    },
+    {
+      "language_code": "fr",
+      "translation": "proverbe"
+    },
+    {
+      "language_code": "tr",
+      "translation": "atasözü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مَثَل شَعْبِيّ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sprechen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Spruch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Sprichwort",
+    "plural": "die Sprichwörter",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Sprichwort",
+        "genitiv": "des Sprichworts",
+        "dativ": "dem Sprichwort",
+        "akkusativ": "das Sprichwort"
+      },
+      "plural": {
+        "nominativ": "die Sprichwörter",
+        "genitiv": "der Sprichwörter",
+        "dativ": "den Sprichwörtern",
+        "akkusativ": "die Sprichwörter"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Sprichwordt",
+    "Schprichwort",
+    "Sprigwort",
+    "Sprichvort",
+    "Sprichwoort"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wort-sprichwort"
+}

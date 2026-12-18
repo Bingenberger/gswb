@@ -1,0 +1,75 @@
+{
+  "lemma": "Versicherung",
+  "wortart": "Nomen",
+  "silben": "Ver-si-che-rung",
+  "begriffserklaerung": "Bei einer Versicherung zahlst du Geld, damit sie hilft, wenn etwas kaputtgeht.",
+  "beispielsatz": "Die Versicherung bezahlt das kaputte Fenster.",
+  "rechtschreibstrategie": "„Versicherung“ besteht aus „ver-“, „sicher“ und „-ung“. Du hörst „ch“ in der Mitte.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "sicher"
+  ],
+  "bild_datei": "Versicherung.webp",
+  "audio_datei": "Versicherung.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "insurance"
+    },
+    {
+      "language_code": "fr",
+      "translation": "assurance"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sigorta"
+    },
+    {
+      "language_code": "ar",
+      "translation": "تأمين"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "versichern"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sicher"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sicherheit"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Versicherung",
+    "plural": "die Versicherungen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Versicherung",
+        "genitiv": "der Versicherung",
+        "dativ": "der Versicherung",
+        "akkusativ": "die Versicherung"
+      },
+      "plural": {
+        "nominativ": "die Versicherungen",
+        "genitiv": "der Versicherungen",
+        "dativ": "den Versicherungen",
+        "akkusativ": "die Versicherungen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Fersicherung",
+    "Versicherrung",
+    "Versichrung",
+    "Versicherunk"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "versicherung"
+}

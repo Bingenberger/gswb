@@ -1,0 +1,81 @@
+{
+  "lemma": "Teilnehmer",
+  "wortart": "Nomen",
+  "silben": "Teil-neh-mer",
+  "begriffserklaerung": "Ein Teilnehmer ist ein Junge oder Mann, der bei etwas mitmacht, zum Beispiel bei einem Wettkampf.",
+  "beispielsatz": "Jeder Teilnehmer bekommt am Ende eine Urkunde.",
+  "rechtschreibstrategie": "„Teilnehmer“ besteht aus „Teil“ und „Nehmer“. Das e in „neh“ ist lang, danach kommt ein stummes h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "teil",
+    "nehm"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "participant"
+    },
+    {
+      "language_code": "fr",
+      "translation": "participant"
+    },
+    {
+      "language_code": "tr",
+      "translation": "katılımcı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مشارك"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "teilnehmen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Teilnahme"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "nehmen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Teilnehmerin"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Teilnehmer",
+    "plural": "die Teilnehmer",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Teilnehmer",
+        "genitiv": "des Teilnehmers",
+        "dativ": "dem Teilnehmer",
+        "akkusativ": "den Teilnehmer"
+      },
+      "plural": {
+        "nominativ": "die Teilnehmer",
+        "genitiv": "der Teilnehmer",
+        "dativ": "den Teilnehmern",
+        "akkusativ": "die Teilnehmer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Teilnemer",
+    "Teilneemer",
+    "Teilnähmer",
+    "Deilnehmer"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "teilnehmer-auswahl",
+  "bild_datei": "Teilnehmer.webp",
+  "audio_datei": "Teilnehmer.mp3"
+}

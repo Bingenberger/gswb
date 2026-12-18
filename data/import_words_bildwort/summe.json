@@ -1,0 +1,68 @@
+{
+  "lemma": "Summe",
+  "wortart": "Nomen",
+  "silben": "Sum-me",
+  "begriffserklaerung": "Die Summe ist das Ergebnis, wenn du Zahlen zusammenzählst.",
+  "beispielsatz": "Die Summe von drei und vier ist sieben.",
+  "rechtschreibstrategie": "Das u ist kurz, darum schreibst du mm: Sum-me.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "summe"
+  ],
+  "bild_datei": "Summe.webp",
+  "audio_datei": "Summe.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "sum"
+    },
+    {
+      "language_code": "fr",
+      "translation": "somme"
+    },
+    {
+      "language_code": "tr",
+      "translation": "toplam"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مجموع"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "summieren"
+    }
+  ],
+  "fehlschreibungen": [
+    "Sume",
+    "Summa",
+    "Schumme",
+    "Summmme",
+    "Sunme"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "summe",
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Summe",
+    "plural": "die Summen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Summe",
+        "genitiv": "der Summe",
+        "dativ": "der Summe",
+        "akkusativ": "die Summe"
+      },
+      "plural": {
+        "nominativ": "die Summen",
+        "genitiv": "der Summen",
+        "dativ": "den Summen",
+        "akkusativ": "die Summen"
+      }
+    }
+  }
+}

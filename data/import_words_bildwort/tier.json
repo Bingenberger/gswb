@@ -1,0 +1,74 @@
+{
+  "lemma": "Tier",
+  "wortart": "Nomen",
+  "silben": "Tier",
+  "begriffserklaerung": "Ein Tier ist ein Lebewesen, das sich bewegt, frisst und trinkt, zum Beispiel ein Hund, ein Vogel oder ein Fisch.",
+  "beispielsatz": "Im Zoo sehen wir viele Tiere.",
+  "rechtschreibstrategie": "In „Tier“ hörst du ein langes „i“. Du schreibst es mit „ie“. Das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "tier"
+  ],
+  "bild_datei": "Tier.webp",
+  "audio_datei": "Tier.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "animal"
+    },
+    {
+      "language_code": "fr",
+      "translation": "animal"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hayvan"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حيوان"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tierarzt"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "tierisch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Tier",
+    "plural": "die Tiere",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Tier",
+        "genitiv": "des Tieres",
+        "dativ": "dem Tier",
+        "akkusativ": "das Tier"
+      },
+      "plural": {
+        "nominativ": "die Tiere",
+        "genitiv": "der Tiere",
+        "dativ": "den Tieren",
+        "akkusativ": "die Tiere"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tir",
+    "Thier",
+    "Tihr",
+    "Tieer"
+  ],
+  "klassenstufe": "1/2",
+  "grundwortschatz_nrw": [
+    "Tier"
+  ],
+  "bildwort_id": "tier"
+}

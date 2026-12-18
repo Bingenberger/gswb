@@ -1,0 +1,67 @@
+{
+  "lemma": "Subjekt",
+  "wortart": "Nomen",
+  "silben": "Sub-jekt",
+  "begriffserklaerung": "Das Subjekt ist der Satzteil, der sagt, wer oder was etwas tut. Du fragst: Wer oder was?",
+  "beispielsatz": "Im Satz „Der Hund bellt“ ist „der Hund“ das Subjekt.",
+  "rechtschreibstrategie": "„Subjekt“ kommt aus einer anderen Sprache, du musst es dir merken. Sprich es in Silben: Sub-jekt, mit j in der Mitte.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "subjekt"
+  ],
+  "bild_datei": "Subjekt.webp",
+  "audio_datei": "Subjekt.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "subject"
+    },
+    {
+      "language_code": "fr",
+      "translation": "sujet"
+    },
+    {
+      "language_code": "tr",
+      "translation": "özne"
+    },
+    {
+      "language_code": "ar",
+      "translation": "فاعل"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Satzgegenstand"
+    }
+  ],
+  "fehlschreibungen": [
+    "Subjeckt",
+    "Supjekt",
+    "Subjet",
+    "Suppjekt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "subjekt-grammatik",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Subjekt",
+    "plural": "die Subjekte",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Subjekt",
+        "genitiv": "des Subjekts",
+        "dativ": "dem Subjekt",
+        "akkusativ": "das Subjekt"
+      },
+      "plural": {
+        "nominativ": "die Subjekte",
+        "genitiv": "der Subjekte",
+        "dativ": "den Subjekten",
+        "akkusativ": "die Subjekte"
+      }
+    }
+  }
+}

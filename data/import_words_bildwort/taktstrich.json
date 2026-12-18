@@ -1,0 +1,76 @@
+{
+  "lemma": "Taktstrich",
+  "wortart": "Nomen",
+  "silben": "Takt-strich",
+  "begriffserklaerung": "Ein Taktstrich ist ein senkrechter Strich in den Noten. Er trennt einen Takt vom nächsten.",
+  "beispielsatz": "Zwischen zwei Takten steht ein Taktstrich.",
+  "rechtschreibstrategie": "„Taktstrich“ besteht aus „Takt“ und „Strich“. „ch“ bleibt zusammen.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "takt",
+    "streich"
+  ],
+  "bild_datei": "Taktstrich.webp",
+  "audio_datei": "Taktstrich.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "bar line"
+    },
+    {
+      "language_code": "fr",
+      "translation": "barre de mesure"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ölçü çizgisi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "خط الميزان"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Takt"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Strich"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "streichen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Taktstrich",
+    "plural": "die Taktstriche",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Taktstrich",
+        "genitiv": "des Taktstriches",
+        "dativ": "dem Taktstrich",
+        "akkusativ": "den Taktstrich"
+      },
+      "plural": {
+        "nominativ": "die Taktstriche",
+        "genitiv": "der Taktstriche",
+        "dativ": "den Taktstrichen",
+        "akkusativ": "die Taktstriche"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Taktstrig",
+    "Taktstrick",
+    "Takstrich",
+    "Taktschtrich"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "musik-taktstrich"
+}
