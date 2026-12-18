@@ -1,0 +1,71 @@
+{
+  "lemma": "Rechenzeichen",
+  "wortart": "Nomen",
+  "silben": "Re-chen-zei-chen",
+  "begriffserklaerung": "Ein Rechenzeichen zeigt, wie du rechnen sollst, zum Beispiel + oder −.",
+  "beispielsatz": "Das Rechenzeichen Plus sagt mir: Ich muss addieren.",
+  "rechtschreibstrategie": "„Rechenzeichen“ besteht aus „rechnen“ und „Zeichen“. Du schreibst zweimal „ch“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "rechn",
+    "zeichen"
+  ],
+  "bild_datei": "Rechenzeichen.webp",
+  "audio_datei": "Rechenzeichen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "math symbol"
+    },
+    {
+      "language_code": "fr",
+      "translation": "signe d'opération"
+    },
+    {
+      "language_code": "tr",
+      "translation": "işlem işareti"
+    },
+    {
+      "language_code": "ar",
+      "translation": "رمز العملية الحسابية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "rechnen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zeichen"
+    }
+  ],
+  "fehlschreibungen": [
+    "Rechenzeigen",
+    "Rechenzaichen",
+    "Rechenzeichn"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "rechenzeichen",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Rechenzeichen",
+    "plural": "die Rechenzeichen",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Rechenzeichen",
+        "genitiv": "des Rechenzeichens",
+        "dativ": "dem Rechenzeichen",
+        "akkusativ": "das Rechenzeichen"
+      },
+      "plural": {
+        "nominativ": "die Rechenzeichen",
+        "genitiv": "der Rechenzeichen",
+        "dativ": "den Rechenzeichen",
+        "akkusativ": "die Rechenzeichen"
+      }
+    }
+  }
+}

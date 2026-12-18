@@ -1,0 +1,74 @@
+{
+  "lemma": "Mittagstisch",
+  "wortart": "Nomen",
+  "silben": "Mit-tags-tisch",
+  "begriffserklaerung": "Der Mittagstisch ist das gemeinsame Mittagessen, zum Beispiel in der Schule oder in der Kita.",
+  "beispielsatz": "Am Mittagstisch in der Schule gibt es heute Nudeln.",
+  "rechtschreibstrategie": "„Mittagstisch“ besteht aus „Mittag“ und „Tisch“. Verlängere „Tag“ zu „Tage“, dann hörst du das „g“. „Tisch“ endet mit „sch“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "mitte",
+    "tag",
+    "tisch"
+  ],
+  "bild_datei": "Mittagstisch.webp",
+  "audio_datei": "Mittagstisch.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "lunch"
+    },
+    {
+      "language_code": "fr",
+      "translation": "repas de midi"
+    },
+    {
+      "language_code": "tr",
+      "translation": "öğle yemeği"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غَدَاء"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mittag"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tisch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Mittagstisch",
+    "plural": "die Mittagstische",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Mittagstisch",
+        "genitiv": "des Mittagstisches",
+        "dativ": "dem Mittagstisch",
+        "akkusativ": "den Mittagstisch"
+      },
+      "plural": {
+        "nominativ": "die Mittagstische",
+        "genitiv": "der Mittagstische",
+        "dativ": "den Mittagstischen",
+        "akkusativ": "die Mittagstische"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Mitagstisch",
+    "Mittagstich",
+    "Mittakstisch",
+    "Mitagstish"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "snack-mittagstisch"
+}

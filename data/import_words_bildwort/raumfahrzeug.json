@@ -1,0 +1,78 @@
+{
+  "lemma": "Raumfahrzeug",
+  "wortart": "Nomen",
+  "silben": "Raum-fahr-zeug",
+  "begriffserklaerung": "Ein Raumfahrzeug ist ein Fahrzeug, mit dem Menschen oder Geräte ins Weltall fliegen.",
+  "beispielsatz": "Das Raumfahrzeug fliegt zur Raumstation.",
+  "rechtschreibstrategie": "„Raumfahrzeug“ besteht aus „Raum“, „fahr“ und „Zeug“. In „fahr“ hörst du das h nicht, es ist ein stummes Dehnungs-h. Verlängere zu „Raumfahrzeuge“, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "raum",
+    "fahr",
+    "zeug"
+  ],
+  "bild_datei": "Raumfahrzeug.webp",
+  "audio_datei": "Raumfahrzeug.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "spacecraft"
+    },
+    {
+      "language_code": "fr",
+      "translation": "vaisseau spatial"
+    },
+    {
+      "language_code": "tr",
+      "translation": "uzay aracı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مركبة فضائية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Raum"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fahren"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fahrzeug"
+    }
+  ],
+  "fehlschreibungen": [
+    "Raumfarzeug",
+    "Raumfahrtzeug",
+    "Raumfaazeug"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "raumfahrzeug",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Raumfahrzeug",
+    "plural": "die Raumfahrzeuge",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Raumfahrzeug",
+        "genitiv": "des Raumfahrzeugs",
+        "dativ": "dem Raumfahrzeug",
+        "akkusativ": "das Raumfahrzeug"
+      },
+      "plural": {
+        "nominativ": "die Raumfahrzeuge",
+        "genitiv": "der Raumfahrzeuge",
+        "dativ": "den Raumfahrzeugen",
+        "akkusativ": "die Raumfahrzeuge"
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "lemma": "Rechtshänder",
+  "wortart": "Nomen",
+  "silben": "Rechts-hän-der",
+  "begriffserklaerung": "Ein Rechtshänder ist ein Mensch, der mit der rechten Hand schreibt und die meisten Dinge macht.",
+  "beispielsatz": "Ich bin Rechtshänder und schreibe mit rechts.",
+  "rechtschreibstrategie": "Leite ab: „Rechtshänder“ kommt von „Hand“, darum schreibst du ä.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Ableitungswort"
+  ],
+  "wortfamilie_basen": [
+    "recht",
+    "hand"
+  ],
+  "bild_datei": "Rechtshänder.webp",
+  "audio_datei": "Rechtshänder.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "right-handed person"
+    },
+    {
+      "language_code": "fr",
+      "translation": "droitier"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sağ elini kullanan kişi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "شخص يستخدم يده اليمنى"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Hand"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Linkshänder"
+    }
+  ],
+  "fehlschreibungen": [
+    "Rechtshender",
+    "Rechtshanter",
+    "Rechtshänter"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "rechtshaender",
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Rechtshänder",
+    "plural": "die Rechtshänder",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Rechtshänder",
+        "genitiv": "des Rechtshänders",
+        "dativ": "dem Rechtshänder",
+        "akkusativ": "den Rechtshänder"
+      },
+      "plural": {
+        "nominativ": "die Rechtshänder",
+        "genitiv": "der Rechtshänder",
+        "dativ": "den Rechtshändern",
+        "akkusativ": "die Rechtshänder"
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "lemma": "Regelheft",
+  "wortart": "Nomen",
+  "silben": "Re-gel-heft",
+  "begriffserklaerung": "Ein Regelheft ist ein Heft, in das du Regeln schreibst, zum Beispiel für die Rechtschreibung.",
+  "beispielsatz": "Im Regelheft steht, wann man ein Wort großschreibt.",
+  "rechtschreibstrategie": "„Regelheft“ besteht aus „Regel“ und „Heft“. Am Ende hörst du ein t, du schreibst es auch so.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "regel",
+    "heft"
+  ],
+  "bild_datei": "Regelheft.webp",
+  "audio_datei": "Regelheft.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "rules notebook"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cahier de règles"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kural defteri"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دفتر القواعد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Regel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Heft"
+    }
+  ],
+  "fehlschreibungen": [
+    "Regelhäft",
+    "Reggelheft",
+    "Regelheht"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "regelheft",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Regelheft",
+    "plural": "die Regelhefte",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Regelheft",
+        "genitiv": "des Regelheftes",
+        "dativ": "dem Regelheft",
+        "akkusativ": "das Regelheft"
+      },
+      "plural": {
+        "nominativ": "die Regelhefte",
+        "genitiv": "der Regelhefte",
+        "dativ": "den Regelheften",
+        "akkusativ": "die Regelhefte"
+      }
+    }
+  }
+}

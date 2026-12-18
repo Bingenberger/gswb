@@ -1,0 +1,71 @@
+{
+  "lemma": "Rechenstrich",
+  "wortart": "Nomen",
+  "silben": "Re-chen-strich",
+  "begriffserklaerung": "Ein Rechenstrich ist eine Linie mit Zahlen. Auf ihr kannst du in Sprüngen vor und zurück rechnen.",
+  "beispielsatz": "Auf dem Rechenstrich springe ich von 20 bis 30.",
+  "rechtschreibstrategie": "„Rechenstrich“ besteht aus „rechnen“ und „Strich“. „Strich“ gehört zu „streichen“ und hat ein kurzes i.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "rechn",
+    "streich"
+  ],
+  "bild_datei": "Rechenstrich.webp",
+  "audio_datei": "Rechenstrich.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "number line"
+    },
+    {
+      "language_code": "fr",
+      "translation": "ligne numérique"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sayı doğrusu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "خط الأعداد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "rechnen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Strich"
+    }
+  ],
+  "fehlschreibungen": [
+    "Rechenstrig",
+    "Rechenschtrich",
+    "Rechenstrick"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "rechenstrich",
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Rechenstrich",
+    "plural": "die Rechenstriche",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Rechenstrich",
+        "genitiv": "des Rechenstrichs",
+        "dativ": "dem Rechenstrich",
+        "akkusativ": "den Rechenstrich"
+      },
+      "plural": {
+        "nominativ": "die Rechenstriche",
+        "genitiv": "der Rechenstriche",
+        "dativ": "den Rechenstrichen",
+        "akkusativ": "die Rechenstriche"
+      }
+    }
+  }
+}

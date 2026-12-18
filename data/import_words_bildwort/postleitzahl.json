@@ -1,0 +1,79 @@
+{
+  "lemma": "Postleitzahl",
+  "wortart": "Nomen",
+  "silben": "Post-leit-zahl",
+  "begriffserklaerung": "Die Postleitzahl ist eine Zahl aus fünf Ziffern, die zu jeder Adresse gehört. Sie hilft der Post, Briefe an den richtigen Ort zu bringen.",
+  "beispielsatz": "Auf dem Brief fehlt noch die Postleitzahl.",
+  "rechtschreibstrategie": "„Postleitzahl“ besteht aus „Post“, „leiten“ und „Zahl“. In „Zahl“ ist das „h“ ein stummes Dehnungs-h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "post",
+    "leit",
+    "zahl"
+  ],
+  "bild_datei": "Postleitzahl.webp",
+  "audio_datei": "Postleitzahl.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "postal code"
+    },
+    {
+      "language_code": "fr",
+      "translation": "code postal"
+    },
+    {
+      "language_code": "tr",
+      "translation": "posta kodu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "الرمز البريدي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Post"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "leiten"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zahl"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Postleitzahl",
+    "plural": "die Postleitzahlen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Postleitzahl",
+        "genitiv": "der Postleitzahl",
+        "dativ": "der Postleitzahl",
+        "akkusativ": "die Postleitzahl"
+      },
+      "plural": {
+        "nominativ": "die Postleitzahlen",
+        "genitiv": "der Postleitzahlen",
+        "dativ": "den Postleitzahlen",
+        "akkusativ": "die Postleitzahlen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Postleizahl",
+    "Postleitzal",
+    "Postleidzahl",
+    "Bostleitzahl",
+    "Postleitsahl"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "postleitzahl"
+}

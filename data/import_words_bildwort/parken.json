@@ -1,0 +1,83 @@
+{
+  "lemma": "parken",
+  "wortart": "Verb",
+  "silben": "par-ken",
+  "begriffserklaerung": "Ein Auto oder ein Fahrrad an einer Stelle abstellen und stehen lassen.",
+  "beispielsatz": "Papa parkt das Auto vor dem Haus.",
+  "rechtschreibstrategie": "Sprich langsam: par-ken. Nach „r“ kommt „k“, das hörst du gut. Das Wort gehört zu „Park“ und „Parkplatz“.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "park"
+  ],
+  "bild_datei": "parken.webp",
+  "audio_datei": "parken.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to park"
+    },
+    {
+      "language_code": "fr",
+      "translation": "garer"
+    },
+    {
+      "language_code": "tr",
+      "translation": "park etmek"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يركن"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Parkplatz"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Parkhaus"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "abstellen"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "parken",
+    "praesens": {
+      "ich": "parke",
+      "du": "parkst",
+      "er_sie_es": "parkt",
+      "wir": "parken",
+      "ihr": "parkt",
+      "sie": "parken"
+    },
+    "perfekt": {
+      "ich": "habe geparkt",
+      "du": "hast geparkt",
+      "er_sie_es": "hat geparkt",
+      "wir": "haben geparkt",
+      "ihr": "habt geparkt",
+      "sie": "haben geparkt"
+    },
+    "praeteritum": {
+      "ich": "parkte",
+      "du": "parktest",
+      "er_sie_es": "parkte",
+      "wir": "parkten",
+      "ihr": "parktet",
+      "sie": "parkten"
+    }
+  },
+  "fehlschreibungen": [
+    "barken",
+    "parcken",
+    "parkn",
+    "pargen"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "parken"
+}

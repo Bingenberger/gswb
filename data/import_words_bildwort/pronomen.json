@@ -1,0 +1,67 @@
+{
+  "lemma": "Pronomen",
+  "wortart": "Nomen",
+  "silben": "Pro-no-men",
+  "begriffserklaerung": "Ein Pronomen ist ein Wort, das für ein Nomen steht, zum Beispiel „er“, „sie“ oder „es“. Man sagt auch Fürwort.",
+  "beispielsatz": "In dem Satz „Er lacht“ ist „er“ ein Pronomen.",
+  "rechtschreibstrategie": "Das Wort kommt aus dem Lateinischen. Sprich langsam: Pro-no-men.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "nomen"
+  ],
+  "bild_datei": "Pronomen.webp",
+  "audio_datei": "Pronomen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "pronoun"
+    },
+    {
+      "language_code": "fr",
+      "translation": "pronom"
+    },
+    {
+      "language_code": "tr",
+      "translation": "zamir"
+    },
+    {
+      "language_code": "ar",
+      "translation": "ضمير"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Nomen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Pronomen",
+    "plural": "die Pronomen",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Pronomen",
+        "genitiv": "des Pronomens",
+        "dativ": "dem Pronomen",
+        "akkusativ": "das Pronomen"
+      },
+      "plural": {
+        "nominativ": "die Pronomen",
+        "genitiv": "der Pronomen",
+        "dativ": "den Pronomen",
+        "akkusativ": "die Pronomen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Bronomen",
+    "Pronohmen",
+    "Pronomem",
+    "Pronnomen"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "wortart-pronomen"
+}

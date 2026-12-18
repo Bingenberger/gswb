@@ -1,0 +1,72 @@
+{
+  "lemma": "Rechentabelle",
+  "wortart": "Nomen",
+  "silben": "Re-chen-ta-bel-le",
+  "begriffserklaerung": "Eine Rechentabelle ist eine Tabelle mit Zahlen, in der du Rechenergebnisse ordnest.",
+  "beispielsatz": "Wir tragen die Ergebnisse in die Rechentabelle ein.",
+  "rechtschreibstrategie": "„Rechentabelle“ besteht aus „rechnen“ und „Tabelle“. Nach dem kurzen e schreibst du ll.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "rechn",
+    "tabelle"
+  ],
+  "bild_datei": "Rechentabelle.webp",
+  "audio_datei": "Rechentabelle.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "calculation table"
+    },
+    {
+      "language_code": "fr",
+      "translation": "tableau de calcul"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hesap tablosu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جدول حسابي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "rechnen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tabelle"
+    }
+  ],
+  "fehlschreibungen": [
+    "Rechentabele",
+    "Rechentapelle",
+    "Rechentabbelle"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "mathe-rechentabelle",
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Rechentabelle",
+    "plural": "die Rechentabellen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Rechentabelle",
+        "genitiv": "der Rechentabelle",
+        "dativ": "der Rechentabelle",
+        "akkusativ": "die Rechentabelle"
+      },
+      "plural": {
+        "nominativ": "die Rechentabellen",
+        "genitiv": "der Rechentabellen",
+        "dativ": "den Rechentabellen",
+        "akkusativ": "die Rechentabellen"
+      }
+    }
+  }
+}

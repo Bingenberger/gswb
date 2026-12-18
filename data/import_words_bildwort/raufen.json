@@ -1,0 +1,86 @@
+{
+  "lemma": "raufen",
+  "wortart": "Verb",
+  "silben": "rau-fen",
+  "begriffserklaerung": "Wenn Kinder raufen, balgen sie sich und kämpfen im Spaß miteinander.",
+  "beispielsatz": "Die beiden Welpen raufen im Garten.",
+  "rechtschreibstrategie": "Sprich langsam: rau-fen. Du hörst „au“ und „f“. Das Wort hat nur ein f.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "rauf"
+  ],
+  "bild_datei": "raufen.webp",
+  "audio_datei": "raufen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to scuffle"
+    },
+    {
+      "language_code": "fr",
+      "translation": "se bagarrer"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kapışmak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يتشاجر"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Rauferei"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "balgen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "kämpfen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "balgen"
+    }
+  ],
+  "fehlschreibungen": [
+    "raufn",
+    "rauffen",
+    "rawfen"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "raufen",
+  "grammatische_formen": {
+    "infinitiv": "raufen",
+    "praesens": {
+      "ich": "raufe",
+      "du": "raufst",
+      "er_sie_es": "rauft",
+      "wir": "raufen",
+      "ihr": "rauft",
+      "sie": "raufen"
+    },
+    "perfekt": {
+      "ich": "habe gerauft",
+      "du": "hast gerauft",
+      "er_sie_es": "hat gerauft",
+      "wir": "haben gerauft",
+      "ihr": "habt gerauft",
+      "sie": "haben gerauft"
+    },
+    "praeteritum": {
+      "ich": "raufte",
+      "du": "rauftest",
+      "er_sie_es": "raufte",
+      "wir": "rauften",
+      "ihr": "rauftet",
+      "sie": "rauften"
+    }
+  }
+}

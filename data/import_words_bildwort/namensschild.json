@@ -1,0 +1,73 @@
+{
+  "lemma": "Namensschild",
+  "wortart": "Nomen",
+  "silben": "Na-mens-schild",
+  "begriffserklaerung": "Ein Namensschild ist ein kleines Schild, auf dem ein Name steht.",
+  "beispielsatz": "Jedes Kind trägt am ersten Schultag ein Namensschild.",
+  "rechtschreibstrategie": "„Namensschild“ besteht aus „Namens“ und „Schild“. „Schild“ endet auf „d“. Verlängere: „Schilder“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "name",
+    "schild"
+  ],
+  "bild_datei": "Namensschild.webp",
+  "audio_datei": "Namensschild.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "name tag"
+    },
+    {
+      "language_code": "fr",
+      "translation": "badge"
+    },
+    {
+      "language_code": "tr",
+      "translation": "isimlik"
+    },
+    {
+      "language_code": "ar",
+      "translation": "بطاقة الاسم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Name"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schild"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Namensschild",
+    "plural": "die Namensschilder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Namensschild",
+        "genitiv": "des Namensschilds",
+        "dativ": "dem Namensschild",
+        "akkusativ": "das Namensschild"
+      },
+      "plural": {
+        "nominativ": "die Namensschilder",
+        "genitiv": "der Namensschilder",
+        "dativ": "den Namensschildern",
+        "akkusativ": "die Namensschilder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Namenschild",
+    "Namensschilt",
+    "Namenssild",
+    "Nahmensschild"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "namensschild"
+}

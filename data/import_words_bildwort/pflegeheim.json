@@ -1,0 +1,76 @@
+{
+  "lemma": "Pflegeheim",
+  "wortart": "Nomen",
+  "silben": "Pfle-ge-heim",
+  "begriffserklaerung": "In einem Pflegeheim wohnen alte oder kranke Menschen, die Hilfe im Alltag brauchen. Pflegerinnen und Pfleger kümmern sich um sie.",
+  "beispielsatz": "Oma wohnt im Pflegeheim, und wir besuchen sie jeden Sonntag.",
+  "rechtschreibstrategie": "„Pflegeheim“ besteht aus „Pflege“ und „Heim“. Du schreibst „ei“, nicht „ie“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "pfleg",
+    "heim"
+  ],
+  "bild_datei": "Pflegeheim.webp",
+  "audio_datei": "Pflegeheim.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "nursing home"
+    },
+    {
+      "language_code": "fr",
+      "translation": "maison de retraite médicalisée"
+    },
+    {
+      "language_code": "tr",
+      "translation": "bakımevi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دار رعاية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Pflege"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "pflegen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Heim"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Pflegeheim",
+    "plural": "die Pflegeheime",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Pflegeheim",
+        "genitiv": "des Pflegeheims",
+        "dativ": "dem Pflegeheim",
+        "akkusativ": "das Pflegeheim"
+      },
+      "plural": {
+        "nominativ": "die Pflegeheime",
+        "genitiv": "der Pflegeheime",
+        "dativ": "den Pflegeheimen",
+        "akkusativ": "die Pflegeheime"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Flegeheim",
+    "Pflegehaim",
+    "Pflegeheimm",
+    "Pflegeheiem"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "pflegeheim"
+}

@@ -1,0 +1,78 @@
+{
+  "lemma": "Rechteckfläche",
+  "wortart": "Nomen",
+  "silben": "Recht-eck-flä-che",
+  "begriffserklaerung": "Die Rechteckfläche ist die Fläche, die ein Rechteck ausfüllt. Du kannst sie messen.",
+  "beispielsatz": "Die Rechteckfläche des Tisches ist zwei Quadratmeter groß.",
+  "rechtschreibstrategie": "Leite ab: „Fläche“ kommt von „flach“, darum schreibst du ä. „Eck“ schreibst du nach dem kurzen e mit ck.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Ableitungswort"
+  ],
+  "wortfamilie_basen": [
+    "recht",
+    "eck",
+    "flach"
+  ],
+  "bild_datei": "Rechteckfläche.webp",
+  "audio_datei": "Rechteckfläche.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "area of a rectangle"
+    },
+    {
+      "language_code": "fr",
+      "translation": "surface d'un rectangle"
+    },
+    {
+      "language_code": "tr",
+      "translation": "dikdörtgen alanı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مساحة المستطيل"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Rechteck"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "flach"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fläche"
+    }
+  ],
+  "fehlschreibungen": [
+    "Rechteckfleche",
+    "Rechtekfläche",
+    "Rechteckfläsche"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "rechteckflaeche",
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Rechteckfläche",
+    "plural": "die Rechteckflächen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Rechteckfläche",
+        "genitiv": "der Rechteckfläche",
+        "dativ": "der Rechteckfläche",
+        "akkusativ": "die Rechteckfläche"
+      },
+      "plural": {
+        "nominativ": "die Rechteckflächen",
+        "genitiv": "der Rechteckflächen",
+        "dativ": "den Rechteckflächen",
+        "akkusativ": "die Rechteckflächen"
+      }
+    }
+  }
+}

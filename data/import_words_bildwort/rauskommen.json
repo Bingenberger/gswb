@@ -1,0 +1,83 @@
+{
+  "lemma": "rauskommen",
+  "wortart": "Verb",
+  "silben": "raus-kom-men",
+  "begriffserklaerung": "Rauskommen heißt, von drinnen nach draußen zu kommen.",
+  "beispielsatz": "Komm bitte raus, die Sonne scheint!",
+  "rechtschreibstrategie": "„rauskommen“ besteht aus „raus“ und „kommen“. Nach dem kurzen o schreibst du mm.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "komm"
+  ],
+  "bild_datei": "rauskommen.webp",
+  "audio_datei": "rauskommen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to come out"
+    },
+    {
+      "language_code": "fr",
+      "translation": "sortir"
+    },
+    {
+      "language_code": "tr",
+      "translation": "dışarı çıkmak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يخرج"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "herauskommen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "hinauskommen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "herauskommen"
+    }
+  ],
+  "fehlschreibungen": [
+    "rauskomen",
+    "rauskommn",
+    "rauscommen"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "rauskommen",
+  "grammatische_formen": {
+    "infinitiv": "rauskommen",
+    "praesens": {
+      "ich": "komme raus",
+      "du": "kommst raus",
+      "er_sie_es": "kommt raus",
+      "wir": "kommen raus",
+      "ihr": "kommt raus",
+      "sie": "kommen raus"
+    },
+    "perfekt": {
+      "ich": "bin rausgekommen",
+      "du": "bist rausgekommen",
+      "er_sie_es": "ist rausgekommen",
+      "wir": "sind rausgekommen",
+      "ihr": "seid rausgekommen",
+      "sie": "sind rausgekommen"
+    },
+    "praeteritum": {
+      "ich": "kam raus",
+      "du": "kamst raus",
+      "er_sie_es": "kam raus",
+      "wir": "kamen raus",
+      "ihr": "kamt raus",
+      "sie": "kamen raus"
+    }
+  }
+}

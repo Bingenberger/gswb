@@ -1,0 +1,82 @@
+{
+  "lemma": "Rechtschreibwörterbuch",
+  "wortart": "Nomen",
+  "silben": "Recht-schreib-wör-ter-buch",
+  "begriffserklaerung": "Ein Rechtschreibwörterbuch ist ein Buch, in dem du nachschlägst, wie man Wörter richtig schreibt.",
+  "beispielsatz": "Ich schlage das Wort im Rechtschreibwörterbuch nach.",
+  "rechtschreibstrategie": "„Rechtschreibwörterbuch“ besteht aus „Recht“, „schreib“, „Wörter“ und „Buch“. Verlängere „schreib“ zu „schreiben“, dann hörst du das b.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "recht",
+    "schreib",
+    "wort",
+    "buch"
+  ],
+  "bild_datei": "Rechtschreibwörterbuch.webp",
+  "audio_datei": "Rechtschreibwörterbuch.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "spelling dictionary"
+    },
+    {
+      "language_code": "fr",
+      "translation": "dictionnaire orthographique"
+    },
+    {
+      "language_code": "tr",
+      "translation": "imla sözlüğü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قاموس الإملاء"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Rechtschreibung"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schreiben"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buch"
+    }
+  ],
+  "fehlschreibungen": [
+    "Rechtschreibwörtabuch",
+    "Rechtschraibwörterbuch",
+    "Rechtschreibwörterbuk"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "rechtschreibwoerterbuch",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Rechtschreibwörterbuch",
+    "plural": "die Rechtschreibwörterbücher",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Rechtschreibwörterbuch",
+        "genitiv": "des Rechtschreibwörterbuchs",
+        "dativ": "dem Rechtschreibwörterbuch",
+        "akkusativ": "das Rechtschreibwörterbuch"
+      },
+      "plural": {
+        "nominativ": "die Rechtschreibwörterbücher",
+        "genitiv": "der Rechtschreibwörterbücher",
+        "dativ": "den Rechtschreibwörterbüchern",
+        "akkusativ": "die Rechtschreibwörterbücher"
+      }
+    }
+  }
+}

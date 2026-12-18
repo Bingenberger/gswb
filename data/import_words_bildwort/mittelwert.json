@@ -1,0 +1,69 @@
+{
+  "lemma": "Mittelwert",
+  "wortart": "Nomen",
+  "silben": "Mit-tel-wert",
+  "begriffserklaerung": "Der Mittelwert ist die Zahl, die man ausrechnet, wenn man alle Zahlen zusammenzählt und durch ihre Anzahl teilt.",
+  "beispielsatz": "Den Mittelwert von 2, 4 und 6 kann man ausrechnen.",
+  "rechtschreibstrategie": "„Mittelwert“ besteht aus „Mittel“ und „Wert“. Nach dem kurzen „i“ folgt „tt“. Das „t“ am Ende hörst du auch bei „Werte“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "mittel",
+    "wert"
+  ],
+  "bild_datei": "Mittelwert.webp",
+  "audio_datei": "Mittelwert.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "average"
+    },
+    {
+      "language_code": "fr",
+      "translation": "moyenne"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ortalama"
+    },
+    {
+      "language_code": "ar",
+      "translation": "المُتَوَسِّط الحِسَابِي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wert"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Mittelwert",
+    "plural": "die Mittelwerte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Mittelwert",
+        "genitiv": "des Mittelwerts",
+        "dativ": "dem Mittelwert",
+        "akkusativ": "den Mittelwert"
+      },
+      "plural": {
+        "nominativ": "die Mittelwerte",
+        "genitiv": "der Mittelwerte",
+        "dativ": "den Mittelwerten",
+        "akkusativ": "die Mittelwerte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Mitelwert",
+    "Mittelwehrt",
+    "Mittelwerd",
+    "Mittelwärt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "mathe-mittelwert"
+}

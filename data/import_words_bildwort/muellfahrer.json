@@ -1,0 +1,78 @@
+{
+  "lemma": "Müllfahrer",
+  "wortart": "Nomen",
+  "silben": "Müll-fah-rer",
+  "begriffserklaerung": "Ein Müllfahrer fährt das Müllauto und leert die Mülltonnen.",
+  "beispielsatz": "Der Müllfahrer kommt jeden Dienstag in unsere Straße.",
+  "rechtschreibstrategie": "Nach dem kurzen ü in „Müll“ schreibst du ll. „fahr“ hat ein h, das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "müll",
+    "fahr"
+  ],
+  "bild_datei": "Müllfahrer.webp",
+  "audio_datei": "Müllfahrer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "garbage truck driver"
+    },
+    {
+      "language_code": "fr",
+      "translation": "éboueur"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çöp kamyonu şoförü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سائق شاحنة القمامة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Müll"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fahren"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fahrer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Müllfahrer",
+    "plural": "die Müllfahrer",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Müllfahrer",
+        "genitiv": "des Müllfahrers",
+        "dativ": "dem Müllfahrer",
+        "akkusativ": "den Müllfahrer"
+      },
+      "plural": {
+        "nominativ": "die Müllfahrer",
+        "genitiv": "der Müllfahrer",
+        "dativ": "den Müllfahrern",
+        "akkusativ": "die Müllfahrer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Mülfahrer",
+    "Müllfarer",
+    "Müllvahrer",
+    "Müllfahrar"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "muellfahrer"
+}

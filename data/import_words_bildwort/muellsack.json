@@ -1,0 +1,73 @@
+{
+  "lemma": "Müllsack",
+  "wortart": "Nomen",
+  "silben": "Müll-sack",
+  "begriffserklaerung": "Ein Müllsack ist ein großer Sack aus Plastik, in den man Abfall wirft.",
+  "beispielsatz": "Papa trägt den vollen Müllsack zur Mülltonne.",
+  "rechtschreibstrategie": "„Müllsack“ besteht aus „Müll“ und „Sack“. In „Müll“ hörst du den kurzen Vokal „ü“, darum schreibst du zwei l. In „Sack“ steht ck nach kurzem Vokal.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "müll",
+    "sack"
+  ],
+  "bild_datei": "Müllsack.webp",
+  "audio_datei": "Müllsack.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "garbage bag"
+    },
+    {
+      "language_code": "fr",
+      "translation": "sac poubelle"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çöp torbası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كيس القمامة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Müll"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sack"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Müllsack",
+    "plural": "die Müllsäcke",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Müllsack",
+        "genitiv": "des Müllsacks",
+        "dativ": "dem Müllsack",
+        "akkusativ": "den Müllsack"
+      },
+      "plural": {
+        "nominativ": "die Müllsäcke",
+        "genitiv": "der Müllsäcke",
+        "dativ": "den Müllsäcken",
+        "akkusativ": "die Müllsäcke"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Mülsack",
+    "Müllsak",
+    "Müllzack",
+    "Mülsak"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "abfall-muellsack"
+}

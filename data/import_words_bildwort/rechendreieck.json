@@ -1,0 +1,77 @@
+{
+  "lemma": "Rechendreieck",
+  "wortart": "Nomen",
+  "silben": "Re-chen-drei-eck",
+  "begriffserklaerung": "Ein Rechendreieck ist ein Dreieck mit drei Feldern innen. Außen an jeder Seite steht die Summe der zwei Zahlen, die innen daneben liegen.",
+  "beispielsatz": "Im Rechendreieck rechne ich die zwei Zahlen innen zusammen und schreibe das Ergebnis außen hin.",
+  "rechtschreibstrategie": "„Rechendreieck“ besteht aus „rechnen“, „drei“ und „Eck“. Nach dem kurzen e schreibst du ck.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "rechn",
+    "drei",
+    "eck"
+  ],
+  "bild_datei": "Rechendreieck.webp",
+  "audio_datei": "Rechendreieck.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "number triangle"
+    },
+    {
+      "language_code": "fr",
+      "translation": "triangle de calcul"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hesap üçgeni"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مثلث حسابي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "rechnen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Dreieck"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Eck"
+    }
+  ],
+  "fehlschreibungen": [
+    "Rechendreik",
+    "Rechendreieg",
+    "Rechndreieck"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "rechendreieck",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Rechendreieck",
+    "plural": "die Rechendreiecke",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Rechendreieck",
+        "genitiv": "des Rechendreiecks",
+        "dativ": "dem Rechendreieck",
+        "akkusativ": "das Rechendreieck"
+      },
+      "plural": {
+        "nominativ": "die Rechendreiecke",
+        "genitiv": "der Rechendreiecke",
+        "dativ": "den Rechendreiecken",
+        "akkusativ": "die Rechendreiecke"
+      }
+    }
+  }
+}

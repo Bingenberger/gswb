@@ -1,0 +1,70 @@
+{
+  "lemma": "Raucher",
+  "wortart": "Nomen",
+  "silben": "Rau-cher",
+  "begriffserklaerung": "Ein Raucher ist ein Mensch, der Zigaretten oder Zigarren raucht. Das ist ungesund.",
+  "beispielsatz": "Mein Onkel war früher ein Raucher, jetzt raucht er nicht mehr.",
+  "rechtschreibstrategie": "„Raucher“ kommt von „rauchen“ und hat die Endung „-er“. Du schreibst „au“ und „ch“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "rauch"
+  ],
+  "bild_datei": "Raucher.webp",
+  "audio_datei": "Raucher.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "smoker"
+    },
+    {
+      "language_code": "fr",
+      "translation": "fumeur"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sigara içen kişi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مدخّن"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "rauchen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Rauch"
+    }
+  ],
+  "fehlschreibungen": [
+    "Rauker",
+    "Rauhcher",
+    "Raucha"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "rauchen-person",
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Raucher",
+    "plural": "die Raucher",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Raucher",
+        "genitiv": "des Rauchers",
+        "dativ": "dem Raucher",
+        "akkusativ": "den Raucher"
+      },
+      "plural": {
+        "nominativ": "die Raucher",
+        "genitiv": "der Raucher",
+        "dativ": "den Rauchern",
+        "akkusativ": "die Raucher"
+      }
+    }
+  }
+}

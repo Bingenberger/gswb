@@ -1,0 +1,83 @@
+{
+  "lemma": "rauslassen",
+  "wortart": "Verb",
+  "silben": "raus-las-sen",
+  "begriffserklaerung": "Rauslassen heißt, jemanden oder etwas nach draußen gehen zu lassen.",
+  "beispielsatz": "Ich lasse den Hund in den Garten raus.",
+  "rechtschreibstrategie": "„rauslassen“ besteht aus „raus“ und „lassen“. Nach dem kurzen a schreibst du ss.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "lass"
+  ],
+  "bild_datei": "rauslassen.webp",
+  "audio_datei": "rauslassen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to let out"
+    },
+    {
+      "language_code": "fr",
+      "translation": "laisser sortir"
+    },
+    {
+      "language_code": "tr",
+      "translation": "dışarı bırakmak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يُخرِج"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "hinauslassen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "herauslassen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "hinauslassen"
+    }
+  ],
+  "fehlschreibungen": [
+    "rauslasen",
+    "rauslassn",
+    "rauslasn"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "rauslassen",
+  "grammatische_formen": {
+    "infinitiv": "rauslassen",
+    "praesens": {
+      "ich": "lasse raus",
+      "du": "lässt raus",
+      "er_sie_es": "lässt raus",
+      "wir": "lassen raus",
+      "ihr": "lasst raus",
+      "sie": "lassen raus"
+    },
+    "perfekt": {
+      "ich": "habe rausgelassen",
+      "du": "hast rausgelassen",
+      "er_sie_es": "hat rausgelassen",
+      "wir": "haben rausgelassen",
+      "ihr": "habt rausgelassen",
+      "sie": "haben rausgelassen"
+    },
+    "praeteritum": {
+      "ich": "ließ raus",
+      "du": "ließt raus",
+      "er_sie_es": "ließ raus",
+      "wir": "ließen raus",
+      "ihr": "ließt raus",
+      "sie": "ließen raus"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "lemma": "Radfahrer",
+  "wortart": "Nomen",
+  "silben": "Rad-fah-rer",
+  "begriffserklaerung": "Ein Radfahrer ist ein Mensch, der mit dem Fahrrad fährt.",
+  "beispielsatz": "Der Radfahrer klingelt und fährt am Zaun vorbei.",
+  "rechtschreibstrategie": "„Radfahrer“ besteht aus „Rad“ und „Fahrer“. Verlängere „Rad“ zu „Räder“, dann hörst du das „d“. Nach „a“ steht ein stummes „h“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "rad",
+    "fahr"
+  ],
+  "bild_datei": "Radfahrer.webp",
+  "audio_datei": "Radfahrer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "cyclist"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cycliste"
+    },
+    {
+      "language_code": "tr",
+      "translation": "bisikletli"
+    },
+    {
+      "language_code": "ar",
+      "translation": "راكب دراجة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Rad"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fahren"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fahrer"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fahrrad"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Radfahrer",
+    "plural": "die Radfahrer",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Radfahrer",
+        "genitiv": "des Radfahrers",
+        "dativ": "dem Radfahrer",
+        "akkusativ": "den Radfahrer"
+      },
+      "plural": {
+        "nominativ": "die Radfahrer",
+        "genitiv": "der Radfahrer",
+        "dativ": "den Radfahrern",
+        "akkusativ": "die Radfahrer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Ratfahrer",
+    "Radfarer",
+    "Radfaarer",
+    "Radfahrrer"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "radfahrer"
+}

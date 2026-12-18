@@ -1,0 +1,76 @@
+{
+  "lemma": "Parkhaus",
+  "wortart": "Nomen",
+  "silben": "Park-haus",
+  "begriffserklaerung": "Ein Parkhaus ist ein großes Gebäude mit mehreren Etagen, in dem viele Autos parken können.",
+  "beispielsatz": "Das Auto steht im dritten Stock im Parkhaus.",
+  "rechtschreibstrategie": "„Parkhaus“ besteht aus „parken“ und „Haus“. Du schreibst beide Teile zusammen: Park-haus.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "park",
+    "haus"
+  ],
+  "bild_datei": "Parkhaus.webp",
+  "audio_datei": "Parkhaus.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "multi-storey car park"
+    },
+    {
+      "language_code": "fr",
+      "translation": "parking à étages"
+    },
+    {
+      "language_code": "tr",
+      "translation": "katlı otopark"
+    },
+    {
+      "language_code": "ar",
+      "translation": "موقف سيارات متعدد الطوابق"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "parken"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Haus"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Parkplatz"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Parkhaus",
+    "plural": "die Parkhäuser",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Parkhaus",
+        "genitiv": "des Parkhauses",
+        "dativ": "dem Parkhaus",
+        "akkusativ": "das Parkhaus"
+      },
+      "plural": {
+        "nominativ": "die Parkhäuser",
+        "genitiv": "der Parkhäuser",
+        "dativ": "den Parkhäusern",
+        "akkusativ": "die Parkhäuser"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Parkhaos",
+    "Barkhaus",
+    "Parkhauß",
+    "Parkaus"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "parkhaus"
+}

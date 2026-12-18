@@ -1,0 +1,79 @@
+{
+  "lemma": "Papierblock",
+  "wortart": "Nomen",
+  "silben": "Pa-pier-block",
+  "begriffserklaerung": "Ein Papierblock besteht aus vielen Blättern, die oben zusammengeklebt sind. Du kannst darauf schreiben oder malen.",
+  "beispielsatz": "Ich male ein Bild auf meinen Papierblock.",
+  "rechtschreibstrategie": "„Papierblock“ besteht aus „Papier“ und „Block“. In „Papier“ schreibst du „ie“. In „Block“ schreibst du „ck“, weil das „o“ kurz ist.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "papier",
+    "block"
+  ],
+  "bild_datei": "Papierblock.webp",
+  "audio_datei": "Papierblock.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "paper pad"
+    },
+    {
+      "language_code": "fr",
+      "translation": "bloc de papier"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kâğıt bloknot"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دفتر ورق"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Papier"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Block"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schreibblock"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Papierblock",
+    "plural": "die Papierblöcke",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Papierblock",
+        "genitiv": "des Papierblocks",
+        "dativ": "dem Papierblock",
+        "akkusativ": "den Papierblock"
+      },
+      "plural": {
+        "nominativ": "die Papierblöcke",
+        "genitiv": "der Papierblöcke",
+        "dativ": "den Papierblöcken",
+        "akkusativ": "die Papierblöcke"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Papirblock",
+    "Papierblok",
+    "Papierplock",
+    "Papierbloc",
+    "Papierblogg"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "block-papier"
+}

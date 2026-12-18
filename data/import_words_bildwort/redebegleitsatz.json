@@ -1,0 +1,77 @@
+{
+  "lemma": "Redebegleitsatz",
+  "wortart": "Nomen",
+  "silben": "Re-de-be-gleit-satz",
+  "begriffserklaerung": "Ein Redebegleitsatz sagt, wer etwas spricht, zum Beispiel „sagte Tom“.",
+  "beispielsatz": "In „Komm her!“, rief Mia, ist „rief Mia“ der Redebegleitsatz.",
+  "rechtschreibstrategie": "„Redebegleitsatz“ besteht aus „Rede“, „begleiten“ und „Satz“. In „Satz“ schreibst du nach dem kurzen a tz.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "red",
+    "gleit",
+    "satz"
+  ],
+  "bild_datei": "Redebegleitsatz.webp",
+  "audio_datei": "Redebegleitsatz.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "speech tag (e.g. \"he said\")"
+    },
+    {
+      "language_code": "fr",
+      "translation": "proposition incise"
+    },
+    {
+      "language_code": "tr",
+      "translation": "konuşma bildiren cümle"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جملة مصاحبة للكلام"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "reden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "begleiten"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Satz"
+    }
+  ],
+  "fehlschreibungen": [
+    "Redebegleidsatz",
+    "Redebeglaitsatz",
+    "Redebegleitsaz"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "redebegleitsatz",
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Redebegleitsatz",
+    "plural": "die Redebegleitsätze",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Redebegleitsatz",
+        "genitiv": "des Redebegleitsatzes",
+        "dativ": "dem Redebegleitsatz",
+        "akkusativ": "den Redebegleitsatz"
+      },
+      "plural": {
+        "nominativ": "die Redebegleitsätze",
+        "genitiv": "der Redebegleitsätze",
+        "dativ": "den Redebegleitsätzen",
+        "akkusativ": "die Redebegleitsätze"
+      }
+    }
+  }
+}

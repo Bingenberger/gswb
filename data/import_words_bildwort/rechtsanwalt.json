@@ -1,0 +1,71 @@
+{
+  "lemma": "Rechtsanwalt",
+  "wortart": "Nomen",
+  "silben": "Rechts-an-walt",
+  "begriffserklaerung": "Ein Rechtsanwalt ist ein Mensch, der anderen bei Streit und vor Gericht mit den Gesetzen hilft.",
+  "beispielsatz": "Der Rechtsanwalt erklärt der Familie, was das Gesetz sagt.",
+  "rechtschreibstrategie": "„Rechtsanwalt“ besteht aus „Rechts“ und „Anwalt“. Beachte das s nach „Recht“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "recht",
+    "anwalt"
+  ],
+  "bild_datei": "Rechtsanwalt.webp",
+  "audio_datei": "Rechtsanwalt.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "lawyer"
+    },
+    {
+      "language_code": "fr",
+      "translation": "avocat"
+    },
+    {
+      "language_code": "tr",
+      "translation": "avukat"
+    },
+    {
+      "language_code": "ar",
+      "translation": "محامٍ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Recht"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Anwalt"
+    }
+  ],
+  "fehlschreibungen": [
+    "Rechtanwalt",
+    "Rechtsanvalt",
+    "Rechtsanwald"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "rechtsanwalt",
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Rechtsanwalt",
+    "plural": "die Rechtsanwälte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Rechtsanwalt",
+        "genitiv": "des Rechtsanwalts",
+        "dativ": "dem Rechtsanwalt",
+        "akkusativ": "den Rechtsanwalt"
+      },
+      "plural": {
+        "nominativ": "die Rechtsanwälte",
+        "genitiv": "der Rechtsanwälte",
+        "dativ": "den Rechtsanwälten",
+        "akkusativ": "die Rechtsanwälte"
+      }
+    }
+  }
+}
