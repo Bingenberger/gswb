@@ -1,0 +1,79 @@
+{
+  "lemma": "Handtuchspender",
+  "wortart": "Nomen",
+  "silben": "Hand-tuch-spen-der",
+  "begriffserklaerung": "Ein Handtuchspender hängt an der Wand in einer Toilette. Daraus kommt ein Papiertuch, mit dem du dir die Hände abtrocknest.",
+  "beispielsatz": "Ich ziehe ein Tuch aus dem Handtuchspender.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Hand“, „Tuch“ und „Spender“. Verlängere „Hand“ zu „Hände“, dann hörst du das d. Das Wort „Spender“ kommt von „spenden“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "hand",
+    "tuch",
+    "spend"
+  ],
+  "bild_datei": "Handtuchspender.webp",
+  "audio_datei": "Handtuchspender.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "towel dispenser"
+    },
+    {
+      "language_code": "fr",
+      "translation": "distributeur de serviettes"
+    },
+    {
+      "language_code": "tr",
+      "translation": "havlu dispenseri"
+    },
+    {
+      "language_code": "ar",
+      "translation": "موزع المناشف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Hand"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tuch"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "spenden"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Handtuchspender",
+    "plural": "die Handtuchspender",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Handtuchspender",
+        "genitiv": "des Handtuchspenders",
+        "dativ": "dem Handtuchspender",
+        "akkusativ": "den Handtuchspender"
+      },
+      "plural": {
+        "nominativ": "die Handtuchspender",
+        "genitiv": "der Handtuchspender",
+        "dativ": "den Handtuchspendern",
+        "akkusativ": "die Handtuchspender"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Hanttuchspender",
+    "Handtuchspänder",
+    "Handtuhspender",
+    "Handtuchschpender",
+    "Handtuchspendar"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "handtuchspender"
+}

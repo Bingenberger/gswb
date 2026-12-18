@@ -1,0 +1,73 @@
+{
+  "wortart": "Nomen",
+  "silben": "Halb-kreis",
+  "begriffserklaerung": "Ein Halbkreis ist die Hälfte eines Kreises.",
+  "beispielsatz": "Die Kinder setzen sich im Halbkreis hin.",
+  "rechtschreibstrategie": "„Halbkreis“ besteht aus „halb“ und „Kreis“. Verlängere: „halbe“, dann hörst du das b. In „Kreis“ schreibst du ei.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "halb",
+    "kreis"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "semicircle"
+    },
+    {
+      "language_code": "fr",
+      "translation": "demi-cercle"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yarım daire"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نصف دائرة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "halb"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kreis"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Halbkreis",
+    "plural": "die Halbkreise",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Halbkreis",
+        "genitiv": "des Halbkreises",
+        "dativ": "dem Halbkreis",
+        "akkusativ": "den Halbkreis"
+      },
+      "plural": {
+        "nominativ": "die Halbkreise",
+        "genitiv": "der Halbkreise",
+        "dativ": "den Halbkreisen",
+        "akkusativ": "die Halbkreise"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Halpkreis",
+    "Halbkrais",
+    "Halbkreiss",
+    "Halbgreis"
+  ],
+  "klassenstufe": "3/4",
+  "bild_datei": "Halbkreis.webp",
+  "audio_datei": "Halbkreis.mp3",
+  "bildwort_id": "halbkreis-form",
+  "lemma": "Halbkreis"
+}

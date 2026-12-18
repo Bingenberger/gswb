@@ -1,0 +1,71 @@
+{
+  "lemma": "Gitarre",
+  "wortart": "Nomen",
+  "silben": "Gi-tar-re",
+  "begriffserklaerung": "Eine Gitarre ist ein Musikinstrument mit Saiten, die man zupft oder anschlägt.",
+  "beispielsatz": "Opa spielt abends Gitarre.",
+  "rechtschreibstrategie": "„Gitarre“ kommt aus einer anderen Sprache. Nach dem kurzen a schreibst du „rr“, das ist das Kürzezeichen.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "gitarre"
+  ],
+  "bild_datei": "Gitarre.webp",
+  "audio_datei": "Gitarre.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "guitar"
+    },
+    {
+      "language_code": "fr",
+      "translation": "guitare"
+    },
+    {
+      "language_code": "tr",
+      "translation": "gitar"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غيتار"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gitarrist"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gitarristin"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Gitarre",
+    "plural": "die Gitarren",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Gitarre",
+        "genitiv": "der Gitarre",
+        "dativ": "der Gitarre",
+        "akkusativ": "die Gitarre"
+      },
+      "plural": {
+        "nominativ": "die Gitarren",
+        "genitiv": "der Gitarren",
+        "dativ": "den Gitarren",
+        "akkusativ": "die Gitarren"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gitare",
+    "Gitahre",
+    "Gittare",
+    "Gitarrre"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "gitarre"
+}

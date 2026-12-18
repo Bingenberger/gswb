@@ -1,0 +1,73 @@
+{
+  "lemma": "Hotelzimmer",
+  "wortart": "Nomen",
+  "silben": "Ho-tel-zim-mer",
+  "begriffserklaerung": "Ein Hotelzimmer ist ein Zimmer in einem Hotel, in dem Gäste schlafen.",
+  "beispielsatz": "Unser Hotelzimmer hat einen Balkon mit Meerblick.",
+  "rechtschreibstrategie": "„Hotelzimmer“ besteht aus „Hotel“ und „Zimmer“. In „Zimmer“ hörst du einen kurzen Vokal, deshalb schreibst du zwei m.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "hotel",
+    "zimmer"
+  ],
+  "bild_datei": "Hotelzimmer.webp",
+  "audio_datei": "Hotelzimmer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "hotel room"
+    },
+    {
+      "language_code": "fr",
+      "translation": "chambre d'hôtel"
+    },
+    {
+      "language_code": "tr",
+      "translation": "otel odası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غرفة فندق"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Hotel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zimmer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Hotelzimmer",
+    "plural": "die Hotelzimmer",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Hotelzimmer",
+        "genitiv": "des Hotelzimmers",
+        "dativ": "dem Hotelzimmer",
+        "akkusativ": "das Hotelzimmer"
+      },
+      "plural": {
+        "nominativ": "die Hotelzimmer",
+        "genitiv": "der Hotelzimmer",
+        "dativ": "den Hotelzimmern",
+        "akkusativ": "die Hotelzimmer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Hotelzimer",
+    "Hotelzimmar",
+    "Hotellzimmer",
+    "Hotelzimmmer"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "hotelzimmer"
+}

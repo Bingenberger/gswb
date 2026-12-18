@@ -1,0 +1,68 @@
+{
+  "wortart": "Nomen",
+  "silben": "Ha-cker",
+  "begriffserklaerung": "Ein Hacker ist ein Mensch, der sich mit dem Computer sehr gut auskennt und in fremde Computer eindringt.",
+  "beispielsatz": "Der Hacker hat das Passwort geknackt.",
+  "rechtschreibstrategie": "Nach dem kurzen a in „Ha-cker“ schreibst du ck. „Hacker“ hat die Endung -er. Das Wort kommt aus dem Englischen.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "hack"
+  ],
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "hacker"
+    },
+    {
+      "language_code": "fr",
+      "translation": "pirate informatique"
+    },
+    {
+      "language_code": "tr",
+      "translation": "bilgisayar korsanı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قرصان معلومات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "hacken"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Hacker",
+    "plural": "die Hacker",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Hacker",
+        "genitiv": "des Hackers",
+        "dativ": "dem Hacker",
+        "akkusativ": "den Hacker"
+      },
+      "plural": {
+        "nominativ": "die Hacker",
+        "genitiv": "der Hacker",
+        "dativ": "den Hackern",
+        "akkusativ": "die Hacker"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Haker",
+    "Hakker",
+    "Hacka",
+    "Hagker"
+  ],
+  "klassenstufe": "3/4",
+  "bild_datei": "Hacker.webp",
+  "audio_datei": "Hacker.mp3",
+  "bildwort_id": "hacker-person",
+  "lemma": "Hacker"
+}

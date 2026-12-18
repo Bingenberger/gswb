@@ -1,0 +1,75 @@
+{
+  "lemma": "Kaffeemühle",
+  "wortart": "Nomen",
+  "silben": "Kaf-fee-müh-le",
+  "begriffserklaerung": "Mit einer Kaffeemühle zerkleinert man Kaffeebohnen zu Pulver.",
+  "beispielsatz": "Opa mahlt die Bohnen in der Kaffeemühle.",
+  "rechtschreibstrategie": "„Kaffeemühle“ besteht aus „Kaffee“ und „Mühle“. In „Kaffee“ schreibst du ff und ee. In „Mühle“ steht ein h nach dem langen ü, das du dir merken musst.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Merkwort mit doppeltem Vokal",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "kaffee",
+    "mühle"
+  ],
+  "bild_datei": "Kaffeemühle.webp",
+  "audio_datei": "Kaffeemühle.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "coffee grinder"
+    },
+    {
+      "language_code": "fr",
+      "translation": "moulin à café"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kahve değirmeni"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مطحنة القهوة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kaffee"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mühle"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Kaffeemühle",
+    "plural": "die Kaffeemühlen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Kaffeemühle",
+        "genitiv": "der Kaffeemühle",
+        "dativ": "der Kaffeemühle",
+        "akkusativ": "die Kaffeemühle"
+      },
+      "plural": {
+        "nominativ": "die Kaffeemühlen",
+        "genitiv": "der Kaffeemühlen",
+        "dativ": "den Kaffeemühlen",
+        "akkusativ": "die Kaffeemühlen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Kaffeemüle",
+    "Kafeemühle",
+    "Kaffemühle",
+    "Kaffeemiehle"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "kaffeemuehle"
+}

@@ -1,0 +1,75 @@
+{
+  "lemma": "Haufen",
+  "wortart": "Nomen",
+  "silben": "Hau-fen",
+  "begriffserklaerung": "Ein Haufen ist eine Menge von Dingen, die aufeinander oder zusammen liegen, zum Beispiel ein Haufen Sand oder Laub.",
+  "beispielsatz": "Im Garten liegt ein großer Haufen Laub.",
+  "rechtschreibstrategie": "Sprich „Haufen“ in Silben: Hau-fen. Du hörst den Zwielaut „au“ und schreibst ein „f“.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "hauf"
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Haufen",
+    "plural": "die Haufen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Haufen",
+        "genitiv": "des Haufens",
+        "dativ": "dem Haufen",
+        "akkusativ": "den Haufen"
+      },
+      "plural": {
+        "nominativ": "die Haufen",
+        "genitiv": "der Haufen",
+        "dativ": "den Haufen",
+        "akkusativ": "die Haufen"
+      }
+    }
+  },
+  "bild_datei": "Haufen.webp",
+  "audio_datei": "Haufen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "pile"
+    },
+    {
+      "language_code": "fr",
+      "translation": "tas"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yığın"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كومة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "häufen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "häufig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Stapel"
+    }
+  ],
+  "fehlschreibungen": [
+    "Haufn",
+    "Hauffen",
+    "Houfen",
+    "Haufenn"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "haufen"
+}

@@ -1,0 +1,74 @@
+{
+  "lemma": "Gästezimmer",
+  "wortart": "Nomen",
+  "silben": "Gäs-te-zim-mer",
+  "begriffserklaerung": "Ein Gästezimmer ist ein Zimmer, in dem Besucher schlafen können.",
+  "beispielsatz": "Oma schläft im Gästezimmer.",
+  "rechtschreibstrategie": "Leite ab: „Gäste“ kommt von „Gast“, darum „ä“. „Zimmer“ schreibst du mit „mm“ nach dem kurzen „i“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Ableitungswort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "gast",
+    "zimmer"
+  ],
+  "bild_datei": "Gästezimmer.webp",
+  "audio_datei": "Gästezimmer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "guest room"
+    },
+    {
+      "language_code": "fr",
+      "translation": "chambre d'amis"
+    },
+    {
+      "language_code": "tr",
+      "translation": "misafir odası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غرفة الضيوف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gast"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zimmer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Gästezimmer",
+    "plural": "die Gästezimmer",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Gästezimmer",
+        "genitiv": "des Gästezimmers",
+        "dativ": "dem Gästezimmer",
+        "akkusativ": "das Gästezimmer"
+      },
+      "plural": {
+        "nominativ": "die Gästezimmer",
+        "genitiv": "der Gästezimmer",
+        "dativ": "den Gästezimmern",
+        "akkusativ": "die Gästezimmer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gestezimmer",
+    "Gästezimer",
+    "Gästezimmar",
+    "Gästetzimmer"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "gaestezimmer"
+}

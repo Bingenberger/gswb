@@ -1,0 +1,73 @@
+{
+  "lemma": "Grundform",
+  "wortart": "Nomen",
+  "silben": "Grund-form",
+  "begriffserklaerung": "Die Grundform eines Verbs ist die Form, die im Wörterbuch steht, zum Beispiel „gehen“.",
+  "beispielsatz": "Die Grundform von „ich spiele“ ist „spielen“.",
+  "rechtschreibstrategie": "„Grundform“ besteht aus „Grund“ und „Form“. Verlängere „Grund“ zu „Gründe“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "grund",
+    "form"
+  ],
+  "bild_datei": "Grundform.webp",
+  "audio_datei": "Grundform.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "base form"
+    },
+    {
+      "language_code": "fr",
+      "translation": "forme de base"
+    },
+    {
+      "language_code": "tr",
+      "translation": "mastar"
+    },
+    {
+      "language_code": "ar",
+      "translation": "الصيغة الأساسية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Grund"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Form"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Grundform",
+    "plural": "die Grundformen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Grundform",
+        "genitiv": "der Grundform",
+        "dativ": "der Grundform",
+        "akkusativ": "die Grundform"
+      },
+      "plural": {
+        "nominativ": "die Grundformen",
+        "genitiv": "der Grundformen",
+        "dativ": "den Grundformen",
+        "akkusativ": "die Grundformen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gruntform",
+    "Grundfom",
+    "Grundforme",
+    "Krundform"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "grundform"
+}

@@ -1,0 +1,67 @@
+{
+  "lemma": "Grammatik",
+  "wortart": "Nomen",
+  "silben": "Gram-ma-tik",
+  "begriffserklaerung": "Die Grammatik besteht aus den Regeln einer Sprache, zum Beispiel wie man Wörter verändert und Sätze baut.",
+  "beispielsatz": "In der Grammatik lernen wir die Wortarten.",
+  "rechtschreibstrategie": "Das Wort hat ein kurzes a, darum schreibst du „mm“: Gram-ma-tik. Am Ende steht „-tik“.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "grammatik"
+  ],
+  "bild_datei": "Grammatik.webp",
+  "audio_datei": "Grammatik.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "grammar"
+    },
+    {
+      "language_code": "fr",
+      "translation": "grammaire"
+    },
+    {
+      "language_code": "tr",
+      "translation": "dil bilgisi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قواعد اللغة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "grammatisch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Grammatik",
+    "plural": "die Grammatiken",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Grammatik",
+        "genitiv": "der Grammatik",
+        "dativ": "der Grammatik",
+        "akkusativ": "die Grammatik"
+      },
+      "plural": {
+        "nominativ": "die Grammatiken",
+        "genitiv": "der Grammatiken",
+        "dativ": "den Grammatiken",
+        "akkusativ": "die Grammatiken"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gramatik",
+    "Grammatick",
+    "Grammatig",
+    "Krammatik"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "lernzeichen-grammatik"
+}

@@ -1,0 +1,73 @@
+{
+  "lemma": "Hausnummer",
+  "wortart": "Nomen",
+  "silben": "Haus-num-mer",
+  "begriffserklaerung": "Die Hausnummer ist die Zahl, die ein Haus an einer Straße hat. So findet man die richtige Adresse.",
+  "beispielsatz": "Unsere Hausnummer ist die 12.",
+  "rechtschreibstrategie": "„Hausnummer“ besteht aus „Haus“ und „Nummer“. Nach dem kurzen „u“ schreibst du „mm“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "haus",
+    "nummer"
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Hausnummer",
+    "plural": "die Hausnummern",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Hausnummer",
+        "genitiv": "der Hausnummer",
+        "dativ": "der Hausnummer",
+        "akkusativ": "die Hausnummer"
+      },
+      "plural": {
+        "nominativ": "die Hausnummern",
+        "genitiv": "der Hausnummern",
+        "dativ": "den Hausnummern",
+        "akkusativ": "die Hausnummern"
+      }
+    }
+  },
+  "bild_datei": "Hausnummer.webp",
+  "audio_datei": "Hausnummer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "house number"
+    },
+    {
+      "language_code": "fr",
+      "translation": "numéro de maison"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kapı numarası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "رقم المنزل"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Haus"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Nummer"
+    }
+  ],
+  "fehlschreibungen": [
+    "Hausnumer",
+    "Housnummer",
+    "Hausnummmer",
+    "Hausnummar"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "hausnummer"
+}

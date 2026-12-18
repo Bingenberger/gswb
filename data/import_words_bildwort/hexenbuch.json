@@ -1,0 +1,76 @@
+{
+  "lemma": "Hexenbuch",
+  "wortart": "Nomen",
+  "silben": "He-xen-buch",
+  "begriffserklaerung": "Ein Hexenbuch ist ein Buch, in dem Zaubersprüche und Rezepte für Hexen stehen.",
+  "beispielsatz": "Die kleine Hexe liest im Hexenbuch einen Zauberspruch.",
+  "rechtschreibstrategie": "In „Hexe“ hörst du „ks“, du schreibst „x“. „Hexenbuch“ besteht aus „Hexen“ und „Buch“.",
+  "rechtschreibkategorien": [
+    "Merkwort mit X",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "hexe",
+    "buch"
+  ],
+  "bild_datei": "Hexenbuch.webp",
+  "audio_datei": "Hexenbuch.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "witch's book"
+    },
+    {
+      "language_code": "fr",
+      "translation": "livre de sorcière"
+    },
+    {
+      "language_code": "tr",
+      "translation": "cadı kitabı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كتاب الساحرة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Hexe"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "hexen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Hexenbuch",
+    "plural": "die Hexenbücher",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Hexenbuch",
+        "genitiv": "des Hexenbuchs",
+        "dativ": "dem Hexenbuch",
+        "akkusativ": "das Hexenbuch"
+      },
+      "plural": {
+        "nominativ": "die Hexenbücher",
+        "genitiv": "der Hexenbücher",
+        "dativ": "den Hexenbüchern",
+        "akkusativ": "die Hexenbücher"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Hecksenbuch",
+    "Hexenbuh",
+    "Hexenbuck"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "hexenbuch"
+}

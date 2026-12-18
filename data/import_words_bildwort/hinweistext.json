@@ -1,0 +1,77 @@
+{
+  "lemma": "Hinweistext",
+  "wortart": "Nomen",
+  "silben": "Hin-weis-text",
+  "begriffserklaerung": "Ein Hinweistext ist ein kurzer Text, der dir etwas erklärt oder dich auf etwas aufmerksam macht.",
+  "beispielsatz": "Auf dem Schild steht ein Hinweistext: Bitte leise sein!",
+  "rechtschreibstrategie": "„Hinweistext“ besteht aus „Hinweis“ und „Text“. Hör genau hin: „weis“ mit „ei“ und „Text“ mit „x“. Das „x“ musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X"
+  ],
+  "wortfamilie_basen": [
+    "weis",
+    "text"
+  ],
+  "bild_datei": "Hinweistext.webp",
+  "audio_datei": "Hinweistext.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "information text"
+    },
+    {
+      "language_code": "fr",
+      "translation": "texte d'information"
+    },
+    {
+      "language_code": "tr",
+      "translation": "bilgi metni"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نص إرشادي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Hinweis"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Text"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "hinweisen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Hinweistext",
+    "plural": "die Hinweistexte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Hinweistext",
+        "genitiv": "des Hinweistextes",
+        "dativ": "dem Hinweistext",
+        "akkusativ": "den Hinweistext"
+      },
+      "plural": {
+        "nominativ": "die Hinweistexte",
+        "genitiv": "der Hinweistexte",
+        "dativ": "den Hinweistexten",
+        "akkusativ": "die Hinweistexte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Hinweistekst",
+    "Hinweißtext",
+    "Hienweistext",
+    "Hinwaistext"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "hinweistext"
+}

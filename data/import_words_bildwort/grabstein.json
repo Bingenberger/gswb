@@ -1,0 +1,77 @@
+{
+  "lemma": "Grabstein",
+  "wortart": "Nomen",
+  "silben": "Grab-stein",
+  "begriffserklaerung": "Ein Grabstein ist ein Stein auf einem Grab. Auf ihm stehen der Name und die Lebensjahre des Verstorbenen.",
+  "beispielsatz": "Auf dem Grabstein steht der Name von Opa.",
+  "rechtschreibstrategie": "„Grabstein“ besteht aus „Grab“ und „Stein“. Verlängere „Grab“ zu „Gräber“, dann hörst du das b.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "grab",
+    "stein"
+  ],
+  "bild_datei": "Grabstein.webp",
+  "audio_datei": "Grabstein.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "gravestone"
+    },
+    {
+      "language_code": "fr",
+      "translation": "pierre tombale"
+    },
+    {
+      "language_code": "tr",
+      "translation": "mezar taşı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "شاهد القبر"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Grab"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stein"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Grablicht"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Grabstein",
+    "plural": "die Grabsteine",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Grabstein",
+        "genitiv": "des Grabsteins",
+        "dativ": "dem Grabstein",
+        "akkusativ": "den Grabstein"
+      },
+      "plural": {
+        "nominativ": "die Grabsteine",
+        "genitiv": "der Grabsteine",
+        "dativ": "den Grabsteinen",
+        "akkusativ": "die Grabsteine"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Grapstein",
+    "Grabschtein",
+    "Grabstain",
+    "Graabstein"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "grabstein"
+}

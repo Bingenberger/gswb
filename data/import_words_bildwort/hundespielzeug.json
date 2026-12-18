@@ -1,0 +1,80 @@
+{
+  "lemma": "Hundespielzeug",
+  "wortart": "Nomen",
+  "silben": "Hun-de-spiel-zeug",
+  "begriffserklaerung": "Hundespielzeug ist alles, womit ein Hund spielen kann, zum Beispiel ein Ball oder ein Seil.",
+  "beispielsatz": "Unser Hund hat viel Hundespielzeug im Körbchen.",
+  "rechtschreibstrategie": "„Hundespielzeug“ besteht aus „Hunde“, „Spiel“ und „Zeug“. In „Spiel“ schreibst du „ie“. Verlängere „Zeug“ zu „Spielzeuge“, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "hund",
+    "spiel",
+    "zeug"
+  ],
+  "bild_datei": "Hundespielzeug.webp",
+  "audio_datei": "Hundespielzeug.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "dog toy"
+    },
+    {
+      "language_code": "fr",
+      "translation": "jouet pour chien"
+    },
+    {
+      "language_code": "tr",
+      "translation": "köpek oyuncağı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "لعبة الكلب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Hund"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "spielen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Spielzeug"
+    }
+  ],
+  "fehlschreibungen": [
+    "Hundespilzeug",
+    "Hundespieltseug",
+    "Huntespielzeug",
+    "Hundespielzoig",
+    "Hundspielzeug"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "hundespielzeug",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Hundespielzeug",
+    "plural": "die Hundespielzeuge",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Hundespielzeug",
+        "genitiv": "des Hundespielzeugs",
+        "dativ": "dem Hundespielzeug",
+        "akkusativ": "das Hundespielzeug"
+      },
+      "plural": {
+        "nominativ": "die Hundespielzeuge",
+        "genitiv": "der Hundespielzeuge",
+        "dativ": "den Hundespielzeugen",
+        "akkusativ": "die Hundespielzeuge"
+      }
+    }
+  }
+}

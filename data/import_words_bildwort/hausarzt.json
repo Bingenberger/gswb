@@ -1,0 +1,72 @@
+{
+  "lemma": "Hausarzt",
+  "wortart": "Nomen",
+  "silben": "Haus-arzt",
+  "begriffserklaerung": "Der Hausarzt ist der Arzt, zu dem eine Familie meistens geht, wenn jemand krank ist.",
+  "beispielsatz": "Wenn ich Fieber habe, geht Mama mit mir zum Hausarzt.",
+  "rechtschreibstrategie": "„Hausarzt“ besteht aus „Haus“ und „Arzt“. Schreibe beide Teile zusammen.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "haus",
+    "arzt"
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Hausarzt",
+    "plural": "die Hausärzte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Hausarzt",
+        "genitiv": "des Hausarztes",
+        "dativ": "dem Hausarzt",
+        "akkusativ": "den Hausarzt"
+      },
+      "plural": {
+        "nominativ": "die Hausärzte",
+        "genitiv": "der Hausärzte",
+        "dativ": "den Hausärzten",
+        "akkusativ": "die Hausärzte"
+      }
+    }
+  },
+  "bild_datei": "Hausarzt.webp",
+  "audio_datei": "Hausarzt.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "family doctor"
+    },
+    {
+      "language_code": "fr",
+      "translation": "médecin généraliste"
+    },
+    {
+      "language_code": "tr",
+      "translation": "aile hekimi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طبيب الأسرة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Haus"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Arzt"
+    }
+  ],
+  "fehlschreibungen": [
+    "Hausartzt",
+    "Hausarst",
+    "Housarzt",
+    "Hausartz"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "hausarzt"
+}

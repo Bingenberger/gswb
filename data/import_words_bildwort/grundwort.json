@@ -1,0 +1,73 @@
+{
+  "lemma": "Grundwort",
+  "wortart": "Nomen",
+  "silben": "Grund-wort",
+  "begriffserklaerung": "Das Grundwort ist der hintere Teil eines zusammengesetzten Wortes. Es sagt dir, was etwas ist.",
+  "beispielsatz": "Bei „Apfelbaum“ ist „Baum“ das Grundwort.",
+  "rechtschreibstrategie": "„Grundwort“ besteht aus „Grund“ und „Wort“. Verlängere „Grund“ zu „Gründe“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "grund",
+    "wort"
+  ],
+  "bild_datei": "Grundwort.webp",
+  "audio_datei": "Grundwort.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "base word (of a compound)"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mot de base"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ana sözcük (birleşik sözcüğün)"
+    },
+    {
+      "language_code": "ar",
+      "translation": "الكلمة الأساسية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bestimmungswort"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Grundwort",
+    "plural": "die Grundwörter",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Grundwort",
+        "genitiv": "des Grundworts",
+        "dativ": "dem Grundwort",
+        "akkusativ": "das Grundwort"
+      },
+      "plural": {
+        "nominativ": "die Grundwörter",
+        "genitiv": "der Grundwörter",
+        "dativ": "den Grundwörtern",
+        "akkusativ": "die Grundwörter"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gruntwort",
+    "Grundwot",
+    "Grunwort",
+    "Grundwordt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "grammatik-grundwort"
+}

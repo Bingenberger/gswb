@@ -1,0 +1,67 @@
+{
+  "lemma": "Kaiser",
+  "wortart": "Nomen",
+  "silben": "Kai-ser",
+  "begriffserklaerung": "Ein Kaiser ist ein mächtiger Herrscher, der über ein großes Land regiert.",
+  "beispielsatz": "Der Kaiser wohnte in einem prächtigen Schloss.",
+  "rechtschreibstrategie": "Sprich „Kai-ser“ langsam. Den Laut „ai“ schreibst du mit a und i, wie in „Mai“.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "kaiser"
+  ],
+  "bild_datei": "Kaiser.webp",
+  "audio_datei": "Kaiser.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "emperor"
+    },
+    {
+      "language_code": "fr",
+      "translation": "empereur"
+    },
+    {
+      "language_code": "tr",
+      "translation": "imparator"
+    },
+    {
+      "language_code": "ar",
+      "translation": "إمبراطور"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "König"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Kaiser",
+    "plural": "die Kaiser",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Kaiser",
+        "genitiv": "des Kaisers",
+        "dativ": "dem Kaiser",
+        "akkusativ": "den Kaiser"
+      },
+      "plural": {
+        "nominativ": "die Kaiser",
+        "genitiv": "der Kaiser",
+        "dativ": "den Kaisern",
+        "akkusativ": "die Kaiser"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Keiser",
+    "Kaizer",
+    "Kaisa",
+    "Kayser"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "kaiser"
+}

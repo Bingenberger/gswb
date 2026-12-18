@@ -1,0 +1,73 @@
+{
+  "lemma": "Hauptsatz",
+  "wortart": "Nomen",
+  "silben": "Haupt-satz",
+  "begriffserklaerung": "Ein Hauptsatz ist ein Satz, der allein stehen kann und mit dem Verb an zweiter Stelle gebildet wird.",
+  "beispielsatz": "Im Hauptsatz steht das Verb an zweiter Stelle.",
+  "rechtschreibstrategie": "„Hauptsatz“ besteht aus „Haupt“ und „Satz“. Nach dem kurzen „a“ schreibst du „tz“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "haupt",
+    "setz"
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Hauptsatz",
+    "plural": "die Hauptsätze",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Hauptsatz",
+        "genitiv": "des Hauptsatzes",
+        "dativ": "dem Hauptsatz",
+        "akkusativ": "den Hauptsatz"
+      },
+      "plural": {
+        "nominativ": "die Hauptsätze",
+        "genitiv": "der Hauptsätze",
+        "dativ": "den Hauptsätzen",
+        "akkusativ": "die Hauptsätze"
+      }
+    }
+  },
+  "bild_datei": "Hauptsatz.webp",
+  "audio_datei": "Hauptsatz.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "main clause"
+    },
+    {
+      "language_code": "fr",
+      "translation": "proposition principale"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ana cümle"
+    },
+    {
+      "language_code": "ar",
+      "translation": "الجملة الرئيسية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Satz"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "setzen"
+    }
+  ],
+  "fehlschreibungen": [
+    "Hauptsaz",
+    "Houptsatz",
+    "Hauptzatz",
+    "Hauptsatts"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "hauptsatz"
+}

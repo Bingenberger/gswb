@@ -1,0 +1,73 @@
+{
+  "lemma": "Hauswand",
+  "wortart": "Nomen",
+  "silben": "Haus-wand",
+  "begriffserklaerung": "Die Hauswand ist eine Außenwand von einem Haus.",
+  "beispielsatz": "Der Efeu wächst an der Hauswand hoch.",
+  "rechtschreibstrategie": "„Hauswand“ besteht aus „Haus“ und „Wand“. Verlängere „Wand“ zu „Wände“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "haus",
+    "wand"
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Hauswand",
+    "plural": "die Hauswände",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Hauswand",
+        "genitiv": "der Hauswand",
+        "dativ": "der Hauswand",
+        "akkusativ": "die Hauswand"
+      },
+      "plural": {
+        "nominativ": "die Hauswände",
+        "genitiv": "der Hauswände",
+        "dativ": "den Hauswänden",
+        "akkusativ": "die Hauswände"
+      }
+    }
+  },
+  "bild_datei": "Hauswand.webp",
+  "audio_datei": "Hauswand.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "house wall"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mur de la maison"
+    },
+    {
+      "language_code": "tr",
+      "translation": "evin duvarı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جدار المنزل"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Haus"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wand"
+    }
+  ],
+  "fehlschreibungen": [
+    "Hauswant",
+    "Houswand",
+    "Hauswandt",
+    "Hauswad"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "hauswand"
+}

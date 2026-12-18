@@ -1,0 +1,76 @@
+{
+  "lemma": "Hausarbeit",
+  "wortart": "Nomen",
+  "silben": "Haus-ar-beit",
+  "begriffserklaerung": "Hausarbeit sind alle Arbeiten, die in einem Haushalt anfallen, zum Beispiel Kochen, Putzen und Wäsche waschen.",
+  "beispielsatz": "Meine Schwester hilft bei der Hausarbeit.",
+  "rechtschreibstrategie": "„Hausarbeit“ besteht aus „Haus“ und „Arbeit“. Schreibe beide Teile zusammen: Haus-ar-beit.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "haus",
+    "arbeit"
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Hausarbeit",
+    "plural": "die Hausarbeiten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Hausarbeit",
+        "genitiv": "der Hausarbeit",
+        "dativ": "der Hausarbeit",
+        "akkusativ": "die Hausarbeit"
+      },
+      "plural": {
+        "nominativ": "die Hausarbeiten",
+        "genitiv": "der Hausarbeiten",
+        "dativ": "den Hausarbeiten",
+        "akkusativ": "die Hausarbeiten"
+      }
+    }
+  },
+  "bild_datei": "Hausarbeit.webp",
+  "audio_datei": "Hausarbeit.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "housework"
+    },
+    {
+      "language_code": "fr",
+      "translation": "travaux ménagers"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ev işi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "الأعمال المنزلية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Haus"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Arbeit"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "arbeiten"
+    }
+  ],
+  "fehlschreibungen": [
+    "Hausarbeid",
+    "Housarbeit",
+    "Hausarbait",
+    "Hausarbeitt"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "hausarbeit"
+}

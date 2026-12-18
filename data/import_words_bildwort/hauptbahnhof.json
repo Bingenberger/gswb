@@ -1,0 +1,74 @@
+{
+  "lemma": "Hauptbahnhof",
+  "wortart": "Nomen",
+  "silben": "Haupt-bahn-hof",
+  "begriffserklaerung": "Der Hauptbahnhof ist der größte und wichtigste Bahnhof einer Stadt. Dort fahren viele Züge ab.",
+  "beispielsatz": "Wir steigen am Hauptbahnhof in den Zug nach Berlin.",
+  "rechtschreibstrategie": "„Hauptbahnhof“ besteht aus „Haupt“, „Bahn“ und „Hof“. In „Bahn“ steckt ein Dehnungs-h, das du nicht hörst.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "haupt",
+    "bahn",
+    "hof"
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Hauptbahnhof",
+    "plural": "die Hauptbahnhöfe",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Hauptbahnhof",
+        "genitiv": "des Hauptbahnhofs",
+        "dativ": "dem Hauptbahnhof",
+        "akkusativ": "den Hauptbahnhof"
+      },
+      "plural": {
+        "nominativ": "die Hauptbahnhöfe",
+        "genitiv": "der Hauptbahnhöfe",
+        "dativ": "den Hauptbahnhöfen",
+        "akkusativ": "die Hauptbahnhöfe"
+      }
+    }
+  },
+  "bild_datei": "Hauptbahnhof.webp",
+  "audio_datei": "Hauptbahnhof.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "main station"
+    },
+    {
+      "language_code": "fr",
+      "translation": "gare centrale"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ana tren istasyonu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "محطة القطار الرئيسية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bahn"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bahnhof"
+    }
+  ],
+  "fehlschreibungen": [
+    "Hauptbanhof",
+    "Hauptbahnof",
+    "Houptbahnhof",
+    "Hauptbahnhoff"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "hauptbahnhof"
+}

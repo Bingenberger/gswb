@@ -40,6 +40,23 @@ class AuditErgaenzungenTest(unittest.TestCase):
             "artikel": "das", "singular": "das Abitur", "plural": "–"}}
         self.assertNotIn("nomen_formen_ohne_artikel", checks(payload, "abitur.json"))
 
+    def test_maskulin_akkusativ_mit_der(self):
+        payload = {"lemma": "Hering", "wortart": "Nomen", "grammatische_formen": {
+            "artikel": "der", "singular": "der Hering", "plural": "die Heringe",
+            "deklination": {"singular": {"nominativ": "der Hering", "akkusativ": "der Hering"}}}}
+        self.assertIn("akkusativ_maskulin", checks(payload, "hering.json"))
+
+    def test_maskulin_akkusativ_mit_den_kein_befund(self):
+        payload = {"lemma": "Hering", "wortart": "Nomen", "grammatische_formen": {
+            "artikel": "der", "singular": "der Hering", "plural": "die Heringe",
+            "deklination": {"singular": {"nominativ": "der Hering", "akkusativ": "den Hering"}}}}
+        self.assertNotIn("akkusativ_maskulin", checks(payload, "hering.json"))
+
+    def test_leite_ab_gilt_als_ableitungsstrategie(self):
+        payload = {"lemma": "Gepäckträger", "rechtschreibkategorien": ["Ableitungswort"],
+                   "rechtschreibstrategie": "Leite ab: Gepäck gehört zu packen, Träger zu tragen."}
+        self.assertNotIn("kategorie_ohne_strategie", checks(payload, "gepaecktraeger.json"))
+
 
 if __name__ == "__main__":
     unittest.main()

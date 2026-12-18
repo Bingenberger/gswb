@@ -1,0 +1,79 @@
+{
+  "lemma": "Güterzug",
+  "wortart": "Nomen",
+  "silben": "Gü-ter-zug",
+  "begriffserklaerung": "Ein Güterzug ist ein langer Zug, der Waren und Güter transportiert und keine Menschen.",
+  "beispielsatz": "Der Güterzug fährt langsam durch die Stadt.",
+  "rechtschreibstrategie": "Leite ab: „Güter“ kommt von „Gut“, darum „ü“. Verlängere „Zug“ zu „Züge“, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Ableitungswort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "gut",
+    "zieh"
+  ],
+  "bild_datei": "Güterzug.webp",
+  "audio_datei": "Güterzug.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "freight train"
+    },
+    {
+      "language_code": "fr",
+      "translation": "train de marchandises"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yük treni"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قطار بضائع"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gut"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zug"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "ziehen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Güterzug",
+    "plural": "die Güterzüge",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Güterzug",
+        "genitiv": "des Güterzugs",
+        "dativ": "dem Güterzug",
+        "akkusativ": "den Güterzug"
+      },
+      "plural": {
+        "nominativ": "die Güterzüge",
+        "genitiv": "der Güterzüge",
+        "dativ": "den Güterzügen",
+        "akkusativ": "die Güterzüge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gütherzug",
+    "Güterzuk",
+    "Güterzugg",
+    "Gieterzug",
+    "Güterzuug"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "gueterzug"
+}

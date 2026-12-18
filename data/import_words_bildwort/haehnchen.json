@@ -1,0 +1,70 @@
+{
+  "lemma": "Hähnchen",
+  "wortart": "Nomen",
+  "silben": "Hähn-chen",
+  "begriffserklaerung": "Ein Hähnchen ist ein junger Hahn oder ein gebratenes Huhn, das man essen kann.",
+  "beispielsatz": "Zum Mittagessen gibt es Hähnchen mit Reis.",
+  "rechtschreibstrategie": "Leite ab: „Hähnchen“ kommt von „Hahn“, darum schreibst du „ä“. Das „h“ nach dem Vokal bleibt auch erhalten.",
+  "rechtschreibkategorien": [
+    "Ableitungswort",
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "hahn"
+  ],
+  "bild_datei": "Hähnchen.webp",
+  "audio_datei": "Hähnchen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "chicken"
+    },
+    {
+      "language_code": "fr",
+      "translation": "poulet"
+    },
+    {
+      "language_code": "tr",
+      "translation": "piliç"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دجاج"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Hahn"
+    }
+  ],
+  "fehlschreibungen": [
+    "Hänchen",
+    "Henchen",
+    "Hähnchn",
+    "Hähnschen",
+    "Hänschen"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "haehnchen",
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Hähnchen",
+    "plural": "die Hähnchen",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Hähnchen",
+        "genitiv": "des Hähnchens",
+        "dativ": "dem Hähnchen",
+        "akkusativ": "das Hähnchen"
+      },
+      "plural": {
+        "nominativ": "die Hähnchen",
+        "genitiv": "der Hähnchen",
+        "dativ": "den Hähnchen",
+        "akkusativ": "die Hähnchen"
+      }
+    }
+  }
+}

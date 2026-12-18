@@ -40,6 +40,7 @@ CHECK_DESCRIPTIONS = {
     "datei_lemma_abweichung": "Dateiname passt nicht zum Lemma (weder exakt noch als Slug)",
     "word_field_wortart": "Wortfeld-Ziel hat eine andere Wortart (Wortfeld = gleiche Wortart, aehnliche Bedeutung)",
     "synonym_wortart": "Synonym hat eine andere Wortart",
+    "akkusativ_maskulin": "Maskulines Nomen: Akkusativ Singular nicht mit 'den'",
     "wortfeld_und_familie": "Ziel steht zugleich in Wortfeld und Wortfamilie",
     "basis_nicht_klein": "Wortfamilien-Basis nicht kleingeschrieben (Konvention: Wortstamm klein)",
     "fremdzeichen": "Kyrillische/griechische Doppelgaenger, weiche Trennstriche oder unsichtbare Zeichen",
@@ -241,6 +242,9 @@ def audit_file(path, payload):
             for k in ["singular", "plural"]
         ):
             add("nomen_formen_ohne_artikel", f"{grammar.get('singular')} / {grammar.get('plural')}")
+        akk = str((dek.get("singular") or {}).get("akkusativ", ""))
+        if art == "der" and akk.startswith("der "):
+            add("akkusativ_maskulin", akk)
         nom = str((dek.get("singular") or {}).get("nominativ", ""))
         if art in {"der", "die", "das"} and nom and not nom.lower().startswith(art + " "):
             add("deklination_artikel", f"artikel '{art}', Nominativ '{nom}'")
@@ -351,7 +355,7 @@ def audit_file(path, payload):
 
     strategy_markers = {
         "Verlängerungswort": r"(verlänger|mehrzahl|plural|wir-form|\bwir\b|steiger|die \w+e\b|zwei)",
-        "Ableitungswort": r"(ableit|verwandt|abstamm|kommt von)",
+        "Ableitungswort": r"(ableit|leite .*ab|verwandt|abstamm|kommt von)",
         "Wort mit Kürzezeichen": r"(kurz|doppel(te[nr]?)? ?konsonant|\bck\b|\btz\b|mitlaut)",
         "Merkwort mit ie": r"\bie\b|'ie'|„ie“",
         "Bausteinwort": r"(baustein|zusammengesetzt|besteht aus|steckt|vorsilbe|nachsilbe|endung)",

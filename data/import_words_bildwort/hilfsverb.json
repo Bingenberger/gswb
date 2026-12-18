@@ -1,0 +1,73 @@
+{
+  "lemma": "Hilfsverb",
+  "wortart": "Nomen",
+  "silben": "Hilfs-verb",
+  "begriffserklaerung": "Ein Hilfsverb ist ein Verb, das einem anderen Verb hilft, eine Zeitform zu bilden, zum Beispiel „haben“, „sein“ und „werden“.",
+  "beispielsatz": "In dem Satz „Ich habe gespielt“ ist „habe“ das Hilfsverb.",
+  "rechtschreibstrategie": "„Hilfsverb“ besteht aus „Hilfs“ und „Verb“. Das „V“ schreibst du, obwohl du „w“ hörst. Verlängere „Verb“ zu „Verben“, dann hörst du das „b“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit V",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "helf",
+    "verb"
+  ],
+  "bild_datei": "Hilfsverb.webp",
+  "audio_datei": "Hilfsverb.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "auxiliary verb"
+    },
+    {
+      "language_code": "fr",
+      "translation": "verbe auxiliaire"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yardımcı fiil"
+    },
+    {
+      "language_code": "ar",
+      "translation": "فعل مساعد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Hilfe"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Verb"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Hilfsverb",
+    "plural": "die Hilfsverben",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Hilfsverb",
+        "genitiv": "des Hilfsverbs",
+        "dativ": "dem Hilfsverb",
+        "akkusativ": "das Hilfsverb"
+      },
+      "plural": {
+        "nominativ": "die Hilfsverben",
+        "genitiv": "der Hilfsverben",
+        "dativ": "den Hilfsverben",
+        "akkusativ": "die Hilfsverben"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Hilfsferb",
+    "Hilfverb",
+    "Hilfsverp"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "grammatik-hilfsverb"
+}

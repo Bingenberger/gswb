@@ -1,0 +1,77 @@
+{
+  "lemma": "Holzsäge",
+  "wortart": "Nomen",
+  "silben": "Holz-sä-ge",
+  "begriffserklaerung": "Eine Holzsäge ist ein Werkzeug mit einem Zackenblatt. Damit schneidest du Holz durch.",
+  "beispielsatz": "Mit der Holzsäge schneidet Papa ein Brett ab.",
+  "rechtschreibstrategie": "„Holzsäge“ besteht aus „Holz“ und „Säge“. Das ä in „Säge“ musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ä"
+  ],
+  "wortfamilie_basen": [
+    "holz",
+    "säg"
+  ],
+  "bild_datei": "Holzsäge.webp",
+  "audio_datei": "Holzsäge.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "wood saw"
+    },
+    {
+      "language_code": "fr",
+      "translation": "scie à bois"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ahşap testere"
+    },
+    {
+      "language_code": "ar",
+      "translation": "منشار خشب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Holz"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Säge"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sägen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Holzsäge",
+    "plural": "die Holzsägen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Holzsäge",
+        "genitiv": "der Holzsäge",
+        "dativ": "der Holzsäge",
+        "akkusativ": "die Holzsäge"
+      },
+      "plural": {
+        "nominativ": "die Holzsägen",
+        "genitiv": "der Holzsägen",
+        "dativ": "den Holzsägen",
+        "akkusativ": "die Holzsägen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Holzsege",
+    "Holssäge",
+    "Holzsäche",
+    "Holzsähge"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "holzsaege"
+}

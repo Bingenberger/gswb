@@ -1,0 +1,73 @@
+{
+  "lemma": "Häftling",
+  "wortart": "Nomen",
+  "silben": "Häft-ling",
+  "begriffserklaerung": "Ein Häftling ist ein Mensch, der im Gefängnis sitzt.",
+  "beispielsatz": "Der Häftling darf seine Familie am Wochenende sehen.",
+  "rechtschreibstrategie": "Leite ab: „Häftling“ kommt von „Haft“, darum schreibst du „ä“. Am Ende steht die Nachsilbe „-ling“.",
+  "rechtschreibkategorien": [
+    "Ableitungswort",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "haft"
+  ],
+  "bild_datei": "Häftling.webp",
+  "audio_datei": "Häftling.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "prisoner"
+    },
+    {
+      "language_code": "fr",
+      "translation": "détenu"
+    },
+    {
+      "language_code": "tr",
+      "translation": "mahkum"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سجين"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Haft"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "verhaften"
+    }
+  ],
+  "fehlschreibungen": [
+    "Hefling",
+    "Häftlink",
+    "Hähftling",
+    "Häfling",
+    "Heftling"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "haeftling",
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Häftling",
+    "plural": "die Häftlinge",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Häftling",
+        "genitiv": "des Häftlings",
+        "dativ": "dem Häftling",
+        "akkusativ": "den Häftling"
+      },
+      "plural": {
+        "nominativ": "die Häftlinge",
+        "genitiv": "der Häftlinge",
+        "dativ": "den Häftlingen",
+        "akkusativ": "die Häftlinge"
+      }
+    }
+  }
+}

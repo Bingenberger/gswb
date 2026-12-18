@@ -1,0 +1,76 @@
+{
+  "lemma": "Infektion",
+  "wortart": "Nomen",
+  "silben": "In-fek-ti-on",
+  "begriffserklaerung": "Eine Infektion ist eine Krankheit, die durch winzige Krankheitserreger entsteht, zum Beispiel durch Viren.",
+  "beispielsatz": "Eine Infektion kann Fieber und Husten machen.",
+  "rechtschreibstrategie": "Das Wort kommt aus einer anderen Sprache. Am Ende hörst du „zion“, schreibst aber „-tion“.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "infizier"
+  ],
+  "bild_datei": "Infektion.webp",
+  "audio_datei": "Infektion.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "infection"
+    },
+    {
+      "language_code": "fr",
+      "translation": "infection"
+    },
+    {
+      "language_code": "tr",
+      "translation": "enfeksiyon"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عدوى"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "infizieren"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ansteckung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Ansteckung"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Infektion",
+    "plural": "die Infektionen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Infektion",
+        "genitiv": "der Infektion",
+        "dativ": "der Infektion",
+        "akkusativ": "die Infektion"
+      },
+      "plural": {
+        "nominativ": "die Infektionen",
+        "genitiv": "der Infektionen",
+        "dativ": "den Infektionen",
+        "akkusativ": "die Infektionen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Infekzion",
+    "Infäktion",
+    "Infektsion",
+    "Infecktion",
+    "Infektjon"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "infektion"
+}
