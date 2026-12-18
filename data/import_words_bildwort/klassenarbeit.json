@@ -1,0 +1,78 @@
+{
+  "lemma": "Klassenarbeit",
+  "wortart": "Nomen",
+  "silben": "Klas-sen-ar-beit",
+  "begriffserklaerung": "Eine Klassenarbeit ist eine Prüfung in der Schule, die alle Kinder einer Klasse schreiben.",
+  "beispielsatz": "Morgen schreiben wir eine Klassenarbeit in Mathe.",
+  "rechtschreibstrategie": "„Klassenarbeit“ besteht aus „Klasse“ und „Arbeit“. In „Klas-sen“ ist das „a“ kurz, darum schreibst du „ss“ (Kürzezeichen). „Arbeit“ schreibst du mit „ei“.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "klasse",
+    "arbeit"
+  ],
+  "bild_datei": "Klassenarbeit.webp",
+  "audio_datei": "Klassenarbeit.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "class test"
+    },
+    {
+      "language_code": "fr",
+      "translation": "contrôle"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yazılı sınav"
+    },
+    {
+      "language_code": "ar",
+      "translation": "اختبار صفي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Klasse"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "arbeiten"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Arbeit"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Klassenarbeit",
+    "plural": "die Klassenarbeiten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Klassenarbeit",
+        "genitiv": "der Klassenarbeit",
+        "dativ": "der Klassenarbeit",
+        "akkusativ": "die Klassenarbeit"
+      },
+      "plural": {
+        "nominativ": "die Klassenarbeiten",
+        "genitiv": "der Klassenarbeiten",
+        "dativ": "den Klassenarbeiten",
+        "akkusativ": "die Klassenarbeiten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Klasenarbeit",
+    "Klassenarbait",
+    "Klassenarbeid",
+    "Klassenarbeitt",
+    "Glassenarbeit"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "klassenarbeit"
+}

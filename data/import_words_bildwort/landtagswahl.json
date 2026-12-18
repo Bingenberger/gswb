@@ -1,0 +1,79 @@
+{
+  "lemma": "Landtagswahl",
+  "wortart": "Nomen",
+  "silben": "Land-tags-wahl",
+  "begriffserklaerung": "Bei der Landtagswahl dürfen die Erwachsenen eines Bundeslandes bestimmen, wer in den Landtag kommt.",
+  "beispielsatz": "Am Sonntag ist Landtagswahl.",
+  "rechtschreibstrategie": "„Landtagswahl“ besteht aus „Land“, „Tag“ und „Wahl“. Verlängere „Land“ und „Tag“: „Länder“, „Tage“. In „Wahl“ steht ein stummes h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "land",
+    "tag",
+    "wähl"
+  ],
+  "bild_datei": "Landtagswahl.webp",
+  "audio_datei": "Landtagswahl.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "state election"
+    },
+    {
+      "language_code": "fr",
+      "translation": "élections régionales"
+    },
+    {
+      "language_code": "tr",
+      "translation": "eyalet seçimi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "انتخابات الولاية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Landtag"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "wählen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wahl"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Landtagswahl",
+    "plural": "die Landtagswahlen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Landtagswahl",
+        "genitiv": "der Landtagswahl",
+        "dativ": "der Landtagswahl",
+        "akkusativ": "die Landtagswahl"
+      },
+      "plural": {
+        "nominativ": "die Landtagswahlen",
+        "genitiv": "der Landtagswahlen",
+        "dativ": "den Landtagswahlen",
+        "akkusativ": "die Landtagswahlen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Lantagswahl",
+    "Landtagswal",
+    "Landtakswahl",
+    "Landtagswaal"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "politik-landtagswahl"
+}

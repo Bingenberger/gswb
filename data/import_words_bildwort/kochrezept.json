@@ -1,0 +1,76 @@
+{
+  "lemma": "Kochrezept",
+  "wortart": "Nomen",
+  "silben": "Koch-re-zept",
+  "begriffserklaerung": "Ein Kochrezept sagt dir, was du brauchst und wie du ein Essen kochst.",
+  "beispielsatz": "Wir lesen das Kochrezept genau durch, bevor wir anfangen.",
+  "rechtschreibstrategie": "„Kochrezept“ besteht aus „kochen“ und „Rezept“. „Rezept“ kommt aus einer anderen Sprache. Merke dir das z.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "koch",
+    "rezept"
+  ],
+  "bild_datei": "Kochrezept.webp",
+  "audio_datei": "Kochrezept.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "recipe"
+    },
+    {
+      "language_code": "fr",
+      "translation": "recette de cuisine"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yemek tarifi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "وصفة طبخ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "kochen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Koch"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Rezept"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Kochrezept",
+    "plural": "die Kochrezepte",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Kochrezept",
+        "genitiv": "des Kochrezepts",
+        "dativ": "dem Kochrezept",
+        "akkusativ": "das Kochrezept"
+      },
+      "plural": {
+        "nominativ": "die Kochrezepte",
+        "genitiv": "der Kochrezepte",
+        "dativ": "den Kochrezepten",
+        "akkusativ": "die Kochrezepte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Kochrezeptt",
+    "Kohrezept",
+    "Kochrecept",
+    "Kochresept"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "rezept-anleitung"
+}

@@ -1,0 +1,72 @@
+{
+  "lemma": "Lernwort",
+  "wortart": "Nomen",
+  "silben": "Lern-wort",
+  "begriffserklaerung": "Ein Lernwort ist ein Wort, das du dir einprägen und richtig schreiben lernen sollst.",
+  "beispielsatz": "Jede Woche bekomme ich fünf neue Lernwörter.",
+  "rechtschreibstrategie": "„Lernwort“ besteht aus „lernen“ und „Wort“. Am Ende von „Wort“ hörst du ein t und schreibst t.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "lern",
+    "wort"
+  ],
+  "bild_datei": "Lernwort.webp",
+  "audio_datei": "Lernwort.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "vocabulary word"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mot à apprendre"
+    },
+    {
+      "language_code": "tr",
+      "translation": "öğrenilecek kelime"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كلمة للتعلم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "lernen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Lernwort",
+    "plural": "die Lernwörter",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Lernwort",
+        "genitiv": "des Lernwortes",
+        "dativ": "dem Lernwort",
+        "akkusativ": "das Lernwort"
+      },
+      "plural": {
+        "nominativ": "die Lernwörter",
+        "genitiv": "der Lernwörter",
+        "dativ": "den Lernwörtern",
+        "akkusativ": "die Lernwörter"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Lernwot",
+    "Lernvort",
+    "Lernword",
+    "Lärnwort"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "lernwort"
+}

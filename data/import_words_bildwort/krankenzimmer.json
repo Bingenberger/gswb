@@ -1,0 +1,73 @@
+{
+  "lemma": "Krankenzimmer",
+  "wortart": "Nomen",
+  "silben": "Kran-ken-zim-mer",
+  "begriffserklaerung": "Ein Krankenzimmer ist ein Raum im Krankenhaus, in dem kranke Menschen liegen.",
+  "beispielsatz": "Im Krankenzimmer stehen zwei Betten und ein Tisch.",
+  "rechtschreibstrategie": "„Krankenzimmer“ besteht aus „Kranke“ und „Zimmer“. Bei „Zimmer“ schreibst du „mm“ nach dem kurzen „i“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "krank",
+    "zimmer"
+  ],
+  "bild_datei": "Krankenzimmer.webp",
+  "audio_datei": "Krankenzimmer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "sickroom"
+    },
+    {
+      "language_code": "fr",
+      "translation": "chambre de malade"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hasta odası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "غرفة المريض"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "krank"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zimmer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Krankenzimmer",
+    "plural": "die Krankenzimmer",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Krankenzimmer",
+        "genitiv": "des Krankenzimmers",
+        "dativ": "dem Krankenzimmer",
+        "akkusativ": "das Krankenzimmer"
+      },
+      "plural": {
+        "nominativ": "die Krankenzimmer",
+        "genitiv": "der Krankenzimmer",
+        "dativ": "den Krankenzimmern",
+        "akkusativ": "die Krankenzimmer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Krankenzimer",
+    "Krangenzimmer",
+    "Krankencimmer",
+    "Krankenzimmar"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "krankenzimmer"
+}

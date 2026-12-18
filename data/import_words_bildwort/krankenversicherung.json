@@ -1,0 +1,73 @@
+{
+  "lemma": "Krankenversicherung",
+  "wortart": "Nomen",
+  "silben": "Kran-ken-ver-si-che-rung",
+  "begriffserklaerung": "Die Krankenversicherung bezahlt, wenn jemand zum Arzt geht oder im Krankenhaus liegt.",
+  "beispielsatz": "Meine Eltern haben eine Krankenversicherung für die ganze Familie.",
+  "rechtschreibstrategie": "„Krankenversicherung“ besteht aus „Kranke“ und „Versicherung“. „Ver-“ und „-ung“ sind Wortbausteine. „Ver-“ schreibst du mit „V“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit V"
+  ],
+  "wortfamilie_basen": [
+    "krank",
+    "sicher"
+  ],
+  "bild_datei": "Krankenversicherung.webp",
+  "audio_datei": "Krankenversicherung.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "health insurance"
+    },
+    {
+      "language_code": "fr",
+      "translation": "assurance maladie"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sağlık sigortası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "التأمين الصحي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "krank"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "versichern"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Krankenversicherung",
+    "plural": "die Krankenversicherungen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Krankenversicherung",
+        "genitiv": "der Krankenversicherung",
+        "dativ": "der Krankenversicherung",
+        "akkusativ": "die Krankenversicherung"
+      },
+      "plural": {
+        "nominativ": "die Krankenversicherungen",
+        "genitiv": "der Krankenversicherungen",
+        "dativ": "den Krankenversicherungen",
+        "akkusativ": "die Krankenversicherungen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Krankenfersicherung",
+    "Krankenversicherrung",
+    "Krankenversichrung",
+    "Krankenversicherunk"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "krankenversicherung"
+}

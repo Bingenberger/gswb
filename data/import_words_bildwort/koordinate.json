@@ -1,0 +1,67 @@
+{
+  "lemma": "Koordinate",
+  "wortart": "Nomen",
+  "silben": "Ko-or-di-na-te",
+  "begriffserklaerung": "Eine Koordinate sagt dir, wo ein Punkt in einem Gitter liegt, zum Beispiel „3 nach rechts und 2 nach oben“.",
+  "beispielsatz": "Die Koordinaten des Punktes sind 3 und 2.",
+  "rechtschreibstrategie": "Sprich: Ko-or-di-na-te. In „Ko-or“ treffen zwei o aufeinander, das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Merkwort mit doppeltem Vokal"
+  ],
+  "wortfamilie_basen": [
+    "koordinat"
+  ],
+  "bild_datei": "Koordinate.webp",
+  "audio_datei": "Koordinate.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "coordinate"
+    },
+    {
+      "language_code": "fr",
+      "translation": "coordonnée"
+    },
+    {
+      "language_code": "tr",
+      "translation": "koordinat"
+    },
+    {
+      "language_code": "ar",
+      "translation": "إحداثية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Koordinatensystem"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Koordinate",
+    "plural": "die Koordinaten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Koordinate",
+        "genitiv": "der Koordinate",
+        "dativ": "der Koordinate",
+        "akkusativ": "die Koordinate"
+      },
+      "plural": {
+        "nominativ": "die Koordinaten",
+        "genitiv": "der Koordinaten",
+        "dativ": "den Koordinaten",
+        "akkusativ": "die Koordinaten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Koordinade",
+    "Kordinate",
+    "Koordienate",
+    "Koorddinate"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "koordinate-punkt"
+}

@@ -1,0 +1,73 @@
+{
+  "lemma": "Mehrzahl",
+  "wortart": "Nomen",
+  "silben": "Mehr-zahl",
+  "begriffserklaerung": "Die Mehrzahl sagt, dass es mehr als eins gibt. Zum Beispiel ist „die Kinder“ die Mehrzahl von „das Kind“.",
+  "beispielsatz": "Die Mehrzahl von „Haus“ heißt „Häuser“.",
+  "rechtschreibstrategie": "In „mehr“ und in „Zahl“ steht ein stummes „h“ vor „r“ und „l“. „Mehrzahl“ besteht aus „mehr“ und „Zahl“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "mehr",
+    "zahl"
+  ],
+  "bild_datei": "Mehrzahl.webp",
+  "audio_datei": "Mehrzahl.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "plural"
+    },
+    {
+      "language_code": "fr",
+      "translation": "pluriel"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çoğul"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جمع"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zahl"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Plural"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Mehrzahl",
+    "plural": "–",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Mehrzahl",
+        "genitiv": "der Mehrzahl",
+        "dativ": "der Mehrzahl",
+        "akkusativ": "die Mehrzahl"
+      },
+      "plural": {
+        "nominativ": "–",
+        "genitiv": "–",
+        "dativ": "–",
+        "akkusativ": "–"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Merzahl",
+    "Mehrzal",
+    "Mehrzaal",
+    "Mehrtzahl"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "mehrzahl"
+}

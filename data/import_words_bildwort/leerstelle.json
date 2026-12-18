@@ -1,0 +1,81 @@
+{
+  "lemma": "Leerstelle",
+  "wortart": "Nomen",
+  "silben": "Leer-stel-le",
+  "begriffserklaerung": "Eine Leerstelle ist ein freier Platz in einem Text, an dem noch nichts steht.",
+  "beispielsatz": "Setze das fehlende Wort in die Leerstelle ein.",
+  "rechtschreibstrategie": "„Leerstelle“ besteht aus „leer“ und „Stelle“. In „leer“ hörst du ein langes e, das mit zwei e geschrieben wird. In „Stelle“ folgt ll nach einem kurzen e.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit doppeltem Vokal",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "leer",
+    "stell"
+  ],
+  "bild_datei": "Leerstelle.webp",
+  "audio_datei": "Leerstelle.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "blank space"
+    },
+    {
+      "language_code": "fr",
+      "translation": "espace vide"
+    },
+    {
+      "language_code": "tr",
+      "translation": "boşluk"
+    },
+    {
+      "language_code": "ar",
+      "translation": "فراغ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "leer"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stelle"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Lücke"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Lücke"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Leerstelle",
+    "plural": "die Leerstellen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Leerstelle",
+        "genitiv": "der Leerstelle",
+        "dativ": "der Leerstelle",
+        "akkusativ": "die Leerstelle"
+      },
+      "plural": {
+        "nominativ": "die Leerstellen",
+        "genitiv": "der Leerstellen",
+        "dativ": "den Leerstellen",
+        "akkusativ": "die Leerstellen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Lerstelle",
+    "Leerstele",
+    "Leerschtelle"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "leerstelle-text"
+}

@@ -1,0 +1,79 @@
+{
+  "lemma": "Kraftfahrzeug",
+  "wortart": "Nomen",
+  "silben": "Kraft-fahr-zeug",
+  "begriffserklaerung": "Ein Kraftfahrzeug ist ein Fahrzeug mit Motor, zum Beispiel ein Auto oder ein Motorrad.",
+  "beispielsatz": "Das Kraftfahrzeug muss an der roten Ampel anhalten.",
+  "rechtschreibstrategie": "„Kraftfahrzeug“ besteht aus „Kraft“, „fahr“ und „Zeug“. „fahr“ hat ein stummes „h“. Verlängere zu „Kraftfahrzeuge“, dann hörst du das „g“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "kraft",
+    "fahr",
+    "zeug"
+  ],
+  "bild_datei": "Kraftfahrzeug.webp",
+  "audio_datei": "Kraftfahrzeug.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "motor vehicle"
+    },
+    {
+      "language_code": "fr",
+      "translation": "véhicule à moteur"
+    },
+    {
+      "language_code": "tr",
+      "translation": "motorlu taşıt"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مركبة ذات محرك"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fahren"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kraft"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fahrzeug"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Kraftfahrzeug",
+    "plural": "die Kraftfahrzeuge",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Kraftfahrzeug",
+        "genitiv": "des Kraftfahrzeugs",
+        "dativ": "dem Kraftfahrzeug",
+        "akkusativ": "das Kraftfahrzeug"
+      },
+      "plural": {
+        "nominativ": "die Kraftfahrzeuge",
+        "genitiv": "der Kraftfahrzeuge",
+        "dativ": "den Kraftfahrzeugen",
+        "akkusativ": "die Kraftfahrzeuge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Kraftfarzeug",
+    "Kraftfahrzeig",
+    "Kraftfahzeug",
+    "Krafffahrzeug"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "kraftfahrzeug"
+}

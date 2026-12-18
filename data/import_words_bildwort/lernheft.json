@@ -1,0 +1,72 @@
+{
+  "lemma": "Lernheft",
+  "wortart": "Nomen",
+  "silben": "Lern-heft",
+  "begriffserklaerung": "Ein Lernheft ist ein dünnes Heft mit Aufgaben, in dem du etwas übst.",
+  "beispielsatz": "Ich schreibe die Lösungen in mein Lernheft.",
+  "rechtschreibstrategie": "„Lernheft“ besteht aus „lernen“ und „Heft“. Beide Bausteine schreibst du, wie du sie hörst.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "lern",
+    "heft"
+  ],
+  "bild_datei": "Lernheft.webp",
+  "audio_datei": "Lernheft.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "workbook"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cahier d'exercices"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çalışma defteri"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كراس تعلم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "lernen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Heft"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Lernheft",
+    "plural": "die Lernhefte",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Lernheft",
+        "genitiv": "des Lernheftes",
+        "dativ": "dem Lernheft",
+        "akkusativ": "das Lernheft"
+      },
+      "plural": {
+        "nominativ": "die Lernhefte",
+        "genitiv": "der Lernhefte",
+        "dativ": "den Lernheften",
+        "akkusativ": "die Lernhefte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Lärnheft",
+    "Lernhäft",
+    "Lernheeft",
+    "Lernhefd"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "lernheft"
+}

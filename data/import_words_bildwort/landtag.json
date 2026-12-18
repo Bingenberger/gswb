@@ -1,0 +1,73 @@
+{
+  "lemma": "Landtag",
+  "wortart": "Nomen",
+  "silben": "Land-tag",
+  "begriffserklaerung": "Im Landtag arbeiten gewählte Politiker, die Gesetze für ihr Bundesland beschließen.",
+  "beispielsatz": "Der Landtag von Nordrhein-Westfalen sitzt in Düsseldorf.",
+  "rechtschreibstrategie": "„Landtag“ besteht aus „Land“ und „Tag“. Verlängere beide Teile: „Länder“ und „Tage“, dann hörst du d und g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "land",
+    "tag"
+  ],
+  "bild_datei": "Landtag.webp",
+  "audio_datei": "Landtag.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "state parliament"
+    },
+    {
+      "language_code": "fr",
+      "translation": "parlement régional"
+    },
+    {
+      "language_code": "tr",
+      "translation": "eyalet meclisi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "برلمان الولاية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Land"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tag"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Landtag",
+    "plural": "die Landtage",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Landtag",
+        "genitiv": "des Landtags",
+        "dativ": "dem Landtag",
+        "akkusativ": "den Landtag"
+      },
+      "plural": {
+        "nominativ": "die Landtage",
+        "genitiv": "der Landtage",
+        "dativ": "den Landtagen",
+        "akkusativ": "die Landtage"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Lantag",
+    "Landtak",
+    "Lantdag",
+    "Landtach"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "politik-landtag"
+}

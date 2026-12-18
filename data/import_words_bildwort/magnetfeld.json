@@ -1,0 +1,78 @@
+{
+  "lemma": "Magnetfeld",
+  "wortart": "Nomen",
+  "silben": "Mag-net-feld",
+  "begriffserklaerung": "Das Magnetfeld ist der Bereich um einen Magneten, in dem er zum Beispiel Eisen anzieht.",
+  "beispielsatz": "Die Kompassnadel dreht sich im Magnetfeld der Erde.",
+  "rechtschreibstrategie": "Verlängere „Feld“ zu „Felder“, dann hörst du das d. „Magnetfeld“ besteht aus „Magnet“ und „Feld“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "magnet",
+    "feld"
+  ],
+  "bild_datei": "Magnetfeld.webp",
+  "audio_datei": "Magnetfeld.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "magnetic field"
+    },
+    {
+      "language_code": "fr",
+      "translation": "champ magnétique"
+    },
+    {
+      "language_code": "tr",
+      "translation": "manyetik alan"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مجال مغناطيسي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Magnet"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "magnetisch"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Feld"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Magnetfeld",
+    "plural": "die Magnetfelder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Magnetfeld",
+        "genitiv": "des Magnetfelds",
+        "dativ": "dem Magnetfeld",
+        "akkusativ": "das Magnetfeld"
+      },
+      "plural": {
+        "nominativ": "die Magnetfelder",
+        "genitiv": "der Magnetfelder",
+        "dativ": "den Magnetfeldern",
+        "akkusativ": "die Magnetfelder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Magnetfeldt",
+    "Magnetfelt",
+    "Maknetfeld",
+    "Magnätfeld",
+    "Magnetfeeld"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "magnetfeld"
+}

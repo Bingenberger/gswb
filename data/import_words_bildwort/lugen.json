@@ -1,0 +1,83 @@
+{
+  "lemma": "lugen",
+  "wortart": "Verb",
+  "silben": "lu-gen",
+  "begriffserklaerung": "Lugen heißt, vorsichtig und heimlich irgendwohin zu schauen.",
+  "beispielsatz": "Die Katze lugt um die Ecke.",
+  "rechtschreibstrategie": "Sprich langsam: lu-gen. Du schreibst, was du hörst.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "lug"
+  ],
+  "bild_datei": "lugen.webp",
+  "audio_datei": "lugen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to peek"
+    },
+    {
+      "language_code": "fr",
+      "translation": "guetter"
+    },
+    {
+      "language_code": "tr",
+      "translation": "gizlice bakmak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يختلس النظر"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schauen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "spähen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "spähen"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "lugen",
+    "praesens": {
+      "ich": "luge",
+      "du": "lugst",
+      "er_sie_es": "lugt",
+      "wir": "lugen",
+      "ihr": "lugt",
+      "sie": "lugen"
+    },
+    "perfekt": {
+      "ich": "habe gelugt",
+      "du": "hast gelugt",
+      "er_sie_es": "hat gelugt",
+      "wir": "haben gelugt",
+      "ihr": "habt gelugt",
+      "sie": "haben gelugt"
+    },
+    "praeteritum": {
+      "ich": "lugte",
+      "du": "lugtest",
+      "er_sie_es": "lugte",
+      "wir": "lugten",
+      "ihr": "lugtet",
+      "sie": "lugten"
+    }
+  },
+  "fehlschreibungen": [
+    "luugen",
+    "lukken",
+    "lugn",
+    "lugem"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "lugen"
+}

@@ -1,0 +1,73 @@
+{
+  "lemma": "Luftdruck",
+  "wortart": "Nomen",
+  "silben": "Luft-druck",
+  "begriffserklaerung": "Der Luftdruck zeigt, wie stark die Luft auf alles um uns herum drückt.",
+  "beispielsatz": "Bei hohem Luftdruck ist das Wetter oft schön.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Luft“ und „Druck“. Nach dem kurzen u schreibst du ck.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "luft",
+    "druck"
+  ],
+  "bild_datei": "Luftdruck.webp",
+  "audio_datei": "Luftdruck.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "air pressure"
+    },
+    {
+      "language_code": "fr",
+      "translation": "pression atmosphérique"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hava basıncı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "ضغط الهواء"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Luft"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "drücken"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Luftdruck",
+    "plural": "–",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Luftdruck",
+        "genitiv": "des Luftdrucks",
+        "dativ": "dem Luftdruck",
+        "akkusativ": "den Luftdruck"
+      },
+      "plural": {
+        "nominativ": "–",
+        "genitiv": "–",
+        "dativ": "–",
+        "akkusativ": "–"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Luftdruk",
+    "Luftdrukk",
+    "Lufdruck",
+    "Luftdruch"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "physik-luftdruck"
+}

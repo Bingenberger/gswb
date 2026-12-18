@@ -1,0 +1,72 @@
+{
+  "lemma": "Landkreis",
+  "wortart": "Nomen",
+  "silben": "Land-kreis",
+  "begriffserklaerung": "Ein Landkreis ist ein Gebiet mit mehreren Orten, die gemeinsam verwaltet werden.",
+  "beispielsatz": "Unsere Stadt gehört zu einem großen Landkreis.",
+  "rechtschreibstrategie": "„Landkreis“ besteht aus „Land“ und „Kreis“. Verlängere „Land“ zu „Länder“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "land",
+    "kreis"
+  ],
+  "bild_datei": "Landkreis.webp",
+  "audio_datei": "Landkreis.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "district"
+    },
+    {
+      "language_code": "fr",
+      "translation": "arrondissement"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ilçe bölgesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مقاطعة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Land"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kreis"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Landkreis",
+    "plural": "die Landkreise",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Landkreis",
+        "genitiv": "des Landkreises",
+        "dativ": "dem Landkreis",
+        "akkusativ": "den Landkreis"
+      },
+      "plural": {
+        "nominativ": "die Landkreise",
+        "genitiv": "der Landkreise",
+        "dativ": "den Landkreisen",
+        "akkusativ": "die Landkreise"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Landkreiss",
+    "Lantkreis",
+    "Landkrais"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "landkreis"
+}

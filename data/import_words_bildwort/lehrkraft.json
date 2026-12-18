@@ -1,0 +1,78 @@
+{
+  "lemma": "Lehrkraft",
+  "wortart": "Nomen",
+  "silben": "Lehr-kraft",
+  "begriffserklaerung": "Eine Lehrkraft ist eine Person, die an einer Schule unterrichtet, also Kindern etwas beibringt.",
+  "beispielsatz": "Unsere Lehrkraft erklärt uns die Aufgabe.",
+  "rechtschreibstrategie": "„Lehrkraft“ besteht aus „lehren“ und „Kraft“. In „Lehr“ steht ein h nach dem langen e.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "lehr",
+    "kraft"
+  ],
+  "bild_datei": "Lehrkraft.webp",
+  "audio_datei": "Lehrkraft.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "teacher"
+    },
+    {
+      "language_code": "fr",
+      "translation": "enseignant"
+    },
+    {
+      "language_code": "tr",
+      "translation": "öğretmen"
+    },
+    {
+      "language_code": "ar",
+      "translation": "معلم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "lehren"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kraft"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Lehrer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Lehrkraft",
+    "plural": "die Lehrkräfte",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Lehrkraft",
+        "genitiv": "der Lehrkraft",
+        "dativ": "der Lehrkraft",
+        "akkusativ": "die Lehrkraft"
+      },
+      "plural": {
+        "nominativ": "die Lehrkräfte",
+        "genitiv": "der Lehrkräfte",
+        "dativ": "den Lehrkräften",
+        "akkusativ": "die Lehrkräfte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Lerkraft",
+    "Lehrkrafft",
+    "Lehrgraft",
+    "Leerkraft",
+    "Lehrkrafd"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "lehrkraft"
+}

@@ -1,0 +1,71 @@
+{
+  "lemma": "Mitlaut",
+  "wortart": "Nomen",
+  "silben": "Mit-laut",
+  "begriffserklaerung": "Ein Mitlaut ist ein Buchstabe wie b, d oder m, der kein Selbstlaut ist. Die Mitlaute heißen auch Konsonanten.",
+  "beispielsatz": "Das Wort „Hund“ hat drei Mitlaute.",
+  "rechtschreibstrategie": "„Mitlaut“ besteht aus „mit“ und „Laut“. Du schreibst „Laut“ mit au.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "laut"
+  ],
+  "bild_datei": "Mitlaut.webp",
+  "audio_datei": "Mitlaut.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "consonant"
+    },
+    {
+      "language_code": "fr",
+      "translation": "consonne"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ünsüz"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حرف ساكن"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Laut"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Selbstlaut"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Mitlaut",
+    "plural": "die Mitlaute",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Mitlaut",
+        "genitiv": "des Mitlauts",
+        "dativ": "dem Mitlaut",
+        "akkusativ": "den Mitlaut"
+      },
+      "plural": {
+        "nominativ": "die Mitlaute",
+        "genitiv": "der Mitlaute",
+        "dativ": "den Mitlauten",
+        "akkusativ": "die Mitlaute"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Mitlaud",
+    "Mitlaudt",
+    "Mittlaut",
+    "Mitlaot"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "mitlaut"
+}

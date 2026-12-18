@@ -1,0 +1,71 @@
+{
+  "lemma": "Leib",
+  "wortart": "Nomen",
+  "silben": "Leib",
+  "begriffserklaerung": "Der Leib ist der Körper eines Menschen, vor allem der Bauch und der Rumpf.",
+  "beispielsatz": "Die Mutter drückt ihr Kind an ihren Leib.",
+  "rechtschreibstrategie": "Am Ende von „Leib“ hörst du ein p. Verlängere das Wort: „Leiber“. Dann hörst du das b.",
+  "rechtschreibkategorien": [
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "leib"
+  ],
+  "bild_datei": "Leib.webp",
+  "audio_datei": "Leib.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "body"
+    },
+    {
+      "language_code": "fr",
+      "translation": "corps"
+    },
+    {
+      "language_code": "tr",
+      "translation": "beden"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جسد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Körper"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Körper"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Leib",
+    "plural": "die Leiber",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Leib",
+        "genitiv": "des Leibs",
+        "dativ": "dem Leib",
+        "akkusativ": "den Leib"
+      },
+      "plural": {
+        "nominativ": "die Leiber",
+        "genitiv": "der Leiber",
+        "dativ": "den Leibern",
+        "akkusativ": "die Leiber"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Leip",
+    "Leibb",
+    "Leieb",
+    "Leyb"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "leib"
+}

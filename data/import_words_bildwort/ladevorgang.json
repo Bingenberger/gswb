@@ -1,0 +1,73 @@
+{
+  "lemma": "Ladevorgang",
+  "wortart": "Nomen",
+  "silben": "La-de-vor-gang",
+  "begriffserklaerung": "Der Ladevorgang ist die Zeit, in der ein Akku aufgeladen wird.",
+  "beispielsatz": "Der Ladevorgang dauert eine Stunde.",
+  "rechtschreibstrategie": "„Ladevorgang“ besteht aus „laden“, „vor“ und „Gang“. Am Wortanfang von „vor“ schreibst du v, das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit V"
+  ],
+  "wortfamilie_basen": [
+    "lad",
+    "geh"
+  ],
+  "bild_datei": "Ladevorgang.webp",
+  "audio_datei": "Ladevorgang.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "charging process"
+    },
+    {
+      "language_code": "fr",
+      "translation": "processus de charge"
+    },
+    {
+      "language_code": "tr",
+      "translation": "şarj işlemi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عملية الشحن"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "laden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Vorgang"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Ladevorgang",
+    "plural": "die Ladevorgänge",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Ladevorgang",
+        "genitiv": "des Ladevorgangs",
+        "dativ": "dem Ladevorgang",
+        "akkusativ": "den Ladevorgang"
+      },
+      "plural": {
+        "nominativ": "die Ladevorgänge",
+        "genitiv": "der Ladevorgänge",
+        "dativ": "den Ladevorgängen",
+        "akkusativ": "die Ladevorgänge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Ladefohrgang",
+    "Ladevorgank",
+    "Ladeforgang",
+    "Ladevorgag"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "app-ladevorgang"
+}

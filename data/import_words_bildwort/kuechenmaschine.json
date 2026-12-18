@@ -1,0 +1,72 @@
+{
+  "lemma": "Küchenmaschine",
+  "wortart": "Nomen",
+  "silben": "Kü-chen-ma-schi-ne",
+  "begriffserklaerung": "Eine Küchenmaschine ist ein elektrisches Gerät, das zum Beispiel Teig rührt oder knetet.",
+  "beispielsatz": "Die Küchenmaschine rührt den Kuchenteig.",
+  "rechtschreibstrategie": "„Küchenmaschine“ besteht aus „Küche“ und „Maschine“. „Maschine“ kommt aus einer anderen Sprache: Du hörst ein langes i, schreibst aber nur i. Das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "küche",
+    "maschine"
+  ],
+  "bild_datei": "Küchenmaschine.webp",
+  "audio_datei": "Küchenmaschine.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "food processor"
+    },
+    {
+      "language_code": "fr",
+      "translation": "robot de cuisine"
+    },
+    {
+      "language_code": "tr",
+      "translation": "mutfak robotu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "روبوت المطبخ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Küche"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Maschine"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Küchenmaschine",
+    "plural": "die Küchenmaschinen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Küchenmaschine",
+        "genitiv": "der Küchenmaschine",
+        "dativ": "der Küchenmaschine",
+        "akkusativ": "die Küchenmaschine"
+      },
+      "plural": {
+        "nominativ": "die Küchenmaschinen",
+        "genitiv": "der Küchenmaschinen",
+        "dativ": "den Küchenmaschinen",
+        "akkusativ": "die Küchenmaschinen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Kühenmaschine",
+    "Küchenmaschiene",
+    "Küchenmachine",
+    "Kichenmaschine"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "kuechenmaschine"
+}

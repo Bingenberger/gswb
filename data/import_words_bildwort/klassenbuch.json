@@ -1,0 +1,74 @@
+{
+  "lemma": "Klassenbuch",
+  "wortart": "Nomen",
+  "silben": "Klas-sen-buch",
+  "begriffserklaerung": "Im Klassenbuch schreibt die Lehrerin auf, welche Kinder da sind und was im Unterricht gemacht wurde.",
+  "beispielsatz": "Die Lehrerin trägt im Klassenbuch ein, wer heute fehlt.",
+  "rechtschreibstrategie": "„Klassenbuch“ besteht aus „Klasse“ und „Buch“. In „Klasse“ hörst du ein kurzes a, darum schreibst du ss. Das Wort „Buch“ schreibst du mit ch.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "klasse",
+    "buch"
+  ],
+  "bild_datei": "Klassenbuch.webp",
+  "audio_datei": "Klassenbuch.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "class register"
+    },
+    {
+      "language_code": "fr",
+      "translation": "registre de classe"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sınıf defteri"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سجل الصف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Klasse"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Klassenbuch",
+    "plural": "die Klassenbücher",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Klassenbuch",
+        "genitiv": "des Klassenbuchs",
+        "dativ": "dem Klassenbuch",
+        "akkusativ": "das Klassenbuch"
+      },
+      "plural": {
+        "nominativ": "die Klassenbücher",
+        "genitiv": "der Klassenbücher",
+        "dativ": "den Klassenbüchern",
+        "akkusativ": "die Klassenbücher"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Klasenbuch",
+    "Klassenbug",
+    "Klassenbuh",
+    "Klassnbuch",
+    "Klassenbuck"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "klassenbuch"
+}

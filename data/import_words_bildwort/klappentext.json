@@ -1,0 +1,78 @@
+{
+  "lemma": "Klappentext",
+  "wortart": "Nomen",
+  "silben": "Klap-pen-text",
+  "begriffserklaerung": "Der Klappentext steht auf der Innenseite oder hinten auf einem Buch und verrät kurz, worum es in dem Buch geht.",
+  "beispielsatz": "Ich lese den Klappentext, bevor ich das Buch ausleihe.",
+  "rechtschreibstrategie": "„Klappentext“ besteht aus „Klappe“ und „Text“. Nach dem kurzen „a“ schreibst du „pp“ (Kürzezeichen). In „Text“ hörst du „ks“, schreibst aber „x“.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen",
+    "Bausteinwort",
+    "Merkwort mit X"
+  ],
+  "wortfamilie_basen": [
+    "klapp",
+    "text"
+  ],
+  "bild_datei": "Klappentext.webp",
+  "audio_datei": "Klappentext.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "blurb"
+    },
+    {
+      "language_code": "fr",
+      "translation": "texte de couverture"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kitap arka kapak yazısı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نص الغلاف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "klappen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Klappe"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Text"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Klappentext",
+    "plural": "die Klappentexte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Klappentext",
+        "genitiv": "des Klappentextes",
+        "dativ": "dem Klappentext",
+        "akkusativ": "den Klappentext"
+      },
+      "plural": {
+        "nominativ": "die Klappentexte",
+        "genitiv": "der Klappentexte",
+        "dativ": "den Klappentexten",
+        "akkusativ": "die Klappentexte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Klapentext",
+    "Klappentekst",
+    "Klabbentext",
+    "Klappentex"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "klappentext"
+}

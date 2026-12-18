@@ -1,0 +1,76 @@
+{
+  "lemma": "Kreissäge",
+  "wortart": "Nomen",
+  "silben": "Kreis-sä-ge",
+  "begriffserklaerung": "Eine Kreissäge ist eine Säge mit einem runden Sägeblatt, das sich schnell dreht.",
+  "beispielsatz": "Der Tischler sägt das Brett mit der Kreissäge.",
+  "rechtschreibstrategie": "„Kreissäge“ besteht aus „Kreis“ und „Säge“, darum zwei „s“. „Säge“ merkst du dir mit „ä“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ä"
+  ],
+  "wortfamilie_basen": [
+    "kreis",
+    "säg"
+  ],
+  "bild_datei": "Kreissäge.webp",
+  "audio_datei": "Kreissäge.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "circular saw"
+    },
+    {
+      "language_code": "fr",
+      "translation": "scie circulaire"
+    },
+    {
+      "language_code": "tr",
+      "translation": "daire testere"
+    },
+    {
+      "language_code": "ar",
+      "translation": "منشار دائري"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kreis"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Säge"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sägen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Kreissäge",
+    "plural": "die Kreissägen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Kreissäge",
+        "genitiv": "der Kreissäge",
+        "dativ": "der Kreissäge",
+        "akkusativ": "die Kreissäge"
+      },
+      "plural": {
+        "nominativ": "die Kreissägen",
+        "genitiv": "der Kreissägen",
+        "dativ": "den Kreissägen",
+        "akkusativ": "die Kreissägen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Kreisäge",
+    "Kreissäche",
+    "Kreisäke"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "kreissaege"
+}

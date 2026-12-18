@@ -1,0 +1,81 @@
+{
+  "lemma": "Lebenslauf",
+  "wortart": "Nomen",
+  "silben": "Le-bens-lauf",
+  "begriffserklaerung": "Ein Lebenslauf ist ein Text oder eine Liste, in der steht, wo ein Mensch gelebt, gelernt und gearbeitet hat.",
+  "beispielsatz": "Für die Bewerbung schreibt meine Schwester ihren Lebenslauf.",
+  "rechtschreibstrategie": "„Lebenslauf“ besteht aus „Leben“ und „Lauf“. Das f am Ende hörst du auch bei „laufen“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "leb",
+    "lauf"
+  ],
+  "bild_datei": "Lebenslauf.webp",
+  "audio_datei": "Lebenslauf.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "curriculum vitae"
+    },
+    {
+      "language_code": "fr",
+      "translation": "curriculum vitae"
+    },
+    {
+      "language_code": "tr",
+      "translation": "özgeçmiş"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سيرة ذاتية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "leben"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "laufen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Lauf"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Lebensgeschichte"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Lebenslauf",
+    "plural": "die Lebensläufe",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Lebenslauf",
+        "genitiv": "des Lebenslaufs",
+        "dativ": "dem Lebenslauf",
+        "akkusativ": "den Lebenslauf"
+      },
+      "plural": {
+        "nominativ": "die Lebensläufe",
+        "genitiv": "der Lebensläufe",
+        "dativ": "den Lebensläufen",
+        "akkusativ": "die Lebensläufe"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Lebenslauff",
+    "Lebenslaaf",
+    "Lebenslauv",
+    "Lebenlauf",
+    "Lewenslauf"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "lebenslauf"
+}

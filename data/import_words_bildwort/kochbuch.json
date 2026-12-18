@@ -1,0 +1,76 @@
+{
+  "lemma": "Kochbuch",
+  "wortart": "Nomen",
+  "silben": "Koch-buch",
+  "begriffserklaerung": "Ein Kochbuch ist ein Buch mit vielen Rezepten zum Kochen und Backen.",
+  "beispielsatz": "Mama sucht im Kochbuch ein Rezept für Suppe.",
+  "rechtschreibstrategie": "„Kochbuch“ besteht aus „kochen“ und „Buch“. Beide Teile schreibst du so, wie du sie sprichst.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "koch",
+    "buch"
+  ],
+  "bild_datei": "Kochbuch.webp",
+  "audio_datei": "Kochbuch.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "cookbook"
+    },
+    {
+      "language_code": "fr",
+      "translation": "livre de cuisine"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yemek kitabı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كتاب طبخ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "kochen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Koch"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Buch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Kochbuch",
+    "plural": "die Kochbücher",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Kochbuch",
+        "genitiv": "des Kochbuchs",
+        "dativ": "dem Kochbuch",
+        "akkusativ": "das Kochbuch"
+      },
+      "plural": {
+        "nominativ": "die Kochbücher",
+        "genitiv": "der Kochbücher",
+        "dativ": "den Kochbüchern",
+        "akkusativ": "die Kochbücher"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Kohbuch",
+    "Kochbuh",
+    "Kochbuck",
+    "Kochbuuch"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "kochbuch"
+}
