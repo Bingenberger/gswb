@@ -1,18 +1,18 @@
 {
-  "lemma": "Bakterium / die Bakterien",
+  "lemma": "Bakterium",
   "wortart": "Nomen",
   "silben": "Bak-te-ri-um",
-  "begriffserklaerung": "Ein Bakterium ist ein winzig kleines Lebewesen, das man nur unter dem Mikroskop sehen kann. Bakterien leben überall: in der Erde, im Wasser, auf der Haut und sogar im Bauch. Manche Bakterien machen uns krank, viele andere sind aber nützlich, zum Beispiel beim Herstellen von Joghurt.",
-  "beispielsatz": "Der Arzt erklärte, dass ein Bakterium die Halsentzündung von Lisa ausgelöst hat.",
-  "rechtschreibstrategie": "Sprich „Bak-te-ri-um“ in Silben. In der Mehrzahl heißt es „Bak-te-ri-en“.",
+  "begriffserklaerung": "Ein Bakterium ist ein winzig kleines Lebewesen. Man kann es nur unter dem Mikroskop sehen.",
+  "beispielsatz": "Manche Bakterien machen krank, andere helfen uns bei der Verdauung.",
+  "rechtschreibstrategie": "„Bakterium“ ist ein Wort aus einer anderen Sprache. Du schreibst es, wie du es sprichst: Bak-te-ri-um. Merke dir das k und das t in der Mitte.",
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
     "bakterium"
   ],
-  "bild_datei": "Bakterium / die Bakterien.webp",
-  "audio_datei": "Bakterium / die Bakterien.mp3",
+  "bild_datei": "Bakterium.webp",
+  "audio_datei": "Bakterium.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
@@ -31,7 +31,12 @@
       "translation": "بكتيريا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "bakteriell"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Bakterium",
@@ -52,12 +57,11 @@
     }
   },
   "fehlschreibungen": [
-    "Bacterium",
-    "Baktarium",
+    "Bakterim",
+    "Backterium",
+    "Bakteriun",
     "Bakteium",
-    "Bakteriem",
-    "Baktrium",
-    "Bakteriom"
+    "Bakterjum"
   ],
   "klassenstufe": "3/4"
 }

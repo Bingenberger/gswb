@@ -1,0 +1,81 @@
+{
+  "lemma": "Landwirtin",
+  "wortart": "Nomen",
+  "silben": "Land-wir-tin",
+  "begriffserklaerung": "Eine Landwirtin arbeitet auf einem Bauernhof. Sie baut Obst, Gemüse und Getreide an und kümmert sich um die Tiere.",
+  "beispielsatz": "Die Landwirtin füttert früh am Morgen die Kühe.",
+  "rechtschreibstrategie": "„Landwirtin“ besteht aus „Land“ und „Wirtin“. Verlängere „Land“ zu „Länder“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "land",
+    "wirt"
+  ],
+  "bild_datei": "Landwirtin.webp",
+  "audio_datei": "Landwirtin.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "female farmer"
+    },
+    {
+      "language_code": "fr",
+      "translation": "agricultrice"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çiftçi (kadın)"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مزارعة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Landwirt"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Land"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Landwirtschaft"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Bäuerin"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Landwirtin",
+    "plural": "die Landwirtinnen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Landwirtin",
+        "genitiv": "der Landwirtin",
+        "dativ": "der Landwirtin",
+        "akkusativ": "die Landwirtin"
+      },
+      "plural": {
+        "nominativ": "die Landwirtinnen",
+        "genitiv": "der Landwirtinnen",
+        "dativ": "den Landwirtinnen",
+        "akkusativ": "die Landwirtinnen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Lantwirtin",
+    "Landwirtinn",
+    "Landwirdin",
+    "Landvirtin",
+    "Lantwirdin"
+  ],
+  "klassenstufe": "3/4"
+}

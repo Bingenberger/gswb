@@ -94,6 +94,8 @@ VALID_GRADE_LEVELS = ("1/2", "3/4")
 
 def validate_payload(payload, filename):
     errors = []
+    if "/" in str(payload.get("lemma", "")):
+        errors.append(f"{filename}: Lemma muss ein Wort sein, keine zwei Formen mit „/“ (z. B. Lehrerin und Lehrer getrennt anlegen).")
     for field in REQUIRED_FIELDS:
         if not payload.get(field):
             errors.append(f"{filename}: Feld '{field}' fehlt oder ist leer.")

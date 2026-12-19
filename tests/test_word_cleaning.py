@@ -100,6 +100,10 @@ class CategoryValidationTest(unittest.TestCase):
         errors = validate_payload(base_payload(rechtschreibkategorien=["Mitsprechwort", "Verlängerungswort"]), "hund.json")
         self.assertTrue(any("Mitsprechwort" in e for e in errors))
 
+    def test_lemma_with_two_forms_is_rejected(self):
+        errors = validate_payload(base_payload(lemma="Lehrerin / der Lehrer"), "lehrerin-der-lehrer.json")
+        self.assertTrue(any("ein Wort" in error for error in errors), errors)
+
     def test_cyrillic_letters_are_rejected(self):
         errors = validate_payload(base_payload(silben="Hуnd"), "hund.json")
         self.assertTrue(any("kyrillisch" in e for e in errors))
