@@ -7,7 +7,7 @@ PRAGMA foreign_keys = ON;
 CREATE TABLE IF NOT EXISTS words (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     lemma TEXT NOT NULL UNIQUE,
-    normalized_lemma TEXT NOT NULL UNIQUE,
+    normalized_lemma TEXT NOT NULL,
     part_of_speech TEXT NOT NULL,
     syllables TEXT,
     example_sentence TEXT,
@@ -133,6 +133,7 @@ def get_connection(database_path):
 
 
 def init_db(database_path):
+    migrate_normalized_lemma_unique(database_path)
     with get_connection(database_path) as connection:
         connection.executescript(SCHEMA)
         ensure_column(connection, "noun_forms", "nominativ_singular", "TEXT")
@@ -166,3 +167,31 @@ def ensure_column(connection, table_name, column_name, column_type):
     existing_columns = {row["name"] for row in rows}
     if column_name not in existing_columns:
         connection.execute(f"ALTER TABLE {table_name} ADD COLUMN {column_name} {column_type}")
+
+
+def migrate_normalized_lemma_unique(database_path):
+    """Hebt das alte UNIQUE auf words.normalized_lemma auf (gleiche Schreibung, verschiedene Wörter).
+
+    SQLite kann eine Spalten-Einschränkung nicht entfernen; die Tabelle wird mit allen Spalten und
+    unveränderten IDs neu aufgebaut. Läuft nur, wenn die alte Einschränkung noch besteht.
+    """
+    connection = sqlite3.connect(database_path)
+    try:
+        row = connection.execute("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'words'").fetchone()
+        if not row or "normalized_lemma TEXT NOT NULL UNIQUE" not in row[0]:
+            return
+        new_sql = row[0].replace("normalized_lemma TEXT NOT NULL UNIQUE", "normalized_lemma TEXT NOT NULL", 1)
+        new_sql = new_sql.replace("CREATE TABLE words", "CREATE TABLE words_neu", 1).replace(
+            'CREATE TABLE "words"', "CREATE TABLE words_neu", 1)
+        columns = ", ".join(r[1] for r in connection.execute("PRAGMA table_info(words)").fetchall())
+        connection.execute("PRAGMA foreign_keys = OFF")
+        connection.execute("BEGIN")
+        connection.execute(new_sql)
+        connection.execute(f"INSERT INTO words_neu ({columns}) SELECT {columns} FROM words")
+        connection.execute("DROP TABLE words")
+        connection.execute("ALTER TABLE words_neu RENAME TO words")
+        connection.execute("CREATE INDEX IF NOT EXISTS idx_words_normalized_lemma ON words(normalized_lemma)")
+        connection.execute("COMMIT")
+        connection.execute("PRAGMA foreign_keys = ON")
+    finally:
+        connection.close()
