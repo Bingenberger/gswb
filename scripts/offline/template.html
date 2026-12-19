@@ -65,6 +65,9 @@ const POS_CLASS = { Nomen: "is-noun", Verb: "is-verb", Adjektiv: "is-adjective",
 const FORM_PREFIXES = new Set("der die das des dem den am ich du er es wir ihr sie bin bist ist sind seid habe hast hat haben habt".split(" "));
 const BADGES = { exact: "genau", prefix: "beginnt so", form: "Grundform", "meintest-du": "meintest du?", contains: "enthält" };
 
+let SPELLING = new Map();
+// Gleiche Schreibung, verschiedene Wörter (arm/Arm): alle anderen Einträge mit derselben Normalform.
+function homographs(word) { return (SPELLING.get(norm(word.l)) || []).filter(other => other !== word); }
 let WORDS = [], SVGS = [], BY_LEMMA = new Map(), INDEX = [], FORMS = new Map(), MISSPELL = new Map();
 const FAMILY = new Map(), FIELD = new Map();
 const urlCache = new Map();
@@ -163,6 +166,8 @@ function buildIndex() {
   WORDS.forEach((word, i) => {
     BY_LEMMA.set(word.l, word);
     INDEX.push([norm(word.l), i]);
+    if (!SPELLING.has(norm(word.l))) SPELLING.set(norm(word.l), []);
+    SPELLING.get(norm(word.l)).push(word);
     if (word.f) forEachForm(word.f, form => {
       for (const part of form.split(/\s+\/\s+/)) {
         const key = norm(stripPrefixes(part));
@@ -208,7 +213,9 @@ function attachAutocomplete(form, input, list) {
     const query = input.value.trim();
     if (!query) return;
     const pick = results[active >= 0 ? active : 0];
-    location.hash = pick && (pick.type === "exact" || pick.type === "form" || results.length === 1) ? wordLink(pick.word.l) : "#/suche/" + encodeURIComponent(query);
+    const exactHits = results.filter(r => r.type === "exact").length;
+    const direct = active >= 0 || exactHits <= 1;
+    location.hash = direct && pick && (pick.type === "exact" || pick.type === "form" || results.length === 1) ? wordLink(pick.word.l) : "#/suche/" + encodeURIComponent(query);
     input.value = ""; results = []; render(); input.blur();
   });
   list.addEventListener("click", () => { input.value = ""; results = []; render(); });
@@ -294,6 +301,8 @@ function wordPage(lemma) {
     el("div", { class: "word-hero-copy" },
       el("p", { class: "eyebrow" }, "Das Wort"),
       el("h1", {}, word.l),
+      homographs(word).length ? el("p", { class: "homograph-hint" }, "Gleiche Schreibung: ",
+        ...homographs(word).flatMap((other, i) => [i ? ", " : "", el("a", { href: wordLink(other.l) }, other.l), " (" + other.p + ")"])) : null,
       el("div", { class: "syllable-stack" }, syllableRow(word)),
       el("div", { class: "word-meta-row" },
         posPill(word),

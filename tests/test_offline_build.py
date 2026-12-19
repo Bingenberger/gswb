@@ -48,6 +48,25 @@ class OfflineBuildTest(unittest.TestCase):
             self.assertNotIn("__DATA__", html)
             self.assertNotIn("</script>\n</svg", html)
 
+    def test_build_keeps_homographs(self):
+        import base64
+        import gzip
+        import re
+        with tempfile.TemporaryDirectory() as tmp:
+            words = Path(tmp) / "words"
+            words.mkdir()
+            (words / "arm.json").write_text(json.dumps({**word("Arm", ["Mitsprechwort"]), "wortart": "Nomen"}), encoding="utf-8")
+            (words / "arm-adjektiv.json").write_text(json.dumps({**word("arm", ["Mitsprechwort"]), "wortart": "Adjektiv"}), encoding="utf-8")
+            out = Path(tmp) / "out.html"
+            args = type("A", (), {"words": str(words), "symbols": str(Path(tmp) / "none.json"), "svg_dir": tmp, "out": str(out), "site": None, "ohne_bilder": True, "ohne_svgo": True})
+            b.build(args)
+            html = out.read_text(encoding="utf-8")
+        data = re.search(r'<script id="data" type="application/octet-stream">([^<]+)</script>', html).group(1)
+        entries = json.loads(gzip.decompress(base64.b64decode(data)))
+        self.assertEqual(sorted(e["l"] for e in entries), ["Arm", "arm"])
+        self.assertIn("function homographs(", html)
+        self.assertIn("Gleiche Schreibung", html)
+
     def _build_site(self, tmp):
         words = Path(tmp) / "words"
         words.mkdir()
