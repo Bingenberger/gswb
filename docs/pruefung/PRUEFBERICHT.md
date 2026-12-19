@@ -283,7 +283,7 @@ Weitere Festlegungen:
 - „welcher“ wurde dem vorhandenen Eintrag *welche* zugeordnet.
 - *dich* und *wen* sind eigene Einträge. Für Pronomen kennt die Suche keine Beugungsformen, deshalb würde sonst niemand sie finden.
 - Damit sind 532 von 533 Wörtern abgedeckt. Es fehlt nur *weg*: Es hat dieselbe Schreibung wie *Weg*, und das Wörterbuch kann pro Schreibung nur einen Eintrag führen.
-- Wie bei den vorhandenen Einträgen gelten ver- und vor- als Baustein, ohne zusätzliches „Merkwort mit V“. *(Überholt am 19.12.2026: ver- ist jetzt immer „Merkwort mit V“ und „Bausteinwort“, auch in Zusammensetzungen.)*
+- Wie bei den vorhandenen Einträgen gelten ver- und vor- als Baustein, ohne zusätzliches „Merkwort mit V“. *(Überholt am 19.12.2026: ver- und vor- sind jetzt immer „Merkwort mit V“ und „Bausteinwort“, auch in Zusammensetzungen; jedes andere v ist ebenfalls „Merkwort mit V“.)*
 - *genug* ist ein Ableitungswort (genügen).
 
 Bild- und Tondateien gibt es für die neuen Wörter noch nicht.

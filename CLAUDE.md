@@ -79,7 +79,7 @@ Word pages expect `static/images/<WORT>.webp` and `static/audio/<WORT>.mp3`. Mis
 
 ## Word types and normalization
 
-Spelling categories follow FRESCH with school-specific rules (see `docs/pruefung/PRUEFBERICHT.md`, section "Prüfgrundlage"): "Wort mit Kürzezeichen" only inside a morpheme (not Fahr|rad), "Verlängerungswort" only for final b/d/g, "Merkwort mit ä" for non-derivable ä, the prefix ver- (also inside compounds) is always "Merkwort mit V" plus "Bausteinwort", "Merkwort mit X" includes chs, silbentrennendes h counts as Mitsprechwort. The full rule set is in the Gemini/Claude generator prompts; `import_words.py` enforces the letter-based rules.
+Spelling categories follow FRESCH with school-specific rules (see `docs/pruefung/PRUEFBERICHT.md`, section "Prüfgrundlage"): "Wort mit Kürzezeichen" only inside a morpheme (not Fahr|rad), "Verlängerungswort" only for final b/d/g, "Merkwort mit ä" for non-derivable ä, every v is "Merkwort mit V", and the prefixes ver-/vor- (also inside compounds) are always "Merkwort mit V" plus "Bausteinwort", "Merkwort mit X" includes chs, silbentrennendes h counts as Mitsprechwort. The full rule set is in the Gemini/Claude generator prompts; `import_words.py` enforces the letter-based rules.
 
 Relations (see `docs/pruefung/PRUEFBERICHT.md`, section "Wortfamilien und Wortfelder"): `word_field` = same part of speech and similar meaning (no thematic lists or hypernyms); `word_family` = same stem, and a family target is never repeated as word_field/synonym. `wortfamilie_basen` = lowercase stem: verb stem for verb families (`fahr`), the base word for denominal verbs (`farbe`, `ecke`), no separable particles (vorlesen → `les`), and homographs are split (`reis`/`reise`).
 
