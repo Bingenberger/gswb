@@ -463,7 +463,7 @@ Wichtige Regeln:
 - 'Bausteinwort' bei Zusammensetzungen UND bei Woertern mit Vorsilben (ver-, ent-, er-, be-, ge-, vor-, zer-) oder Nachsilben (-ung, -heit, -keit, -lich, -ig, -nis, -bar, -chen, -er). Eine blosse Nachsilbe ist kein Ableitungswort.
 - 'Mitsprechwort' nur, wenn das Wort lautgetreu ist und kein anderes Phaenomen passt. Nicht mit anderen Kategorien kombinieren. Das silbentrennende h (gehen, Ruhe) zaehlt als Mitsprechwort, es ist KEIN Dehnungs-h.
 - 'Merkwort mit Dehnungs-h' nur bei Vokal + h vor l, m, n oder r (Kohl, Bahn, Uhr, fahren).
-- 'Merkwort mit ie' nur bei echtem ie (nicht bei ei). 'Merkwort mit ß' nur bei ß (nicht bei ss). 'Merkwort mit V' nur bei v. 'Merkwort mit Qu' nur bei qu. 'Merkwort mit doppeltem Vokal' nur bei aa, ee oder oo (nicht bei ä, au, eu, ai).
+- 'Merkwort mit ie' nur bei echtem ie (nicht bei ei). 'Merkwort mit ß' nur bei ß (nicht bei ss). 'Merkwort mit V' nur bei v. Die Vorsilbe ver- (auch in Zusammensetzungen: Reißverschluss, unverständlich) ist immer 'Merkwort mit V' UND 'Bausteinwort'. 'Merkwort mit Qu' nur bei qu. 'Merkwort mit doppeltem Vokal' nur bei aa, ee oder oo (nicht bei ä, au, eu, ai).
 - 'Merkwort mit X' bei x und bei chs, das wie ks gesprochen wird (Fuchs, wachsen, sechs).
 - 'Merkwort mit ä' bei ä, das sich NICHT von einem verwandten Wort mit a ableiten laesst (Säge, Käfer, Bär, Märchen, spät). Laesst es sich ableiten, ist es ein Ableitungswort.
 - Fremdwoerter: nur zutreffende Kategorien setzen; der Text sagt kindgerecht, dass das Wort aus einer anderen Sprache kommt und man es sich merken muss.
