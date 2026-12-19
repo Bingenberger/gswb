@@ -1778,3 +1778,14 @@ tr:last-child td {
 .site-footer a {
     color: inherit;
 }
+
+/* Gleiche Schreibung, verschiedene Wörter (arm/Arm) */
+.homograph-hint {
+    margin: 0.25rem 0 0.75rem;
+    font-size: 1rem;
+}
+.homograph-definition {
+    display: block;
+    color: var(--muted, #666);
+    font-size: 0.9rem;
+}

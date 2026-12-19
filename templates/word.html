@@ -9,6 +9,11 @@
         <div class="word-hero-copy">
             <p class="eyebrow">Das Wort</p>
             <h1>{{ word.lemma }}</h1>
+            {% if word.homographs %}
+            <p class="homograph-hint">Gleiche Schreibung:
+                {% for other in word.homographs %}<a href="{{ url_for('main.word_page', lemma=other.lemma) }}">{{ other.lemma }}</a> ({{ other.part_of_speech }}){% if not loop.last %}, {% endif %}{% endfor %}
+            </p>
+            {% endif %}
             <div class="syllable-stack">
                 <div class="syllable-row" aria-label="Silben">
                     {% for syllable in word.syllable_parts %}

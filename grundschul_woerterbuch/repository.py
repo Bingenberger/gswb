@@ -132,6 +132,11 @@ class WordRepository:
             word_family_boxes = self._get_word_family_boxes(connection, word_id, word["lemma"])
             word_field_boxes = self._get_word_field_boxes(connection, word_id)
 
+        word["homographs"] = [
+            {"lemma": other["lemma"], "part_of_speech": other["part_of_speech"]}
+            for other in self.get_words_by_normalized_lemma(word["normalized_lemma"])
+            if other["id"] != word_id
+        ]
         word["translations"] = [dict(item) for item in translations]
         word["spelling_categories"] = [item["category"] for item in spelling_categories]
         word["relations"] = [dict(item) for item in relations]

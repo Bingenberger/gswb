@@ -234,5 +234,14 @@ class HomographRouteTest(unittest.TestCase):
         self.assertIn("Arm", lemmas)
 
 
+    def test_word_page_links_homograph(self):
+        html = self.client.get("/word/arm").get_data(as_text=True)
+        self.assertIn("Gleiche Schreibung", html)
+        self.assertIn('href="/word/Arm"', html)
+        payload = self.client.get("/api/word/arm").get_json()
+        self.assertEqual(payload["homographs"], [{"lemma": "Arm", "part_of_speech": "Nomen"}])
+        self.assertEqual(self.client.get("/api/word/Hand").get_json()["homographs"], [])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -628,6 +628,7 @@ def _public_word_payload(word):
         "adjective_forms": _strip_internal(word.get("adjective_forms")),
         "word_family_boxes": word.get("word_family_boxes", []),
         "word_field_boxes": word.get("word_field_boxes", []),
+        "homographs": word.get("homographs", []),
     }
 
 
