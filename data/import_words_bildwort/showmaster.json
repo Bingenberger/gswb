@@ -32,7 +32,12 @@
       "translation": "مقدم برامج"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Moderator"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Showmaster",

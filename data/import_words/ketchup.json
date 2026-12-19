@@ -29,7 +29,12 @@
       "translation": "كاتشب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Majonäse"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Ketchup",

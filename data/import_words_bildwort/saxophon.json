@@ -31,7 +31,12 @@
       "translation": "ساكسفون"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Klarinette"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Saxophon",

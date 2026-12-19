@@ -31,7 +31,20 @@
       "translation": "نزل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Herberge"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Jugendherberge"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Pension"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Hostel",

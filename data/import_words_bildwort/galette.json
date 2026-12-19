@@ -31,7 +31,16 @@
       "translation": "كريب الحنطة السوداء"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Palatschinke"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Crêpes"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Galette",

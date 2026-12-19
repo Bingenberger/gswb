@@ -31,7 +31,12 @@
       "translation": "بَرَد ناعم"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hagel"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Graupel",

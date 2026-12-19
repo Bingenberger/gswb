@@ -31,7 +31,12 @@
       "translation": "ملقط"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Zange"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Pinzette",

@@ -32,7 +32,12 @@
       "translation": "عريشة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Zelt"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Pavillon",

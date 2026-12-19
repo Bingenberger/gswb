@@ -29,7 +29,12 @@
       "translation": "جزر أبيض"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Möhre"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Pastinake",

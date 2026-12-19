@@ -31,7 +31,12 @@
       "translation": "محيطات"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Weltmeer"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Ozean",

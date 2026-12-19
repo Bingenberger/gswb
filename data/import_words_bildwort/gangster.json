@@ -31,7 +31,16 @@
       "translation": "رجل عصابات"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Verbrecher"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Räuber"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Gangster",

@@ -32,7 +32,16 @@
       "translation": "الساحل الشرقي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Nordküste"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Südküste"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Ostküste",

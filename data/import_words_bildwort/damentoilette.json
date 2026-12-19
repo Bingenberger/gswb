@@ -33,7 +33,12 @@
       "translation": "مرحاض النساء"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Mädchentoilette"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Damentoilette",

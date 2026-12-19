@@ -29,7 +29,12 @@
       "translation": "مهر صغير"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Pferdchen"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Pony",

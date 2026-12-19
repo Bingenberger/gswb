@@ -31,7 +31,16 @@
       "translation": "فئة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Sorte"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Art"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Kategorie",

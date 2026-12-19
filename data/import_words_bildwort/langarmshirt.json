@@ -33,7 +33,16 @@
       "translation": "قميص بأكمام طويلة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Pullover"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hemd"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Langarmshirt",

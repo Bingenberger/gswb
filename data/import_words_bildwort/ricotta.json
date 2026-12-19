@@ -31,7 +31,12 @@
       "translation": "ريكوتا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Mascarpone"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Ricotta",

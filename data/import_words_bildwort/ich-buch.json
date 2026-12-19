@@ -32,7 +32,12 @@
       "translation": "كتاب عني"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Freundebuch"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Ich-Buch",

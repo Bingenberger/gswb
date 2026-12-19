@@ -31,7 +31,12 @@
       "translation": "مهلة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Termin"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Frist",

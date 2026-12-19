@@ -31,7 +31,12 @@
       "translation": "تباين"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Unterschied"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Kontrast",

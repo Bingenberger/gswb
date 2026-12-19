@@ -31,7 +31,12 @@
       "translation": "منصة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Plattform"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Podest",

@@ -31,7 +31,16 @@
       "translation": "خردة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Gerümpel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kleinkram"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Krempel",

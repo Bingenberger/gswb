@@ -31,7 +31,12 @@
       "translation": "مقصورة تبديل الملابس"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Umkleide"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Kabine",

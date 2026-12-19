@@ -40,6 +40,18 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schüler"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gesamtschule"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Sekundarschule"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Realschule"
     }
   ],
   "grammatische_formen": {

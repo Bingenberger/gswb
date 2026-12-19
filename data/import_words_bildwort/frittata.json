@@ -31,7 +31,12 @@
       "translation": "فريتاتا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Eieromelett"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Frittata",

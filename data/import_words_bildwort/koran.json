@@ -31,7 +31,16 @@
       "translation": "القرآن"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bibel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Thora"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Koran",

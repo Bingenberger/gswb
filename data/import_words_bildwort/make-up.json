@@ -32,7 +32,12 @@
       "translation": "مكياج"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Schminke"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Make-up",

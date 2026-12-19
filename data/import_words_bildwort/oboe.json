@@ -31,7 +31,16 @@
       "translation": "أوبوا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Klarinette"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Flöte"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Oboe",

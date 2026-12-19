@@ -31,7 +31,12 @@
       "translation": "إنفلونزا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Erkältung"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Grippe",

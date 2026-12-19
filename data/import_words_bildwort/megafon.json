@@ -31,7 +31,12 @@
       "translation": "مكبر الصوت"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Lautsprecher"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Megafon",

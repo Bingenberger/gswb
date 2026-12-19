@@ -29,7 +29,12 @@
       "translation": "التوراة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Koran"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Thora",

@@ -31,7 +31,16 @@
       "translation": "ليجنز"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Strumpfhose"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Jeans"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Leggings",

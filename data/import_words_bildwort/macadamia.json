@@ -31,7 +31,16 @@
       "translation": "جوز المكاديميا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Paranuss"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Walnuss"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Macadamia",

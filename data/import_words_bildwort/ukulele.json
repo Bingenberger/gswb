@@ -31,7 +31,16 @@
       "translation": "يوكوليلي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gitarre"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Mandoline"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Ukulele",

@@ -33,7 +33,12 @@
       "translation": "إيصال"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Kassenzettel"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Quittung",

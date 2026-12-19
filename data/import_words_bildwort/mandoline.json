@@ -31,7 +31,16 @@
       "translation": "مندولين"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gitarre"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ukulele"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Mandoline",

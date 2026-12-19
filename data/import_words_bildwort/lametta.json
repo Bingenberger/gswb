@@ -31,7 +31,12 @@
       "translation": "زينة شجرة الميلاد اللامعة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Girlande"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Lametta",

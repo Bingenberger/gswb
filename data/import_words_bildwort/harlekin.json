@@ -50,7 +50,20 @@
       "translation": "أرلكان"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Clown"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Spaßmacher"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hofnarr"
+    }
+  ],
   "fehlschreibungen": [
     "Harlekien",
     "Arlekin",

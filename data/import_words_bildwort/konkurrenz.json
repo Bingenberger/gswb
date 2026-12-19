@@ -31,7 +31,12 @@
       "translation": "منافسة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Wettbewerb"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Konkurrenz",

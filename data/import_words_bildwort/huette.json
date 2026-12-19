@@ -31,7 +31,20 @@
       "translation": "كوخ"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gartenhaus"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gartenschuppen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Häuschen"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Hütte",

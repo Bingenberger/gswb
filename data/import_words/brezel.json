@@ -29,7 +29,12 @@
       "translation": "بريتزل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Laugenstange"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Brezel",

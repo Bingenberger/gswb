@@ -29,7 +29,12 @@
       "translation": "كرواسان"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kipferl"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Croissant",

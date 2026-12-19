@@ -31,7 +31,16 @@
       "translation": "التثبيت الكنسي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Firmung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kommunion"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Konfirmation",

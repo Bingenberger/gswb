@@ -31,7 +31,12 @@
       "translation": "حلبة السيرك"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Arena"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Manege",

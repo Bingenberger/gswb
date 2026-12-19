@@ -31,7 +31,12 @@
       "translation": "كانتون"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bundesland"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Kanton",

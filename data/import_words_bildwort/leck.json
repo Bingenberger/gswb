@@ -31,7 +31,12 @@
       "translation": "تسرب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Loch"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Leck",

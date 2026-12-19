@@ -31,7 +31,20 @@
       "translation": "إكسيليفون"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Glockenspiel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Klangstab"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Marimba"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Xylophon",

@@ -31,7 +31,12 @@
       "translation": "معجب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Follower"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Fan",

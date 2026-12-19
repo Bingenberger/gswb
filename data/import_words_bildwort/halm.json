@@ -28,7 +28,12 @@
       "translation": "ساق"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Stängel"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Halm",

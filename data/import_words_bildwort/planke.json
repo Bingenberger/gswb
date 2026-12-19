@@ -31,7 +31,12 @@
       "translation": "لوح خشبي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Brett"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Planke",

@@ -31,7 +31,20 @@
       "translation": "كلارينيت"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Oboe"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Flöte"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Saxophon"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Klarinette",

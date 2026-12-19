@@ -31,7 +31,12 @@
       "translation": "هوية"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Persönlichkeit"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Identität",

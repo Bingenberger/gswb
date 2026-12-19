@@ -31,7 +31,12 @@
       "translation": "شوكولاتة التغطية"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schokoladenglasur"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Kuvertüre",

@@ -32,7 +32,12 @@
       "translation": "هوت دوغ"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hamburger"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Hotdog",

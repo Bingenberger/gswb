@@ -31,7 +31,12 @@
       "translation": "فرعون"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "König"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Pharao",

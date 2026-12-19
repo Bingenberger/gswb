@@ -31,7 +31,24 @@
       "translation": "عفريت"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gnom"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Heinzelmännchen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Wichtel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Zwerg"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Kobold",

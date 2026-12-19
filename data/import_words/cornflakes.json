@@ -29,7 +29,12 @@
       "translation": "رقائق الذرة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Müsliflocken"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Cornflakes",

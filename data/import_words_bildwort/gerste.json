@@ -31,7 +31,20 @@
       "translation": "شعير"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Roggen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Weizen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hafer"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Gerste",

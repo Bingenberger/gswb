@@ -31,7 +31,16 @@
       "translation": "مكتبة الوسائط"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bibliothek"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bücherei"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Mediathek",

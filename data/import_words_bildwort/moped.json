@@ -31,7 +31,16 @@
       "translation": "دراجة نارية صغيرة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Mofa"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Motorroller"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Moped",

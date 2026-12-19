@@ -31,7 +31,16 @@
       "translation": "قطيع"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Rudel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schwarm"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Herde",

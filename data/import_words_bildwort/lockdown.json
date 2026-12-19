@@ -29,7 +29,12 @@
       "translation": "إغلاق عام"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Quarantäne"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Lockdown",

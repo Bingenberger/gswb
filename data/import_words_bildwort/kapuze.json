@@ -31,7 +31,16 @@
       "translation": "قلنسوة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kappe"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Mütze"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Kapuze",

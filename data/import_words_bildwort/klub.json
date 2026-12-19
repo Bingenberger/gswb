@@ -29,7 +29,12 @@
       "translation": "نَادٍ"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Verein"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Klub",

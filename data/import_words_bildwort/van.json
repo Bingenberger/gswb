@@ -31,7 +31,12 @@
       "translation": "سيارة فان"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kleinbus"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Van",

@@ -55,6 +55,26 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Schule"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gesamtschule"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gymnasium"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Realschule"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Sekundarschule"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Mittelschule"
     }
   ],
   "fehlschreibungen": [

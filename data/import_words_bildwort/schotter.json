@@ -31,7 +31,12 @@
       "translation": "حصى"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Geröll"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Schotter",

@@ -31,7 +31,16 @@
       "translation": "جركن"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Eimer"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Fass"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Kanister",

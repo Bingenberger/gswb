@@ -29,7 +29,16 @@
       "translation": "تلسكوب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Fernglas"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Fernrohr"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Teleskop",

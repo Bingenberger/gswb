@@ -31,7 +31,12 @@
       "translation": "بيكربونات الصوديوم"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Backpulver"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Natron",

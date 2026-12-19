@@ -31,7 +31,16 @@
       "translation": "كركي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Reiher"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Storch"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Kranich",

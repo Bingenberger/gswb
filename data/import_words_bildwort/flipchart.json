@@ -32,7 +32,16 @@
       "translation": "لوح ورقي قلّاب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Whiteboard"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Tafel"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Flipchart",

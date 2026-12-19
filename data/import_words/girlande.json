@@ -31,7 +31,12 @@
       "translation": "إكليل زهور"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Lametta"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Girlande",

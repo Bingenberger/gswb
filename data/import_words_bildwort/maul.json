@@ -31,7 +31,12 @@
       "translation": "فم الحيوان"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schnauze"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Maul",

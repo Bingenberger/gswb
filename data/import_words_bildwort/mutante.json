@@ -31,7 +31,12 @@
       "translation": "متحوّر"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Variante"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Mutante",

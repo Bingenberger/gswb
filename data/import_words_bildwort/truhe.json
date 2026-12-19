@@ -31,7 +31,12 @@
       "translation": "صندوق"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Holzkiste"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Truhe",

@@ -31,7 +31,16 @@
       "translation": "ضلع لحم"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schnitzel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Steak"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Kotelett",

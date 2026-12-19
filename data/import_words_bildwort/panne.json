@@ -31,7 +31,12 @@
       "translation": "عطل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Störung"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Panne",

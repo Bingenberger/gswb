@@ -31,7 +31,12 @@
       "translation": "مسرحية موسيقية"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Oper"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Musical",

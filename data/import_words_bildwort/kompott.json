@@ -31,7 +31,16 @@
       "translation": "كومبوت"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Apfelmus"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Obstmus"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Kompott",

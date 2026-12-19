@@ -31,7 +31,12 @@
       "translation": "بودينغ"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Götterspeise"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Pudding",

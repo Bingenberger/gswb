@@ -34,7 +34,12 @@
       "translation": "شاحن الحاسوب المحمول"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ladegerät"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Laptop-Netzteil",

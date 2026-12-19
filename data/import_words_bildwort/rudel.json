@@ -29,7 +29,12 @@
       "translation": "قطيع"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Herde"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Rudel",

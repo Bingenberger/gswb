@@ -56,6 +56,11 @@
       "translation": "صفارة إنذار"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Martinshorn"
+    }
+  ],
   "klassenstufe": "3/4"
 }

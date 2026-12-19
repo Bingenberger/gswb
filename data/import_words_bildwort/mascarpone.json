@@ -31,7 +31,12 @@
       "translation": "ماسكاربوني"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ricotta"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Mascarpone",

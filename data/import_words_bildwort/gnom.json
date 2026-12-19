@@ -31,7 +31,24 @@
       "translation": "قزم"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Zwerg"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kobold"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Wichtel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Heinzelmännchen"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Gnom",

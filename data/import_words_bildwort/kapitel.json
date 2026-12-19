@@ -31,7 +31,12 @@
       "translation": "فصل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Abschnitt"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Kapitel",

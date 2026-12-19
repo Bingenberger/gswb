@@ -31,7 +31,16 @@
       "translation": "المناولة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Firmung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Konfirmation"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Kommunion",

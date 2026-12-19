@@ -29,7 +29,16 @@
       "translation": "جيروس"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Döner"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kebab"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Gyros",
