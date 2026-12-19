@@ -204,8 +204,8 @@ def clear_tables(connection):
 def insert_word(connection, payload):
     normalized_lemma = SearchService.normalize(payload["lemma"])
     existing = connection.execute(
-        "SELECT id FROM words WHERE normalized_lemma = ?",
-        (normalized_lemma,),
+        "SELECT id FROM words WHERE lemma = ?",
+        (payload["lemma"],),
     ).fetchone()
 
     if existing:
@@ -526,13 +526,16 @@ def main():
             continue
 
         validation_errors.extend(validate_payload(payload, json_file.name))
+        # Gleiche Schreibung ist erlaubt, wenn sich Lemma (Gross-/Kleinschreibung) und Wortart unterscheiden
+        # (arm/Arm). Gleiches Lemma oder gleiche Schreibung mit gleicher Wortart bleibt ein Fehler.
         normalized = SearchService.normalize(payload.get("lemma", ""))
-        if normalized in seen_lemmas:
-            validation_errors.append(
-                f"{json_file.name}: Lemma '{payload.get('lemma')}' gibt es schon in {seen_lemmas[normalized]} "
-                "(gleich nach Gross-/Kleinschreibung und Umlaut-Umschrift)."
-            )
-        seen_lemmas[normalized] = json_file.name
+        for other_lemma, other_pos, other_file in seen_lemmas.get(normalized, []):
+            if other_lemma == payload.get("lemma") or other_pos == payload.get("wortart"):
+                validation_errors.append(
+                    f"{json_file.name}: Lemma '{payload.get('lemma')}' gibt es schon in {other_file} "
+                    "(gleich nach Gross-/Kleinschreibung und Umlaut-Umschrift; erlaubt nur bei anderer Wortart)."
+                )
+        seen_lemmas.setdefault(normalized, []).append((payload.get("lemma"), payload.get("wortart"), json_file.name))
         payloads[payload.get("lemma", json_file.stem)] = payload
 
     # Technische Bereinigung (Fehlschreibungen, Selbstbeziehungen ...) auch beim Import,

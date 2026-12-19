@@ -86,5 +86,61 @@ class HomographDatabaseTest(unittest.TestCase):
         connection.close()
 
 
+REPO = Path(__file__).resolve().parent.parent
+
+
+def run_import(import_dir, database):
+    import subprocess
+    import sys
+    base = Path(database).parent
+    return subprocess.run(
+        [sys.executable, str(REPO / "scripts" / "import_words.py"), "--rebuild",
+         "--database", str(database), "--import-dir", str(import_dir),
+         "--missing-relations-file", str(base / "m.txt"),
+         "--missing-relations-report", str(base / "m.json"),
+         "--missing-relations-next-file", str(base / "n.txt")],
+        capture_output=True, text=True, cwd=REPO,
+    )
+
+
+def word_json(lemma, wortart):
+    import json
+    source = {"Nomen": "arm.json", "Adjektiv": "lang.json"}[wortart]
+    payload = json.loads((REPO / "data" / "import_words" / source).read_text(encoding="utf-8"))
+    payload["lemma"] = lemma
+    payload["beziehungen"] = []
+    return json.dumps(payload, ensure_ascii=False)
+
+
+class HomographImportTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.base = Path(self.tmp.name)
+        self.words = self.base / "words"
+        self.words.mkdir()
+        self.db = self.base / "test.sqlite3"
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_import_accepts_homographs_with_other_pos(self):
+        (self.words / "arm.json").write_text(word_json("Arm", "Nomen"), encoding="utf-8")
+        (self.words / "arm-adjektiv.json").write_text(word_json("arm", "Adjektiv"), encoding="utf-8")
+        result = run_import(self.words, self.db)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        connection = sqlite3.connect(self.db)
+        rows = connection.execute("SELECT lemma, part_of_speech FROM words ORDER BY part_of_speech").fetchall()
+        connection.close()
+        self.assertEqual(rows, [("arm", "Adjektiv"), ("Arm", "Nomen")])
+
+    def test_import_rejects_same_pos_homograph(self):
+        (self.words / "bank.json").write_text(word_json("Bank", "Nomen"), encoding="utf-8")
+        (self.words / "bank-nomen.json").write_text(word_json("bank", "Nomen"), encoding="utf-8")
+        result = run_import(self.words, self.db)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("bank.json", result.stderr)
+        self.assertIn("bank-nomen.json", result.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()
