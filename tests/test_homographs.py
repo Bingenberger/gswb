@@ -1,4 +1,5 @@
 """Gleiche Schreibung, verschiedene Wörter (arm/Arm). Run: python -m unittest discover -s tests"""
+import json
 import sqlite3
 import tempfile
 import unittest
@@ -241,6 +242,36 @@ class HomographRouteTest(unittest.TestCase):
         payload = self.client.get("/api/word/arm").get_json()
         self.assertEqual(payload["homographs"], [{"lemma": "Arm", "part_of_speech": "Nomen"}])
         self.assertEqual(self.client.get("/api/word/Hand").get_json()["homographs"], [])
+
+
+    def _app(self):
+        return self.client.application
+
+    def test_word_list_keeps_homographs_by_exact_lemma(self):
+        from grundschul_woerterbuch.routes import _resolve_words
+        with self._app().test_request_context():
+            self.assertEqual(_resolve_words("arm\nArm\nHand"), (["arm", "Arm", "Hand"], []))
+
+    def test_handwriting_links_exact_homograph(self):
+        from grundschul_woerterbuch.services.handwriting_service import enrich_handwriting_analysis
+        ext = self._app().extensions
+        result = enrich_handwriting_analysis({"errors": [{"correct_word": "Arm"}]}, ext["word_repository"], ext["search_service"])
+        self.assertEqual(result["errors"][0]["word_lemma"], "Arm")
+
+    def test_fuzzy_suggestions_keep_both_homographs(self):
+        lemmas = [item["lemma"] for item in self._app().extensions["search_service"].autocomplete("armm")]
+        self.assertIn("arm", lemmas)
+        self.assertIn("Arm", lemmas)
+
+
+
+class HomographDataTest(unittest.TestCase):
+    def test_arm_and_Arm_do_not_share_a_family_base(self):
+        root = Path(__file__).resolve().parent.parent / "data"
+        def bases(name):
+            return set(json.loads((root / name).read_text(encoding="utf-8")).get("wortfamilie_basen") or [])
+        self.assertFalse(bases("import_words/arm.json") & bases("import_words_bildwort/arm-adjektiv.json"))
+        self.assertNotIn("arm", bases("import_words_bildwort/salzarm.json"))
 
 
 if __name__ == "__main__":

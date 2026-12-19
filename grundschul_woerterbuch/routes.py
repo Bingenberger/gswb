@@ -93,7 +93,7 @@ def _resolve_words(raw_text):
     search_service = current_app.extensions["search_service"]
     lemmas, unknown, seen = [], [], set()
     for entry in split_word_input(raw_text):
-        match = search_service.resolve_query(entry)["match"]
+        match = search_service.resolve_exact(entry)
         if not match:
             unknown.append(entry)
             continue

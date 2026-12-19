@@ -18,6 +18,11 @@ function suggestionLabel(matchType) {
     return labels[matchType] || "";
 }
 
+function sameSpellingCount(suggestions, lemma) {
+    const key = (lemma || "").toLowerCase();
+    return suggestions.filter((other) => (other.lemma || "").toLowerCase() === key).length;
+}
+
 function renderSuggestions(container, suggestions) {
     container.innerHTML = "";
     suggestions.forEach((item) => {
@@ -32,6 +37,13 @@ function renderSuggestions(container, suggestions) {
         meta.textContent = suggestionLabel(item.match_type);
 
         li.appendChild(link);
+        // Gleiche Schreibung (arm/Arm): die Wortart hilft beim Unterscheiden.
+        if (item.part_of_speech && sameSpellingCount(suggestions, item.lemma) > 1) {
+            const pos = document.createElement("span");
+            pos.className = "suggestion-pos";
+            pos.textContent = item.part_of_speech;
+            li.appendChild(pos);
+        }
         li.appendChild(meta);
         container.appendChild(li);
     });

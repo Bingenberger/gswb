@@ -1789,3 +1789,8 @@ tr:last-child td {
     color: var(--ink-soft);
     font-size: 0.9rem;
 }
+.suggestion-pos {
+    color: var(--ink-soft);
+    font-size: 0.85rem;
+    margin-left: 0.4rem;
+}

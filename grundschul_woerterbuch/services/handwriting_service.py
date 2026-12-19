@@ -222,8 +222,10 @@ def enrich_handwriting_analysis(raw_analysis, repository, search_service):
         lemma_candidate = item.get("lemma") or item.get("correct_word")
         match = None
         if lemma_candidate:
-            resolved = search_service.resolve_query(lemma_candidate)
-            match = resolved.get("match")
+            match = search_service.resolve_exact(lemma_candidate)
+            if not match:
+                # Gleiche Schreibung ohne passende Gross-/Kleinschreibung: erster Eintrag statt keiner
+                match = next(iter(search_service.resolve_query(lemma_candidate).get("choices") or []), None)
 
         word = repository.get_word_details(match["lemma"]) if match and match.get("lemma") else None
         spelling_categories = word.get("spelling_categories", []) if word else []

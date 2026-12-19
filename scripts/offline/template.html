@@ -195,8 +195,11 @@ function search(query, limit = 8) {
   return results;
 }
 function suggestionItems(results, activeIndex) {
+  // Bei gleicher Schreibung (arm/Arm) hilft die Wortart beim Unterscheiden.
+  const twice = key => results.filter(r => norm(r.word.l) === key).length > 1;
   return results.map((r, i) => el("li", { class: "suggestion-item suggestion-" + r.type + (i === activeIndex ? " is-active" : "") },
     el("a", { href: wordLink(r.word.l) }, r.word.l),
+    twice(norm(r.word.l)) ? posPill(r.word, true) : null,
     el("span", { class: "suggestion-badge suggestion-badge-" + r.type }, BADGES[r.type] || "")));
 }
 function attachAutocomplete(form, input, list) {
@@ -439,11 +442,20 @@ function abcPage(letter) {
     el("nav", { class: "letter-nav" }, "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").map(l =>
       el("a", { class: "level-pill level-pill-small" + (l === letter ? " is-active" : ""), href: "#/abc/" + l }, l))), words);
 }
+function exactChoices(query) { return SPELLING.get(norm(query)) || []; }
+function homographChoicePage(query) {
+  const article = word => (word.f && word.f.artikel ? word.f.artikel + " " : "");
+  return [el("div", { class: "search-feedback" },
+      el("p", {}, `„${query}“ gibt es zweimal, einmal klein und einmal groß geschrieben. Welches Wort meinst du?`)),
+    el("ul", { class: "fallback-suggestions" }, exactChoices(query).map(word => el("li", { class: "suggestion-item" },
+      el("a", { href: wordLink(word.l) }, article(word) + word.l), posPill(word, true),
+      el("span", { class: "homograph-definition" }, (word.e || "").slice(0, 80)))))];
+}
 function searchPage(query) {
   const results = search(query, 30);
   return el("section", { class: "search-hero" }, el("div", { class: "search-panel" },
     el("h1", {}, "Suche: " + query),
-    results.length ? [el("div", { class: "search-feedback" }, el("p", {}, "Vielleicht meinst du eines dieser Wörter:")),
+    exactChoices(query).length > 1 ? homographChoicePage(query) : results.length ? [el("div", { class: "search-feedback" }, el("p", {}, "Vielleicht meinst du eines dieser Wörter:")),
       el("ul", { class: "fallback-suggestions" }, suggestionItems(results, -1))]
       : el("div", { class: "search-feedback" }, el("p", {}, "Zu diesem Wort haben wir leider keinen Treffer gefunden."))));
 }

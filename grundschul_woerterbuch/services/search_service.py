@@ -70,6 +70,15 @@ class SearchService:
         normalized = re.sub(r"[^a-z0-9]+", "", normalized)
         return normalized
 
+    def resolve_exact(self, query):
+        """Wie resolve_query()["match"], loest aber gleiche Schreibung ueber die exakte Schreibweise auf
+        (Arm -> Nomen, arm -> Adjektiv). Ohne passende Schreibweise: None."""
+        resolved = self.resolve_query(query)
+        if resolved.get("match"):
+            return resolved["match"]
+        query = (query or "").strip()
+        return next((choice for choice in resolved.get("choices") or [] if choice["lemma"] == query), None)
+
     def resolve_query(self, query):
         normalized = self.normalize(query)
         if not normalized:
@@ -158,16 +167,17 @@ class SearchService:
         search_terms = self._get_search_terms()
         choices = {}
 
+        # Je Normalform eine Liste, damit gleich geschriebene Woerter (arm/Arm) beide bleiben.
         for word in search_terms["words"]:
-            choices[word["normalized_lemma"]] = {
+            choices.setdefault(word["normalized_lemma"], []).append({
                 "lemma": word["lemma"],
                 "part_of_speech": word["part_of_speech"],
-            }
+            })
 
         for variant in search_terms["misspellings"]:
             choices.setdefault(
                 variant["variant"],
-                {"lemma": variant["lemma"], "part_of_speech": variant["part_of_speech"]},
+                [{"lemma": variant["lemma"], "part_of_speech": variant["part_of_speech"]}],
             )
 
         if process and fuzz:
@@ -189,15 +199,15 @@ class SearchService:
         fuzzy_results = []
         added = set()
         for key, score, _ in matches:
-            item = choices[key]
-            if item["lemma"] in added:
-                continue
-            fuzzy_results.append(
-                {
-                    "lemma": item["lemma"],
-                    "part_of_speech": item["part_of_speech"],
-                    "score": score,
-                }
-            )
-            added.add(item["lemma"])
+            for item in choices[key]:
+                if item["lemma"] in added:
+                    continue
+                fuzzy_results.append(
+                    {
+                        "lemma": item["lemma"],
+                        "part_of_speech": item["part_of_speech"],
+                        "score": score,
+                    }
+                )
+                added.add(item["lemma"])
         return fuzzy_results
