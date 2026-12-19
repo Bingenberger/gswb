@@ -58,6 +58,11 @@ class WordCleaningTest(unittest.TestCase):
         cleaned, _ = clean_payload(payload)
         self.assertEqual(cleaned["beziehungen"], [{"relation_type": "word_field", "target_lemma": "Katze"}])
 
+    def test_relation_to_homograph_is_kept(self):
+        payload = base_payload(beziehungen=[{"relation_type": "word_family", "target_lemma": "hund"}])
+        cleaned, _ = clean_payload(payload, known_exact_lemmas={"Hund", "hund"})
+        self.assertEqual(cleaned["beziehungen"], [{"relation_type": "word_family", "target_lemma": "hund"}])
+
     def test_family_targets_are_not_repeated_in_word_field_and_bases_are_lowercase(self):
         payload = base_payload(beziehungen=[
             {"relation_type": "word_family", "target_lemma": "Hündin"},

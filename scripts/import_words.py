@@ -543,7 +543,7 @@ def main():
     known_lemmas = {normalize_for_compare(lemma) for lemma in payloads}
     cleaned_count = 0
     for lemma, payload in list(payloads.items()):
-        cleaned, changes = clean_payload(payload, known_lemmas=known_lemmas)
+        cleaned, changes = clean_payload(payload, known_lemmas=known_lemmas, known_exact_lemmas=set(payloads))
         if changes:
             cleaned_count += 1
         payloads[lemma] = cleaned

@@ -29,10 +29,19 @@ def main():
     paths = sorted(Path(args.import_dir).glob("*.json"))
     payloads = {path: json.loads(path.read_text(encoding="utf-8")) for path in paths}
     known = {normalize_for_compare(p.get("lemma", "")) for p in payloads.values()}
+    # Exakte Lemmata aus allen Wortordnern, damit Verweise auf gleich geschriebene Woerter
+    # (Deutsch -> deutsch) nicht als Selbstbezug geloescht werden.
+    exact = {p.get("lemma") for p in payloads.values()}
+    for folder in (ROOT_DIR / "data" / "import_words", ROOT_DIR / "data" / "import_words_bildwort"):
+        for other in folder.glob("*.json"):
+            try:
+                exact.add(json.loads(other.read_text(encoding="utf-8")).get("lemma"))
+            except json.JSONDecodeError:
+                pass
 
     summary, changed_files = Counter(), 0
     for path, payload in payloads.items():
-        cleaned, changes = clean_payload(payload, known_lemmas=known)
+        cleaned, changes = clean_payload(payload, known_lemmas=known, known_exact_lemmas=exact)
         if not changes:
             continue
         changed_files += 1

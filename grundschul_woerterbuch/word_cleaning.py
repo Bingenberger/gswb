@@ -64,7 +64,7 @@ def _clean_nested(value):
     return value
 
 
-def clean_payload(payload, known_lemmas=None):
+def clean_payload(payload, known_lemmas=None, known_exact_lemmas=None):
     """Bereinigt einen Payload und gibt (payload, aenderungen) zurueck.
 
     known_lemmas: optional eine Menge normalisierter Lemmata des ganzen
@@ -109,7 +109,10 @@ def clean_payload(payload, known_lemmas=None):
     for relation in payload.get("beziehungen") or []:
         target = str(relation.get("target_lemma", "")).strip()
         key = (relation.get("relation_type"), target.casefold())
-        if not target or target.casefold() == lemma.casefold():
+        # Ein Ziel, das sich nur in Gross-/Kleinschreibung unterscheidet, ist ein eigenes Wort,
+        # wenn es als Lemma existiert (gleiche Schreibung, verschiedene Woerter: Deutsch/deutsch).
+        homograph = known_exact_lemmas is not None and target != lemma and target in known_exact_lemmas
+        if not target or (target.casefold() == lemma.casefold() and not homograph):
             changes.append(f"Beziehung auf sich selbst entfernt ({relation.get('relation_type')}: {target})")
             continue
         if key in seen_rel:
