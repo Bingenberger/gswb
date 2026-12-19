@@ -73,26 +73,29 @@ class SearchService:
     def resolve_query(self, query):
         normalized = self.normalize(query)
         if not normalized:
-            return {"match": None, "suggestions": []}
+            return {"match": None, "suggestions": [], "choices": []}
 
-        direct_match = self.repository.get_word_by_normalized_lemma(normalized)
-        if direct_match:
-            return {"match": direct_match, "suggestions": []}
+        direct_matches = self.repository.get_words_by_normalized_lemma(normalized)
+        if len(direct_matches) > 1:
+            # Gleiche Schreibung, verschiedene Woerter (arm/Arm): das Kind waehlt selbst.
+            return {"match": None, "suggestions": [], "choices": direct_matches}
+        if direct_matches:
+            return {"match": direct_matches[0], "suggestions": [], "choices": []}
 
         misspelling_match = self.repository.get_word_by_misspelling(normalized)
         if misspelling_match:
-            return {"match": misspelling_match, "suggestions": []}
+            return {"match": misspelling_match, "suggestions": [], "choices": []}
 
         form_match = self.get_word_by_form(query)
         if form_match:
-            return {"match": {"lemma": form_match["lemma"]}, "suggestions": []}
+            return {"match": {"lemma": form_match["lemma"]}, "suggestions": [], "choices": []}
 
         suggestions = self.autocomplete(query)
         exact_suggestion = next((item for item in suggestions if item["lemma_normalized"] == normalized), None)
         if exact_suggestion:
-            return {"match": {"lemma": exact_suggestion["lemma"]}, "suggestions": suggestions}
+            return {"match": {"lemma": exact_suggestion["lemma"]}, "suggestions": suggestions, "choices": []}
 
-        return {"match": None, "suggestions": suggestions}
+        return {"match": None, "suggestions": suggestions, "choices": []}
 
     def autocomplete(self, query, limit=8):
         normalized = self.normalize(query)
@@ -102,8 +105,7 @@ class SearchService:
         suggestions = []
         seen = set()
 
-        direct_match = self.repository.get_word_by_normalized_lemma(normalized)
-        if direct_match:
+        for direct_match in self.repository.get_words_by_normalized_lemma(normalized):
             self._add_suggestion(
                 suggestions,
                 seen,

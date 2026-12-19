@@ -142,5 +142,97 @@ class HomographImportTest(unittest.TestCase):
         self.assertIn("bank-nomen.json", result.stderr)
 
 
+class HomographFakeRepository:
+    WORDS = [
+        {"lemma": "arm", "normalized_lemma": "arm", "part_of_speech": "Adjektiv", "definition": "wenig Geld"},
+        {"lemma": "Arm", "normalized_lemma": "arm", "part_of_speech": "Nomen", "definition": "Körperteil"},
+    ]
+
+    def get_search_terms(self):
+        return {"words": self.WORDS, "misspellings": [], "forms": []}
+
+    def get_words_by_normalized_lemma(self, normalized):
+        return [w for w in self.WORDS if w["normalized_lemma"] == normalized]
+
+    def get_word_by_normalized_lemma(self, normalized):
+        words = self.get_words_by_normalized_lemma(normalized)
+        return words[0] if words else None
+
+    def get_word_by_misspelling(self, normalized):
+        return None
+
+    def get_prefix_matches(self, normalized, limit=8):
+        return [w for w in self.WORDS if w["normalized_lemma"].startswith(normalized)][:limit]
+
+    def get_misspelling_prefix_matches(self, normalized, limit=8):
+        return []
+
+
+class HomographSearchServiceTest(unittest.TestCase):
+    def test_resolve_query_returns_choices_for_homographs(self):
+        from grundschul_woerterbuch.services.search_service import SearchService
+        service = SearchService(HomographFakeRepository())
+        for query in ("arm", "Arm"):
+            result = service.resolve_query(query)
+            self.assertIsNone(result["match"], query)
+            self.assertEqual([c["lemma"] for c in result["choices"]], ["arm", "Arm"], query)
+
+
+def make_app(base, words):
+    from grundschul_woerterbuch import create_app
+    db = base / "app.sqlite3"
+    init_db(str(db))
+    connection = sqlite3.connect(db)
+    for lemma, pos, definition in words:
+        connection.execute(
+            "INSERT INTO words (lemma, normalized_lemma, part_of_speech, definition) VALUES (?, ?, ?, ?)",
+            (lemma, lemma.lower(), pos, definition),
+        )
+    connection.commit()
+    connection.close()
+    for name in ("images", "audio", "import", "uploads"):
+        (base / name).mkdir(exist_ok=True)
+    app = create_app({
+        "TESTING": True, "SECRET_KEY": "x" * 40, "DATABASE": str(db), "IMPORT_DIR": str(base / "import"),
+        "MEDIA_IMAGE_DIR": str(base / "images"), "MEDIA_AUDIO_DIR": str(base / "audio"),
+        "HANDWRITING_UPLOAD_DIR": str(base / "uploads"), "HANDWRITING_MODE": "mock",
+    })
+    return app.test_client()
+
+
+HOMOGRAPH_WORDS = [
+    ("arm", "Adjektiv", "Wer arm ist, hat wenig Geld."),
+    ("Arm", "Nomen", "Der Arm ist ein Körperteil."),
+    ("Hand", "Nomen", "Mit der Hand kann man greifen."),
+]
+
+
+class HomographRouteTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.client = make_app(Path(self.tmp.name), HOMOGRAPH_WORDS)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_search_route_shows_choice_page(self):
+        response = self.client.get("/search?q=arm")
+        self.assertEqual(response.status_code, 200)
+        html = response.get_data(as_text=True)
+        self.assertIn('href="/word/arm"', html)
+        self.assertIn('href="/word/Arm"', html)
+
+    def test_search_single_match_still_redirects(self):
+        response = self.client.get("/search?q=hand")
+        self.assertEqual(response.status_code, 302)
+        self.assertTrue(response.headers["Location"].endswith("/word/Hand"))
+
+    def test_autocomplete_lists_both(self):
+        suggestions = self.client.get("/api/autocomplete?q=arm").get_json()["suggestions"]
+        lemmas = [s["lemma"] for s in suggestions]
+        self.assertIn("arm", lemmas)
+        self.assertIn("Arm", lemmas)
+
+
 if __name__ == "__main__":
     unittest.main()

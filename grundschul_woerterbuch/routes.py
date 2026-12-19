@@ -452,6 +452,8 @@ def search():
     result = search_service.resolve_query(query)
     if result["match"]:
         return redirect(url_for("main.word_page", lemma=result["match"]["lemma"]))
+    if result.get("choices"):
+        return render_template("home.html", search_query=query, homograph_choices=result["choices"])
 
     suggestions = search_service.autocomplete(query)
     return render_template("home.html", search_query=query, suggestions=suggestions, search_error=True)

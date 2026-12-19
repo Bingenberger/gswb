@@ -29,6 +29,21 @@
 
         <ul class="suggestions" data-autocomplete-results aria-live="polite"></ul>
 
+        {% if homograph_choices %}
+        <div class="search-feedback homograph-choices">
+            <p>„{{ search_query }}“ gibt es zweimal, einmal klein und einmal groß geschrieben. Welches Wort meinst du?</p>
+            <ul class="fallback-suggestions">
+                {% for choice in homograph_choices %}
+                <li class="suggestion-item suggestion-exact">
+                    <a href="{{ url_for('main.word_page', lemma=choice.lemma) }}">{{ choice.lemma }}</a>
+                    <span class="suggestion-badge">{{ choice.part_of_speech }}</span>
+                    {% if choice.definition %}<span class="homograph-definition">{{ choice.definition | truncate(80) }}</span>{% endif %}
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+
         {% if search_error %}
         <div class="search-feedback">
             <p>Zu diesem Wort haben wir noch keinen direkten Treffer gefunden.</p>

@@ -25,6 +25,10 @@ class FakeRepository:
     def get_word_by_normalized_lemma(self, normalized):
         return self.WORDS.get(normalized)
 
+    def get_words_by_normalized_lemma(self, normalized):
+        word = self.WORDS.get(normalized)
+        return [word] if word else []
+
     def get_word_by_misspelling(self, normalized):
         return None
 

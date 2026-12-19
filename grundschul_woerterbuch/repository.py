@@ -12,14 +12,20 @@ class WordRepository:
     def _connect(self):
         return get_connection(self.database_path)
 
-    def get_word_by_normalized_lemma(self, normalized_lemma):
+    def get_words_by_normalized_lemma(self, normalized_lemma):
+        """Alle Eintraege mit dieser Schreibung (arm/Arm); Nomen zuletzt, dann nach Lemma."""
         query = """
             SELECT * FROM words
             WHERE normalized_lemma = ?
+            ORDER BY part_of_speech = 'Nomen', lemma
         """
         with self._connect() as connection:
-            row = connection.execute(query, (normalized_lemma,)).fetchone()
-        return dict(row) if row else None
+            rows = connection.execute(query, (normalized_lemma,)).fetchall()
+        return [dict(row) for row in rows]
+
+    def get_word_by_normalized_lemma(self, normalized_lemma):
+        words = self.get_words_by_normalized_lemma(normalized_lemma)
+        return words[0] if words else None
 
     def get_word_by_lemma(self, lemma):
         query = """
