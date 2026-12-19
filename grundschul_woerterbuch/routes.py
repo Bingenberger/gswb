@@ -468,7 +468,21 @@ def word_page(lemma):
 
     word["syllable_parts"] = split_syllables(word.get("syllables"))
     word["relations_grouped"] = group_relations(word["relations"])
-    return render_template("word.html", word=word)
+    has_essay_field = current_app.extensions["essay_fields"].has(word["lemma"])
+    return render_template("word.html", word=word, has_essay_field=has_essay_field)
+
+
+@bp.route("/wortfelder")
+def essay_fields():
+    return render_template("essay_fields.html", fields=current_app.extensions["essay_fields"].all())
+
+
+@bp.route("/wortfeld/<lemma>")
+def essay_field(lemma):
+    field = current_app.extensions["essay_fields"].get(lemma)
+    if not field:
+        return render_template("404.html", lemma=lemma), 404
+    return render_template("essay_field.html", field=field)
 
 
 @bp.route("/api/autocomplete")

@@ -203,6 +203,11 @@
             <img class="section-icon" src="{{ url_for('static', filename='vendor/phosphor/shapes.svg') }}" alt="">
             <h2>Wortfelder</h2>
         </div>
+        {% if has_essay_field %}
+        <p class="essay-field-hint">
+            <a class="primary-button link-button" href="{{ url_for('main.essay_field', lemma=word.lemma) }}">Statt „{{ word.lemma }}“: Wörter für den Aufsatz</a>
+        </p>
+        {% endif %}
         {% if word.word_field_boxes %}
         <div class="word-field-grid">
             {% for box in word.word_field_boxes %}

@@ -1,0 +1,573 @@
+[
+ {
+  "lemma": "sagen",
+  "einleitung": "In einer Geschichte klingt es lebendiger, wenn die Figuren nicht immer nur „sagen“. Wie spricht die Person?",
+  "gruppen": [
+   {
+    "name": "leise",
+    "woerter": [
+     "flüstern",
+     "murmeln",
+     "wispern",
+     "nuscheln",
+     "brummen",
+     "hauchen"
+    ]
+   },
+   {
+    "name": "laut",
+    "woerter": [
+     "rufen",
+     "schreien",
+     "brüllen",
+     "kreischen",
+     "jubeln",
+     "johlen"
+    ]
+   },
+   {
+    "name": "fragen und antworten",
+    "woerter": [
+     "fragen",
+     "antworten",
+     "erwidern",
+     "entgegnen",
+     "nachfragen"
+    ]
+   },
+   {
+    "name": "etwas erzählen",
+    "woerter": [
+     "erzählen",
+     "berichten",
+     "beschreiben",
+     "erklären",
+     "mitteilen",
+     "verraten",
+     "melden"
+    ]
+   },
+   {
+    "name": "mit Gefühl",
+    "woerter": [
+     "schimpfen",
+     "jammern",
+     "stöhnen",
+     "seufzen",
+     "schluchzen",
+     "lachen",
+     "kichern",
+     "stottern",
+     "meckern",
+     "motzen",
+     "zischen",
+     "fauchen"
+    ]
+   },
+   {
+    "name": "etwas wollen",
+    "woerter": [
+     "bitten",
+     "betteln",
+     "befehlen",
+     "fordern",
+     "vorschlagen",
+     "drängeln",
+     "warnen"
+    ]
+   },
+   {
+    "name": "etwas meinen",
+    "woerter": [
+     "behaupten",
+     "meinen",
+     "finden",
+     "zugeben",
+     "versprechen",
+     "schwören",
+     "widersprechen"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "gehen",
+  "einleitung": "Wie bewegt sich die Figur? Ein genaues Wort zeigt, ob sie es eilig hat, müde ist oder sich anschleicht.",
+  "gruppen": [
+   {
+    "name": "schnell",
+    "woerter": [
+     "laufen",
+     "rennen",
+     "eilen",
+     "flitzen",
+     "hetzen",
+     "sprinten",
+     "rasen",
+     "sausen",
+     "joggen",
+     "huschen"
+    ]
+   },
+   {
+    "name": "langsam",
+    "woerter": [
+     "schlendern",
+     "bummeln",
+     "trödeln",
+     "trotten",
+     "spazieren",
+     "schleppen"
+    ]
+   },
+   {
+    "name": "leise",
+    "woerter": [
+     "schleichen",
+     "tappen",
+     "tapsen",
+     "trippeln",
+     "pirschen"
+    ]
+   },
+   {
+    "name": "mühsam",
+    "woerter": [
+     "humpeln",
+     "hinken",
+     "stolpern",
+     "kriechen",
+     "waten",
+     "stapfen",
+     "taumeln"
+    ]
+   },
+   {
+    "name": "mit Schwung",
+    "woerter": [
+     "marschieren",
+     "stampfen",
+     "stolzieren",
+     "schreiten",
+     "hüpfen",
+     "springen",
+     "wandern"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "sehen",
+  "einleitung": "Schaut die Figur nur kurz hin, genau hin oder heimlich?",
+  "gruppen": [
+   {
+    "name": "kurz",
+    "woerter": [
+     "blicken",
+     "gucken",
+     "schauen",
+     "erblicken",
+     "bemerken",
+     "entdecken"
+    ]
+   },
+   {
+    "name": "genau",
+    "woerter": [
+     "betrachten",
+     "beobachten",
+     "mustern",
+     "untersuchen",
+     "starren",
+     "glotzen",
+     "zuschauen"
+    ]
+   },
+   {
+    "name": "heimlich",
+    "woerter": [
+     "spähen",
+     "lugen",
+     "spionieren",
+     "blinzeln"
+    ]
+   },
+   {
+    "name": "erkennen",
+    "woerter": [
+     "erkennen",
+     "wahrnehmen",
+     "finden"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "machen",
+  "einleitung": "„Machen“ passt fast immer, sagt aber wenig. Was genau tut die Person?",
+  "gruppen": [
+   {
+    "name": "etwas herstellen",
+    "woerter": [
+     "bauen",
+     "basteln",
+     "bilden",
+     "herstellen",
+     "anfertigen",
+     "zeichnen",
+     "malen",
+     "kochen",
+     "backen",
+     "nähen"
+    ]
+   },
+   {
+    "name": "eine Aufgabe",
+    "woerter": [
+     "erledigen",
+     "arbeiten",
+     "tun",
+     "schaffen",
+     "ausführen",
+     "lösen",
+     "üben"
+    ]
+   },
+   {
+    "name": "verändern",
+    "woerter": [
+     "reparieren",
+     "aufräumen",
+     "putzen",
+     "öffnen",
+     "schließen",
+     "einschalten",
+     "ausschalten"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "schön",
+  "einleitung": "Was genau ist schön daran? Ein genaues Wort macht das Bild im Kopf deutlicher.",
+  "gruppen": [
+   {
+    "name": "sehr schön",
+    "woerter": [
+     "wunderschön",
+     "herrlich",
+     "prächtig",
+     "traumhaft",
+     "zauberhaft",
+     "wunderbar",
+     "großartig"
+    ]
+   },
+   {
+    "name": "hübsch anzusehen",
+    "woerter": [
+     "hübsch",
+     "niedlich",
+     "süß",
+     "bunt",
+     "farbenfroh",
+     "glänzend",
+     "elegant"
+    ]
+   },
+   {
+    "name": "angenehm",
+    "woerter": [
+     "angenehm",
+     "gemütlich",
+     "friedlich",
+     "sonnig",
+     "warm",
+     "lecker"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "gut",
+  "einleitung": "Gut, aber wie gut? Und gut auf welche Art?",
+  "gruppen": [
+   {
+    "name": "sehr gut",
+    "woerter": [
+     "super",
+     "toll",
+     "prima",
+     "klasse",
+     "spitze",
+     "großartig",
+     "fantastisch",
+     "perfekt",
+     "ausgezeichnet",
+     "genial"
+    ]
+   },
+   {
+    "name": "freundlich",
+    "woerter": [
+     "lieb",
+     "nett",
+     "freundlich",
+     "hilfsbereit",
+     "fair",
+     "ehrlich"
+    ]
+   },
+   {
+    "name": "geschickt",
+    "woerter": [
+     "geschickt",
+     "schlau",
+     "klug",
+     "fleißig",
+     "mutig",
+     "stark"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "schlecht",
+  "einleitung": "Was ist daran schlecht? Ein genaues Wort sagt es dem Leser.",
+  "gruppen": [
+   {
+    "name": "sehr schlecht",
+    "woerter": [
+     "schlimm",
+     "furchtbar",
+     "schrecklich",
+     "fürchterlich",
+     "mies",
+     "grässlich"
+    ]
+   },
+   {
+    "name": "gemein",
+    "woerter": [
+     "böse",
+     "gemein",
+     "fies",
+     "unfair",
+     "frech"
+    ]
+   },
+   {
+    "name": "kaputt oder eklig",
+    "woerter": [
+     "kaputt",
+     "faul",
+     "verdorben",
+     "eklig",
+     "schmutzig"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "groß",
+  "einleitung": "Wie groß? Und groß in welche Richtung?",
+  "gruppen": [
+   {
+    "name": "sehr groß",
+    "woerter": [
+     "riesig",
+     "gewaltig",
+     "riesengroß",
+     "mächtig",
+     "enorm",
+     "gigantisch"
+    ]
+   },
+   {
+    "name": "in eine Richtung",
+    "woerter": [
+     "hoch",
+     "lang",
+     "breit",
+     "weit",
+     "tief",
+     "dick"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "klein",
+  "einleitung": "Wie klein? Ein genaues Wort hilft beim Vorstellen.",
+  "gruppen": [
+   {
+    "name": "sehr klein",
+    "woerter": [
+     "winzig",
+     "zierlich",
+     "gering"
+    ]
+   },
+   {
+    "name": "in eine Richtung",
+    "woerter": [
+     "niedrig",
+     "kurz",
+     "schmal",
+     "eng",
+     "dünn",
+     "flach"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "schnell",
+  "einleitung": "Wie schnell geht es? Manche Wörter zeigen auch, dass es überraschend war.",
+  "gruppen": [
+   {
+    "name": "sehr schnell",
+    "woerter": [
+     "rasch",
+     "flink",
+     "eilig",
+     "geschwind",
+     "blitzschnell",
+     "hastig"
+    ]
+   },
+   {
+    "name": "plötzlich",
+    "woerter": [
+     "plötzlich",
+     "sofort"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "lachen",
+  "einleitung": "Wie lacht die Figur: leise, laut oder heimlich?",
+  "gruppen": [
+   {
+    "name": "leise",
+    "woerter": [
+     "lächeln",
+     "schmunzeln",
+     "grinsen",
+     "kichern"
+    ]
+   },
+   {
+    "name": "laut",
+    "woerter": [
+     "prusten",
+     "gackern",
+     "wiehern",
+     "johlen",
+     "jubeln"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "weinen",
+  "einleitung": "Wie traurig ist die Figur?",
+  "gruppen": [
+   {
+    "name": "leise",
+    "woerter": [
+     "schluchzen",
+     "wimmern",
+     "schniefen",
+     "jammern"
+    ]
+   },
+   {
+    "name": "laut",
+    "woerter": [
+     "heulen",
+     "plärren",
+     "brüllen",
+     "flennen"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "essen",
+  "einleitung": "Wie isst die Figur: gierig, genüsslich oder langsam?",
+  "gruppen": [
+   {
+    "name": "genüsslich",
+    "woerter": [
+     "naschen",
+     "schlemmen",
+     "genießen",
+     "kosten",
+     "probieren",
+     "speisen"
+    ]
+   },
+   {
+    "name": "gierig",
+    "woerter": [
+     "schlingen",
+     "verschlingen",
+     "futtern",
+     "mampfen",
+     "fressen"
+    ]
+   },
+   {
+    "name": "Wie genau?",
+    "woerter": [
+     "kauen",
+     "schlucken",
+     "beißen",
+     "knabbern",
+     "löffeln",
+     "lutschen",
+     "schlürfen",
+     "frühstücken"
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "denken",
+  "einleitung": "Was geht der Figur durch den Kopf?",
+  "gruppen": [
+   {
+    "name": "nachdenken",
+    "woerter": [
+     "überlegen",
+     "grübeln",
+     "nachdenken",
+     "rätseln",
+     "planen"
+    ]
+   },
+   {
+    "name": "etwas glauben",
+    "woerter": [
+     "glauben",
+     "meinen",
+     "vermuten",
+     "ahnen",
+     "hoffen",
+     "befürchten"
+    ]
+   },
+   {
+    "name": "sich erinnern",
+    "woerter": [
+     "erinnern",
+     "merken",
+     "vergessen",
+     "träumen"
+    ]
+   }
+  ]
+ }
+]

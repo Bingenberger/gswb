@@ -1794,3 +1794,27 @@ tr:last-child td {
     font-size: 0.85rem;
     margin-left: 0.4rem;
 }
+
+/* Wortfelder fuer den Aufsatz */
+.essay-field-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    list-style: none;
+    padding: 0;
+}
+.essay-field-link {
+    display: inline-block;
+    padding: 0.5rem 0.9rem;
+    border-radius: 999px;
+    background: var(--lagoon-mist);
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 600;
+}
+.essay-field-hint {
+    margin: 0 0 1rem;
+}
+.essay-field-back {
+    margin-top: 1.2rem;
+}

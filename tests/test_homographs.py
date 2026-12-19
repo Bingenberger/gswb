@@ -179,7 +179,7 @@ class HomographSearchServiceTest(unittest.TestCase):
             self.assertEqual([c["lemma"] for c in result["choices"]], ["arm", "Arm"], query)
 
 
-def make_app(base, words):
+def make_app(base, words, extra_config=None):
     from grundschul_woerterbuch import create_app
     db = base / "app.sqlite3"
     init_db(str(db))
@@ -197,6 +197,7 @@ def make_app(base, words):
         "TESTING": True, "SECRET_KEY": "x" * 40, "DATABASE": str(db), "IMPORT_DIR": str(base / "import"),
         "MEDIA_IMAGE_DIR": str(base / "images"), "MEDIA_AUDIO_DIR": str(base / "audio"),
         "HANDWRITING_UPLOAD_DIR": str(base / "uploads"), "HANDWRITING_MODE": "mock",
+        **(extra_config or {}),
     })
     return app.test_client()
 

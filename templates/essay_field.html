@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Statt „{{ field.lemma }}“ | Grundschul-Wörterbuch{% endblock %}
+
+{% block content %}
+<article class="word-page">
+    <section class="card detail-card card-accent card-fields">
+        <div class="section-heading">
+            <img class="section-icon" src="{{ url_for('static', filename='vendor/phosphor/shapes.svg') }}" alt="">
+            <h1 style="font-size: 1.6rem;">Statt „{{ field.lemma }}“</h1>
+        </div>
+        <p class="muted-hint">{{ field.einleitung }}</p>
+        <div class="word-field-grid">
+            {% for group in field.groups %}
+            <section class="word-field-box">
+                <p class="field-title">{{ group.name }}</p>
+                <ul class="link-list">
+                    {% for word in group.words %}
+                    <li>{% if word.known %}<a href="{{ url_for('main.word_page', lemma=word.lemma) }}">{{ word.lemma }}</a>{% else %}{{ word.lemma }}{% endif %}</li>
+                    {% endfor %}
+                </ul>
+            </section>
+            {% endfor %}
+        </div>
+        <p class="essay-field-back">
+            <a href="{{ url_for('main.word_page', lemma=field.lemma) }}">Zum Wort „{{ field.lemma }}“</a>
+            · <a href="{{ url_for('main.essay_fields') }}">Alle Wortfelder für den Aufsatz</a>
+        </p>
+    </section>
+</article>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Wortfelder für den Aufsatz | Grundschul-Wörterbuch{% endblock %}
+
+{% block content %}
+<article class="word-page">
+    <section class="card detail-card card-accent card-fields">
+        <div class="section-heading">
+            <img class="section-icon" src="{{ url_for('static', filename='vendor/phosphor/shapes.svg') }}" alt="">
+            <h1 style="font-size: 1.6rem;">Wortfelder für den Aufsatz</h1>
+        </div>
+        <p class="muted-hint">
+            Manche Wörter schreibt man in einer Geschichte immer wieder. Hier findest du andere Wörter, die genauer sagen, was passiert.
+        </p>
+        <ul class="essay-field-list">
+            {% for field in fields %}
+            <li>
+                <a class="essay-field-link" href="{{ url_for('main.essay_field', lemma=field.lemma) }}">Statt „{{ field.lemma }}“</a>
+            </li>
+            {% endfor %}
+        </ul>
+    </section>
+</article>
+{% endblock %}
