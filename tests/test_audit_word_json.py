@@ -85,6 +85,22 @@ class AuditHomographTest(unittest.TestCase):
             doppelt = [x["lemma"] for x in json.loads(out.read_text(encoding="utf-8")).get("lemma_doppelt", [])]
         self.assertEqual(doppelt, ["bank"])
 
+    def test_relation_to_homograph_is_not_self(self):
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            entries = (("deutsch.json", "deutsch", "Adjektiv", "Deutsch"), ("deutsch-nomen.json", "Deutsch", "Nomen", "deutsch"),
+                       ("hund.json", "Hund", "Nomen", "hund"))
+            for name, lemma, pos, target in entries:
+                (base / name).write_text(json.dumps({"lemma": lemma, "wortart": pos, "beziehungen": [
+                    {"relation_type": "word_family", "target_lemma": target}]}), encoding="utf-8")
+            out = base / "out.json"
+            subprocess.run([sys.executable, str(ROOT / "scripts" / "audit_word_json.py"), "--import-dir", str(base),
+                            "--json", str(out)], capture_output=True, text=True, cwd=ROOT)
+            selbst = [x["lemma"] for x in json.loads(out.read_text(encoding="utf-8")).get("beziehung_selbst", [])]
+        self.assertEqual(selbst, ["Hund"])
+
 
 if __name__ == "__main__":
     unittest.main()

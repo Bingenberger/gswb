@@ -406,6 +406,15 @@ def main():
     for _, payload, error in entries:
         if not error:
             KNOWN_WORDS.add(str(payload.get("lemma", "")).lower().replace(" ", ""))
+    # Exakte Lemmata (auch aus den Wortordnern), um Verweise auf gleich geschriebene Woerter zu erkennen
+    exact_lemmas = {payload.get("lemma") for _, payload, error in entries if not error}
+    root = Path(__file__).resolve().parent.parent
+    for folder in (root / "data" / "import_words", root / "data" / "import_words_bildwort"):
+        for other in folder.glob("*.json"):
+            try:
+                exact_lemmas.add(json.loads(other.read_text(encoding="utf-8")).get("lemma"))
+            except (json.JSONDecodeError, OSError):
+                pass
     results = defaultdict(list)
     lemma_index = defaultdict(list)
     for path, payload, error in entries:
@@ -415,6 +424,9 @@ def main():
         lemma_index[unicodedata.normalize("NFC", str(payload.get("lemma", ""))).lower()].append(
             (path.name, payload.get("lemma"), payload.get("wortart")))
         for check, detail in audit_file(path, payload):
+            if check == "beziehung_selbst" and detail.split(": ", 1)[-1] in exact_lemmas \
+                    and detail.split(": ", 1)[-1] != payload.get("lemma"):
+                continue  # gleiche Schreibung, anderes Wort (Deutsch -> deutsch)
             results[check].append({"datei": path.name, "lemma": payload.get("lemma"), "detail": detail})
     norm = lambda t: re.sub(r"[^a-z0-9]", "", str(t).lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss"))
     lemma_norms = {norm(l): l for l in lemma_index}
