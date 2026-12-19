@@ -246,6 +246,20 @@ class WordRepository:
         ).fetchall()
 
         boxes = []
+        # Ist das Wort selbst ein Wortfeld (sagen <- fluestern, rufen ...), steht seine Box zuerst.
+        incoming = connection.execute(
+            """
+            SELECT DISTINCT w.lemma
+            FROM relations r
+            JOIN words w ON w.id = r.source_word_id
+            WHERE r.target_word_id = ? AND r.relation_type IN ('word_field', 'synonym') AND r.source_word_id != ?
+            ORDER BY w.lemma
+            """,
+            (word_id, word_id),
+        ).fetchall()
+        if incoming:
+            own_lemma = connection.execute("SELECT lemma FROM words WHERE id = ?", (word_id,)).fetchone()["lemma"]
+            boxes.append({"field_lemma": own_lemma, "related_words": [item["lemma"] for item in incoming], "own": True})
         for row in field_rows:
             related_rows = connection.execute(
                 """

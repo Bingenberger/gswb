@@ -69,7 +69,11 @@ let SPELLING = new Map();
 // Gleiche Schreibung, verschiedene Wörter (arm/Arm): alle anderen Einträge mit derselben Normalform.
 function homographs(word) { return (SPELLING.get(norm(word.l)) || []).filter(other => other !== word); }
 let WORDS = [], SVGS = [], BY_LEMMA = new Map(), INDEX = [], FORMS = new Map(), MISSPELL = new Map();
-const FAMILY = new Map(), FIELD = new Map();
+const FAMILY = new Map(), FIELD = new Map(), SYN_IN = new Map();
+// Wörter, die per Wortfeld oder Synonym auf dieses Wort zeigen (sagen <- flüstern, rufen ...)
+function incomingField(word) {
+  return [...new Set([...(FIELD.get(word.l) || []), ...(SYN_IN.get(word.l) || [])])].filter(l => l !== word.l).sort((a, b) => a.localeCompare(b, "de"));
+}
 const urlCache = new Map();
 const view = document.getElementById("view");
 
@@ -177,6 +181,7 @@ function buildIndex() {
     (word.x || []).forEach(wrong => { const key = norm(wrong); if (key && !MISSPELL.has(key)) MISSPELL.set(key, i); });
     (word.fb || []).forEach(base => { const key = norm(base); if (!FAMILY.has(key)) FAMILY.set(key, []); FAMILY.get(key).push(word.l); });
     ((word.r && word.r.fie) || []).forEach(target => { if (!FIELD.has(target)) FIELD.set(target, []); FIELD.get(target).push(word.l); });
+    ((word.r && word.r.syn) || []).forEach(target => { if (!SYN_IN.has(target)) SYN_IN.set(target, []); SYN_IN.get(target).push(word.l); });
   });
   INDEX.sort((a, b) => a[0].localeCompare(b[0]));
   for (const [key] of INDEX) FORMS.delete(key);
@@ -376,7 +381,11 @@ function wordPage(lemma) {
   const fieldTargets = (word.r && word.r.fie) || [];
   const fields = el("section", { class: "card detail-card card-accent card-fields" },
     sectionHeading("shapes", "Wortfelder"),
-    fieldTargets.length ? el("div", { class: "word-field-grid" }, fieldTargets.map(target => {
+    fieldTargets.length || incomingField(word).length ? el("div", { class: "word-field-grid" },
+      incomingField(word).length ? el("section", { class: "word-field-box" },
+        el("p", { class: "field-title" }, `Wörter wie „${word.l}“`),
+        el("ul", { class: "link-list" }, incomingField(word).map(l => el("li", {}, el("a", { href: wordLink(l) }, l))))) : null,
+      fieldTargets.map(target => {
       const members = (FIELD.get(target) || []).filter(l => l !== word.l).sort((a, b) => a.localeCompare(b, "de"));
       return el("section", { class: "word-field-box" },
         el("p", { class: "field-title" }, el("a", { href: wordLink(target) }, target)),

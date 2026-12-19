@@ -67,6 +67,7 @@ class OfflineBuildTest(unittest.TestCase):
         self.assertIn("function homographs(", html)
         self.assertIn("Gleiche Schreibung", html)
         self.assertIn("gibt es zweimal", html)
+        self.assertIn("function incomingField(", html)
 
     def _build_site(self, tmp):
         words = Path(tmp) / "words"

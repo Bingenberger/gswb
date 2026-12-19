@@ -208,7 +208,8 @@
             {% for box in word.word_field_boxes %}
             <section class="word-field-box">
                 <p class="field-title">
-                    <a href="{{ url_for('main.word_page', lemma=box.field_lemma) }}">{{ box.field_lemma }}</a>
+                    {% if box.own %}Wörter wie „{{ box.field_lemma }}“{% else %}
+                    <a href="{{ url_for('main.word_page', lemma=box.field_lemma) }}">{{ box.field_lemma }}</a>{% endif %}
                 </p>
                 {% if box.related_words %}
                 <ul class="link-list">
