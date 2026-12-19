@@ -31,7 +31,16 @@
       "translation": "شقلبة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Überschlag"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Purzelbaum"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Salto",

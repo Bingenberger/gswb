@@ -31,7 +31,12 @@
       "translation": "عصير ممزوج بالماء الغازي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Limonade"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Schorle",

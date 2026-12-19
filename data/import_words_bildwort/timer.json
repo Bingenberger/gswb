@@ -31,7 +31,16 @@
       "translation": "مؤقت"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Wecker"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Stoppuhr"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Timer",

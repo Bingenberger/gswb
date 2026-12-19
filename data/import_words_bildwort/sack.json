@@ -31,7 +31,16 @@
       "translation": "كيس كبير"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Beutel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Tüte"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Sack",

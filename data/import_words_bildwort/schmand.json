@@ -31,7 +31,12 @@
       "translation": "قشدة حامضة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Sahne"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Schmand",

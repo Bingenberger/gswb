@@ -31,7 +31,12 @@
       "translation": "مسند"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Satzaussage"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Prädikat",

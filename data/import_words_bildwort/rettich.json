@@ -31,7 +31,16 @@
       "translation": "فجل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Radieschen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Rübe"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Rettich",

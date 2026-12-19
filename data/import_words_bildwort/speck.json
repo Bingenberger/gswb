@@ -31,7 +31,12 @@
       "translation": "لحم الخنزير المقدد"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schinken"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Speck",

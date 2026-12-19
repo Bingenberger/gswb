@@ -31,7 +31,12 @@
       "translation": "حامِل ثُلاثِيّ"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Staffelei"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Stativ",

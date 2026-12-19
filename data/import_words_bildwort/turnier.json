@@ -31,7 +31,20 @@
       "translation": "بطولة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Wettkampf"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Wettbewerb"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Meisterschaft"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Turnier",

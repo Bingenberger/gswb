@@ -50,7 +50,16 @@
       "translation": "فجل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Rettich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Rübe"
+    }
+  ],
   "fehlschreibungen": [
     "Raddieschen",
     "Radiesschen",

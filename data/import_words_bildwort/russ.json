@@ -29,7 +29,12 @@
       "translation": "سخام"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Asche"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Ruß",

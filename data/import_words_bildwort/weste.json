@@ -31,7 +31,12 @@
       "translation": "سترة بلا أكمام"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Pullunder"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Weste",

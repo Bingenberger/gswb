@@ -29,7 +29,12 @@
       "translation": "سيتان"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Tofu"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Seitan",

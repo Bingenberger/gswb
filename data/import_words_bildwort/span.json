@@ -31,7 +31,12 @@
       "translation": "رقاقة خشب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Splitter"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Span",

@@ -31,7 +31,12 @@
       "translation": "كيش"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Flammkuchen"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Quiche",

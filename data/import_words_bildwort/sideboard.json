@@ -32,7 +32,12 @@
       "translation": "خزانة جانبية"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kommode"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Sideboard",

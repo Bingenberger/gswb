@@ -31,7 +31,20 @@
       "translation": "ترول"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Riese"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ungeheuer"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Monster"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Troll",

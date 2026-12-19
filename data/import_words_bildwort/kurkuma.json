@@ -31,7 +31,12 @@
       "translation": "كركم"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Safran"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Kurkuma",

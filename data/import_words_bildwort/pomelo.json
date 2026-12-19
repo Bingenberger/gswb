@@ -31,7 +31,16 @@
       "translation": "بوميلو"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Grapefruit"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Pampelmuse"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Pomelo",

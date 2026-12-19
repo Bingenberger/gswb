@@ -31,7 +31,20 @@
       "translation": "وجبة خفيفة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Imbiss"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Snack"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Pausenbrot"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Vesper",

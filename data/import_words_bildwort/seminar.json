@@ -31,7 +31,16 @@
       "translation": "ندوة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kurs"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Workshop"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Seminar",

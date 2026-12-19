@@ -32,7 +32,12 @@
       "translation": "منطقة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gebiet"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Revier",

@@ -29,7 +29,24 @@
       "translation": "إكليل الجبل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Salbei"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Oregano"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Majoran"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Thymian"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Rosmarin",

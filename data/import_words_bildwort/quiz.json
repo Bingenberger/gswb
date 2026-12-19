@@ -31,7 +31,12 @@
       "translation": "مسابقة أسئلة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Ratespiel"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Quiz",

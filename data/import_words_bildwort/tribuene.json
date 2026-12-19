@@ -31,7 +31,12 @@
       "translation": "مدرج"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Rang"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Tribüne",

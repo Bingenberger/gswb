@@ -48,7 +48,16 @@
       "translation": "بروكلي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Romanesco"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Rosenkohl"
+    }
+  ],
   "fehlschreibungen": [
     "Brokoli",
     "Broccoli",

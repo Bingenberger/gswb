@@ -29,7 +29,12 @@
       "translation": "نصف القطر"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Durchmesser"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Radius",

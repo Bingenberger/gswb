@@ -31,7 +31,12 @@
       "translation": "دين"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Glaube"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Religion",

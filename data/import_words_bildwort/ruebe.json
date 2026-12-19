@@ -31,7 +31,20 @@
       "translation": "لفت"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Möhre"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Rettich"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Radieschen"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Rübe",

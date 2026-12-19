@@ -29,7 +29,20 @@
       "translation": "جرجير"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Feldsalat"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kopfsalat"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Römersalat"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Rucola",

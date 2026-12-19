@@ -28,7 +28,12 @@
     }
   },
   "wortfamilie_basen": [],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Semikolon"
+    }
+  ],
   "fehlschreibungen": [
     "Koma",
     "Comma",

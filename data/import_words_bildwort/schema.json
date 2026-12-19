@@ -31,7 +31,16 @@
       "translation": "مخطط"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Muster"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Plan"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Schema",

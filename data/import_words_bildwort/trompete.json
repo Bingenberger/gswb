@@ -31,7 +31,16 @@
       "translation": "بوق"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Posaune"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Tuba"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Trompete",

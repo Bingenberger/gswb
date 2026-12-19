@@ -29,7 +29,16 @@
       "translation": "ورشة عمل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Seminar"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kurs"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Workshop",

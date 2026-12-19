@@ -31,7 +31,12 @@
       "translation": "سترة صوفية بلا أكمام"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Weste"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Pullunder",

@@ -29,7 +29,12 @@
       "translation": "دوّامة (لعبة الدوران)"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Riesenrad"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Karussell",

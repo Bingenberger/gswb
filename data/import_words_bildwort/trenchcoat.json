@@ -31,7 +31,16 @@
       "translation": "معطف ترنش"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Sommermantel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Regenmantel"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Trenchcoat",

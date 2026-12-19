@@ -31,7 +31,12 @@
       "translation": "لفافة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Quesadilla"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Wrap",

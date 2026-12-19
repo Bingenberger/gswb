@@ -31,7 +31,12 @@
       "translation": "ملصق"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Plakat"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Poster",

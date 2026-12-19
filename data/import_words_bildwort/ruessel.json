@@ -31,7 +31,12 @@
       "translation": "خُرْطوم"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schnauze"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Rüssel",

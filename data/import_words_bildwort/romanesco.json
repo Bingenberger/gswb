@@ -31,7 +31,16 @@
       "translation": "قرنبيط رومانيسكو"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Blumenkohl"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Brokkoli"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Romanesco",

@@ -31,7 +31,12 @@
       "translation": "وضع"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Lage"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Situation",

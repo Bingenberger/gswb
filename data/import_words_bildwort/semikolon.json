@@ -31,7 +31,12 @@
       "translation": "فاصلة منقوطة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Komma"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Semikolon",

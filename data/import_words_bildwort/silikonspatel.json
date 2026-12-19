@@ -32,7 +32,12 @@
       "translation": "ملعقة سيليكون"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Teigschaber"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Silikonspatel",

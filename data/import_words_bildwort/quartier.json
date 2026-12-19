@@ -32,7 +32,16 @@
       "translation": "مأوى"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Unterkunft"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Herberge"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Quartier",

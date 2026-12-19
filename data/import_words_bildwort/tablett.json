@@ -31,7 +31,12 @@
       "translation": "صينية"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Servierplatte"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Tablett",

@@ -31,7 +31,12 @@
       "translation": "نقطة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Punkt"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Tupfen",

@@ -31,7 +31,12 @@
       "translation": "البيسون الأوروبي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Büffel"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Wisent",
