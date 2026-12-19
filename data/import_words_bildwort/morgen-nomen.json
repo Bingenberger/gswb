@@ -1,0 +1,71 @@
+{
+  "lemma": "Morgen",
+  "wortart": "Nomen",
+  "silben": "Mor-gen",
+  "begriffserklaerung": "Der Morgen ist die Zeit am Tagesanfang, wenn die Sonne aufgeht.",
+  "beispielsatz": "Am Morgen frühstücke ich mit meiner Familie.",
+  "rechtschreibstrategie": "„Morgen“ schreibst du, wie du es sprichst: Mor-gen. Als Nomen schreibst du es groß.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "morgen"
+  ],
+  "bild_datei": "Morgen-Nomen.webp",
+  "audio_datei": "Morgen-Nomen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "morning"
+    },
+    {
+      "language_code": "fr",
+      "translation": "matin"
+    },
+    {
+      "language_code": "tr",
+      "translation": "sabah"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صباح"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "morgens"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Morgenrot"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Morgen",
+    "plural": "die Morgen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Morgen",
+        "genitiv": "des Morgens",
+        "dativ": "dem Morgen",
+        "akkusativ": "den Morgen"
+      },
+      "plural": {
+        "nominativ": "die Morgen",
+        "genitiv": "der Morgen",
+        "dativ": "den Morgen",
+        "akkusativ": "die Morgen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Morgn",
+    "Morgan",
+    "Moargen",
+    "Mohrgen"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "morgen-tageszeit"
+}

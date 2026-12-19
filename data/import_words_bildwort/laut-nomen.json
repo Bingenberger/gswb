@@ -1,0 +1,71 @@
+{
+  "lemma": "Laut",
+  "wortart": "Nomen",
+  "silben": "Laut",
+  "begriffserklaerung": "Ein Laut ist ein Ton, den du mit dem Mund sprichst, zum Beispiel A oder M.",
+  "beispielsatz": "Das Wort „Hund“ hat vier Laute.",
+  "rechtschreibstrategie": "„Laut“ schreibst du, wie du es hörst: L, au, t. Das Wort hat nur einen Laut für „au“.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "laut"
+  ],
+  "bild_datei": "Laut-Nomen.webp",
+  "audio_datei": "Laut-Nomen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "sound"
+    },
+    {
+      "language_code": "fr",
+      "translation": "son"
+    },
+    {
+      "language_code": "tr",
+      "translation": "ses"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صوت"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Lautsprecher"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Lautstärke"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Laut",
+    "plural": "die Laute",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Laut",
+        "genitiv": "des Lauts/des Lautes",
+        "dativ": "dem Laut",
+        "akkusativ": "den Laut"
+      },
+      "plural": {
+        "nominativ": "die Laute",
+        "genitiv": "der Laute",
+        "dativ": "den Lauten",
+        "akkusativ": "die Laute"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Lawt",
+    "Laud",
+    "Lout",
+    "Laudt"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "laut-sprachlaut"
+}

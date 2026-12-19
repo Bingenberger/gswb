@@ -1,0 +1,75 @@
+{
+  "lemma": "Schaden",
+  "wortart": "Nomen",
+  "silben": "Scha-den",
+  "begriffserklaerung": "Ein Schaden entsteht, wenn etwas kaputtgeht oder beschädigt wird.",
+  "beispielsatz": "Der Sturm hat an unserem Dach einen großen Schaden angerichtet.",
+  "rechtschreibstrategie": "„Schaden“ schreibst du, wie du es sprichst: Scha-den. Das a ist lang, aber du schreibst kein h. In der Mehrzahl „Schäden“ wird aus a ein ä.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "schad"
+  ],
+  "bild_datei": "Schaden-Nomen.webp",
+  "audio_datei": "Schaden-Nomen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "damage"
+    },
+    {
+      "language_code": "fr",
+      "translation": "dégât"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hasar"
+    },
+    {
+      "language_code": "ar",
+      "translation": "ضرر"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schädlich"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "beschädigen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schaden"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schaden",
+    "plural": "die Schäden",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schaden",
+        "genitiv": "des Schadens",
+        "dativ": "dem Schaden",
+        "akkusativ": "den Schaden"
+      },
+      "plural": {
+        "nominativ": "die Schäden",
+        "genitiv": "der Schäden",
+        "dativ": "den Schäden",
+        "akkusativ": "die Schäden"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schaaden",
+    "Schahden",
+    "Shaden",
+    "Schadden"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "schaden"
+}

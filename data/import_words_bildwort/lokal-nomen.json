@@ -1,0 +1,79 @@
+{
+  "lemma": "Lokal",
+  "wortart": "Nomen",
+  "silben": "Lo-kal",
+  "begriffserklaerung": "Ein Lokal ist ein Raum, in dem du etwas essen und trinken kannst.",
+  "beispielsatz": "Am Sonntag essen wir im Lokal am Marktplatz.",
+  "rechtschreibstrategie": "„Lokal“ kommt aus einer anderen Sprache. Sprich es mit: Lo-kal. Der Laut k wird mit k geschrieben.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "lokal"
+  ],
+  "bild_datei": "Lokal-Nomen.webp",
+  "audio_datei": "Lokal-Nomen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "restaurant"
+    },
+    {
+      "language_code": "fr",
+      "translation": "restaurant"
+    },
+    {
+      "language_code": "tr",
+      "translation": "lokanta"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مطعم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gaststätte"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Restaurant"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Gaststätte"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Restaurant"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Lokal",
+    "plural": "die Lokale",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Lokal",
+        "genitiv": "des Lokals",
+        "dativ": "dem Lokal",
+        "akkusativ": "das Lokal"
+      },
+      "plural": {
+        "nominativ": "die Lokale",
+        "genitiv": "der Lokale",
+        "dativ": "den Lokalen",
+        "akkusativ": "die Lokale"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Lockal",
+    "Lokahl",
+    "Lookal",
+    "Lokall"
+  ],
+  "klassenstufe": "3/4",
+  "bildwort_id": "lokal-gaststaette"
+}

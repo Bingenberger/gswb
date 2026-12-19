@@ -1,0 +1,75 @@
+{
+  "lemma": "Deutsch",
+  "wortart": "Nomen",
+  "silben": "Deutsch",
+  "begriffserklaerung": "Deutsch ist die Sprache, die wir in Deutschland sprechen und schreiben.",
+  "beispielsatz": "In der Schule haben wir heute Deutsch.",
+  "rechtschreibstrategie": "„Deutsch“ spricht man „doitsch“, aber man schreibt „eu“. Am Ende steht „sch“. Merk dir das Wort gut.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "deutsch"
+  ],
+  "bild_datei": "Deutsch-Nomen.webp",
+  "audio_datei": "Deutsch-Nomen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "German"
+    },
+    {
+      "language_code": "fr",
+      "translation": "allemand"
+    },
+    {
+      "language_code": "tr",
+      "translation": "Almanca"
+    },
+    {
+      "language_code": "ar",
+      "translation": "اللغة الألمانية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Deutschland"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Deutsche"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "deutsch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Deutsch",
+    "plural": "–",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Deutsch",
+        "genitiv": "des Deutsch",
+        "dativ": "dem Deutsch",
+        "akkusativ": "das Deutsch"
+      },
+      "plural": {
+        "nominativ": "–",
+        "genitiv": "–",
+        "dativ": "–",
+        "akkusativ": "–"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Deutch",
+    "Deutsh",
+    "Doitsch",
+    "Deutsck"
+  ],
+  "klassenstufe": "1/2",
+  "bildwort_id": "deutsch-sprache"
+}
