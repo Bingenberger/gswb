@@ -271,8 +271,8 @@ class HomographDataTest(unittest.TestCase):
         root = Path(__file__).resolve().parent.parent / "data"
         def bases(name):
             return set(json.loads((root / name).read_text(encoding="utf-8")).get("wortfamilie_basen") or [])
-        self.assertFalse(bases("import_words/arm.json") & bases("import_words_bildwort/arm-adjektiv.json"))
-        self.assertNotIn("arm", bases("import_words_bildwort/salzarm.json"))
+        self.assertFalse(bases("import_words/arm.json") & bases("import_words/arm-adjektiv.json"))
+        self.assertNotIn("arm", bases("import_words/salzarm.json"))
 
 
 if __name__ == "__main__":

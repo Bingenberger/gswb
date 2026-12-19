@@ -32,7 +32,7 @@ def main():
     # Exakte Lemmata aus allen Wortordnern, damit Verweise auf gleich geschriebene Woerter
     # (Deutsch -> deutsch) nicht als Selbstbezug geloescht werden.
     exact = {p.get("lemma") for p in payloads.values()}
-    for folder in (ROOT_DIR / "data" / "import_words", ROOT_DIR / "data" / "import_words_bildwort"):
+    for folder in (ROOT_DIR / "data" / "import_words",):
         for other in folder.glob("*.json"):
             try:
                 exact.add(json.loads(other.read_text(encoding="utf-8")).get("lemma"))

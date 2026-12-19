@@ -409,7 +409,7 @@ def main():
     # Exakte Lemmata (auch aus den Wortordnern), um Verweise auf gleich geschriebene Woerter zu erkennen
     exact_lemmas = {payload.get("lemma") for _, payload, error in entries if not error}
     root = Path(__file__).resolve().parent.parent
-    for folder in (root / "data" / "import_words", root / "data" / "import_words_bildwort"):
+    for folder in (root / "data" / "import_words",):
         for other in folder.glob("*.json"):
             try:
                 exact_lemmas.add(json.loads(other.read_text(encoding="utf-8")).get("lemma"))
