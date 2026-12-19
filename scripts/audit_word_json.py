@@ -191,7 +191,9 @@ def audit_file(path, payload):
     s_low = strategy.lower()
 
     # --- technisch ---
-    if path.stem not in {lemma, slugify(lemma)}:
+    # Zweiter Eintrag gleicher Schreibung (arm/Arm): <slug>-<wortart>.json
+    homograph_stem = f"{slugify(lemma)}-{str(pos).lower()}"
+    if path.stem not in {lemma, slugify(lemma), homograph_stem}:
         add("datei_lemma_abweichung", f"{path.name} vs. '{lemma}' (erwartet {slugify(lemma)}.json)")
     for field in GERMAN_TEXT_FIELDS:
         value = json.dumps(payload.get(field, ""), ensure_ascii=False)
@@ -212,7 +214,11 @@ def audit_file(path, payload):
         add("kategorie_doppelt", ", ".join(cats))
     if not strategy.strip():
         add("strategie_leer")
-    if payload.get("bild_datei") != f"{lemma}.webp" or payload.get("audio_datei") != f"{lemma}.mp3":
+    media_ok = any(
+        payload.get("bild_datei") == f"{stem}.webp" and payload.get("audio_datei") == f"{stem}.mp3"
+        for stem in (lemma, f"{lemma}-{pos}")
+    )
+    if not media_ok:
         add("medien_dateiname", f"{payload.get('bild_datei')} / {payload.get('audio_datei')}")
     langs = [t.get("language_code") for t in payload.get("uebersetzungen") or []]
     if set(langs) != LANGS or len(langs) != len(LANGS) or any(
@@ -406,7 +412,8 @@ def main():
         if error:
             results["json_ungueltig"].append({"datei": path.name, "detail": error})
             continue
-        lemma_index[unicodedata.normalize("NFC", str(payload.get("lemma", ""))).lower()].append(path.name)
+        lemma_index[unicodedata.normalize("NFC", str(payload.get("lemma", ""))).lower()].append(
+            (path.name, payload.get("lemma"), payload.get("wortart")))
         for check, detail in audit_file(path, payload):
             results[check].append({"datei": path.name, "lemma": payload.get("lemma"), "detail": detail})
     norm = lambda t: re.sub(r"[^a-z0-9]", "", str(t).lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss"))
@@ -425,6 +432,7 @@ def main():
                 results["fehlschreibung_nur_umschrift"].append(
                     {"datei": path.name, "lemma": payload.get("lemma"), "detail": str(m)}
                 )
+    exact_pos = {payload.get("lemma"): payload.get("wortart") for _, payload, error in entries if not error}
     pos_index = {
         norm(payload.get("lemma", "")): payload.get("wortart")
         for _, payload, error in entries
@@ -437,7 +445,7 @@ def main():
         family_targets = set()
         for rel in payload.get("beziehungen") or []:
             target = rel.get("target_lemma", "")
-            target_pos = pos_index.get(norm(target))
+            target_pos = exact_pos.get(target) or pos_index.get(norm(target))
             if rel.get("relation_type") == "word_family":
                 family_targets.add(norm(target))
             if rel.get("relation_type") in {"word_field", "synonym"} and target_pos and target_pos != own_pos:
@@ -452,9 +460,14 @@ def main():
         for base in payload.get("wortfamilie_basen") or []:
             if base != base.lower():
                 results["basis_nicht_klein"].append({"datei": path.name, "lemma": payload.get("lemma"), "detail": base})
-    for lemma, files in lemma_index.items():
-        if len(files) > 1:
-            results["lemma_doppelt"].append({"lemma": lemma, "detail": ", ".join(files)})
+    for lemma, items in lemma_index.items():
+        # Gleiche Schreibung ist erlaubt bei anderem Lemma (Gross-/Kleinschreibung) und anderer Wortart.
+        clash = any(
+            a[1] == b[1] or a[2] == b[2]
+            for i, a in enumerate(items) for b in items[i + 1:]
+        )
+        if clash:
+            results["lemma_doppelt"].append({"lemma": lemma, "detail": ", ".join(item[0] for item in items)})
 
     selected = args.check or sorted(results)
     print(f"Gepruefte Dateien: {len(entries)}")

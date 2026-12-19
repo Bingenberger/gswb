@@ -58,5 +58,33 @@ class AuditErgaenzungenTest(unittest.TestCase):
         self.assertNotIn("kategorie_ohne_strategie", checks(payload, "gepaecktraeger.json"))
 
 
+
+class AuditHomographTest(unittest.TestCase):
+    def test_media_name_accepts_homograph_suffix(self):
+        ok = {"lemma": "arm", "wortart": "Adjektiv", "bild_datei": "arm-Adjektiv.webp", "audio_datei": "arm-Adjektiv.mp3"}
+        self.assertNotIn("medien_dateiname", checks(ok, "arm-adjektiv.json"))
+        falsch = dict(ok, bild_datei="arm-Nomen.webp", audio_datei="arm-Nomen.mp3")
+        self.assertIn("medien_dateiname", checks(falsch, "arm-adjektiv.json"))
+
+    def test_homograph_file_name_accepted(self):
+        payload = {"lemma": "arm", "wortart": "Adjektiv"}
+        self.assertNotIn("datei_lemma_abweichung", checks(payload, "arm-adjektiv.json"))
+        self.assertIn("datei_lemma_abweichung", checks(payload, "arm-nomen.json"))
+
+    def test_lemma_doppelt_only_for_same_pos(self):
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            for name, lemma, pos in (("arm.json", "Arm", "Nomen"), ("arm-adjektiv.json", "arm", "Adjektiv"),
+                                     ("bank.json", "Bank", "Nomen"), ("bank-nomen.json", "bank", "Nomen")):
+                (base / name).write_text(json.dumps({"lemma": lemma, "wortart": pos}), encoding="utf-8")
+            out = base / "out.json"
+            subprocess.run([sys.executable, str(ROOT / "scripts" / "audit_word_json.py"), "--import-dir", str(base),
+                            "--json", str(out)], capture_output=True, text=True, cwd=ROOT)
+            doppelt = [x["lemma"] for x in json.loads(out.read_text(encoding="utf-8")).get("lemma_doppelt", [])]
+        self.assertEqual(doppelt, ["bank"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -75,7 +75,7 @@ Vertex AI credentials are auto-detected from `./key.json`, `./key3.json`, `./scr
 
 ## Media files
 
-Word pages expect `static/images/<WORT>.webp` and `static/audio/<WORT>.mp3`. Missing files are handled gracefully with placeholders. Uploaded handwriting images land in `static/uploads/`.
+Word pages expect `static/images/<WORT>.webp` and `static/audio/<WORT>.mp3`. Same spelling, different words (arm/Arm): allowed only when the lemma differs in case AND the part of speech differs; the later entry uses `<slug>-<wortart>.json` and media `<lemma>-<Wortart>.webp/.mp3`, search shows a choice page, word pages link the other entry. Missing files are handled gracefully with placeholders. Uploaded handwriting images land in `static/uploads/`.
 
 ## Word types and normalization
 

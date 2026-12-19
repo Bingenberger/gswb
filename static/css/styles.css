@@ -1786,6 +1786,6 @@ tr:last-child td {
 }
 .homograph-definition {
     display: block;
-    color: var(--muted, #666);
+    color: var(--ink-soft);
     font-size: 0.9rem;
 }
