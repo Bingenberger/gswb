@@ -85,6 +85,10 @@ steht fest im Plan (`"takt": {"bpm": 100, "erster": 0.58}` für das Ukulele-Stü
 reels/rendern.sh                    # alle Pläne, oder: reels/rendern.sh 1-meintest-du
 ```
 
+Reel 4 „Neu im Wörterbuch“ hat eine eigene Aufnahme im Hochformat (Gerät `hochkant`, 864×1080, die Seite
+ordnet Wort und Bild untereinander an): `uv run --project docs/videos python docs/videos/aufnahme/video_neu.py`
+→ `ausgabe/neu-im-woerterbuch/`. Der Plan nutzt dort `"ausschnitt": "ganz"`.
+
 Ergebnis: `fertig/reels/<plan>.mp4` (mit Musik) und `<plan>-ohne-musik.mp4` (ohne Ton, für Musik aus
 der Instagram-Bibliothek).
 
@@ -92,7 +96,9 @@ der Instagram-Bibliothek).
 `slides/bilder.py`.
 
 ```bash
-slides/rendern.sh                   # → fertig/slides/slide-1.png … slide-6.png
+slides/rendern.sh                   # beide Sätze
+slides/rendern.sh slide             # Vorstellung → fertig/slides/slide-1.png … slide-6.png
+slides/rendern.sh neu               # Neu im Wörterbuch → fertig/slides/neu-1.png … neu-6.png
 ```
 
 Abschlusskarte und letzte Slide nennen `bingenberger.github.io/gswb` und `@herrnfoerster`.

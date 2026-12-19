@@ -59,11 +59,19 @@ function aufnahme(video) {
   return szenenVon[video];
 }
 
-function bildausschnitt(angabe, szene) {
-  if (angabe === "ganz") return ausschnitt(null);
+// Größe der Aufnahme (geraet.json; ältere Aufnahmen ohne Datei: 1920×1080)
+function quelle(video) {
+  const datei = join(VIDEOS, "ausgabe", video, "geraet.json");
+  if (!existsSync(datei)) return { b: 1920, h: 1080 };
+  const g = JSON.parse(readFileSync(datei, "utf8"));
+  return { b: g.breite, h: g.hoehe };
+}
+
+function bildausschnitt(angabe, szene, q) {
+  if (angabe === "ganz") return ausschnitt(null, q);
   // Eigener Ausschnitt: nur x, y, b nötig – die Höhe ergibt sich aus 4:5
   if (angabe) return { x: angabe.x, y: angabe.y, b: angabe.b, h: Math.round(angabe.b * 1.25) };
-  return ausschnitt(szene.zoom ?? null);
+  return ausschnitt(szene.zoom ?? null, q);
 }
 
 // Ende eines Clips fester Dauer auf den nächsten Schlag legen
@@ -96,7 +104,8 @@ const clips = plan.clips.map((c) => {
     ab: f(t),
     laenge: f(ende) - f(t),
     tempo: Math.round(((bis - von) / (ende - t)) * 1000) / 1000,
-    ausschnitt: bildausschnitt(c.ausschnitt, szene),
+    ausschnitt: bildausschnitt(c.ausschnitt, szene, quelle(c.video)),
+    quelle: quelle(c.video),
     zeile: c.zeile ?? null,
   };
   t = ende;

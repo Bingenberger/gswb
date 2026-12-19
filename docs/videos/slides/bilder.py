@@ -48,6 +48,34 @@ def main() -> None:
         karte = s.locator("section.card").first
         box = karte.bounding_box()
         s.screenshot(path=ZIEL / "gws.png", clip={"x": box["x"], "y": box["y"], "width": box["width"], "height": 620})
+
+        # Satz „neu“: neue Wörter mit Bild, Wortfelder für den Aufsatz, Wörter wie …, gleiche Schreibung
+        hoch = browser.new_page(viewport={"width": 648, "height": 900}, device_scale_factor=2, locale="de-DE")
+        for wort, datei in (("Schnabeltier", "neu-schnabeltier.png"), ("Leuchtturm", "neu-leuchtturm.png")):
+            hoch.goto(basis + "#/wort/" + wort)
+            hoch.get_by_role("heading", name=wort, exact=True).wait_for()
+            hoch.wait_for_timeout(500)
+            hoch.locator(".word-hero-card").screenshot(path=ZIEL / datei)
+        s.goto(basis + "#/wortfeld/sagen")
+        s.get_by_role("heading", name="Statt „sagen“").wait_for()
+        s.wait_for_timeout(500)
+        karte = s.locator("section.card").first
+        box = karte.bounding_box()
+        s.screenshot(path=ZIEL / "neu-wortfeld.png", clip={"x": box["x"], "y": box["y"], "width": box["width"], "height": 640})
+        hoch.goto(basis + "#/wort/gehen")
+        hoch.get_by_role("heading", name="gehen", exact=True).wait_for()
+        hoch.wait_for_timeout(500)
+        felder = hoch.locator("section.card").filter(
+            has=hoch.get_by_role("heading", name="Wortfelder", exact=True)).first
+        felder.evaluate("el => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 16)")
+        hoch.wait_for_timeout(300)
+        box = felder.bounding_box()
+        hoch.screenshot(path=ZIEL / "neu-woerter-wie.png",
+                        clip={"x": box["x"], "y": box["y"], "width": box["width"], "height": min(box["height"], 600)})
+        s.goto(basis + "#/suche/arm")
+        s.locator(".search-feedback", has_text="gibt es zweimal").wait_for()
+        s.wait_for_timeout(400)
+        s.locator(".search-panel").screenshot(path=ZIEL / "neu-arm.png")
         browser.close()
     print("Bilder in", ZIEL)
 

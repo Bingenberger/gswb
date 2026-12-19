@@ -28,6 +28,8 @@ import site_bau
 FPS = 30
 GERAETE = {
     "desktop": {"viewport": (1440, 810), "video": (1920, 1080), "touch": False},
+    # Hochformat 4:5 für Reels: die Seite ordnet Wort und Bild untereinander an
+    "hochkant": {"viewport": (648, 810), "video": (864, 1080), "touch": False},
 }
 AUSGABE = Path(__file__).resolve().parent.parent / "ausgabe"
 

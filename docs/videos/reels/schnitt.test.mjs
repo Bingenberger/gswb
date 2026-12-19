@@ -38,3 +38,7 @@ test("sehr breiter Zoom: höchstens volle Höhe, Mitte bleibt erhalten", () => {
   assert.deepEqual([a.b, a.h], [864, 1080]);
   assert.equal(a.x, 800 - 432);
 });
+
+test("Hochformat-Aufnahme (864×1080): „ganz“ zeigt die ganze Aufnahme", () => {
+  assert.deepEqual(ausschnitt(null, { b: 864, h: 1080 }), { x: 0, y: 0, b: 864, h: 1080 });
+});

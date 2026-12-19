@@ -29,7 +29,8 @@ const KARTE = { x: 100, y: 560, b: 880, h: 1100 }; // 4:5
 
 type Ausschnitt = { x: number; y: number; b: number; h: number };
 type Clip =
-  | { video: string; von: number; ab: number; laenge: number; tempo: number; ausschnitt: Ausschnitt; zeile: string | null }
+  | { video: string; von: number; ab: number; laenge: number; tempo: number; ausschnitt: Ausschnitt; zeile: string | null;
+      quelle?: { b: number; h: number } }
   | { grafik: "ipad" | "android" | "pc"; ab: number; laenge: number; zeile: string | null };
 export type ReelPlan = {
   name: string;
@@ -78,7 +79,8 @@ const ClipBild: React.FC<{ clip: Extract<Clip, { video: string }> }> = ({ clip }
   const k = KARTE.b / a.b;
   return (
     <div style={{ width: KARTE.b, height: KARTE.h, overflow: "hidden", position: "relative", background: "#fdf7f0" }}>
-      <div style={{ position: "absolute", left: -a.x * k, top: -a.y * k, width: 1920 * k, height: 1080 * k }}>
+      <div style={{ position: "absolute", left: -a.x * k, top: -a.y * k, width: (clip.quelle?.b ?? 1920) * k,
+        height: (clip.quelle?.h ?? 1080) * k }}>
         <Freeze frame={Math.round(frame * clip.tempo)}>
           <OffthreadVideo src={staticFile(clip.video)} trimBefore={clip.von} muted style={{ width: "100%", height: "100%" }} />
         </Freeze>

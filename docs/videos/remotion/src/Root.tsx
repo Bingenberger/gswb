@@ -4,7 +4,7 @@ import { Erklaervideo, type Plan } from "./Erklaervideo";
 import { Installation } from "./Installation";
 import { alle } from "./plaene/alle";
 import { Reel, type ReelPlan } from "./Reel";
-import { InstaSlide, SLIDES } from "./Slides";
+import { InstaSlide, SAETZE } from "./Slides";
 import { alle as alleReels } from "./reels/alle";
 
 const reels = alleReels as unknown as ReelPlan[];
@@ -46,9 +46,12 @@ export const Root: React.FC = () => (
         />
       )),
     )}
-    {SLIDES.map((_, i) => (
-      <Still key={`slide-${i + 1}`} id={`slide-${i + 1}`} component={InstaSlide} width={1080} height={1080} defaultProps={{ nr: i + 1 }} />
-    ))}
+    {Object.entries(SAETZE).flatMap(([satz, liste]) =>
+      liste.map((_, i) => (
+        <Still key={`${satz}-${i + 1}`} id={`${satz}-${i + 1}`} component={InstaSlide} width={1080} height={1080}
+          defaultProps={{ nr: i + 1, satz }} />
+      )),
+    )}
     {GRAFIKEN.map((id) => (
       <Composition key={id} id={`grafik-${id}`} component={VorschauGrafik} durationInFrames={360} fps={30} width={1920} height={1080}
         defaultProps={{ id }} />
