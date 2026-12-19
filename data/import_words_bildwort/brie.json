@@ -29,7 +29,12 @@
       "translation": "جبن بري"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Camembert"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Brie",

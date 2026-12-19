@@ -31,7 +31,12 @@
       "translation": "عربة أطفال"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kinderwagen"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Buggy",

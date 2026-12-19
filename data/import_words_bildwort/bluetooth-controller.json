@@ -33,7 +33,12 @@
       "translation": "وحدة تحكم بلوتوث"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Joystick"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Bluetooth-Controller",

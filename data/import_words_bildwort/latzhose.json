@@ -33,7 +33,12 @@
       "translation": "بنطلون بصدرية"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Arbeitshose"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Latzhose",

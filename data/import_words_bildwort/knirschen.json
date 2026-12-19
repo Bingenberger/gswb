@@ -31,7 +31,16 @@
       "translation": "يَصِرّ"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "knistern"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "knacken"
+    }
+  ],
   "grammatische_formen": {
     "infinitiv": "knirschen",
     "praesens": {

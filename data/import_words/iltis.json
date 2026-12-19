@@ -29,7 +29,12 @@
       "translation": "ابن عرس البري"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Baummarder"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Iltis",

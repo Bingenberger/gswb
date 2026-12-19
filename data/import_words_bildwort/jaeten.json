@@ -31,7 +31,12 @@
       "translation": "يُعشِّب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "zupfen"
+    }
+  ],
   "grammatische_formen": {
     "infinitiv": "jäten",
     "praesens": {

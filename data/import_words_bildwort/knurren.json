@@ -31,7 +31,12 @@
       "translation": "يُزمجِر"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "brummen"
+    }
+  ],
   "grammatische_formen": {
     "infinitiv": "knurren",
     "praesens": {

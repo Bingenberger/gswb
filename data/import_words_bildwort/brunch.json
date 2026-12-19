@@ -31,7 +31,12 @@
       "translation": "برانش"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Frühstück"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Brunch",

@@ -48,7 +48,12 @@
       "translation": "جهاز لوحي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "E-Book-Reader"
+    }
+  ],
   "fehlschreibungen": [
     "Tabled",
     "Täblet",

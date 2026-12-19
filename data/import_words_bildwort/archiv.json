@@ -31,7 +31,12 @@
       "translation": "أرشيف"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bibliothek"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Archiv",

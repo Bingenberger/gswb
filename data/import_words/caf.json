@@ -29,7 +29,16 @@
       "translation": "مقهى"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bar"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bistro"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Café",

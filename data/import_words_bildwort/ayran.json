@@ -29,7 +29,16 @@
       "translation": "عيران"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Buttermilch"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kefir"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Ayran",

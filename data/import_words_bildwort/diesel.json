@@ -29,7 +29,12 @@
       "translation": "ديزل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Benzin"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Diesel",

@@ -31,7 +31,16 @@
       "translation": "كويكب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Meteorit"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Komet"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Asteroid",

@@ -31,7 +31,16 @@
       "translation": "كينوا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bulgur"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Buchweizen"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Quinoa",

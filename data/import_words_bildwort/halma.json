@@ -29,7 +29,12 @@
       "translation": "هالما"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Backgammon"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Halma",

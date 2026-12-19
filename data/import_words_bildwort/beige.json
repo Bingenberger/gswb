@@ -29,7 +29,12 @@
       "translation": "بيج"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "hellbraun"
+    }
+  ],
   "grammatische_formen": {
     "positiv": "beige",
     "komparativ": "–",

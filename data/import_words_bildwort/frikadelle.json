@@ -31,7 +31,12 @@
       "translation": "كفتة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Cevapcici"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Frikadelle",

@@ -29,7 +29,20 @@
       "translation": "ريشة طائرة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Federball"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Tennis"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Tischtennis"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Badminton",

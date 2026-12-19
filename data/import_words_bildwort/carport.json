@@ -32,7 +32,12 @@
       "translation": "مظلة سيارات"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Garage"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Carport",

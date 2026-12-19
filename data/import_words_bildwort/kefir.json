@@ -31,7 +31,16 @@
       "translation": "كفير"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ayran"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Buttermilch"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Kefir",

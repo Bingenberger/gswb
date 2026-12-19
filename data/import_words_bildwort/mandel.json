@@ -31,7 +31,12 @@
       "translation": "لوزة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Cashewnuss"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Mandel",

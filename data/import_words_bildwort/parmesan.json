@@ -29,7 +29,12 @@
       "translation": "جبنة البارميزان"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Emmentaler"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Parmesan",

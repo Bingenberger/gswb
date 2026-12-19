@@ -31,7 +31,12 @@
       "translation": "مقصف"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Cafeteria"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Mensa",

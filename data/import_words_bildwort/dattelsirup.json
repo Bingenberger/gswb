@@ -33,7 +33,16 @@
       "translation": "دبس التمر"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Agavendicksaft"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ahornsirup"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Dattelsirup",

@@ -31,7 +31,20 @@
       "translation": "مطعم صغير"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Café"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gaststätte"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Restaurant"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Bistro",

@@ -31,7 +31,24 @@
       "translation": "كريب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Apfelpfannkuchen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Pfannkuchen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Palatschinke"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Plinsen"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Crêpe",

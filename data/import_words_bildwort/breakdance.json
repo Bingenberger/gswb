@@ -30,7 +30,16 @@
       "translation": "بريك دانس"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ballett"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bauchtanz"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Breakdance",

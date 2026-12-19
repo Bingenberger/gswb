@@ -31,7 +31,12 @@
       "translation": "إدامامي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Erbse"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Edamame",

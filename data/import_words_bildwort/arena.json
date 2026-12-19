@@ -31,7 +31,12 @@
       "translation": "ساحة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Stadion"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Arena",

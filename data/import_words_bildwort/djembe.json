@@ -31,7 +31,16 @@
       "translation": "جيمبي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bongo"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Cajon"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Djembe",

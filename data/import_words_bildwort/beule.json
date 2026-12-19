@@ -31,7 +31,16 @@
       "translation": "ورم"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schwellung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Prellung"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Beule",

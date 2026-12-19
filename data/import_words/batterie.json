@@ -32,7 +32,12 @@
       "translation": "بطارية"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Akku"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Batterie",

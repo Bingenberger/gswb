@@ -31,7 +31,16 @@
       "translation": "يحشو"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "stecken"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "quetschen"
+    }
+  ],
   "grammatische_formen": {
     "infinitiv": "stopfen",
     "praesens": {

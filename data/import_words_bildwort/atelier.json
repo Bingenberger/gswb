@@ -31,7 +31,16 @@
       "translation": "مرسم"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Werkstatt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kunstraum"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Atelier",

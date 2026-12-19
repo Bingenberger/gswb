@@ -31,7 +31,16 @@
       "translation": "شعلة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kerze"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Laterne"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Fackel",

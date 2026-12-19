@@ -31,7 +31,12 @@
       "translation": "يَتَوَقَّف مُندهِشًا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "zögern"
+    }
+  ],
   "fehlschreibungen": [
     "stuzen",
     "schtutzen",

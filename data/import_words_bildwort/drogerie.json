@@ -31,7 +31,12 @@
       "translation": "متجر مستحضرات التجميل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Apotheke"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Drogerie",

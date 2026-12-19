@@ -31,7 +31,16 @@
       "translation": "بلوزة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hemd"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Top"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Bluse",

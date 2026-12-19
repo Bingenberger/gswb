@@ -31,7 +31,12 @@
       "translation": "كلب سان برنار"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Dogge"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Bernhardiner",

@@ -29,7 +29,20 @@
       "translation": "كابتشينو"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Latte"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Espresso"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Milchkaffee"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Cappuccino",

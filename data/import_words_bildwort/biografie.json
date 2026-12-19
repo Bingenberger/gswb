@@ -31,7 +31,16 @@
       "translation": "سيرة حياة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Lebenslauf"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Lebensgeschichte"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Biografie",

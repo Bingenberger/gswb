@@ -32,7 +32,16 @@
       "translation": "جبنة إيمنتال"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Parmesan"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Camembert"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Emmentaler",

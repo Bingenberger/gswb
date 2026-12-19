@@ -31,7 +31,12 @@
       "translation": "منحدر"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hang"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Böschung",

@@ -31,7 +31,12 @@
       "translation": "كباب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Döner"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Kebab",

@@ -40,6 +40,14 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Satz"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Abschnitt"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Textabschnitt"
     }
   ],
   "grammatische_formen": {

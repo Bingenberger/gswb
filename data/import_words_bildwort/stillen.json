@@ -31,7 +31,12 @@
       "translation": "يُرضِع"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "säugen"
+    }
+  ],
   "grammatische_formen": {
     "infinitiv": "stillen",
     "praesens": {

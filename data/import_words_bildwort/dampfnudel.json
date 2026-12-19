@@ -32,7 +32,16 @@
       "translation": "كرة عجين مطهوة على البخار"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hefekloß"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Germknödel"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Dampfnudel",

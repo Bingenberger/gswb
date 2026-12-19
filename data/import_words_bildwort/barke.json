@@ -31,7 +31,20 @@
       "translation": "قارب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kahn"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ruderboot"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Segelboot"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Barke",

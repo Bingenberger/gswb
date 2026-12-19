@@ -33,7 +33,16 @@
       "translation": "مذهول"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "überrascht"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "sprachlos"
+    }
+  ],
   "grammatische_formen": {
     "positiv": "verdutzt",
     "komparativ": "verdutzter",

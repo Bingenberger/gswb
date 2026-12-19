@@ -31,7 +31,16 @@
       "translation": "كعكة الشعر"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Zopf"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Pferdeschwanz"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Dutt",

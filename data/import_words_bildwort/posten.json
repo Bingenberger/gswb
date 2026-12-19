@@ -31,7 +31,12 @@
       "translation": "ينشر"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "veröffentlichen"
+    }
+  ],
   "grammatische_formen": {
     "infinitiv": "posten",
     "praesens": {

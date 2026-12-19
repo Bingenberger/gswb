@@ -31,7 +31,12 @@
       "translation": "جرافة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bagger"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Bulldozer",

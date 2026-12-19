@@ -31,7 +31,16 @@
       "translation": "سترة مقاومة للمطر"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kapuzenjacke"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Regenjacke"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Anorak",

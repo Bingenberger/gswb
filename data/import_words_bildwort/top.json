@@ -29,7 +29,12 @@
       "translation": "بلوزة بدون أكمام"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bluse"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Top",

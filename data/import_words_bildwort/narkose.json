@@ -31,7 +31,12 @@
       "translation": "تخدير"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Betäubung"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Narkose",

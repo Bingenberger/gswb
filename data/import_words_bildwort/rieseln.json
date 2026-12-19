@@ -31,7 +31,12 @@
       "translation": "يَتَساقَط"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "tröpfeln"
+    }
+  ],
   "grammatische_formen": {
     "infinitiv": "rieseln",
     "praesens": {

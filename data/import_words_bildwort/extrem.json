@@ -31,7 +31,16 @@
       "translation": "شديد"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "gewaltig"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "heftig"
+    }
+  ],
   "grammatische_formen": {
     "positiv": "extrem",
     "komparativ": "extremer",

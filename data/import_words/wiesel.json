@@ -31,7 +31,12 @@
       "translation": "ابن عرس"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Baummarder"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Wiesel",

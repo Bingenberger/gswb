@@ -31,7 +31,16 @@
       "translation": "يهدل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "zwitschern"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "piepsen"
+    }
+  ],
   "grammatische_formen": {
     "infinitiv": "gurren",
     "praesens": {

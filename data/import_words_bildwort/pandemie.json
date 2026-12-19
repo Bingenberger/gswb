@@ -31,7 +31,12 @@
       "translation": "وباء عالمي"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Epidemie"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Pandemie",

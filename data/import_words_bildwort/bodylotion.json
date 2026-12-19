@@ -32,7 +32,12 @@
       "translation": "غسول للجسم"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Hautcreme"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Bodylotion",

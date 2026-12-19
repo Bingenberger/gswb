@@ -31,7 +31,12 @@
       "translation": "مذنب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Asteroid"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Komet",

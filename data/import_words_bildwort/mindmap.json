@@ -32,7 +32,12 @@
       "translation": "خريطة ذهنية"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Begriffsnetz"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Mindmap",

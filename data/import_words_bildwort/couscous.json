@@ -31,7 +31,12 @@
       "translation": "كسكس"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bulgur"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Couscous",

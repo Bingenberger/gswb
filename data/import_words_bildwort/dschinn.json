@@ -31,7 +31,12 @@
       "translation": "جني"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Fee"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Dschinn",

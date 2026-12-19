@@ -31,7 +31,24 @@
       "translation": "ريحان"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Petersilie"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Dill"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Oregano"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schnittlauch"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Basilikum",

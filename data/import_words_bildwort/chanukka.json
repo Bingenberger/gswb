@@ -29,7 +29,12 @@
       "translation": "حانوكا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Weihnachten"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Chanukka",

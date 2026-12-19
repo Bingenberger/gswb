@@ -32,7 +32,16 @@
       "translation": "لوحة مائية"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gemälde"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Zeichnung"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Aquarell",

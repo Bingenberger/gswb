@@ -31,7 +31,12 @@
       "translation": "كعكة عيد الميلاد الألمانية"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Dreikönigskuchen"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Stollen",

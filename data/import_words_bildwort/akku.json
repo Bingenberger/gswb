@@ -31,7 +31,12 @@
       "translation": "بطارية قابلة للشحن"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Batterie"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Akku",

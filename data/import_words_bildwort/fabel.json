@@ -31,7 +31,16 @@
       "translation": "خرافة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Märchen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Sage"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Fabel",

@@ -31,7 +31,12 @@
       "translation": "أوريغانو"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Basilikum"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Oregano",

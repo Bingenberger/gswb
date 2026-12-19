@@ -31,7 +31,12 @@
       "translation": "ألماس"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Brillant"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Diamant",

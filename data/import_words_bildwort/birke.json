@@ -31,7 +31,20 @@
       "translation": "بتولا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Eiche"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Buche"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Ahorn"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Birke",

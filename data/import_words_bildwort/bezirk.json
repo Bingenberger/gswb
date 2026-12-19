@@ -31,7 +31,16 @@
       "translation": "منطقة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Stadtteil"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gebiet"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Bezirk",

@@ -29,7 +29,20 @@
       "translation": "حذاء باليرينا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Sandale"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Turnschuh"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Pantoffel"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Ballerina",

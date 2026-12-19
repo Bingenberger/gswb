@@ -29,7 +29,20 @@
       "translation": "كاخون"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Trommel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bongo"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Djembe"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Cajon",

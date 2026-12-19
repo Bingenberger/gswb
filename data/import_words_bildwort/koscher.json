@@ -31,7 +31,12 @@
       "translation": "كوشر"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "halal"
+    }
+  ],
   "grammatische_formen": {
     "positiv": "koscher",
     "komparativ": "–",

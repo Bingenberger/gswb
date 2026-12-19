@@ -29,7 +29,20 @@
       "translation": "تشيلو"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bratsche"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Geige"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kontrabass"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Cello",

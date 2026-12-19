@@ -31,7 +31,16 @@
       "translation": "الإسلام"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Buddhismus"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Christentum"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Islam",

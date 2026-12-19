@@ -31,7 +31,20 @@
       "translation": "شبت"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Basilikum"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Petersilie"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schnittlauch"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Dill",

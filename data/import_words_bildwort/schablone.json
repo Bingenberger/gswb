@@ -31,7 +31,12 @@
       "translation": "قالب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Bastelvorlage"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Schablone",

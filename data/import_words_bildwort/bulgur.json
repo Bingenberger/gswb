@@ -31,7 +31,20 @@
       "translation": "برغل"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Couscous"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Reis"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Quinoa"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Bulgur",

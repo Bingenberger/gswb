@@ -31,7 +31,16 @@
       "translation": "طبل بونغو"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Djembe"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Cajon"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Bongo",

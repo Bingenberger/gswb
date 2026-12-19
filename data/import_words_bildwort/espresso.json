@@ -31,7 +31,12 @@
       "translation": "إسبريسو"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Cappuccino"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Espresso",

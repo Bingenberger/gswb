@@ -29,7 +29,12 @@
       "translation": "رواسب"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Ablagerung"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Sediment",

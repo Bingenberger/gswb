@@ -26,7 +26,12 @@
       "translation": "حلال"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "koscher"
+    }
+  ],
   "grammatische_formen": {
     "positiv": "halal",
     "komparativ": "–",

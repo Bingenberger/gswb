@@ -31,7 +31,12 @@
       "translation": "جرعة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Portion"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Dosis",

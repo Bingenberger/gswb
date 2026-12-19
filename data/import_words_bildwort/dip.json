@@ -31,7 +31,12 @@
       "translation": "غموس"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Dressing"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Dip",

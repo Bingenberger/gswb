@@ -36,6 +36,18 @@
     {
       "relation_type": "word_family",
       "target_lemma": "kommen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gehalt"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Lohn"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Verdienst"
     }
   ],
   "grammatische_formen": {
