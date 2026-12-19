@@ -35,5 +35,20 @@ class BildWortSymbolsTest(unittest.TestCase):
         self.assertEqual(sorted(downloaded), ["https://x/a.svg", "https://x/b.svg"])
 
 
+    def test_entries_without_id_use_unique_keyword(self):
+        csv_text = CSV + "Brunnen;brunnen;https://x/d.svg;CC-BY-4.0\nBank;bank-sitz;https://x/e.svg;CC-BY-4.0\nBank;bank-geld;https://x/f.svg;CC-BY-4.0\n"
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            (base / "s.csv").write_text(csv_text, encoding="utf-8")
+            words = base / "words"
+            words.mkdir()
+            for name, lemma in (("brunnen.json", "Brunnen"), ("bank.json", "Bank")):
+                (words / name).write_text(json.dumps({"lemma": lemma}), encoding="utf-8")
+            result = f.assign({}, f.load_csv(base / "s.csv"), words, base / "svg",
+                              download=lambda url, path: path.write_text("<svg/>"))
+        self.assertEqual(result["Brunnen"]["id"], "brunnen")
+        self.assertNotIn("Bank", result)  # zwei Bedeutungen: unklar, welches Bild
+
+
 if __name__ == "__main__":
     unittest.main()
