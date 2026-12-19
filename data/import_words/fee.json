@@ -31,7 +31,12 @@
       "translation": "جنية"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Elfe"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Fee",

@@ -30,7 +30,12 @@
   "wortfamilie_basen": [
     "ferkel"
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Schweinchen"
+    }
+  ],
   "fehlschreibungen": [
     "Ferkal",
     "Ferckel",

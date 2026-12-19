@@ -31,7 +31,12 @@
       "translation": "قاعة"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Halle"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Saal",

@@ -29,7 +29,12 @@
       "translation": "تذكار"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Andenken"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Souvenir",

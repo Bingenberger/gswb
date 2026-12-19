@@ -29,7 +29,12 @@
       "translation": "رف"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Bord"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "das",
     "singular": "das Regal",

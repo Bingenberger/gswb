@@ -31,7 +31,12 @@
       "translation": "أوبرا"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Operette"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "die",
     "singular": "die Oper",

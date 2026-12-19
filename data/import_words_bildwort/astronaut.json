@@ -31,7 +31,12 @@
       "translation": "رائد فضاء"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kosmonaut"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Astronaut",

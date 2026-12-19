@@ -50,7 +50,12 @@
       "translation": "جريب فروت"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Pampelmuse"
+    }
+  ],
   "fehlschreibungen": [
     "Greipfruit",
     "Grapfruit",

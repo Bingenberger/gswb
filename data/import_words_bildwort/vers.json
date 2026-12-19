@@ -31,7 +31,12 @@
       "translation": "بيت شعر"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Strophe"
+    }
+  ],
   "grammatische_formen": {
     "artikel": "der",
     "singular": "der Vers",

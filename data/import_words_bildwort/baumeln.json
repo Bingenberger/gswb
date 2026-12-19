@@ -31,7 +31,12 @@
       "translation": "يتدلّى"
     }
   ],
-  "beziehungen": [],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "herunterhängen"
+    }
+  ],
   "grammatische_formen": {
     "infinitiv": "baumeln",
     "praesens": {
