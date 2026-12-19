@@ -371,6 +371,8 @@ def build(args):
         "icons": icons,
         "count": len(entries),
         "symbols": len(svgs),
+        # Wortfelder fuer den Aufsatz (data/wortfelder_aufsatz.json)
+        "essay": json.loads((ROOT / "data" / "wortfelder_aufsatz.json").read_text(encoding="utf-8")),
     }
     data_b64, data_raw = pack(entries)
     svg_b64, svg_raw = pack(svgs)

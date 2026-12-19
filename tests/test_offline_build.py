@@ -68,6 +68,8 @@ class OfflineBuildTest(unittest.TestCase):
         self.assertIn("Gleiche Schreibung", html)
         self.assertIn("gibt es zweimal", html)
         self.assertIn("function incomingField(", html)
+        self.assertIn("function essayFieldPage(", html)
+        self.assertIn('"essay": [', html)
 
     def _build_site(self, tmp):
         words = Path(tmp) / "words"

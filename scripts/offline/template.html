@@ -250,6 +250,7 @@ function homePage() {
       el("div", { class: "home-secondary-links" },
         link("#/strategien", "pencil-line", "Rechtschreibstrategien"),
         link("#/gws", "book-open-text", "Grundwortschatz NRW"),
+        link("#/wortfelder", "shapes", "Wortfelder für den Aufsatz"),
         link("#/abc/A", "text-aa", "Wörter von A bis Z"),
         link("#/info", "speaker-high", "Hinweise zur Sprachausgabe")))),
     word ? el("section", { class: "wotd-section" }, el("div", { class: "wotd-card" },
@@ -381,6 +382,8 @@ function wordPage(lemma) {
   const fieldTargets = (word.r && word.r.fie) || [];
   const fields = el("section", { class: "card detail-card card-accent card-fields" },
     sectionHeading("shapes", "Wortfelder"),
+    essayField(word.l) ? el("p", { class: "essay-field-hint" }, el("a", { class: "primary-button link-button", href: "#/wortfeld/" + encodeURIComponent(word.l) },
+      `Statt „${word.l}“: Wörter für den Aufsatz`)) : null,
     fieldTargets.length || incomingField(word).length ? el("div", { class: "word-field-grid" },
       incomingField(word).length ? el("section", { class: "word-field-box" },
         el("p", { class: "field-title" }, `Wörter wie „${word.l}“`),
@@ -460,6 +463,29 @@ function homographChoicePage(query) {
       el("a", { href: wordLink(word.l) }, article(word) + word.l), posPill(word, true),
       el("span", { class: "homograph-definition" }, (word.e || "").slice(0, 80)))))];
 }
+// ---------- Wortfelder für den Aufsatz ----------
+function essayField(lemma) { return (META.essay || []).find(field => field.lemma === lemma); }
+function essayFieldsPage() {
+  document.title = "Wortfelder für den Aufsatz | Grundschul-Wörterbuch";
+  return el("article", { class: "word-page" }, el("section", { class: "card detail-card card-accent card-fields" },
+    sectionHeading("shapes", "Wortfelder für den Aufsatz", "h1", "font-size: 1.6rem;"),
+    el("p", { class: "muted-hint" }, "Manche Wörter schreibt man in einer Geschichte immer wieder. Hier findest du andere Wörter, die genauer sagen, was passiert."),
+    el("ul", { class: "essay-field-list" }, (META.essay || []).map(field =>
+      el("li", {}, el("a", { class: "essay-field-link", href: "#/wortfeld/" + encodeURIComponent(field.lemma) }, `Statt „${field.lemma}“`))))));
+}
+function essayFieldPage(lemma) {
+  const field = essayField(lemma);
+  if (!field) return notFound(lemma);
+  document.title = `Statt „${field.lemma}“ | Grundschul-Wörterbuch`;
+  return el("article", { class: "word-page" }, el("section", { class: "card detail-card card-accent card-fields" },
+    sectionHeading("shapes", `Statt „${field.lemma}“`, "h1", "font-size: 1.6rem;"),
+    el("p", { class: "muted-hint" }, field.einleitung),
+    el("div", { class: "word-field-grid" }, field.gruppen.map(group => el("section", { class: "word-field-box" },
+      el("p", { class: "field-title" }, group.name),
+      el("ul", { class: "link-list" }, group.woerter.map(w => el("li", {}, BY_LEMMA.has(w) ? el("a", { href: wordLink(w) }, w) : w)))))),
+    el("p", { class: "essay-field-back" }, el("a", { href: wordLink(field.lemma) }, `Zum Wort „${field.lemma}“`), " · ",
+      el("a", { href: "#/wortfelder" }, "Alle Wortfelder für den Aufsatz"))));
+}
 function searchPage(query) {
   const results = search(query, 30);
   return el("section", { class: "search-hero" }, el("div", { class: "search-panel" },
@@ -528,6 +554,8 @@ function route() {
   else if (section === "gws") content = gwsPage(grade);
   else if (section === "abc") content = abcPage(arg || "A");
   else if (section === "suche") content = searchPage(arg);
+  else if (section === "wortfelder") content = essayFieldsPage();
+  else if (section === "wortfeld") content = essayFieldPage(arg);
   else if (section === "info") content = infoPage();
   else content = homePage();
   view.replaceChildren(...[content].flat(Infinity).filter(Boolean));
