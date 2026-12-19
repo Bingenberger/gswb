@@ -1,22 +1,22 @@
 {
-  "lemma": "Lächeln",
-  "wortart": "Nomen",
-  "silben": "Lä-cheln",
-  "begriffserklaerung": "Ein Lächeln ist ein freundlicher Gesichtsausdruck, bei dem die Mundwinkel nach oben gehen. Man lächelt, wenn man glücklich oder freundlich ist.",
-  "beispielsatz": "Das Lächeln von Mia machte alle in der Klasse fröhlich.",
-  "rechtschreibstrategie": "„Lächeln“ kommt von „lachen“. Darum schreibst du „ä“ und nicht „e“.",
+  "lemma": "lächeln",
+  "wortart": "Verb",
+  "silben": "lä-cheln",
+  "begriffserklaerung": "Freundlich den Mund verziehen, so dass die Mundwinkel nach oben gehen, ohne laut zu lachen.",
+  "beispielsatz": "Das Baby lächelt, wenn es seine Mama sieht.",
+  "rechtschreibstrategie": "Leite ab: „lächeln“ kommt von „lachen“. Darum schreibst du ä und nicht e.",
   "rechtschreibkategorien": [
     "Ableitungswort"
   ],
   "wortfamilie_basen": [
-    "lächel"
+    "lach"
   ],
-  "bild_datei": "Lächeln.webp",
-  "audio_datei": "Lächeln.mp3",
+  "bild_datei": "lächeln.webp",
+  "audio_datei": "lächeln.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
-      "translation": "smile"
+      "translation": "to smile"
     },
     {
       "language_code": "fr",
@@ -24,11 +24,11 @@
     },
     {
       "language_code": "tr",
-      "translation": "gülümseme"
+      "translation": "gülümsemek"
     },
     {
       "language_code": "ar",
-      "translation": "ابتسامة"
+      "translation": "يَبتَسِم"
     }
   ],
   "beziehungen": [
@@ -38,35 +38,46 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Grinsen"
+      "target_lemma": "grinsen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "schmunzeln"
     }
   ],
   "grammatische_formen": {
-    "artikel": "das",
-    "singular": "das Lächeln",
-    "plural": "die Lächeln",
-    "deklination": {
-      "singular": {
-        "nominativ": "das Lächeln",
-        "genitiv": "des Lächelns",
-        "dativ": "dem Lächeln",
-        "akkusativ": "das Lächeln"
-      },
-      "plural": {
-        "nominativ": "die Lächeln",
-        "genitiv": "der Lächeln",
-        "dativ": "den Lächeln",
-        "akkusativ": "die Lächeln"
-      }
+    "infinitiv": "lächeln",
+    "praesens": {
+      "ich": "lächle",
+      "du": "lächelst",
+      "er_sie_es": "lächelt",
+      "wir": "lächeln",
+      "ihr": "lächelt",
+      "sie": "lächeln"
+    },
+    "perfekt": {
+      "ich": "habe gelächelt",
+      "du": "hast gelächelt",
+      "er_sie_es": "hat gelächelt",
+      "wir": "haben gelächelt",
+      "ihr": "habt gelächelt",
+      "sie": "haben gelächelt"
+    },
+    "praeteritum": {
+      "ich": "lächelte",
+      "du": "lächeltest",
+      "er_sie_es": "lächelte",
+      "wir": "lächelten",
+      "ihr": "lächeltet",
+      "sie": "lächelten"
     }
   },
   "fehlschreibungen": [
-    "Lecheln",
-    "Lächlen",
-    "Lechaln",
-    "Lähceln",
-    "Läscheln",
-    "Lacheln"
+    "lecheln",
+    "lächlen",
+    "lacheln",
+    "läscheln"
   ],
-  "klassenstufe": "1/2"
+  "klassenstufe": "1/2",
+  "bildwort_id": "laecheln"
 }

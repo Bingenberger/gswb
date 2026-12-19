@@ -1,35 +1,35 @@
 {
-  "lemma": "Verzeihen",
-  "wortart": "Nomen",
-  "silben": "Ver-zei-hen",
-  "begriffserklaerung": "Das Verzeihen bedeutet, dass man jemandem nicht mehr böse ist, obwohl er etwas Falsches getan hat.",
-  "beispielsatz": "Das Verzeihen fiel Lisa schwer, aber am Ende umarmten sich die beiden Freundinnen wieder.",
-  "rechtschreibstrategie": "„Verzeihen“ besteht aus „Ver-“ und „zeihen“. Sprich deutlich: zei-hen. Das „h“ steht zwischen den Silben. Die Vorsilbe „ver-“ schreibst du immer mit v.",
+  "lemma": "verzeihen",
+  "wortart": "Verb",
+  "silben": "ver-zei-hen",
+  "begriffserklaerung": "Jemandem nicht mehr böse sein, nachdem er etwas falsch gemacht hat.",
+  "beispielsatz": "Ich verzeihe meinem Bruder, dass er mein Bild zerknickt hat.",
+  "rechtschreibstrategie": "„verzeihen“ besteht aus „ver-“ und „zeihen“. Sprich deutlich: ver-zei-hen. Das h steht zwischen den Silben. Die Vorsilbe „ver-“ schreibst du immer mit v.",
   "rechtschreibkategorien": [
     "Bausteinwort",
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
-    "verzeih"
+    "zeih"
   ],
-  "bild_datei": "Verzeihen.webp",
-  "audio_datei": "Verzeihen.mp3",
+  "bild_datei": "verzeihen.webp",
+  "audio_datei": "verzeihen.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
-      "translation": "forgiveness"
+      "translation": "to forgive"
     },
     {
       "language_code": "fr",
-      "translation": "le pardon"
+      "translation": "pardonner"
     },
     {
       "language_code": "tr",
-      "translation": "affetme"
+      "translation": "affetmek"
     },
     {
       "language_code": "ar",
-      "translation": "المغفرة"
+      "translation": "يُسامِح"
     }
   ],
   "beziehungen": [
@@ -39,44 +39,46 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Entschuldigung"
-    },
-    {
-      "relation_type": "word_field",
-      "target_lemma": "Versöhnung"
+      "target_lemma": "entschuldigen"
     },
     {
       "relation_type": "synonym",
-      "target_lemma": "Vergebung"
+      "target_lemma": "vergeben"
     }
   ],
   "grammatische_formen": {
-    "artikel": "das",
-    "singular": "das Verzeihen",
-    "plural": "–",
-    "deklination": {
-      "singular": {
-        "nominativ": "das Verzeihen",
-        "genitiv": "des Verzeihens",
-        "dativ": "dem Verzeihen",
-        "akkusativ": "das Verzeihen"
-      },
-      "plural": {
-        "nominativ": "–",
-        "genitiv": "–",
-        "dativ": "–",
-        "akkusativ": "–"
-      }
+    "infinitiv": "verzeihen",
+    "praesens": {
+      "ich": "verzeihe",
+      "du": "verzeihst",
+      "er_sie_es": "verzeiht",
+      "wir": "verzeihen",
+      "ihr": "verzeiht",
+      "sie": "verzeihen"
+    },
+    "perfekt": {
+      "ich": "habe verziehen",
+      "du": "hast verziehen",
+      "er_sie_es": "hat verziehen",
+      "wir": "haben verziehen",
+      "ihr": "habt verziehen",
+      "sie": "haben verziehen"
+    },
+    "praeteritum": {
+      "ich": "verzieh",
+      "du": "verziehst",
+      "er_sie_es": "verzieh",
+      "wir": "verziehen",
+      "ihr": "verzieht",
+      "sie": "verziehen"
     }
   },
   "fehlschreibungen": [
-    "Ferzeihen",
-    "Verzaien",
-    "Verseihen",
-    "Verzeichnen",
-    "Verzeien",
-    "Verzeihn",
-    "Verzaichen"
+    "ferzeihen",
+    "verzeien",
+    "verzaihen",
+    "verseihen"
   ],
-  "klassenstufe": "3/4"
+  "klassenstufe": "3/4",
+  "bildwort_id": "verzeihen"
 }

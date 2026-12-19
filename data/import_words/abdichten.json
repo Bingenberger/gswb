@@ -1,53 +1,34 @@
 {
-  "lemma": "Abdichten",
-  "wortart": "Nomen",
-  "silben": "Ab-dich-ten",
-  "begriffserklaerung": "Das Abdichten bedeutet, dass man eine Lücke oder einen Spalt so verschließt, dass kein Wasser, keine Luft oder kein Gas mehr durchkommt.",
-  "beispielsatz": "Das Abdichten der undichten Fensterfuge hat die kalte Zugluft gestoppt.",
-  "rechtschreibstrategie": "Das Wort „Abdichten\" ist aus „ab\" und „dichten\" zusammengesetzt. Sprich beide Teile deutlich: AB-DICH-TEN. Das „ch\" klingt wie in „Licht\".",
+  "lemma": "abdichten",
+  "wortart": "Verb",
+  "silben": "ab-dich-ten",
+  "begriffserklaerung": "Etwas so verschließen, dass kein Wasser, keine Luft und keine Kälte durchkommt.",
+  "beispielsatz": "Papa dichtet das undichte Fenster mit Silikon ab.",
+  "rechtschreibstrategie": "„abdichten“ besteht aus „ab“ und „dichten“ (wie „dicht“). Sprich deutlich: ab-dich-ten. Das „ch“ klingt wie in „Licht“.",
   "rechtschreibkategorien": [
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
     "dicht"
   ],
-  "bild_datei": "Abdichten.webp",
-  "audio_datei": "Abdichten.mp3",
-  "grammatische_formen": {
-    "artikel": "das",
-    "singular": "das Abdichten",
-    "plural": "—",
-    "deklination": {
-      "singular": {
-        "nominativ": "das Abdichten",
-        "genitiv": "des Abdichtens",
-        "dativ": "dem Abdichten",
-        "akkusativ": "das Abdichten"
-      },
-      "plural": {
-        "nominativ": "—",
-        "genitiv": "—",
-        "dativ": "—",
-        "akkusativ": "—"
-      }
-    }
-  },
+  "bild_datei": "abdichten.webp",
+  "audio_datei": "abdichten.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
-      "translation": "sealing"
+      "translation": "to seal"
     },
     {
       "language_code": "fr",
-      "translation": "étanchéification"
+      "translation": "étanchéifier"
     },
     {
       "language_code": "tr",
-      "translation": "sızdırmazlık sağlama"
+      "translation": "sızdırmaz hale getirmek"
     },
     {
       "language_code": "ar",
-      "translation": "إحكام الإغلاق"
+      "translation": "يُحكِم الإغلاق"
     }
   ],
   "beziehungen": [
@@ -58,14 +39,45 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Dichtung"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "verschließen"
     }
   ],
+  "grammatische_formen": {
+    "infinitiv": "abdichten",
+    "praesens": {
+      "ich": "dichte ab",
+      "du": "dichtest ab",
+      "er_sie_es": "dichtet ab",
+      "wir": "dichten ab",
+      "ihr": "dichtet ab",
+      "sie": "dichten ab"
+    },
+    "perfekt": {
+      "ich": "habe abgedichtet",
+      "du": "hast abgedichtet",
+      "er_sie_es": "hat abgedichtet",
+      "wir": "haben abgedichtet",
+      "ihr": "habt abgedichtet",
+      "sie": "haben abgedichtet"
+    },
+    "praeteritum": {
+      "ich": "dichtete ab",
+      "du": "dichtetest ab",
+      "er_sie_es": "dichtete ab",
+      "wir": "dichteten ab",
+      "ihr": "dichtetet ab",
+      "sie": "dichteten ab"
+    }
+  },
   "fehlschreibungen": [
-    "Appdichten",
-    "Abdighten",
-    "Abdickten",
-    "Abditen",
-    "Abdicten"
+    "apdichten",
+    "abdichen",
+    "abdiechten",
+    "abtichten"
   ],
-  "klassenstufe": "3/4"
+  "klassenstufe": "3/4",
+  "bildwort_id": "abdichten"
 }

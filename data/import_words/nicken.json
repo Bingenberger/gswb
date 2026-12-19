@@ -1,34 +1,34 @@
 {
-  "lemma": "Nicken",
-  "wortart": "Nomen",
-  "silben": "Ni-cken",
-  "begriffserklaerung": "Das Nicken ist eine Bewegung mit dem Kopf nach unten und wieder nach oben. Damit zeigt man zum Beispiel, dass man „Ja\" sagt oder zustimmt.",
-  "beispielsatz": "Mit einem freundlichen Nicken zeigte Lena, dass sie einverstanden war.",
-  "rechtschreibstrategie": "In „Nicken\" steckt ein kurzes „i\". Nach einem kurzen Vokal folgt oft ein Doppelkonsonant – hier „ck\". Denk daran: kurzes „i\", also „ck\"!",
+  "lemma": "nicken",
+  "wortart": "Verb",
+  "silben": "ni-cken",
+  "begriffserklaerung": "Den Kopf kurz nach unten und wieder nach oben bewegen, oft um Ja zu sagen.",
+  "beispielsatz": "Lena nickt, als die Lehrerin sie fragt.",
+  "rechtschreibstrategie": "In „nicken“ ist das i kurz. Darum schreibst du ck: ni-cken.",
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
     "nick"
   ],
-  "bild_datei": "Nicken.webp",
-  "audio_datei": "Nicken.mp3",
+  "bild_datei": "nicken.webp",
+  "audio_datei": "nicken.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
-      "translation": "nod"
+      "translation": "to nod"
     },
     {
       "language_code": "fr",
-      "translation": "hochement de tête"
+      "translation": "hocher la tête"
     },
     {
       "language_code": "tr",
-      "translation": "baş sallama"
+      "translation": "başını sallamak"
     },
     {
       "language_code": "ar",
-      "translation": "إيماءة برأس"
+      "translation": "يُومِئ برأسه"
     }
   ],
   "beziehungen": [
@@ -38,30 +38,38 @@
     }
   ],
   "grammatische_formen": {
-    "artikel": "das",
-    "singular": "das Nicken",
-    "plural": "–",
-    "deklination": {
-      "singular": {
-        "nominativ": "das Nicken",
-        "genitiv": "des Nickens",
-        "dativ": "dem Nicken",
-        "akkusativ": "das Nicken"
-      },
-      "plural": {
-        "nominativ": "–",
-        "genitiv": "–",
-        "dativ": "–",
-        "akkusativ": "–"
-      }
+    "infinitiv": "nicken",
+    "praesens": {
+      "ich": "nicke",
+      "du": "nickst",
+      "er_sie_es": "nickt",
+      "wir": "nicken",
+      "ihr": "nickt",
+      "sie": "nicken"
+    },
+    "perfekt": {
+      "ich": "habe genickt",
+      "du": "hast genickt",
+      "er_sie_es": "hat genickt",
+      "wir": "haben genickt",
+      "ihr": "habt genickt",
+      "sie": "haben genickt"
+    },
+    "praeteritum": {
+      "ich": "nickte",
+      "du": "nicktest",
+      "er_sie_es": "nickte",
+      "wir": "nickten",
+      "ihr": "nicktet",
+      "sie": "nickten"
     }
   },
   "fehlschreibungen": [
-    "Nikken",
-    "Niken",
-    "Nicen",
-    "Nickken",
-    "Nicking"
+    "niken",
+    "nikken",
+    "nicen",
+    "nickn"
   ],
-  "klassenstufe": "3/4"
+  "klassenstufe": "1/2",
+  "bildwort_id": "nicken"
 }

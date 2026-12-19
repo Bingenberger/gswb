@@ -1,34 +1,34 @@
 {
-  "lemma": "Schleppen",
-  "wortart": "Nomen",
-  "silben": "Schlep-pen",
-  "begriffserklaerung": "Das Schleppen bedeutet, etwas Schweres mit viel Mühe zu tragen oder zu ziehen.",
-  "beispielsatz": "Das Schleppen der schweren Einkaufstaschen macht müde.",
-  "rechtschreibstrategie": "Das Wort „Schleppen\" hat ein doppeltes p, weil der Vokal e davor kurz gesprochen wird. Hör genau hin: Schlep-pen!",
+  "lemma": "schleppen",
+  "wortart": "Verb",
+  "silben": "schlep-pen",
+  "begriffserklaerung": "Etwas Schweres mühsam tragen oder hinter sich herziehen.",
+  "beispielsatz": "Wir schleppen die schweren Einkaufstaschen nach Hause.",
+  "rechtschreibstrategie": "Das e in „schleppen“ ist kurz. Darum schreibst du pp: schlep-pen.",
   "rechtschreibkategorien": [
     "Wort mit Kürzezeichen"
   ],
   "wortfamilie_basen": [
     "schlepp"
   ],
-  "bild_datei": "Schleppen.webp",
-  "audio_datei": "Schleppen.mp3",
+  "bild_datei": "schleppen.webp",
+  "audio_datei": "schleppen.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
-      "translation": "dragging"
+      "translation": "to drag"
     },
     {
       "language_code": "fr",
-      "translation": "le traînage"
+      "translation": "traîner"
     },
     {
       "language_code": "tr",
-      "translation": "sürükleme"
+      "translation": "sürüklemek"
     },
     {
       "language_code": "ar",
-      "translation": "السحب"
+      "translation": "يَجُرّ"
     }
   ],
   "beziehungen": [
@@ -38,37 +38,46 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Tragen"
+      "target_lemma": "tragen"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Ziehen"
+      "target_lemma": "ziehen"
     }
   ],
   "grammatische_formen": {
-    "artikel": "das",
-    "singular": "das Schleppen",
-    "plural": "die Schleppen",
-    "deklination": {
-      "singular": {
-        "nominativ": "das Schleppen",
-        "genitiv": "des Schleppens",
-        "dativ": "dem Schleppen",
-        "akkusativ": "das Schleppen"
-      },
-      "plural": {
-        "nominativ": "die Schleppen",
-        "genitiv": "der Schleppen",
-        "dativ": "den Schleppen",
-        "akkusativ": "die Schleppen"
-      }
+    "infinitiv": "schleppen",
+    "praesens": {
+      "ich": "schleppe",
+      "du": "schleppst",
+      "er_sie_es": "schleppt",
+      "wir": "schleppen",
+      "ihr": "schleppt",
+      "sie": "schleppen"
+    },
+    "perfekt": {
+      "ich": "habe geschleppt",
+      "du": "hast geschleppt",
+      "er_sie_es": "hat geschleppt",
+      "wir": "haben geschleppt",
+      "ihr": "habt geschleppt",
+      "sie": "haben geschleppt"
+    },
+    "praeteritum": {
+      "ich": "schleppte",
+      "du": "schlepptest",
+      "er_sie_es": "schleppte",
+      "wir": "schleppten",
+      "ihr": "schlepptet",
+      "sie": "schleppten"
     }
   },
   "fehlschreibungen": [
-    "Schlefen",
-    "Schlepfen",
-    "Schlepen",
-    "Schläppen"
+    "schlepen",
+    "schläppen",
+    "schlebben",
+    "schlepn"
   ],
-  "klassenstufe": "3/4"
+  "klassenstufe": "3/4",
+  "bildwort_id": "schleppen"
 }

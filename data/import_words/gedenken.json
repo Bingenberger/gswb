@@ -1,34 +1,34 @@
 {
-  "lemma": "Gedenken",
-  "wortart": "Nomen",
-  "silben": "Ge-den-ken",
-  "begriffserklaerung": "Das Gedenken bedeutet, dass man an jemanden oder etwas denkt, das vergangen ist – zum Beispiel an einen Menschen, den man vermisst.",
-  "beispielsatz": "Zum Gedenken an die Opfer des Krieges legen die Kinder Blumen nieder.",
-  "rechtschreibstrategie": "„Gedenken“ hat die Vorsilbe „Ge-“ und kommt von „denken“: Ge-den-ken.",
+  "lemma": "gedenken",
+  "wortart": "Verb",
+  "silben": "ge-den-ken",
+  "begriffserklaerung": "An jemanden oder etwas mit Achtung zurückdenken, besonders an Verstorbene.",
+  "beispielsatz": "Am Gedenktag gedenken wir der Menschen, die im Krieg gestorben sind.",
+  "rechtschreibstrategie": "„gedenken“ hat die Vorsilbe „ge-“ und kommt von „denken“: ge-den-ken.",
   "rechtschreibkategorien": [
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
     "denk"
   ],
-  "bild_datei": "Gedenken.webp",
-  "audio_datei": "Gedenken.mp3",
+  "bild_datei": "gedenken.webp",
+  "audio_datei": "gedenken.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
-      "translation": "remembrance"
+      "translation": "to commemorate"
     },
     {
       "language_code": "fr",
-      "translation": "commémoration"
+      "translation": "commémorer"
     },
     {
       "language_code": "tr",
-      "translation": "anma"
+      "translation": "anmak"
     },
     {
       "language_code": "ar",
-      "translation": "تذكر"
+      "translation": "يُحيي ذِكرى"
     }
   ],
   "beziehungen": [
@@ -42,36 +42,42 @@
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Erinnerung"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Erinnerung"
+      "target_lemma": "erinnern"
     }
   ],
   "grammatische_formen": {
-    "artikel": "das",
-    "singular": "das Gedenken",
-    "plural": "–",
-    "deklination": {
-      "singular": {
-        "nominativ": "das Gedenken",
-        "genitiv": "des Gedenkens",
-        "dativ": "dem Gedenken",
-        "akkusativ": "das Gedenken"
-      },
-      "plural": {
-        "nominativ": "–",
-        "genitiv": "–",
-        "dativ": "–",
-        "akkusativ": "–"
-      }
+    "infinitiv": "gedenken",
+    "praesens": {
+      "ich": "gedenke",
+      "du": "gedenkst",
+      "er_sie_es": "gedenkt",
+      "wir": "gedenken",
+      "ihr": "gedenkt",
+      "sie": "gedenken"
+    },
+    "perfekt": {
+      "ich": "habe gedacht",
+      "du": "hast gedacht",
+      "er_sie_es": "hat gedacht",
+      "wir": "haben gedacht",
+      "ihr": "habt gedacht",
+      "sie": "haben gedacht"
+    },
+    "praeteritum": {
+      "ich": "gedachte",
+      "du": "gedachtest",
+      "er_sie_es": "gedachte",
+      "wir": "gedachten",
+      "ihr": "gedachtet",
+      "sie": "gedachten"
     }
   },
   "fehlschreibungen": [
-    "Gedencken",
-    "Gedänken",
-    "Gedanken"
+    "gedencken",
+    "gedänken",
+    "gedengen",
+    "gedenkn"
   ],
-  "klassenstufe": "3/4"
+  "klassenstufe": "3/4",
+  "bildwort_id": "gedenken"
 }

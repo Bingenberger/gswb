@@ -1,18 +1,18 @@
 {
-  "lemma": "Vegan",
-  "wortart": "Nomen",
-  "silben": "Ve-gan",
-  "begriffserklaerung": "Vegan bedeutet, dass man keine Lebensmittel von Tieren isst oder benutzt – also kein Fleisch, keine Milch, keine Eier und keinen Honig.",
-  "beispielsatz": "Meine Tante lebt als Vegan und isst nur Dinge, die aus Pflanzen gemacht sind.",
-  "rechtschreibstrategie": "In „vegan“ hörst du ein w, schreibst aber v. Das Wort kommt aus einer anderen Sprache – merk es dir.",
+  "lemma": "vegan",
+  "wortart": "Adjektiv",
+  "silben": "ve-gan",
+  "begriffserklaerung": "Vegan bedeutet: ohne Fleisch, Fisch, Milch, Eier und andere Dinge von Tieren.",
+  "beispielsatz": "Mein Onkel isst vegan, deshalb backen wir einen Kuchen ohne Eier und Milch.",
+  "rechtschreibstrategie": "In „vegan“ hörst du ein w, schreibst aber v. Das Wort kommt aus einer anderen Sprache. Das musst du dir merken.",
   "rechtschreibkategorien": [
     "Merkwort mit V"
   ],
   "wortfamilie_basen": [
     "vegan"
   ],
-  "bild_datei": "Vegan.webp",
-  "audio_datei": "Vegan.mp3",
+  "bild_datei": "vegan.webp",
+  "audio_datei": "vegan.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
@@ -20,7 +20,7 @@
     },
     {
       "language_code": "fr",
-      "translation": "végétalien"
+      "translation": "végan"
     },
     {
       "language_code": "tr",
@@ -28,44 +28,34 @@
     },
     {
       "language_code": "ar",
-      "translation": "نباتي صارم"
+      "translation": "نباتي صِرف"
     }
   ],
   "beziehungen": [
     {
       "relation_type": "word_family",
-      "target_lemma": "Veganismus"
+      "target_lemma": "Veganer"
     },
     {
       "relation_type": "word_family",
       "target_lemma": "Veganerin"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "vegetarisch"
     }
   ],
   "grammatische_formen": {
-    "artikel": "der",
-    "singular": "der Vegan",
-    "plural": "die Veganer",
-    "deklination": {
-      "singular": {
-        "nominativ": "der Vegan",
-        "genitiv": "des Vegans",
-        "dativ": "dem Vegan",
-        "akkusativ": "den Vegan"
-      },
-      "plural": {
-        "nominativ": "die Veganer",
-        "genitiv": "der Veganer",
-        "dativ": "den Veganern",
-        "akkusativ": "die Veganer"
-      }
-    }
+    "positiv": "vegan",
+    "komparativ": "–",
+    "superlativ": "–"
   },
   "fehlschreibungen": [
-    "Fegan",
-    "Wegan",
-    "Veegan",
-    "Vegahn",
-    "Vehgan"
+    "wegan",
+    "fegan",
+    "veegan",
+    "vegahn"
   ],
-  "klassenstufe": "3/4"
+  "klassenstufe": "3/4",
+  "bildwort_id": "vegan"
 }

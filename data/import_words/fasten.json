@@ -1,65 +1,79 @@
 {
-  "lemma": "Fasten",
-  "wortart": "Nomen",
-  "silben": "Fas-ten",
-  "begriffserklaerung": "Fasten bedeutet, dass man für eine bestimmte Zeit nichts oder nur sehr wenig isst. Manche Menschen fasten aus religiösen Gründen oder weil es gesund ist.",
-  "beispielsatz": "Während des Fastens trinken viele Menschen viel Wasser und essen keine Süßigkeiten.",
-  "rechtschreibstrategie": "Das Wort „Fasten\" hat nach dem kurzen „a\" ein „s\" und ein „t\" – sprich es laut in Silben: Fas-ten. Das „s\" und das „t\" gehören zu zwei verschiedenen Silben.",
+  "lemma": "fasten",
+  "wortart": "Verb",
+  "silben": "fas-ten",
+  "begriffserklaerung": "Eine Zeit lang nichts oder nur wenig essen, oft aus religiösen Gründen.",
+  "beispielsatz": "Im Ramadan fastet meine Familie tagsüber.",
+  "rechtschreibstrategie": "Sprich in Silben: fas-ten. Du hörst jeden Laut und schreibst ihn so.",
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
     "fast"
   ],
-  "bild_datei": "Fasten.webp",
-  "audio_datei": "Fasten.mp3",
+  "bild_datei": "fasten.webp",
+  "audio_datei": "fasten.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
-      "translation": "fasting"
+      "translation": "to fast"
     },
     {
       "language_code": "fr",
-      "translation": "jeûne"
+      "translation": "jeûner"
     },
     {
       "language_code": "tr",
-      "translation": "oruç"
+      "translation": "oruç tutmak"
     },
     {
       "language_code": "ar",
-      "translation": "صيام"
+      "translation": "يَصوم"
     }
   ],
   "beziehungen": [
     {
       "relation_type": "word_family",
       "target_lemma": "Fastenzeit"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "verzichten"
     }
   ],
   "grammatische_formen": {
-    "artikel": "das",
-    "singular": "das Fasten",
-    "plural": "–",
-    "deklination": {
-      "singular": {
-        "nominativ": "das Fasten",
-        "genitiv": "des Fastens",
-        "dativ": "dem Fasten",
-        "akkusativ": "das Fasten"
-      },
-      "plural": {
-        "nominativ": "–",
-        "genitiv": "–",
-        "dativ": "–",
-        "akkusativ": "–"
-      }
+    "infinitiv": "fasten",
+    "praesens": {
+      "ich": "faste",
+      "du": "fastest",
+      "er_sie_es": "fastet",
+      "wir": "fasten",
+      "ihr": "fastet",
+      "sie": "fasten"
+    },
+    "perfekt": {
+      "ich": "habe gefastet",
+      "du": "hast gefastet",
+      "er_sie_es": "hat gefastet",
+      "wir": "haben gefastet",
+      "ihr": "habt gefastet",
+      "sie": "haben gefastet"
+    },
+    "praeteritum": {
+      "ich": "fastete",
+      "du": "fastetest",
+      "er_sie_es": "fastete",
+      "wir": "fasteten",
+      "ihr": "fastetet",
+      "sie": "fasteten"
     }
   },
   "fehlschreibungen": [
-    "Vasten",
-    "Fassten",
-    "Fastem"
+    "vasten",
+    "fassten",
+    "fastem",
+    "faßten"
   ],
-  "klassenstufe": "3/4"
+  "klassenstufe": "3/4",
+  "bildwort_id": "fasten"
 }

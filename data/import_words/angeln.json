@@ -1,34 +1,34 @@
 {
-  "lemma": "Angeln",
-  "wortart": "Nomen",
-  "silben": "An-geln",
-  "begriffserklaerung": "Angeln ist eine Freizeitbeschäftigung, bei der man mit einer Angel und einem Haken Fische aus dem Wasser fängt.",
-  "beispielsatz": "Am Wochenende geht Papa mit mir zum Angeln an den See.",
-  "rechtschreibstrategie": "Sprich das Wort laut in Silben: An – geln. Das „ng\" klingt weich, du schreibst aber beide Buchstaben n und g hintereinander.",
+  "lemma": "angeln",
+  "wortart": "Verb",
+  "silben": "an-geln",
+  "begriffserklaerung": "Mit einer Angel versuchen, einen Fisch zu fangen.",
+  "beispielsatz": "Am Wochenende angeln Opa und ich am See.",
+  "rechtschreibstrategie": "Sprich das Wort in Silben: an-geln. Du hörst „ng“ und schreibst n und g. Denk an „Angel“.",
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
     "angel"
   ],
-  "bild_datei": "Angeln.webp",
-  "audio_datei": "Angeln.mp3",
+  "bild_datei": "angeln.webp",
+  "audio_datei": "angeln.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
-      "translation": "fishing"
+      "translation": "to fish"
     },
     {
       "language_code": "fr",
-      "translation": "pêche à la ligne"
+      "translation": "pêcher"
     },
     {
       "language_code": "tr",
-      "translation": "balık tutma"
+      "translation": "balık tutmak"
     },
     {
       "language_code": "ar",
-      "translation": "صيد السمك"
+      "translation": "يَصطاد السمك"
     }
   ],
   "beziehungen": [
@@ -41,34 +41,43 @@
       "target_lemma": "Angler"
     },
     {
-      "relation_type": "synonym",
-      "target_lemma": "Fischen"
+      "relation_type": "word_field",
+      "target_lemma": "fischen"
     }
   ],
   "grammatische_formen": {
-    "artikel": "das",
-    "singular": "das Angeln",
-    "plural": "–",
-    "deklination": {
-      "singular": {
-        "nominativ": "das Angeln",
-        "genitiv": "des Angelns",
-        "dativ": "dem Angeln",
-        "akkusativ": "das Angeln"
-      },
-      "plural": {
-        "nominativ": "–",
-        "genitiv": "–",
-        "dativ": "–",
-        "akkusativ": "–"
-      }
+    "infinitiv": "angeln",
+    "praesens": {
+      "ich": "angle",
+      "du": "angelst",
+      "er_sie_es": "angelt",
+      "wir": "angeln",
+      "ihr": "angelt",
+      "sie": "angeln"
+    },
+    "perfekt": {
+      "ich": "habe geangelt",
+      "du": "hast geangelt",
+      "er_sie_es": "hat geangelt",
+      "wir": "haben geangelt",
+      "ihr": "habt geangelt",
+      "sie": "haben geangelt"
+    },
+    "praeteritum": {
+      "ich": "angelte",
+      "du": "angeltest",
+      "er_sie_es": "angelte",
+      "wir": "angelten",
+      "ihr": "angeltet",
+      "sie": "angelten"
     }
   },
   "fehlschreibungen": [
-    "Angelen",
-    "Anglen",
-    "Anngeln",
-    "Angäln"
+    "angelen",
+    "anglen",
+    "anngeln",
+    "angäln"
   ],
-  "klassenstufe": "1/2"
+  "klassenstufe": "1/2",
+  "bildwort_id": "angeln"
 }

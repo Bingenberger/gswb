@@ -1,10 +1,10 @@
 {
-  "lemma": "Vorlesen",
-  "wortart": "Nomen",
-  "silben": "Vor-le-sen",
-  "begriffserklaerung": "Das Vorlesen ist, wenn jemand laut aus einem Buch oder einem Text liest, damit andere zuhören können.",
-  "beispielsatz": "Das Vorlesen einer spannenden Geschichte macht allen Kindern Spaß.",
-  "rechtschreibstrategie": "„Vorlesen\" ist ein Bausteinwort aus „vor\" und „lesen\". Schreib beide Teile einfach zusammen: vor + lesen = Vorlesen. Die Vorsilbe „vor-“ schreibst du immer mit v.",
+  "lemma": "vorlesen",
+  "wortart": "Verb",
+  "silben": "vor-le-sen",
+  "begriffserklaerung": "Einen Text laut lesen, damit andere zuhören können.",
+  "beispielsatz": "Am Abend liest Papa mir eine Geschichte vor.",
+  "rechtschreibstrategie": "„vorlesen“ besteht aus „vor“ und „lesen“. Schreib beide Teile zusammen: vor + lesen. Die Vorsilbe „vor-“ schreibst du immer mit v.",
   "rechtschreibkategorien": [
     "Bausteinwort",
     "Merkwort mit V"
@@ -12,24 +12,24 @@
   "wortfamilie_basen": [
     "les"
   ],
-  "bild_datei": "Vorlesen.webp",
-  "audio_datei": "Vorlesen.mp3",
+  "bild_datei": "vorlesen.webp",
+  "audio_datei": "vorlesen.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
-      "translation": "reading aloud"
+      "translation": "to read aloud"
     },
     {
       "language_code": "fr",
-      "translation": "lecture à haute voix"
+      "translation": "lire à haute voix"
     },
     {
       "language_code": "tr",
-      "translation": "sesli okuma"
+      "translation": "sesli okumak"
     },
     {
       "language_code": "ar",
-      "translation": "القراءة بصوت عالٍ"
+      "translation": "يَقرأ بصوت عالٍ"
     }
   ],
   "beziehungen": [
@@ -40,32 +40,49 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Leser"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Vorleser"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "erzählen"
     }
   ],
   "grammatische_formen": {
-    "artikel": "das",
-    "singular": "das Vorlesen",
-    "plural": "–",
-    "deklination": {
-      "singular": {
-        "nominativ": "das Vorlesen",
-        "genitiv": "des Vorlesens",
-        "dativ": "dem Vorlesen",
-        "akkusativ": "das Vorlesen"
-      },
-      "plural": {
-        "nominativ": "–",
-        "genitiv": "–",
-        "dativ": "–",
-        "akkusativ": "–"
-      }
+    "infinitiv": "vorlesen",
+    "praesens": {
+      "ich": "lese vor",
+      "du": "liest vor",
+      "er_sie_es": "liest vor",
+      "wir": "lesen vor",
+      "ihr": "lest vor",
+      "sie": "lesen vor"
+    },
+    "perfekt": {
+      "ich": "habe vorgelesen",
+      "du": "hast vorgelesen",
+      "er_sie_es": "hat vorgelesen",
+      "wir": "haben vorgelesen",
+      "ihr": "habt vorgelesen",
+      "sie": "haben vorgelesen"
+    },
+    "praeteritum": {
+      "ich": "las vor",
+      "du": "last vor",
+      "er_sie_es": "las vor",
+      "wir": "lasen vor",
+      "ihr": "last vor",
+      "sie": "lasen vor"
     }
   },
   "fehlschreibungen": [
-    "Vorlessen",
-    "Forlesen",
-    "Vorleesen",
-    "Vohrlesen"
+    "forlesen",
+    "vorlessen",
+    "vorleesen",
+    "vohrlesen"
   ],
-  "klassenstufe": "1/2"
+  "klassenstufe": "1/2",
+  "bildwort_id": "vorlesen"
 }

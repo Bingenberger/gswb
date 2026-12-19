@@ -1,73 +1,79 @@
 {
-  "lemma": "Schmunzeln",
-  "wortart": "Nomen",
-  "silben": "Schmun-zeln",
-  "begriffserklaerung": "Das Schmunzeln ist ein stilles, freundliches Lächeln, das zeigt, dass man etwas lustig oder schön findet.",
-  "beispielsatz": "Ein breites Schmunzeln huschte über das Gesicht von Oma, als sie den Witz hörte.",
-  "rechtschreibstrategie": "Das Wort kommt vom Verb „schmunzeln\". Höre genau hin: Nach dem kurzen „u\" hörst du ein „n\" und dann ein „z\" – schreibe „nz\", nicht nur „z\".",
+  "lemma": "schmunzeln",
+  "wortart": "Verb",
+  "silben": "schmun-zeln",
+  "begriffserklaerung": "Leise und ein bisschen verschmitzt lächeln, weil man etwas lustig findet.",
+  "beispielsatz": "Oma schmunzelt über meinen Witz.",
+  "rechtschreibstrategie": "Sprich in Silben: schmun-zeln. Nach dem n hörst du ein z, du schreibst „nz“.",
   "rechtschreibkategorien": [
     "Mitsprechwort"
   ],
   "wortfamilie_basen": [
     "schmunzel"
   ],
-  "bild_datei": "Schmunzeln.webp",
-  "audio_datei": "Schmunzeln.mp3",
-  "grammatische_formen": {
-    "artikel": "das",
-    "singular": "das Schmunzeln",
-    "plural": "–",
-    "deklination": {
-      "singular": {
-        "nominativ": "das Schmunzeln",
-        "genitiv": "des Schmunzelns",
-        "dativ": "dem Schmunzeln",
-        "akkusativ": "das Schmunzeln"
-      },
-      "plural": {
-        "nominativ": "–",
-        "genitiv": "–",
-        "dativ": "–",
-        "akkusativ": "–"
-      }
-    }
-  },
+  "bild_datei": "schmunzeln.webp",
+  "audio_datei": "schmunzeln.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
-      "translation": "chuckle / smile"
+      "translation": "to smirk"
     },
     {
       "language_code": "fr",
-      "translation": "sourire amusé"
+      "translation": "sourire"
     },
     {
       "language_code": "tr",
-      "translation": "tebessüm"
+      "translation": "tebessüm etmek"
     },
     {
       "language_code": "ar",
-      "translation": "ابتسامة خفية"
+      "translation": "يَبتَسِم ابتسامة خفيفة"
     }
   ],
   "beziehungen": [
     {
       "relation_type": "word_field",
-      "target_lemma": "Lächeln"
+      "target_lemma": "lächeln"
     },
     {
       "relation_type": "word_field",
-      "target_lemma": "Lachen"
-    },
-    {
-      "relation_type": "synonym",
-      "target_lemma": "Lächeln"
+      "target_lemma": "grinsen"
     }
   ],
+  "grammatische_formen": {
+    "infinitiv": "schmunzeln",
+    "praesens": {
+      "ich": "schmunzle",
+      "du": "schmunzelst",
+      "er_sie_es": "schmunzelt",
+      "wir": "schmunzeln",
+      "ihr": "schmunzelt",
+      "sie": "schmunzeln"
+    },
+    "perfekt": {
+      "ich": "habe geschmunzelt",
+      "du": "hast geschmunzelt",
+      "er_sie_es": "hat geschmunzelt",
+      "wir": "haben geschmunzelt",
+      "ihr": "habt geschmunzelt",
+      "sie": "haben geschmunzelt"
+    },
+    "praeteritum": {
+      "ich": "schmunzelte",
+      "du": "schmunzeltest",
+      "er_sie_es": "schmunzelte",
+      "wir": "schmunzelten",
+      "ihr": "schmunzeltet",
+      "sie": "schmunzelten"
+    }
+  },
   "fehlschreibungen": [
-    "Schmuntzeln",
-    "Shmunzeln",
-    "Schmunzlen"
+    "schmuntzeln",
+    "shmunzeln",
+    "schmunzlen",
+    "schmunseln"
   ],
-  "klassenstufe": "3/4"
+  "klassenstufe": "3/4",
+  "bildwort_id": "schmunzeln"
 }

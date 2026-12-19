@@ -1,34 +1,34 @@
 {
-  "lemma": "Abwarten",
-  "wortart": "Nomen",
-  "silben": "Ab-war-ten",
-  "begriffserklaerung": "Das Abwarten bedeutet, dass man ruhig wartet und erst einmal schaut, was als Nächstes passiert.",
-  "beispielsatz": "Das Abwarten fiel Lisa schwer, denn sie wollte sofort wissen, wer gewonnen hat.",
-  "rechtschreibstrategie": "„Abwarten\" ist ein Nomen, das aus „ab\" und „warten\" zusammengesetzt ist. Schreibe es groß, weil es ein Nomen ist. Das Wort „warten\" hilft dir beim Schreiben: war-ten.",
+  "lemma": "abwarten",
+  "wortart": "Verb",
+  "silben": "ab-war-ten",
+  "begriffserklaerung": "Geduldig warten, bis etwas passiert oder vorbei ist.",
+  "beispielsatz": "Wir warten ab, bis der Regen aufhört.",
+  "rechtschreibstrategie": "„abwarten“ besteht aus „ab“ und „warten“. Sprich in Silben: ab-war-ten. Am Ende von „ab“ schreibst du b.",
   "rechtschreibkategorien": [
     "Bausteinwort"
   ],
   "wortfamilie_basen": [
     "wart"
   ],
-  "bild_datei": "Abwarten.webp",
-  "audio_datei": "Abwarten.mp3",
+  "bild_datei": "abwarten.webp",
+  "audio_datei": "abwarten.mp3",
   "uebersetzungen": [
     {
       "language_code": "en",
-      "translation": "waiting"
+      "translation": "to wait"
     },
     {
       "language_code": "fr",
-      "translation": "l'attente"
+      "translation": "attendre"
     },
     {
       "language_code": "tr",
-      "translation": "bekleme"
+      "translation": "beklemek"
     },
     {
       "language_code": "ar",
-      "translation": "الانتظار"
+      "translation": "يَنتَظِر"
     }
   ],
   "beziehungen": [
@@ -39,33 +39,45 @@
     {
       "relation_type": "word_family",
       "target_lemma": "Wartezeit"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "ausharren"
     }
   ],
   "grammatische_formen": {
-    "artikel": "das",
-    "singular": "das Abwarten",
-    "plural": "–",
-    "deklination": {
-      "singular": {
-        "nominativ": "das Abwarten",
-        "genitiv": "des Abwartens",
-        "dativ": "dem Abwarten",
-        "akkusativ": "das Abwarten"
-      },
-      "plural": {
-        "nominativ": "–",
-        "genitiv": "–",
-        "dativ": "–",
-        "akkusativ": "–"
-      }
+    "infinitiv": "abwarten",
+    "praesens": {
+      "ich": "warte ab",
+      "du": "wartest ab",
+      "er_sie_es": "wartet ab",
+      "wir": "warten ab",
+      "ihr": "wartet ab",
+      "sie": "warten ab"
+    },
+    "perfekt": {
+      "ich": "habe abgewartet",
+      "du": "hast abgewartet",
+      "er_sie_es": "hat abgewartet",
+      "wir": "haben abgewartet",
+      "ihr": "habt abgewartet",
+      "sie": "haben abgewartet"
+    },
+    "praeteritum": {
+      "ich": "wartete ab",
+      "du": "wartetest ab",
+      "er_sie_es": "wartete ab",
+      "wir": "warteten ab",
+      "ihr": "wartetet ab",
+      "sie": "warteten ab"
     }
   },
   "fehlschreibungen": [
-    "Abwarden",
-    "Abwaten",
-    "Apwarten",
-    "Abwarthen",
-    "Abbwarten"
+    "apwarten",
+    "abwahrten",
+    "abwaten",
+    "abwarden"
   ],
-  "klassenstufe": "3/4"
+  "klassenstufe": "3/4",
+  "bildwort_id": "abwarten"
 }
