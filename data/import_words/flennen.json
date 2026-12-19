@@ -1,0 +1,86 @@
+{
+  "lemma": "flennen",
+  "wortart": "Verb",
+  "silben": "flen-nen",
+  "begriffserklaerung": "Laut und jammernd weinen.",
+  "beispielsatz": "Hör auf zu flennen, es ist doch nur ein Kratzer!",
+  "rechtschreibstrategie": "Das „e“ in „flennen“ ist kurz, danach schreibst du „nn“. Das ist das Kürzezeichen. Sprich flen-nen.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "flenn"
+  ],
+  "bild_datei": "flennen.webp",
+  "audio_datei": "flennen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to bawl"
+    },
+    {
+      "language_code": "fr",
+      "translation": "pleurnicher"
+    },
+    {
+      "language_code": "tr",
+      "translation": "zırlamak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "ينتحب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "weinen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "heulen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "jammern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "heulen"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "flennen",
+    "praesens": {
+      "ich": "flenne",
+      "du": "flennst",
+      "er_sie_es": "flennt",
+      "wir": "flennen",
+      "ihr": "flennt",
+      "sie": "flennen"
+    },
+    "perfekt": {
+      "ich": "habe geflennt",
+      "du": "hast geflennt",
+      "er_sie_es": "hat geflennt",
+      "wir": "haben geflennt",
+      "ihr": "habt geflennt",
+      "sie": "haben geflennt"
+    },
+    "praeteritum": {
+      "ich": "flennte",
+      "du": "flenntest",
+      "er_sie_es": "flennte",
+      "wir": "flennten",
+      "ihr": "flenntet",
+      "sie": "flennten"
+    }
+  },
+  "fehlschreibungen": [
+    "flenen",
+    "vlennen",
+    "flehnen",
+    "flennem"
+  ],
+  "klassenstufe": "3/4"
+}
