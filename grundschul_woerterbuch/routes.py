@@ -1,9 +1,8 @@
+import base64
 import json
-import secrets
 from pathlib import Path
 
 from flask import Blueprint, current_app, flash, jsonify, redirect, render_template, request, url_for
-from werkzeug.utils import secure_filename
 
 from .editor_auth import check_csrf
 from .services.handwriting_service import enrich_handwriting_analysis
@@ -352,6 +351,7 @@ def exercises():
 @bp.route("/writing-check", methods=["GET", "POST"])
 def writing_check():
     analysis = None
+    image_data_url = None
     error_message = None
     handwriting_service = current_app.extensions["handwriting_service"]
 
@@ -361,13 +361,12 @@ def writing_check():
             error_message = "Bitte wähle zuerst ein Bild aus."
         else:
             try:
-                image_bytes = upload.read()
+                image_bytes = upload.read(MAX_WRITING_SAMPLE_BYTES + 1)
                 if not image_bytes:
                     raise ValueError("Das Bild ist leer.")
-                mime_type = upload.mimetype or "image/jpeg"
-                filename, public_url = save_uploaded_image(
-                    upload.filename, image_bytes, current_app.config["HANDWRITING_UPLOAD_DIR"]
-                )
+                if len(image_bytes) > MAX_WRITING_SAMPLE_BYTES:
+                    raise ValueError("Das Bild ist zu groß (höchstens 8 MB).")
+                mime_type = image_mime_type(image_bytes)
                 repository = current_app.extensions["word_repository"]
                 search_service = current_app.extensions["search_service"]
                 raw_analysis = handwriting_service.analyze(image_bytes, mime_type)
@@ -375,14 +374,15 @@ def writing_check():
                 for error in analysis["errors"]:
                     lemma = error.pop("word_lemma", None)
                     error["word_url"] = url_for("main.word_page", lemma=lemma) if lemma else None
-                analysis["image_url"] = public_url
-                analysis["stored_filename"] = filename
+                # Schreibproben von Kindern werden nur angezeigt, nie gespeichert.
+                image_data_url = f"data:{mime_type};base64,{base64.b64encode(image_bytes).decode('ascii')}"
             except Exception as exc:
                 error_message = str(exc)
 
     return render_template(
         "writing_check.html",
         analysis=analysis,
+        image_data_url=image_data_url,
         analysis_json=json.dumps(analysis or {}, ensure_ascii=False),
         error_message=error_message,
         handwriting_mode=current_app.config.get("HANDWRITING_MODE", "mock"),
@@ -646,13 +646,15 @@ def _public_word_payload(word):
     }
 
 
-def save_uploaded_image(original_filename, image_bytes, upload_dir):
-    upload_path = Path(upload_dir)
-    upload_path.mkdir(parents=True, exist_ok=True)
-    safe_name = secure_filename(original_filename) or "schreibprobe.jpg"
-    extension = Path(safe_name).suffix.lower() or ".jpg"
-    if extension not in {".jpg", ".jpeg", ".png", ".webp"}:
-        extension = ".jpg"
-    filename = f"{secrets.token_hex(8)}{extension}"
-    (upload_path / filename).write_bytes(image_bytes)
-    return filename, url_for("static", filename=f"uploads/{filename}")
+MAX_WRITING_SAMPLE_BYTES = 8 * 1024 * 1024
+_IMAGE_SIGNATURES = ((b"\xff\xd8\xff", "image/jpeg"), (b"\x89PNG\r\n\x1a\n", "image/png"))
+
+
+def image_mime_type(image_bytes):
+    """Bildtyp aus dem Inhalt, nicht aus Dateiname oder Browserangabe."""
+    for signature, mime_type in _IMAGE_SIGNATURES:
+        if image_bytes.startswith(signature):
+            return mime_type
+    if image_bytes[:4] == b"RIFF" and image_bytes[8:12] == b"WEBP":
+        return "image/webp"
+    raise ValueError("Die Datei ist kein Bild (erlaubt sind JPEG, PNG und WebP).")
