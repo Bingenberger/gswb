@@ -1,0 +1,81 @@
+{
+  "lemma": "Fluglotse",
+  "wortart": "Nomen",
+  "silben": "Flug-lot-se",
+  "begriffserklaerung": "Jemand, der am Flughafen den Flugzeugen sagt, wann und wo sie starten und landen dürfen.",
+  "beispielsatz": "Der Fluglotse sitzt oben im Turm und spricht mit den Piloten.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Flug“ und „Lotse“. Verlängere „Flug“: Bei „die Flüge“ hörst du das g.",
+  "rechtschreibkategorien": [
+    "Verlängerungswort",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "flieg",
+    "lotse"
+  ],
+  "bild_datei": "Fluglotse.webp",
+  "audio_datei": "Fluglotse.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "air traffic controller"
+    },
+    {
+      "language_code": "fr",
+      "translation": "contrôleur aérien"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hava trafik kontrolörü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مراقب جوي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Flug"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fliegen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Lotse"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "lotsen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Fluglotse",
+    "plural": "die Fluglotsen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Fluglotse",
+        "genitiv": "des Fluglotsen",
+        "dativ": "dem Fluglotsen",
+        "akkusativ": "den Fluglotsen"
+      },
+      "plural": {
+        "nominativ": "die Fluglotsen",
+        "genitiv": "der Fluglotsen",
+        "dativ": "den Fluglotsen",
+        "akkusativ": "die Fluglotsen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Fluklotse",
+    "Fluglotze",
+    "Fluglose",
+    "Flugloze",
+    "Fluglottse"
+  ],
+  "klassenstufe": "3/4"
+}

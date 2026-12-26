@@ -1,0 +1,87 @@
+{
+  "lemma": "fliehen",
+  "wortart": "Verb",
+  "silben": "flie-hen",
+  "begriffserklaerung": "Schnell von einem Ort weglaufen, weil es dort gefährlich ist.",
+  "beispielsatz": "Die Tiere fliehen vor dem Feuer.",
+  "rechtschreibstrategie": "In „fliehen“ schreibst du das lange i als ie. Beim Schwingen beginnt die zweite Silbe mit h.",
+  "rechtschreibkategorien": [
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "flieh"
+  ],
+  "bild_datei": "fliehen.webp",
+  "audio_datei": "fliehen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to flee"
+    },
+    {
+      "language_code": "fr",
+      "translation": "fuir"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kaçmak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يهرب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Flucht"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Flüchtling"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "flüchten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "laufen"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "fliehen",
+    "praesens": {
+      "ich": "fliehe",
+      "du": "fliehst",
+      "er_sie_es": "flieht",
+      "wir": "fliehen",
+      "ihr": "flieht",
+      "sie": "fliehen"
+    },
+    "perfekt": {
+      "ich": "bin geflohen",
+      "du": "bist geflohen",
+      "er_sie_es": "ist geflohen",
+      "wir": "sind geflohen",
+      "ihr": "seid geflohen",
+      "sie": "sind geflohen"
+    },
+    "praeteritum": {
+      "ich": "floh",
+      "du": "flohst",
+      "er_sie_es": "floh",
+      "wir": "flohen",
+      "ihr": "floht",
+      "sie": "flohen"
+    }
+  },
+  "fehlschreibungen": [
+    "flihen",
+    "flien",
+    "fliehn",
+    "vliehen",
+    "fliehhen"
+  ],
+  "klassenstufe": "3/4"
+}

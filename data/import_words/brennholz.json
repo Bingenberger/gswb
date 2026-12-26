@@ -1,0 +1,76 @@
+{
+  "lemma": "Brennholz",
+  "wortart": "Nomen",
+  "silben": "Brenn-holz",
+  "begriffserklaerung": "Brennholz ist Holz, das man im Ofen oder am Lagerfeuer verbrennt. So wird es warm.",
+  "beispielsatz": "Opa stapelt das Brennholz neben dem Haus.",
+  "rechtschreibstrategie": "„Brennholz“ besteht aus „brennen“ und „Holz“. In „brennen“ schreibst du nn nach dem kurzen e. In „Holz“ steht nach dem l nur ein z.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "brenn",
+    "holz"
+  ],
+  "bild_datei": "Brennholz.webp",
+  "audio_datei": "Brennholz.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "firewood"
+    },
+    {
+      "language_code": "fr",
+      "translation": "le bois de chauffage"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yakacak odun"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حطب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "brennen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Holz"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Feuerholz"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Brennholz",
+    "plural": "–",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Brennholz",
+        "genitiv": "des Brennholzes",
+        "dativ": "dem Brennholz",
+        "akkusativ": "das Brennholz"
+      },
+      "plural": {
+        "nominativ": "–",
+        "genitiv": "–",
+        "dativ": "–",
+        "akkusativ": "–"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Brenholz",
+    "Brennholtz",
+    "Brennhols",
+    "Brennolz"
+  ],
+  "klassenstufe": "3/4"
+}

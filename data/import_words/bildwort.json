@@ -1,0 +1,73 @@
+{
+  "lemma": "Bildwort",
+  "wortart": "Nomen",
+  "silben": "Bild-wort",
+  "begriffserklaerung": "Ein Bildwort ist ein Wort, zu dem ein passendes Bild gehört. So lernst du leichter lesen.",
+  "beispielsatz": "Zum Bildwort „Haus“ siehst du ein kleines Haus.",
+  "rechtschreibstrategie": "„Bildwort“ besteht aus „Bild“ und „Wort“. Verlängere „Bild“ zu „Bilder“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "bild",
+    "wort"
+  ],
+  "bild_datei": "Bildwort.webp",
+  "audio_datei": "Bildwort.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "picture word"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mot illustré"
+    },
+    {
+      "language_code": "tr",
+      "translation": "resimli kelime"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كلمة مصوّرة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bild"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wort"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Bildwort",
+    "plural": "die Bildwörter",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Bildwort",
+        "genitiv": "des Bildworts",
+        "dativ": "dem Bildwort",
+        "akkusativ": "das Bildwort"
+      },
+      "plural": {
+        "nominativ": "die Bildwörter",
+        "genitiv": "der Bildwörter",
+        "dativ": "den Bildwörtern",
+        "akkusativ": "die Bildwörter"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Biltwort",
+    "Bildwot",
+    "Billdwort",
+    "Bildword",
+    "Bidwort"
+  ],
+  "klassenstufe": "1/2"
+}

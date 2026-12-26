@@ -1,0 +1,78 @@
+{
+  "lemma": "Geist",
+  "wortart": "Nomen",
+  "silben": "Geist",
+  "begriffserklaerung": "Ein Geist ist eine erfundene Gestalt aus Geschichten, die spukt und oft durch Wände schweben kann.",
+  "beispielsatz": "In der alten Burg spukt ein freundlicher Geist.",
+  "rechtschreibstrategie": "Sprich das Wort langsam und deutlich: Geist. Du hörst alle Laute und schreibst ei.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "geist"
+  ],
+  "bild_datei": "Geist.webp",
+  "audio_datei": "Geist.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "ghost"
+    },
+    {
+      "language_code": "fr",
+      "translation": "le fantôme"
+    },
+    {
+      "language_code": "tr",
+      "translation": "hayalet"
+    },
+    {
+      "language_code": "ar",
+      "translation": "شبح"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Geisterbahn"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "geistern"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gespenst"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Gespenst"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Geist",
+    "plural": "die Geister",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Geist",
+        "genitiv": "des Geistes",
+        "dativ": "dem Geist",
+        "akkusativ": "den Geist"
+      },
+      "plural": {
+        "nominativ": "die Geister",
+        "genitiv": "der Geister",
+        "dativ": "den Geistern",
+        "akkusativ": "die Geister"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gaist",
+    "Geißt",
+    "Geis",
+    "Gäist"
+  ],
+  "klassenstufe": "1/2"
+}

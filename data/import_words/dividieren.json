@@ -1,0 +1,88 @@
+{
+  "lemma": "dividieren",
+  "wortart": "Verb",
+  "silben": "di-vi-die-ren",
+  "begriffserklaerung": "Eine Zahl durch eine andere teilen, also eine Geteiltaufgabe rechnen.",
+  "beispielsatz": "Wir dividieren zwölf durch drei und erhalten vier.",
+  "rechtschreibstrategie": "In „dividieren“ hörst du w, aber du schreibst v. Die Endung „-ieren“ schreibst du mit ie.",
+  "rechtschreibkategorien": [
+    "Merkwort mit V",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "dividier"
+  ],
+  "bild_datei": "dividieren.webp",
+  "audio_datei": "dividieren.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to divide"
+    },
+    {
+      "language_code": "fr",
+      "translation": "diviser"
+    },
+    {
+      "language_code": "tr",
+      "translation": "bölmek"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يَقْسِم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Division"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Dividend"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "teilen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "teilen"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "dividieren",
+    "praesens": {
+      "ich": "dividiere",
+      "du": "dividierst",
+      "er_sie_es": "dividiert",
+      "wir": "dividieren",
+      "ihr": "dividiert",
+      "sie": "dividieren"
+    },
+    "perfekt": {
+      "ich": "habe dividiert",
+      "du": "hast dividiert",
+      "er_sie_es": "hat dividiert",
+      "wir": "haben dividiert",
+      "ihr": "habt dividiert",
+      "sie": "haben dividiert"
+    },
+    "praeteritum": {
+      "ich": "dividierte",
+      "du": "dividiertest",
+      "er_sie_es": "dividierte",
+      "wir": "dividierten",
+      "ihr": "dividiertet",
+      "sie": "dividierten"
+    }
+  },
+  "fehlschreibungen": [
+    "diwidieren",
+    "dividiren",
+    "diwidiren",
+    "difidieren",
+    "divedieren"
+  ],
+  "klassenstufe": "3/4"
+}

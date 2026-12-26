@@ -1,0 +1,81 @@
+{
+  "lemma": "Hallenbad",
+  "wortart": "Nomen",
+  "silben": "Hal-len-bad",
+  "begriffserklaerung": "Ein Hallenbad ist ein Schwimmbad in einem Gebäude. Dort kannst du auch im Winter schwimmen.",
+  "beispielsatz": "Am Samstag gehen wir ins Hallenbad.",
+  "rechtschreibstrategie": "„Hallenbad“ besteht aus „Halle“ mit ll und „Bad“. Verlängere „Bad“ zu „Bäder“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "halle",
+    "bad"
+  ],
+  "bild_datei": "Hallenbad.webp",
+  "audio_datei": "Hallenbad.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "indoor swimming pool"
+    },
+    {
+      "language_code": "fr",
+      "translation": "piscine couverte"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kapalı yüzme havuzu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مسبح داخلي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Halle"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bad"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "baden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Freibad"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Hallenbad",
+    "plural": "die Hallenbäder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Hallenbad",
+        "genitiv": "des Hallenbads",
+        "dativ": "dem Hallenbad",
+        "akkusativ": "das Hallenbad"
+      },
+      "plural": {
+        "nominativ": "die Hallenbäder",
+        "genitiv": "der Hallenbäder",
+        "dativ": "den Hallenbädern",
+        "akkusativ": "die Hallenbäder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Halenbad",
+    "Hallenbat",
+    "Halennbad",
+    "Hallnbad"
+  ],
+  "klassenstufe": "1/2"
+}

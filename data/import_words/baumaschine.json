@@ -1,0 +1,79 @@
+{
+  "lemma": "Baumaschine",
+  "wortart": "Nomen",
+  "silben": "Bau-ma-schi-ne",
+  "begriffserklaerung": "Eine Baumaschine ist eine große Maschine, die beim Bauen hilft, zum Beispiel ein Bagger oder ein Kran.",
+  "beispielsatz": "Auf der Baustelle arbeitet eine laute Baumaschine.",
+  "rechtschreibstrategie": "Zerlege das Wort: Bau und Maschine. In „Maschine“ hörst du ein langes i, schreibst aber nur i.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "bau",
+    "maschine"
+  ],
+  "bild_datei": "Baumaschine.webp",
+  "audio_datei": "Baumaschine.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "construction machine"
+    },
+    {
+      "language_code": "fr",
+      "translation": "engin de chantier"
+    },
+    {
+      "language_code": "tr",
+      "translation": "iş makinesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "آلة بناء"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "bauen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Baustelle"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Maschine"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bauwagen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Baumaschine",
+    "plural": "die Baumaschinen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Baumaschine",
+        "genitiv": "der Baumaschine",
+        "dativ": "der Baumaschine",
+        "akkusativ": "die Baumaschine"
+      },
+      "plural": {
+        "nominativ": "die Baumaschinen",
+        "genitiv": "der Baumaschinen",
+        "dativ": "den Baumaschinen",
+        "akkusativ": "die Baumaschinen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Baumaschiene",
+    "Baumaschinne",
+    "Baumschine",
+    "Baumachine"
+  ],
+  "klassenstufe": "1/2"
+}

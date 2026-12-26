@@ -1,0 +1,88 @@
+{
+  "lemma": "einloggen",
+  "wortart": "Verb",
+  "silben": "ein-log-gen",
+  "begriffserklaerung": "Du meldest dich mit deinem Namen und einem Passwort an einem Computer oder in einem Programm an.",
+  "beispielsatz": "Im Computerraum logge ich mich mit meinem Passwort ein.",
+  "rechtschreibstrategie": "„einloggen“ kommt aus dem Englischen. Setze „ein“ und „loggen“ zusammen. Das o klingt kurz, darum schreibst du zwei g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "logg"
+  ],
+  "bild_datei": "einloggen.webp",
+  "audio_datei": "einloggen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to log in"
+    },
+    {
+      "language_code": "fr",
+      "translation": "se connecter"
+    },
+    {
+      "language_code": "tr",
+      "translation": "oturum açmak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يُسَجِّل الدخول"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "ausloggen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Login"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "anmelden"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "anmelden"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "einloggen",
+    "praesens": {
+      "ich": "logge ein",
+      "du": "loggst ein",
+      "er_sie_es": "loggt ein",
+      "wir": "loggen ein",
+      "ihr": "loggt ein",
+      "sie": "loggen ein"
+    },
+    "perfekt": {
+      "ich": "habe eingeloggt",
+      "du": "hast eingeloggt",
+      "er_sie_es": "hat eingeloggt",
+      "wir": "haben eingeloggt",
+      "ihr": "habt eingeloggt",
+      "sie": "haben eingeloggt"
+    },
+    "praeteritum": {
+      "ich": "loggte ein",
+      "du": "loggtest ein",
+      "er_sie_es": "loggte ein",
+      "wir": "loggten ein",
+      "ihr": "loggtet ein",
+      "sie": "loggten ein"
+    }
+  },
+  "fehlschreibungen": [
+    "einlogen",
+    "einlocken",
+    "einlogn",
+    "ainloggen",
+    "einlokken"
+  ],
+  "klassenstufe": "3/4"
+}

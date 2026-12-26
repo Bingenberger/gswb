@@ -1,0 +1,81 @@
+{
+  "lemma": "Bergmann",
+  "wortart": "Nomen",
+  "silben": "Berg-mann",
+  "begriffserklaerung": "Ein Bergmann arbeitet tief unter der Erde in einem Bergwerk und holt zum Beispiel Kohle heraus.",
+  "beispielsatz": "Der Bergmann trägt einen Helm mit einer Lampe.",
+  "rechtschreibstrategie": "Zerlege das Wort: Berg und Mann. Verlängere „Berg“ zu „Berge“, dann hörst du das g. „Mann“ hat zwei n.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "berg",
+    "mann"
+  ],
+  "bild_datei": "Bergmann.webp",
+  "audio_datei": "Bergmann.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "miner"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mineur"
+    },
+    {
+      "language_code": "tr",
+      "translation": "madenci"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عامل منجم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Berg"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mann"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bergwerk"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bergbau"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Bergmann",
+    "plural": "die Bergleute",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Bergmann",
+        "genitiv": "des Bergmanns",
+        "dativ": "dem Bergmann",
+        "akkusativ": "den Bergmann"
+      },
+      "plural": {
+        "nominativ": "die Bergleute",
+        "genitiv": "der Bergleute",
+        "dativ": "den Bergleuten",
+        "akkusativ": "die Bergleute"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Bergman",
+    "Berkmann",
+    "Berchmann",
+    "Bergmamn"
+  ],
+  "klassenstufe": "3/4"
+}

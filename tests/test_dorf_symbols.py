@@ -30,6 +30,20 @@ class DorfSymbolsTest(unittest.TestCase):
         self.assertEqual(index["Arm"], self.satz3 / "Arm.svg")
         self.assertEqual(index["Banjo"], self.satz10 / "Banjo.svg")
 
+    def test_plural_drawing_is_used_when_lemma_has_none(self):
+        (self.satz3 / "Butterkekse.svg").write_text(svg("Butterkekse"), encoding="utf-8")
+        index = dorf_index([self.satz3, self.satz10])
+        neu, dateien = assign_dorf(["Butterkeks", "Hund"], index, {}, ersatz={"Butterkeks": ["Butterkekse"], "Hund": ["Hunde"]})
+        self.assertEqual(dateien[neu["Butterkeks"]["svg"]], self.satz3 / "Butterkekse.svg")
+        self.assertEqual(dateien[neu["Hund"]["svg"]], self.satz3 / "Hund.svg")
+
+    def test_plural_form_is_read_from_entry(self):
+        from scripts.offline.dorf_symbols import ersatz_namen
+        eintrag = {"lemma": "Butterkeks", "wortart": "Nomen", "grammatische_formen": {"plural": "die Butterkekse"}}
+        self.assertEqual(ersatz_namen(eintrag), ["Butterkekse"])
+        self.assertEqual(ersatz_namen({"lemma": "Milch", "wortart": "Nomen", "grammatische_formen": {"plural": "–"}}), [])
+        self.assertEqual(ersatz_namen({"lemma": "gehen", "wortart": "Verb"}), [])
+
     def test_dorf_replaces_bildwort_and_bildwort_stays_where_no_dorf(self):
         symbols = {"Hund": {"id": "hund", "svg": "aaa.svg"}, "Aal": {"id": "aal", "svg": "bbb.svg"}}
         index = dorf_index([self.satz3, self.satz10])

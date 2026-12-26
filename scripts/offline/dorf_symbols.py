@@ -39,11 +39,27 @@ def datei_name(pfad: Path) -> str:
     return "dorf-" + hashlib.sha1(pfad.read_bytes()).hexdigest()[:16] + ".svg"
 
 
-def assign_dorf(lemmata, index: dict[str, Path], symbols: dict) -> tuple[dict, dict[str, Path]]:
-    """Neue Zuordnung Lemma -> Symbol und die zu verkleinernden Dorf-Dateien (Zielname -> Quelle)."""
+def ersatz_namen(eintrag: dict) -> list[str]:
+    """Weitere Namen, unter denen die Gallerie ein Wort zeichnen kann: die Mehrzahl eines Nomens."""
+    if eintrag.get("wortart") != "Nomen":
+        return []
+    plural = str((eintrag.get("grammatische_formen") or {}).get("plural", "")).split(" ")[-1].strip()
+    return [plural] if plural and plural not in {"–", "-", eintrag.get("lemma")} else []
+
+
+def assign_dorf(lemmata, index: dict[str, Path], symbols: dict,
+                ersatz: dict[str, list[str]] | None = None) -> tuple[dict, dict[str, Path]]:
+    """Neue Zuordnung Lemma -> Symbol und die zu verkleinernden Dorf-Dateien (Zielname -> Quelle).
+
+    Hat die Gallerie keine Zeichnung zum Lemma, wird eine unter einem Ersatznamen (Mehrzahl) genommen.
+    """
     neu, dateien = {}, {}
+    ersatz = ersatz or {}
     for lemma in lemmata:
         quelle = index.get(lemma)
+        for name in ersatz.get(lemma, []):
+            if quelle is None:
+                quelle = index.get(name)
         if quelle is not None:
             name = datei_name(quelle)
             neu[lemma] = {"svg": name, "quelle": "dorf"}
@@ -102,10 +118,12 @@ def main(argv=None) -> int:
     parser.add_argument("--nur-zaehlen", action="store_true", help="nichts schreiben, nur zählen")
     args = parser.parse_args(argv)
 
-    lemmata = sorted(json.loads(p.read_text(encoding="utf-8"))["lemma"] for p in args.words_dir.glob("*.json"))
+    eintraege = [json.loads(p.read_text(encoding="utf-8")) for p in args.words_dir.glob("*.json")]
+    lemmata = sorted(e["lemma"] for e in eintraege)
+    ersatz = {e["lemma"]: ersatz_namen(e) for e in eintraege}
     symbols = json.loads(args.symbols.read_text(encoding="utf-8"))
     index = dorf_index([args.gallerie / o for o in ORDNER])
-    neu, dateien = assign_dorf(lemmata, index, symbols)
+    neu, dateien = assign_dorf(lemmata, index, symbols, ersatz)
     dorf, bildwort = count(neu)
     print(f"{len(lemmata)} Wörter: {dorf} im Dorfstil, {bildwort} BildWort, {len(lemmata) - dorf - bildwort} ohne Bild")
     if args.nur_zaehlen:

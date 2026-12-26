@@ -1,0 +1,71 @@
+{
+  "lemma": "Gartenzaun",
+  "wortart": "Nomen",
+  "silben": "Gar-ten-zaun",
+  "begriffserklaerung": "Ein Gartenzaun steht rund um einen Garten. Er zeigt, wo der Garten anfängt und aufhört.",
+  "beispielsatz": "Wir streichen den Gartenzaun weiß.",
+  "rechtschreibstrategie": "„Gartenzaun“ besteht aus „Garten“ und „Zaun“. Der zweite Teil beginnt mit z.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "garten",
+    "zaun"
+  ],
+  "bild_datei": "Gartenzaun.webp",
+  "audio_datei": "Gartenzaun.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "garden fence"
+    },
+    {
+      "language_code": "fr",
+      "translation": "la clôture de jardin"
+    },
+    {
+      "language_code": "tr",
+      "translation": "bahçe çiti"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سياج الحديقة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Garten"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zaun"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Gartenzaun",
+    "plural": "die Gartenzäune",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Gartenzaun",
+        "genitiv": "des Gartenzaunes",
+        "dativ": "dem Gartenzaun",
+        "akkusativ": "den Gartenzaun"
+      },
+      "plural": {
+        "nominativ": "die Gartenzäune",
+        "genitiv": "der Gartenzäune",
+        "dativ": "den Gartenzäunen",
+        "akkusativ": "die Gartenzäune"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gartenzaum",
+    "Gatenzaun",
+    "Gartentzaun",
+    "Gartezaun"
+  ],
+  "klassenstufe": "1/2"
+}

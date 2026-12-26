@@ -1,0 +1,75 @@
+{
+  "lemma": "Hausschwein",
+  "wortart": "Nomen",
+  "silben": "Haus-schwein",
+  "begriffserklaerung": "Das Hausschwein ist ein Schwein, das Menschen auf dem Bauernhof halten.",
+  "beispielsatz": "Auf dem Bauernhof wühlt ein Hausschwein im Stroh.",
+  "rechtschreibstrategie": "„Hausschwein“ besteht aus „Haus“ und „Schwein“. Vergiss das s am Ende von „Haus“ nicht, dann folgt „Sch“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "haus",
+    "schwein"
+  ],
+  "bild_datei": "Hausschwein.webp",
+  "audio_datei": "Hausschwein.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "domestic pig"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cochon domestique"
+    },
+    {
+      "language_code": "tr",
+      "translation": "evcil domuz"
+    },
+    {
+      "language_code": "ar",
+      "translation": "خنزير أليف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Haus"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schwein"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wildschwein"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Hausschwein",
+    "plural": "die Hausschweine",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Hausschwein",
+        "genitiv": "des Hausschweins",
+        "dativ": "dem Hausschwein",
+        "akkusativ": "das Hausschwein"
+      },
+      "plural": {
+        "nominativ": "die Hausschweine",
+        "genitiv": "der Hausschweine",
+        "dativ": "den Hausschweinen",
+        "akkusativ": "die Hausschweine"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Hauschwein",
+    "Hausswein",
+    "Hausschwain",
+    "Haußschwein"
+  ],
+  "klassenstufe": "3/4"
+}

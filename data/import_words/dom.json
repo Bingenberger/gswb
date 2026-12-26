@@ -1,0 +1,74 @@
+{
+  "lemma": "Dom",
+  "wortart": "Nomen",
+  "silben": "Dom",
+  "begriffserklaerung": "Ein Dom ist eine sehr große und prächtige Kirche.",
+  "beispielsatz": "Der Kölner Dom hat zwei hohe Türme.",
+  "rechtschreibstrategie": "Sprich das Wort deutlich: Dom. Das o klingt lang, du schreibst aber nur ein o.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "dom"
+  ],
+  "bild_datei": "Dom.webp",
+  "audio_datei": "Dom.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "cathedral"
+    },
+    {
+      "language_code": "fr",
+      "translation": "cathédrale"
+    },
+    {
+      "language_code": "tr",
+      "translation": "katedral"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كاتِدْرائِيّة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Domplatz"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kathedrale"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Kathedrale"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Dom",
+    "plural": "die Dome",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Dom",
+        "genitiv": "des Doms",
+        "dativ": "dem Dom",
+        "akkusativ": "den Dom"
+      },
+      "plural": {
+        "nominativ": "die Dome",
+        "genitiv": "der Dome",
+        "dativ": "den Domen",
+        "akkusativ": "die Dome"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Dohm",
+    "Doom",
+    "Domm",
+    "Tom"
+  ],
+  "klassenstufe": "3/4"
+}

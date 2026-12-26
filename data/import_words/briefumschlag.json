@@ -1,0 +1,77 @@
+{
+  "lemma": "Briefumschlag",
+  "wortart": "Nomen",
+  "silben": "Brief-um-schlag",
+  "begriffserklaerung": "In einen Briefumschlag steckst du deinen Brief. Außen schreibst du die Adresse darauf und klebst eine Briefmarke auf.",
+  "beispielsatz": "Lina klebt den Briefumschlag gut zu.",
+  "rechtschreibstrategie": "In „Brief“ schreibst du ie. Verlängere „Umschlag“: Umschläge, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Merkwort mit ie",
+    "Verlängerungswort",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "brief",
+    "schlag"
+  ],
+  "bild_datei": "Briefumschlag.webp",
+  "audio_datei": "Briefumschlag.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "envelope"
+    },
+    {
+      "language_code": "fr",
+      "translation": "une enveloppe"
+    },
+    {
+      "language_code": "tr",
+      "translation": "zarf"
+    },
+    {
+      "language_code": "ar",
+      "translation": "ظرف"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Brief"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Umschlag"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Kuvert"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Briefumschlag",
+    "plural": "die Briefumschläge",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Briefumschlag",
+        "genitiv": "des Briefumschlags",
+        "dativ": "dem Briefumschlag",
+        "akkusativ": "den Briefumschlag"
+      },
+      "plural": {
+        "nominativ": "die Briefumschläge",
+        "genitiv": "der Briefumschläge",
+        "dativ": "den Briefumschlägen",
+        "akkusativ": "die Briefumschläge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Briefumschlak",
+    "Brifumschlag",
+    "Briefumschalg",
+    "Briefumslag"
+  ],
+  "klassenstufe": "1/2"
+}

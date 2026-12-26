@@ -1,0 +1,77 @@
+{
+  "lemma": "Goldschmied",
+  "wortart": "Nomen",
+  "silben": "Gold-schmied",
+  "begriffserklaerung": "Ein Goldschmied stellt aus Gold und Silber Schmuck her.",
+  "beispielsatz": "Der Goldschmied macht zwei Ringe für die Hochzeit.",
+  "rechtschreibstrategie": "Verlängere: „golden“ und „die Schmiede“, dann hörst du beide „d“. In „Schmied“ schreibst du „ie“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "gold",
+    "schmied"
+  ],
+  "bild_datei": "Goldschmied.webp",
+  "audio_datei": "Goldschmied.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "goldsmith"
+    },
+    {
+      "language_code": "fr",
+      "translation": "orfèvre"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kuyumcu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صائغ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gold"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schmieden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schmied"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Goldschmied",
+    "plural": "die Goldschmiede",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Goldschmied",
+        "genitiv": "des Goldschmieds",
+        "dativ": "dem Goldschmied",
+        "akkusativ": "den Goldschmied"
+      },
+      "plural": {
+        "nominativ": "die Goldschmiede",
+        "genitiv": "der Goldschmiede",
+        "dativ": "den Goldschmieden",
+        "akkusativ": "die Goldschmiede"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Goldschmid",
+    "Goltschmied",
+    "Goldschmiet",
+    "Goldschmihd"
+  ],
+  "klassenstufe": "3/4"
+}

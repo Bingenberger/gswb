@@ -1,0 +1,71 @@
+{
+  "lemma": "Gartentor",
+  "wortart": "Nomen",
+  "silben": "Gar-ten-tor",
+  "begriffserklaerung": "Ein Gartentor ist eine kleine Tür im Zaun, durch die man in den Garten geht.",
+  "beispielsatz": "Bitte schließe das Gartentor, damit der Hund nicht wegläuft.",
+  "rechtschreibstrategie": "„Gartentor“ besteht aus „Garten“ und „Tor“. In „Tor“ ist das o lang, aber es hat kein h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "garten",
+    "tor"
+  ],
+  "bild_datei": "Gartentor.webp",
+  "audio_datei": "Gartentor.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "garden gate"
+    },
+    {
+      "language_code": "fr",
+      "translation": "le portillon"
+    },
+    {
+      "language_code": "tr",
+      "translation": "bahçe kapısı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "بوابة الحديقة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Garten"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tor"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Gartentor",
+    "plural": "die Gartentore",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Gartentor",
+        "genitiv": "des Gartentors",
+        "dativ": "dem Gartentor",
+        "akkusativ": "das Gartentor"
+      },
+      "plural": {
+        "nominativ": "die Gartentore",
+        "genitiv": "der Gartentore",
+        "dativ": "den Gartentoren",
+        "akkusativ": "die Gartentore"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Gartentohr",
+    "Gatentor",
+    "Gartentoor",
+    "Gartetor"
+  ],
+  "klassenstufe": "1/2"
+}

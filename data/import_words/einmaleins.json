@@ -1,0 +1,80 @@
+{
+  "lemma": "Einmaleins",
+  "wortart": "Nomen",
+  "silben": "Ein-mal-eins",
+  "begriffserklaerung": "Das Einmaleins sind alle Malaufgaben mit den Zahlen von 1 bis 10, die du auswendig lernst.",
+  "beispielsatz": "Wir üben in der Mathestunde das Einmaleins mit der Sieben.",
+  "rechtschreibstrategie": "„Einmaleins“ besteht aus „ein“, „mal“ und „eins“. Schreibe alle drei Teile als ein Wort.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "ein",
+    "mal"
+  ],
+  "bild_datei": "Einmaleins.webp",
+  "audio_datei": "Einmaleins.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "times tables"
+    },
+    {
+      "language_code": "fr",
+      "translation": "table de multiplication"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çarpım tablosu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "جدول الضرب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "eins"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "einmal"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "mal"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Malaufgabe"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Einmaleins",
+    "plural": "–",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Einmaleins",
+        "genitiv": "des Einmaleins",
+        "dativ": "dem Einmaleins",
+        "akkusativ": "das Einmaleins"
+      },
+      "plural": {
+        "nominativ": "–",
+        "genitiv": "–",
+        "dativ": "–",
+        "akkusativ": "–"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Einmalein",
+    "Einmaleinz",
+    "Einmahleins",
+    "Ainmaleins",
+    "Einmalens"
+  ],
+  "klassenstufe": "1/2"
+}

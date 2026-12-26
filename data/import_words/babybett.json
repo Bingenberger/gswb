@@ -1,0 +1,85 @@
+{
+  "lemma": "Babybett",
+  "wortart": "Nomen",
+  "silben": "Ba-by-bett",
+  "begriffserklaerung": "Ein Babybett ist ein kleines Bett mit Gitterstäben, in dem ein Baby schläft.",
+  "beispielsatz": "Mein kleiner Bruder liegt in seinem Babybett.",
+  "rechtschreibstrategie": "„Babybett“ besteht aus „Baby“ und „Bett“. „Baby“ schreibst du mit y, „Bett“ mit zwei t.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "baby",
+    "bett"
+  ],
+  "bild_datei": "Babybett.webp",
+  "audio_datei": "Babybett.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "cot"
+    },
+    {
+      "language_code": "fr",
+      "translation": "lit de bébé"
+    },
+    {
+      "language_code": "tr",
+      "translation": "bebek yatağı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سرير الرضيع"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Baby"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bett"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kinderbett"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gitterbett"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Gitterbett"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Babybett",
+    "plural": "die Babybetten",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Babybett",
+        "genitiv": "des Babybetts",
+        "dativ": "dem Babybett",
+        "akkusativ": "das Babybett"
+      },
+      "plural": {
+        "nominativ": "die Babybetten",
+        "genitiv": "der Babybetten",
+        "dativ": "den Babybetten",
+        "akkusativ": "die Babybetten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Babybet",
+    "Babibett",
+    "Bebybett",
+    "Babybed",
+    "Baybbett"
+  ],
+  "klassenstufe": "1/2"
+}

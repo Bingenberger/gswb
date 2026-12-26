@@ -1,0 +1,80 @@
+{
+  "lemma": "Greifvogel",
+  "wortart": "Nomen",
+  "silben": "Greif-vo-gel",
+  "begriffserklaerung": "Ein Greifvogel ist ein Vogel mit scharfen Krallen und gebogenem Schnabel, der andere Tiere jagt.",
+  "beispielsatz": "Der Adler ist ein großer Greifvogel.",
+  "rechtschreibstrategie": "Zerlege in „greifen“ und „Vogel“. „Vogel“ schreibst du mit „V“, das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit V"
+  ],
+  "wortfamilie_basen": [
+    "greif",
+    "vogel"
+  ],
+  "bild_datei": "Greifvogel.webp",
+  "audio_datei": "Greifvogel.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "bird of prey"
+    },
+    {
+      "language_code": "fr",
+      "translation": "rapace"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yırtıcı kuş"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طائر جارح"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "greifen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Vogel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Raubvogel"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Raubvogel"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Greifvogel",
+    "plural": "die Greifvögel",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Greifvogel",
+        "genitiv": "des Greifvogels",
+        "dativ": "dem Greifvogel",
+        "akkusativ": "den Greifvogel"
+      },
+      "plural": {
+        "nominativ": "die Greifvögel",
+        "genitiv": "der Greifvögel",
+        "dativ": "den Greifvögeln",
+        "akkusativ": "die Greifvögel"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Greiffogel",
+    "Greifvogl",
+    "Graifvogel",
+    "Greivogel"
+  ],
+  "klassenstufe": "3/4"
+}

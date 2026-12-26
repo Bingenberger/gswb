@@ -1,0 +1,80 @@
+{
+  "lemma": "Automechaniker",
+  "wortart": "Nomen",
+  "silben": "Au-to-me-cha-ni-ker",
+  "begriffserklaerung": "Ein Automechaniker repariert Autos in einer Werkstatt.",
+  "beispielsatz": "Der Automechaniker wechselt an unserem Auto die Reifen.",
+  "rechtschreibstrategie": "„Automechaniker“ besteht aus „Auto“ und „Mechaniker“. Schwinge das lange Wort in Silben.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "auto",
+    "mechanik"
+  ],
+  "bild_datei": "Automechaniker.webp",
+  "audio_datei": "Automechaniker.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "car mechanic"
+    },
+    {
+      "language_code": "fr",
+      "translation": "mécanicien automobile"
+    },
+    {
+      "language_code": "tr",
+      "translation": "oto tamircisi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "ميكانيكي سيارات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Auto"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mechaniker"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mechanik"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kfz-Mechatroniker"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Automechaniker",
+    "plural": "die Automechaniker",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Automechaniker",
+        "genitiv": "des Automechanikers",
+        "dativ": "dem Automechaniker",
+        "akkusativ": "den Automechaniker"
+      },
+      "plural": {
+        "nominativ": "die Automechaniker",
+        "genitiv": "der Automechaniker",
+        "dativ": "den Automechanikern",
+        "akkusativ": "die Automechaniker"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Automechanicker",
+    "Automechanika",
+    "Automechanicer",
+    "Automecaniker",
+    "Automechnier"
+  ],
+  "klassenstufe": "3/4"
+}

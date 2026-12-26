@@ -1,0 +1,86 @@
+{
+  "lemma": "brodeln",
+  "wortart": "Verb",
+  "silben": "bro-deln",
+  "begriffserklaerung": "Wenn etwas brodelt, kocht es stark und viele Blasen steigen auf. Dabei hört man ein Blubbern.",
+  "beispielsatz": "Im Kessel der Hexe brodelt ein grüner Zaubertrank.",
+  "rechtschreibstrategie": "Sprich das Wort in Silben: bro-deln. Du hörst jeden Laut, schreibe ihn so auf.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "brodel"
+  ],
+  "bild_datei": "brodeln.webp",
+  "audio_datei": "brodeln.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to bubble"
+    },
+    {
+      "language_code": "fr",
+      "translation": "bouillonner"
+    },
+    {
+      "language_code": "tr",
+      "translation": "fokurdamak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يغلي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "kochen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "sprudeln"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "blubbern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "sprudeln"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "brodeln",
+    "praesens": {
+      "ich": "brodle",
+      "du": "brodelst",
+      "er_sie_es": "brodelt",
+      "wir": "brodeln",
+      "ihr": "brodelt",
+      "sie": "brodeln"
+    },
+    "perfekt": {
+      "ich": "habe gebrodelt",
+      "du": "hast gebrodelt",
+      "er_sie_es": "hat gebrodelt",
+      "wir": "haben gebrodelt",
+      "ihr": "habt gebrodelt",
+      "sie": "haben gebrodelt"
+    },
+    "praeteritum": {
+      "ich": "brodelte",
+      "du": "brodeltest",
+      "er_sie_es": "brodelte",
+      "wir": "brodelten",
+      "ihr": "brodeltet",
+      "sie": "brodelten"
+    }
+  },
+  "fehlschreibungen": [
+    "brodln",
+    "brodelen",
+    "broteln",
+    "broddeln"
+  ],
+  "klassenstufe": "3/4"
+}

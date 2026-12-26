@@ -1,0 +1,81 @@
+{
+  "lemma": "Bauernhoftier",
+  "wortart": "Nomen",
+  "silben": "Bau-ern-hof-tier",
+  "begriffserklaerung": "Ein Bauernhoftier ist ein Tier, das auf einem Bauernhof lebt, zum Beispiel eine Kuh, ein Schwein oder ein Huhn.",
+  "beispielsatz": "Die Kuh ist ein Bauernhoftier.",
+  "rechtschreibstrategie": "Zerlege das Wort: Bauern, Hof, Tier. In „Tier“ hörst du ein langes i, das schreibst du mit ie.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "bau",
+    "hof",
+    "tier"
+  ],
+  "bild_datei": "Bauernhoftier.webp",
+  "audio_datei": "Bauernhoftier.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "farm animal"
+    },
+    {
+      "language_code": "fr",
+      "translation": "animal de la ferme"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çiftlik hayvanı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حيوان المزرعة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bauernhof"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bauer"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tier"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Haustier"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Bauernhoftier",
+    "plural": "die Bauernhoftiere",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Bauernhoftier",
+        "genitiv": "des Bauernhoftiers",
+        "dativ": "dem Bauernhoftier",
+        "akkusativ": "das Bauernhoftier"
+      },
+      "plural": {
+        "nominativ": "die Bauernhoftiere",
+        "genitiv": "der Bauernhoftiere",
+        "dativ": "den Bauernhoftieren",
+        "akkusativ": "die Bauernhoftiere"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Bauernhoftir",
+    "Bauerhoftier",
+    "Bauernhoftiehr",
+    "Bauernhofftier"
+  ],
+  "klassenstufe": "1/2"
+}

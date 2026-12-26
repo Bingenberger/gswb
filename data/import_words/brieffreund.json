@@ -1,0 +1,77 @@
+{
+  "lemma": "Brieffreund",
+  "wortart": "Nomen",
+  "silben": "Brief-freund",
+  "begriffserklaerung": "Ein Brieffreund ist ein Freund, mit dem du dir Briefe schreibst. Oft wohnt er weit weg.",
+  "beispielsatz": "Mein Brieffreund aus Frankreich hat mir eine Karte geschickt.",
+  "rechtschreibstrategie": "„Brief“ und „Freund“ ergeben zusammen ff. In „Brief“ schreibst du ie. Verlängere „Freund“: Freunde, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Merkwort mit ie",
+    "Verlängerungswort",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "brief",
+    "freund"
+  ],
+  "bild_datei": "Brieffreund.webp",
+  "audio_datei": "Brieffreund.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "pen pal"
+    },
+    {
+      "language_code": "fr",
+      "translation": "un correspondant"
+    },
+    {
+      "language_code": "tr",
+      "translation": "mektup arkadaşı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صديق المراسلة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Brief"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Freund"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Brieffreundin"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Brieffreund",
+    "plural": "die Brieffreunde",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Brieffreund",
+        "genitiv": "des Brieffreundes",
+        "dativ": "dem Brieffreund",
+        "akkusativ": "den Brieffreund"
+      },
+      "plural": {
+        "nominativ": "die Brieffreunde",
+        "genitiv": "der Brieffreunde",
+        "dativ": "den Brieffreunden",
+        "akkusativ": "die Brieffreunde"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Briefreund",
+    "Brieffreunt",
+    "Briffreund",
+    "Brieffroind"
+  ],
+  "klassenstufe": "3/4"
+}
