@@ -1,0 +1,72 @@
+{
+  "lemma": "Küchengerät",
+  "wortart": "Nomen",
+  "silben": "Kü-chen-ge-rät",
+  "begriffserklaerung": "Ein Küchengerät ist ein Gerät, das beim Kochen oder Backen hilft, zum Beispiel ein Mixer.",
+  "beispielsatz": "Der Toaster ist ein Küchengerät.",
+  "rechtschreibstrategie": "Zerlege das Wort: „Küche“ und „Gerät“. Das „ä“ in „Gerät“ musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ä"
+  ],
+  "wortfamilie_basen": [
+    "koch",
+    "gerät"
+  ],
+  "bild_datei": "Küchengerät.webp",
+  "audio_datei": "Küchengerät.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "kitchen appliance"
+    },
+    {
+      "language_code": "fr",
+      "translation": "appareil de cuisine"
+    },
+    {
+      "language_code": "tr",
+      "translation": "mutfak aleti"
+    },
+    {
+      "language_code": "ar",
+      "translation": "أداة مطبخ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Küche"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Gerät"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Küchengerät",
+    "plural": "die Küchengeräte",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Küchengerät",
+        "genitiv": "des Küchengeräts",
+        "dativ": "dem Küchengerät",
+        "akkusativ": "das Küchengerät"
+      },
+      "plural": {
+        "nominativ": "die Küchengeräte",
+        "genitiv": "der Küchengeräte",
+        "dativ": "den Küchengeräten",
+        "akkusativ": "die Küchengeräte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Küchengerehd",
+    "Küchengrät",
+    "Küchengerad",
+    "Küchengereht"
+  ],
+  "klassenstufe": "3/4"
+}

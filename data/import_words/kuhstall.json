@@ -1,0 +1,77 @@
+{
+  "lemma": "Kuhstall",
+  "wortart": "Nomen",
+  "silben": "Kuh-stall",
+  "begriffserklaerung": "Ein Kuhstall ist ein Gebäude, in dem Kühe leben, fressen und gemolken werden.",
+  "beispielsatz": "Der Bauer füttert die Tiere im Kuhstall.",
+  "rechtschreibstrategie": "Zerlege das Wort: „Kuh“ und „Stall“. Bei „Kuh“ hilft dir „Kü-he“, und „Stall“ hat zwei l.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "kuh",
+    "stall"
+  ],
+  "bild_datei": "Kuhstall.webp",
+  "audio_datei": "Kuhstall.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "cowshed"
+    },
+    {
+      "language_code": "fr",
+      "translation": "étable"
+    },
+    {
+      "language_code": "tr",
+      "translation": "inek ahırı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حظيرة البقر"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kuh"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stall"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Pferdestall"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Kuhstall",
+    "plural": "die Kuhställe",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Kuhstall",
+        "genitiv": "des Kuhstalls",
+        "dativ": "dem Kuhstall",
+        "akkusativ": "den Kuhstall"
+      },
+      "plural": {
+        "nominativ": "die Kuhställe",
+        "genitiv": "der Kuhställe",
+        "dativ": "den Kuhställen",
+        "akkusativ": "die Kuhställe"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Kustall",
+    "Kuhstal",
+    "Kuhschtall",
+    "Kuhstahl",
+    "Kustal"
+  ],
+  "klassenstufe": "1/2"
+}

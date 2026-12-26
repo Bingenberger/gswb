@@ -1,0 +1,75 @@
+{
+  "lemma": "Lastenrad",
+  "wortart": "Nomen",
+  "silben": "Las-ten-rad",
+  "begriffserklaerung": "Ein Lastenrad ist ein Fahrrad mit einer großen Kiste. Darin kann man Einkäufe oder Kinder mitnehmen.",
+  "beispielsatz": "Papa bringt meine kleine Schwester mit dem Lastenrad in den Kindergarten.",
+  "rechtschreibstrategie": "Zerlege: Lasten und Rad. Verlängere: die Räder. So hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "last",
+    "rad"
+  ],
+  "bild_datei": "Lastenrad.webp",
+  "audio_datei": "Lastenrad.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "cargo bike"
+    },
+    {
+      "language_code": "fr",
+      "translation": "vélo cargo"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kargo bisikleti"
+    },
+    {
+      "language_code": "ar",
+      "translation": "دراجة شحن"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Last"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Rad"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fahrrad"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Lastenrad",
+    "plural": "die Lastenräder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Lastenrad",
+        "genitiv": "des Lastenrads",
+        "dativ": "dem Lastenrad",
+        "akkusativ": "das Lastenrad"
+      },
+      "plural": {
+        "nominativ": "die Lastenräder",
+        "genitiv": "der Lastenräder",
+        "dativ": "den Lastenrädern",
+        "akkusativ": "die Lastenräder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Lastenrat",
+    "Lasstenrad",
+    "Lastnrad"
+  ],
+  "klassenstufe": "3/4"
+}

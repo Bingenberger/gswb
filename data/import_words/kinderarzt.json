@@ -1,0 +1,75 @@
+{
+  "lemma": "Kinderarzt",
+  "wortart": "Nomen",
+  "silben": "Kin-der-arzt",
+  "begriffserklaerung": "Ein Kinderarzt ist ein Arzt, der Kinder untersucht und ihnen hilft, gesund zu werden.",
+  "beispielsatz": "Der Kinderarzt hört meine Lunge ab.",
+  "rechtschreibstrategie": "„Kinderarzt“ besteht aus „Kinder“ und „Arzt“. Am Ende von „Arzt“ hörst du z und t, schreibe beide.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "kind",
+    "arzt"
+  ],
+  "bild_datei": "Kinderarzt.webp",
+  "audio_datei": "Kinderarzt.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "paediatrician"
+    },
+    {
+      "language_code": "fr",
+      "translation": "pédiatre"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çocuk doktoru"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طبيب الأطفال"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kind"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Arzt"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kinderärztin"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Kinderarzt",
+    "plural": "die Kinderärzte",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Kinderarzt",
+        "genitiv": "des Kinderarztes",
+        "dativ": "dem Kinderarzt",
+        "akkusativ": "den Kinderarzt"
+      },
+      "plural": {
+        "nominativ": "die Kinderärzte",
+        "genitiv": "der Kinderärzte",
+        "dativ": "den Kinderärzten",
+        "akkusativ": "die Kinderärzte"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Kinderazt",
+    "Kinderarzd",
+    "Kindaarzt",
+    "Kinderatzt"
+  ],
+  "klassenstufe": "1/2"
+}

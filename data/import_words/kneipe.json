@@ -1,0 +1,82 @@
+{
+  "lemma": "Kneipe",
+  "wortart": "Nomen",
+  "silben": "Knei-pe",
+  "begriffserklaerung": "Eine Kneipe ist eine einfache Gaststätte, in der sich Erwachsene treffen und etwas trinken.",
+  "beispielsatz": "An der Ecke gibt es eine kleine Kneipe.",
+  "rechtschreibstrategie": "Sprich das Wort deutlich in Silben: Knei-pe. Du hörst am Anfang K und n.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "kneipe"
+  ],
+  "bild_datei": "Kneipe.webp",
+  "audio_datei": "Kneipe.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "pub"
+    },
+    {
+      "language_code": "fr",
+      "translation": "bistrot"
+    },
+    {
+      "language_code": "tr",
+      "translation": "meyhane"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حانة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gaststätte"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Wirtshaus"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Lokal"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Wirtshaus"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Lokal"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Kneipe",
+    "plural": "die Kneipen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Kneipe",
+        "genitiv": "der Kneipe",
+        "dativ": "der Kneipe",
+        "akkusativ": "die Kneipe"
+      },
+      "plural": {
+        "nominativ": "die Kneipen",
+        "genitiv": "der Kneipen",
+        "dativ": "den Kneipen",
+        "akkusativ": "die Kneipen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Kneibe",
+    "Knaipe",
+    "Neipe",
+    "Gneipe"
+  ],
+  "klassenstufe": "3/4"
+}

@@ -1,0 +1,84 @@
+{
+  "lemma": "Kassenbon",
+  "wortart": "Nomen",
+  "silben": "Kas-sen-bon",
+  "begriffserklaerung": "Der Kassenbon ist der Zettel, den du an der Kasse bekommst. Darauf steht, was du gekauft und bezahlt hast.",
+  "beispielsatz": "Ich hebe den Kassenbon gut auf.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Kasse“ und „Bon“. In „Kasse“ schreibst du ss. „Bon“ kommt aus dem Französischen: Du hörst oft „bong“, schreibst aber nur n.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "kasse",
+    "bon"
+  ],
+  "bild_datei": "Kassenbon.webp",
+  "audio_datei": "Kassenbon.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "receipt"
+    },
+    {
+      "language_code": "fr",
+      "translation": "ticket de caisse"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kasa fişi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "إيصال الشراء"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kasse"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kassenzettel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Quittung"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Kassenzettel"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Quittung"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Kassenbon",
+    "plural": "die Kassenbons",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Kassenbon",
+        "genitiv": "des Kassenbons",
+        "dativ": "dem Kassenbon",
+        "akkusativ": "den Kassenbon"
+      },
+      "plural": {
+        "nominativ": "die Kassenbons",
+        "genitiv": "der Kassenbons",
+        "dativ": "den Kassenbons",
+        "akkusativ": "die Kassenbons"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Kasenbon",
+    "Kassenbong",
+    "Kassenbonn",
+    "Kassebon"
+  ],
+  "klassenstufe": "3/4"
+}

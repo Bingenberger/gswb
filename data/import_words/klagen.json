@@ -1,0 +1,86 @@
+{
+  "lemma": "klagen",
+  "wortart": "Verb",
+  "silben": "kla-gen",
+  "begriffserklaerung": "Wenn du klagst, sagst du, dass dir etwas wehtut oder dass dich etwas traurig oder unzufrieden macht.",
+  "beispielsatz": "Opa klagt über Schmerzen im Knie.",
+  "rechtschreibstrategie": "Schwinge die Silben: kla-gen. Bei „er klagt“ hilft dir „klagen“, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "klag"
+  ],
+  "bild_datei": "klagen.webp",
+  "audio_datei": "klagen.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to complain"
+    },
+    {
+      "language_code": "fr",
+      "translation": "se plaindre"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yakınmak"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يشكو"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Klage"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "beklagen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "jammern"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "jammern"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "klagen",
+    "praesens": {
+      "ich": "klage",
+      "du": "klagst",
+      "er_sie_es": "klagt",
+      "wir": "klagen",
+      "ihr": "klagt",
+      "sie": "klagen"
+    },
+    "perfekt": {
+      "ich": "habe geklagt",
+      "du": "hast geklagt",
+      "er_sie_es": "hat geklagt",
+      "wir": "haben geklagt",
+      "ihr": "habt geklagt",
+      "sie": "haben geklagt"
+    },
+    "praeteritum": {
+      "ich": "klagte",
+      "du": "klagtest",
+      "er_sie_es": "klagte",
+      "wir": "klagten",
+      "ihr": "klagtet",
+      "sie": "klagten"
+    }
+  },
+  "fehlschreibungen": [
+    "klagn",
+    "glagen",
+    "klaken",
+    "klargen"
+  ],
+  "klassenstufe": "3/4"
+}

@@ -1,0 +1,80 @@
+{
+  "lemma": "Polarstern",
+  "wortart": "Nomen",
+  "silben": "Po-lar-stern",
+  "begriffserklaerung": "Der Polarstern ist ein heller Stern, der am Himmel fast genau im Norden steht.",
+  "beispielsatz": "Der Polarstern zeigt uns, wo Norden ist.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Polar“ und „Stern“. Am Anfang von „Stern“ hörst du scht, schreibst aber st.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "pol",
+    "stern"
+  ],
+  "bild_datei": "Polarstern.webp",
+  "audio_datei": "Polarstern.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "Pole Star"
+    },
+    {
+      "language_code": "fr",
+      "translation": "étoile Polaire"
+    },
+    {
+      "language_code": "tr",
+      "translation": "Kutup Yıldızı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "النجم القطبي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Pol"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stern"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Polarlicht"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Nordstern"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Polarstern",
+    "plural": "die Polarsterne",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Polarstern",
+        "genitiv": "des Polarsterns",
+        "dativ": "dem Polarstern",
+        "akkusativ": "den Polarstern"
+      },
+      "plural": {
+        "nominativ": "die Polarsterne",
+        "genitiv": "der Polarsterne",
+        "dativ": "den Polarsternen",
+        "akkusativ": "die Polarsterne"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Polarschtern",
+    "Polastern",
+    "Pollarstern",
+    "Polahrstern",
+    "Polarsten"
+  ],
+  "klassenstufe": "3/4"
+}

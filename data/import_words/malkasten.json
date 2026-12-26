@@ -1,0 +1,79 @@
+{
+  "lemma": "Malkasten",
+  "wortart": "Nomen",
+  "silben": "Mal-kas-ten",
+  "begriffserklaerung": "Ein Malkasten ist ein Kasten mit vielen Farben zum Malen mit Pinsel und Wasser.",
+  "beispielsatz": "Für den Kunstunterricht packe ich meinen Malkasten ein.",
+  "rechtschreibstrategie": "Das Wort besteht aus „mal“ und „Kasten“. „Mal“ kommt von „malen“ und hat kein h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "mal",
+    "kasten"
+  ],
+  "bild_datei": "Malkasten.webp",
+  "audio_datei": "Malkasten.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "paint box"
+    },
+    {
+      "language_code": "fr",
+      "translation": "la boîte de peinture"
+    },
+    {
+      "language_code": "tr",
+      "translation": "boya kutusu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "علبة ألوان"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "malen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kasten"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Farbkasten"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Farbkasten"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Malkasten",
+    "plural": "die Malkästen",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Malkasten",
+        "genitiv": "des Malkastens",
+        "dativ": "dem Malkasten",
+        "akkusativ": "den Malkasten"
+      },
+      "plural": {
+        "nominativ": "die Malkästen",
+        "genitiv": "der Malkästen",
+        "dativ": "den Malkästen",
+        "akkusativ": "die Malkästen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Mahlkasten",
+    "Malkassten",
+    "Malkaste",
+    "Malkasdn"
+  ],
+  "klassenstufe": "1/2"
+}

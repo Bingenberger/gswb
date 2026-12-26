@@ -1,0 +1,76 @@
+{
+  "lemma": "Ladestation",
+  "wortart": "Nomen",
+  "silben": "La-de-sta-ti-on",
+  "begriffserklaerung": "An einer Ladestation bekommt ein Akku neuen Strom, zum Beispiel bei einem Elektroauto oder einem Telefon.",
+  "beispielsatz": "Das Elektroauto steht an der Ladestation.",
+  "rechtschreibstrategie": "Zerlege das Wort: „laden“ und „Station“. In „Station“ hörst du „zion“, schreibst aber „tion“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "lad",
+    "station"
+  ],
+  "bild_datei": "Ladestation.webp",
+  "audio_datei": "Ladestation.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "charging station"
+    },
+    {
+      "language_code": "fr",
+      "translation": "station de recharge"
+    },
+    {
+      "language_code": "tr",
+      "translation": "şarj istasyonu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "محطة شحن"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "laden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Station"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ladekabel"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Ladestation",
+    "plural": "die Ladestationen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Ladestation",
+        "genitiv": "der Ladestation",
+        "dativ": "der Ladestation",
+        "akkusativ": "die Ladestation"
+      },
+      "plural": {
+        "nominativ": "die Ladestationen",
+        "genitiv": "der Ladestationen",
+        "dativ": "den Ladestationen",
+        "akkusativ": "die Ladestationen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Ladestazion",
+    "Ladeschtation",
+    "Ladestatsion",
+    "Ladestacion",
+    "Latestation"
+  ],
+  "klassenstufe": "3/4"
+}

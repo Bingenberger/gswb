@@ -1,0 +1,73 @@
+{
+  "lemma": "Possessivartikel",
+  "wortart": "Nomen",
+  "silben": "Pos-ses-siv-ar-ti-kel",
+  "begriffserklaerung": "Ein Possessivartikel ist ein Begleiter, der zeigt, wem etwas gehört, zum Beispiel „mein“, „dein“ oder „sein“.",
+  "beispielsatz": "In „mein Ball“ ist „mein“ ein Possessivartikel.",
+  "rechtschreibstrategie": "„Possessivartikel“ besteht aus „possessiv“ und „Artikel“. Schreibe zweimal „ss“. Das „v“ klingt wie „f“, merke es dir.",
+  "rechtschreibkategorien": [
+    "Wort mit Kürzezeichen",
+    "Merkwort mit V",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "possessiv",
+    "artikel"
+  ],
+  "bild_datei": "Possessivartikel.webp",
+  "audio_datei": "Possessivartikel.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "possessive determiner"
+    },
+    {
+      "language_code": "fr",
+      "translation": "déterminant possessif"
+    },
+    {
+      "language_code": "tr",
+      "translation": "iyelik sıfatı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "أداة الملكية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Artikel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Possessivpronomen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Possessivartikel",
+    "plural": "die Possessivartikel",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Possessivartikel",
+        "genitiv": "des Possessivartikels",
+        "dativ": "dem Possessivartikel",
+        "akkusativ": "den Possessivartikel"
+      },
+      "plural": {
+        "nominativ": "die Possessivartikel",
+        "genitiv": "der Possessivartikel",
+        "dativ": "den Possessivartikeln",
+        "akkusativ": "die Possessivartikel"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Posessivartikel",
+    "Possesivartikel",
+    "Possessifartikel",
+    "Possessivartickel"
+  ],
+  "klassenstufe": "3/4"
+}

@@ -1,0 +1,81 @@
+{
+  "lemma": "Mülldeponie",
+  "wortart": "Nomen",
+  "silben": "Müll-de-po-nie",
+  "begriffserklaerung": "Eine Mülldeponie ist ein großer Platz, auf dem Müll gelagert wird.",
+  "beispielsatz": "Die Lastwagen bringen den Müll zur Mülldeponie.",
+  "rechtschreibstrategie": "In „Müll“ schreibst du nach dem kurzen ü ll. Am Ende von „Deponie“ hörst du ein langes i und schreibst ie.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "müll",
+    "deponie"
+  ],
+  "bild_datei": "Mülldeponie.webp",
+  "audio_datei": "Mülldeponie.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "landfill"
+    },
+    {
+      "language_code": "fr",
+      "translation": "décharge"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çöp depolama alanı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مكب النفايات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Müll"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Deponie"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Müllkippe"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Müllkippe"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Mülldeponie",
+    "plural": "die Mülldeponien",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Mülldeponie",
+        "genitiv": "der Mülldeponie",
+        "dativ": "der Mülldeponie",
+        "akkusativ": "die Mülldeponie"
+      },
+      "plural": {
+        "nominativ": "die Mülldeponien",
+        "genitiv": "der Mülldeponien",
+        "dativ": "den Mülldeponien",
+        "akkusativ": "die Mülldeponien"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Müldeponie",
+    "Mülldeponi",
+    "Mülldebonie",
+    "Mülldeponnie"
+  ],
+  "klassenstufe": "3/4"
+}

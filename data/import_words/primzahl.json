@@ -1,0 +1,72 @@
+{
+  "lemma": "Primzahl",
+  "wortart": "Nomen",
+  "silben": "Prim-zahl",
+  "begriffserklaerung": "Eine Primzahl ist eine Zahl, die man nur durch 1 und durch sich selbst ohne Rest teilen kann, zum Beispiel 2, 3, 5 oder 7.",
+  "beispielsatz": "Die 7 ist eine Primzahl.",
+  "rechtschreibstrategie": "„Primzahl“ besteht aus „Prim“ und „Zahl“. „Zahl“ hat ein Dehnungs-h. In „Prim“ schreibst du nur ein einfaches „i“.",
+  "rechtschreibkategorien": [
+    "Merkwort mit Dehnungs-h",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "prim",
+    "zahl"
+  ],
+  "bild_datei": "Primzahl.webp",
+  "audio_datei": "Primzahl.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "prime number"
+    },
+    {
+      "language_code": "fr",
+      "translation": "nombre premier"
+    },
+    {
+      "language_code": "tr",
+      "translation": "asal sayı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عدد أولي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zahl"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "zählen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Primzahl",
+    "plural": "die Primzahlen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Primzahl",
+        "genitiv": "der Primzahl",
+        "dativ": "der Primzahl",
+        "akkusativ": "die Primzahl"
+      },
+      "plural": {
+        "nominativ": "die Primzahlen",
+        "genitiv": "der Primzahlen",
+        "dativ": "den Primzahlen",
+        "akkusativ": "die Primzahlen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Primzal",
+    "Priemzahl",
+    "Primmzahl",
+    "Primtzahl"
+  ],
+  "klassenstufe": "3/4"
+}

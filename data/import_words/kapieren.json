@@ -1,0 +1,86 @@
+{
+  "lemma": "kapieren",
+  "wortart": "Verb",
+  "silben": "ka-pie-ren",
+  "begriffserklaerung": "Wenn du etwas kapierst, verstehst du es. Das Wort benutzt man vor allem beim Sprechen.",
+  "beispielsatz": "Jetzt kapiere ich die Rechenaufgabe!",
+  "rechtschreibstrategie": "Sprich in Silben: ka-pie-ren. Das lange i schreibst du hier mit ie.",
+  "rechtschreibkategorien": [
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "kapier"
+  ],
+  "bild_datei": "kapieren.webp",
+  "audio_datei": "kapieren.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "to get it (understand)"
+    },
+    {
+      "language_code": "fr",
+      "translation": "piger"
+    },
+    {
+      "language_code": "tr",
+      "translation": "çakmak (anlamak)"
+    },
+    {
+      "language_code": "ar",
+      "translation": "يستوعب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "verstehen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "begreifen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "verstehen"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "begreifen"
+    }
+  ],
+  "grammatische_formen": {
+    "infinitiv": "kapieren",
+    "praesens": {
+      "ich": "kapiere",
+      "du": "kapierst",
+      "er_sie_es": "kapiert",
+      "wir": "kapieren",
+      "ihr": "kapiert",
+      "sie": "kapieren"
+    },
+    "perfekt": {
+      "ich": "habe kapiert",
+      "du": "hast kapiert",
+      "er_sie_es": "hat kapiert",
+      "wir": "haben kapiert",
+      "ihr": "habt kapiert",
+      "sie": "haben kapiert"
+    },
+    "praeteritum": {
+      "ich": "kapierte",
+      "du": "kapiertest",
+      "er_sie_es": "kapierte",
+      "wir": "kapierten",
+      "ihr": "kapiertet",
+      "sie": "kapierten"
+    }
+  },
+  "fehlschreibungen": [
+    "kapiren",
+    "kappieren",
+    "kapihren",
+    "kabieren"
+  ],
+  "klassenstufe": "3/4"
+}

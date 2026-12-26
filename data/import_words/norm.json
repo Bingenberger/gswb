@@ -1,0 +1,75 @@
+{
+  "lemma": "Norm",
+  "wortart": "Nomen",
+  "silben": "Norm",
+  "begriffserklaerung": "Eine Norm ist eine Regel, die festlegt, wie etwas sein soll.",
+  "beispielsatz": "Für die Größe von Papier gibt es eine Norm.",
+  "rechtschreibstrategie": "Sprich das Wort langsam: N-o-r-m. Schreibe jeden Laut, den du hörst.",
+  "rechtschreibkategorien": [
+    "Mitsprechwort"
+  ],
+  "wortfamilie_basen": [
+    "norm"
+  ],
+  "bild_datei": "Norm.webp",
+  "audio_datei": "Norm.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "standard"
+    },
+    {
+      "language_code": "fr",
+      "translation": "norme"
+    },
+    {
+      "language_code": "tr",
+      "translation": "norm"
+    },
+    {
+      "language_code": "ar",
+      "translation": "معيار"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "normal"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Regel"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Regel"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Norm",
+    "plural": "die Normen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Norm",
+        "genitiv": "der Norm",
+        "dativ": "der Norm",
+        "akkusativ": "die Norm"
+      },
+      "plural": {
+        "nominativ": "die Normen",
+        "genitiv": "der Normen",
+        "dativ": "den Normen",
+        "akkusativ": "die Normen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Nom",
+    "Noam",
+    "Nohrm",
+    "Nordm",
+    "Norrm"
+  ],
+  "klassenstufe": "3/4"
+}
