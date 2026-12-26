@@ -51,7 +51,7 @@
 </header>
 <main class="page" id="view"><p class="loading-note">Wörterbuch wird geladen …</p></main>
 <footer class="offline-footer">
-  Bilder: <a href="https://symbole.urff.app/" target="_blank" rel="noopener">symbole.urff.app</a> (<a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a>) ·
+  Bilder: eigene Zeichnungen im Dorfstil und <a href="https://symbole.urff.app/" target="_blank" rel="noopener">symbole.urff.app</a> (<a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a>) ·
   Schrift: <a href="https://urff.app/grundschrift/" target="_blank" rel="noopener">Grundschrift von Christian Urff</a> (<a href="https://creativecommons.org/licenses/by/3.0/deed.de" target="_blank" rel="noopener">CC BY 3.0</a>) ·
   <a href="#/info">Hinweise und Lizenzen</a>
 </footer>
@@ -521,8 +521,9 @@ function infoPage() {
     el("p", {}, "Die Strategien folgen FRESCH: " + META.order.join(", ") + "."),
     el("h3", {}, "Lizenzen und Quellen"),
     el("ul", {},
-      el("li", {}, "Bilder zu den Wörtern: ", ext("https://symbole.urff.app/", "symbole.urff.app"), ", Lizenz ",
-        ext("https://creativecommons.org/licenses/by/4.0/deed.de", "CC BY 4.0"), ". Für die Offline-Nutzung verkleinert (Koordinaten gerundet)."),
+      el("li", {}, "Bilder zu den Wörtern: meist eigene Zeichnungen im Dorfstil für dieses Wörterbuch (Schrift in den Bildern: Andika, Noto und DejaVu, freie Schriftlizenzen; Flaggen nach gemeinfreien Vorlagen). Die übrigen Bilder: ",
+        ext("https://symbole.urff.app/", "symbole.urff.app"), ", Lizenz ",
+        ext("https://creativecommons.org/licenses/by/4.0/deed.de", "CC BY 4.0"), ", für die Offline-Nutzung verkleinert (Koordinaten gerundet)."),
       el("li", {}, "Schrift: ", ext("https://urff.app/grundschrift/", "Grundschrift von Christian Urff"), ", Lizenz ",
         ext("https://creativecommons.org/licenses/by/3.0/deed.de", "CC BY 3.0"), "."),
       el("li", {}, "Symbole der Rechtschreibstrategien: eigene Gestaltung für dieses Wörterbuch."),
