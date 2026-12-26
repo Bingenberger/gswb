@@ -1,0 +1,81 @@
+{
+  "lemma": "Urgroßvater",
+  "wortart": "Nomen",
+  "silben": "Ur-groß-va-ter",
+  "begriffserklaerung": "Dein Urgroßvater ist der Vater von deiner Oma oder von deinem Opa.",
+  "beispielsatz": "Auf dem alten Foto ist mein Urgroßvater als Kind zu sehen.",
+  "rechtschreibstrategie": "Zerlege das Wort: Ur-groß-vater. In „groß“ schreibst du ß und „Vater“ beginnt mit V.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit ß",
+    "Merkwort mit V"
+  ],
+  "wortfamilie_basen": [
+    "groß",
+    "vater"
+  ],
+  "bild_datei": "Urgroßvater.webp",
+  "audio_datei": "Urgroßvater.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "great-grandfather"
+    },
+    {
+      "language_code": "fr",
+      "translation": "arrière-grand-père"
+    },
+    {
+      "language_code": "tr",
+      "translation": "büyük büyükbaba"
+    },
+    {
+      "language_code": "ar",
+      "translation": "أبو الجد أو الجدة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Vater"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Großvater"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Urgroßmutter"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Uropa"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Urgroßvater",
+    "plural": "die Urgroßväter",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Urgroßvater",
+        "genitiv": "des Urgroßvaters",
+        "dativ": "dem Urgroßvater",
+        "akkusativ": "den Urgroßvater"
+      },
+      "plural": {
+        "nominativ": "die Urgroßväter",
+        "genitiv": "der Urgroßväter",
+        "dativ": "den Urgroßvätern",
+        "akkusativ": "die Urgroßväter"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Urgroßfater",
+    "Uhrgroßvater",
+    "Urgoßvater",
+    "Urgroßvata"
+  ],
+  "klassenstufe": "1/2"
+}

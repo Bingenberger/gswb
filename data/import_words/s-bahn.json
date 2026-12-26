@@ -1,0 +1,75 @@
+{
+  "lemma": "S-Bahn",
+  "wortart": "Nomen",
+  "silben": "S-Bahn",
+  "begriffserklaerung": "Die S-Bahn ist ein schneller Zug. Er verbindet eine große Stadt mit den Orten in der Nähe.",
+  "beispielsatz": "Wir fahren mit der S-Bahn in die Stadt.",
+  "rechtschreibstrategie": "Schreibe ein großes S, einen Bindestrich und „Bahn“ groß. In „Bahn“ steht ein stummes h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "bahn"
+  ],
+  "bild_datei": "S-Bahn.webp",
+  "audio_datei": "S-Bahn.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "suburban train"
+    },
+    {
+      "language_code": "fr",
+      "translation": "train de banlieue"
+    },
+    {
+      "language_code": "tr",
+      "translation": "banliyö treni"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قطار الضواحي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bahn"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "U-Bahn"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Zug"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die S-Bahn",
+    "plural": "die S-Bahnen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die S-Bahn",
+        "genitiv": "der S-Bahn",
+        "dativ": "der S-Bahn",
+        "akkusativ": "die S-Bahn"
+      },
+      "plural": {
+        "nominativ": "die S-Bahnen",
+        "genitiv": "der S-Bahnen",
+        "dativ": "den S-Bahnen",
+        "akkusativ": "die S-Bahnen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "S-Ban",
+    "Es-Bahn",
+    "S-Bann",
+    "S-Baan"
+  ],
+  "klassenstufe": "1/2"
+}

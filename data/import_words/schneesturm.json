@@ -1,0 +1,72 @@
+{
+  "lemma": "Schneesturm",
+  "wortart": "Nomen",
+  "silben": "Schnee-sturm",
+  "begriffserklaerung": "Ein starker Wind, bei dem viel Schnee durch die Luft wirbelt.",
+  "beispielsatz": "Bei dem Schneesturm bleiben wir lieber zu Hause.",
+  "rechtschreibstrategie": "Zerlege das Wort: Schnee + Sturm. Merke dir das doppelte e in „Schnee“.",
+  "rechtschreibkategorien": [
+    "Merkwort mit doppeltem Vokal",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "schnee",
+    "sturm"
+  ],
+  "bild_datei": "Schneesturm.webp",
+  "audio_datei": "Schneesturm.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "snowstorm"
+    },
+    {
+      "language_code": "fr",
+      "translation": "tempête de neige"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kar fırtınası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "عاصفة ثلجية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schnee"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sturm"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schneesturm",
+    "plural": "die Schneestürme",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schneesturm",
+        "genitiv": "des Schneesturms",
+        "dativ": "dem Schneesturm",
+        "akkusativ": "den Schneesturm"
+      },
+      "plural": {
+        "nominativ": "die Schneestürme",
+        "genitiv": "der Schneestürme",
+        "dativ": "den Schneestürmen",
+        "akkusativ": "die Schneestürme"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schnesturm",
+    "Schneeschturm",
+    "Schneesturn",
+    "Schneestum"
+  ],
+  "klassenstufe": "3/4"
+}

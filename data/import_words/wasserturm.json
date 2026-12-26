@@ -1,0 +1,72 @@
+{
+  "lemma": "Wasserturm",
+  "wortart": "Nomen",
+  "silben": "Was-ser-turm",
+  "begriffserklaerung": "Ein Wasserturm ist ein hoher Turm mit einem großen Behälter für Wasser.",
+  "beispielsatz": "Vom Zug aus sehe ich den alten Wasserturm.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Wasser“ und „Turm“. „Wasser“ hat nach dem kurzen a zwei s.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "wasser",
+    "turm"
+  ],
+  "bild_datei": "Wasserturm.webp",
+  "audio_datei": "Wasserturm.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "water tower"
+    },
+    {
+      "language_code": "fr",
+      "translation": "château d'eau"
+    },
+    {
+      "language_code": "tr",
+      "translation": "su kulesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "برج المياه"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wasser"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Turm"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wasserturm",
+    "plural": "die Wassertürme",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wasserturm",
+        "genitiv": "des Wasserturms",
+        "dativ": "dem Wasserturm",
+        "akkusativ": "den Wasserturm"
+      },
+      "plural": {
+        "nominativ": "die Wassertürme",
+        "genitiv": "der Wassertürme",
+        "dativ": "den Wassertürmen",
+        "akkusativ": "die Wassertürme"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Waserturm",
+    "Wasserturrm",
+    "Wasserthurm",
+    "Wassaturm"
+  ],
+  "klassenstufe": "3/4"
+}

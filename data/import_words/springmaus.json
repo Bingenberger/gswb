@@ -1,0 +1,72 @@
+{
+  "lemma": "Springmaus",
+  "wortart": "Nomen",
+  "silben": "Spring-maus",
+  "begriffserklaerung": "Eine Springmaus ist ein kleines Nagetier mit sehr langen Hinterbeinen. Damit kann sie weit springen.",
+  "beispielsatz": "Die Springmaus hüpft nachts durch die Wüste.",
+  "rechtschreibstrategie": "„Springmaus“ besteht aus „springen“ und „Maus“. In „spring“ hörst du am Anfang „schp“, du schreibst aber „Sp“.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "spring",
+    "maus"
+  ],
+  "bild_datei": "Springmaus.webp",
+  "audio_datei": "Springmaus.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "jerboa"
+    },
+    {
+      "language_code": "fr",
+      "translation": "gerboise"
+    },
+    {
+      "language_code": "tr",
+      "translation": "Arap tavşanı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "اليربوع"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "springen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Maus"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Springmaus",
+    "plural": "die Springmäuse",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Springmaus",
+        "genitiv": "der Springmaus",
+        "dativ": "der Springmaus",
+        "akkusativ": "die Springmaus"
+      },
+      "plural": {
+        "nominativ": "die Springmäuse",
+        "genitiv": "der Springmäuse",
+        "dativ": "den Springmäusen",
+        "akkusativ": "die Springmäuse"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Sprinmaus",
+    "Schpringmaus",
+    "Springkmaus",
+    "Springmauß",
+    "Spingmaus"
+  ],
+  "klassenstufe": "3/4"
+}

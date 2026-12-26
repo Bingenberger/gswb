@@ -1,0 +1,73 @@
+{
+  "lemma": "Schneekette",
+  "wortart": "Nomen",
+  "silben": "Schnee-ket-te",
+  "begriffserklaerung": "Eine Kette, die man um die Autoreifen legt, damit das Auto auf Schnee nicht rutscht.",
+  "beispielsatz": "In den Bergen legt Papa eine Schneekette um jedes Vorderrad.",
+  "rechtschreibstrategie": "Zerlege das Wort: Schnee + Kette. Merke dir das doppelte e in „Schnee“; in „Kette“ ist das e kurz, deshalb tt.",
+  "rechtschreibkategorien": [
+    "Merkwort mit doppeltem Vokal",
+    "Wort mit Kürzezeichen",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "schnee",
+    "kette"
+  ],
+  "bild_datei": "Schneekette.webp",
+  "audio_datei": "Schneekette.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "snow chain"
+    },
+    {
+      "language_code": "fr",
+      "translation": "chaîne à neige"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kar zinciri"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سلسلة الثلج"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schnee"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kette"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Schneekette",
+    "plural": "die Schneeketten",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Schneekette",
+        "genitiv": "der Schneekette",
+        "dativ": "der Schneekette",
+        "akkusativ": "die Schneekette"
+      },
+      "plural": {
+        "nominativ": "die Schneeketten",
+        "genitiv": "der Schneeketten",
+        "dativ": "den Schneeketten",
+        "akkusativ": "die Schneeketten"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schneekete",
+    "Schnekette",
+    "Schneekätte",
+    "Schneegette"
+  ],
+  "klassenstufe": "3/4"
+}

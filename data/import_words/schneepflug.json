@@ -1,0 +1,73 @@
+{
+  "lemma": "Schneepflug",
+  "wortart": "Nomen",
+  "silben": "Schnee-pflug",
+  "begriffserklaerung": "Ein Fahrzeug mit einem großen Schild vorne, das den Schnee von der Straße schiebt.",
+  "beispielsatz": "Am Morgen räumt der Schneepflug die Straße.",
+  "rechtschreibstrategie": "Zerlege das Wort: Schnee + Pflug. Verlängere: die Pflü-ge, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Merkwort mit doppeltem Vokal",
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "schnee",
+    "pflug"
+  ],
+  "bild_datei": "Schneepflug.webp",
+  "audio_datei": "Schneepflug.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "snowplough"
+    },
+    {
+      "language_code": "fr",
+      "translation": "chasse-neige"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kar küreme aracı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كاسحة الثلج"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schnee"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Pflug"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schneepflug",
+    "plural": "die Schneepflüge",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schneepflug",
+        "genitiv": "des Schneepflugs",
+        "dativ": "dem Schneepflug",
+        "akkusativ": "den Schneepflug"
+      },
+      "plural": {
+        "nominativ": "die Schneepflüge",
+        "genitiv": "der Schneepflüge",
+        "dativ": "den Schneepflügen",
+        "akkusativ": "die Schneepflüge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schneeflug",
+    "Schneepfluk",
+    "Schneepluk",
+    "Schnepflug"
+  ],
+  "klassenstufe": "3/4"
+}

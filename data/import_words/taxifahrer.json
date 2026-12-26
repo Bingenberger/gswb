@@ -1,0 +1,78 @@
+{
+  "lemma": "Taxifahrer",
+  "wortart": "Nomen",
+  "silben": "Ta-xi-fah-rer",
+  "begriffserklaerung": "Ein Taxifahrer fährt Menschen mit dem Taxi dorthin, wo sie hinmöchten. Dafür bekommt er Geld.",
+  "beispielsatz": "Der Taxifahrer bringt uns zum Bahnhof.",
+  "rechtschreibstrategie": "„Taxi“ schreibst du mit x. In „Fahrer“ steckt „fahren“ mit einem stummen h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit X",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "taxi",
+    "fahr"
+  ],
+  "bild_datei": "Taxifahrer.webp",
+  "audio_datei": "Taxifahrer.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "taxi driver"
+    },
+    {
+      "language_code": "fr",
+      "translation": "chauffeur de taxi"
+    },
+    {
+      "language_code": "tr",
+      "translation": "taksi şoförü"
+    },
+    {
+      "language_code": "ar",
+      "translation": "سائق سيارة أجرة"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Taxi"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fahren"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fahrer"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Taxifahrer",
+    "plural": "die Taxifahrer",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Taxifahrer",
+        "genitiv": "des Taxifahrers",
+        "dativ": "dem Taxifahrer",
+        "akkusativ": "den Taxifahrer"
+      },
+      "plural": {
+        "nominativ": "die Taxifahrer",
+        "genitiv": "der Taxifahrer",
+        "dativ": "den Taxifahrern",
+        "akkusativ": "die Taxifahrer"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Taksifahrer",
+    "Taxifarer",
+    "Taxifaher",
+    "Taxifahra",
+    "Tacksifahrer"
+  ],
+  "klassenstufe": "1/2"
+}

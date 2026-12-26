@@ -1,0 +1,77 @@
+{
+  "lemma": "Waldbrand",
+  "wortart": "Nomen",
+  "silben": "Wald-brand",
+  "begriffserklaerung": "Ein Waldbrand ist ein großes Feuer im Wald.",
+  "beispielsatz": "Im heißen Sommer kann schnell ein Waldbrand entstehen.",
+  "rechtschreibstrategie": "Verlängere beide Teile: „Wälder“ und „Brände“. So hörst du zweimal das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "wald",
+    "brenn"
+  ],
+  "bild_datei": "Waldbrand.webp",
+  "audio_datei": "Waldbrand.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "forest fire"
+    },
+    {
+      "language_code": "fr",
+      "translation": "incendie de forêt"
+    },
+    {
+      "language_code": "tr",
+      "translation": "orman yangını"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حريق الغابات"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wald"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Brand"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "brennen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Waldbrand",
+    "plural": "die Waldbrände",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Waldbrand",
+        "genitiv": "des Waldbrandes",
+        "dativ": "dem Waldbrand",
+        "akkusativ": "den Waldbrand"
+      },
+      "plural": {
+        "nominativ": "die Waldbrände",
+        "genitiv": "der Waldbrände",
+        "dativ": "den Waldbränden",
+        "akkusativ": "die Waldbrände"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Waltbrand",
+    "Waldbrant",
+    "Walbrand",
+    "Waldbran",
+    "Waldprand"
+  ],
+  "klassenstufe": "3/4"
+}

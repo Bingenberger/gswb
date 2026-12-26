@@ -1,0 +1,73 @@
+{
+  "lemma": "Wasservogel",
+  "wortart": "Nomen",
+  "silben": "Was-ser-vo-gel",
+  "begriffserklaerung": "Ein Wasservogel ist ein Vogel, der am oder auf dem Wasser lebt, zum Beispiel eine Ente oder ein Schwan.",
+  "beispielsatz": "Am See beobachten wir jeden Wasservogel genau.",
+  "rechtschreibstrategie": "„Wasser“ hat zwei s. „Vogel“ schreibst du mit V, das musst du dir merken.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Merkwort mit V"
+  ],
+  "wortfamilie_basen": [
+    "wasser",
+    "vogel"
+  ],
+  "bild_datei": "Wasservogel.webp",
+  "audio_datei": "Wasservogel.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "water bird"
+    },
+    {
+      "language_code": "fr",
+      "translation": "oiseau aquatique"
+    },
+    {
+      "language_code": "tr",
+      "translation": "su kuşu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طائر مائي"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wasser"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Vogel"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Wasservogel",
+    "plural": "die Wasservögel",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Wasservogel",
+        "genitiv": "des Wasservogels",
+        "dativ": "dem Wasservogel",
+        "akkusativ": "den Wasservogel"
+      },
+      "plural": {
+        "nominativ": "die Wasservögel",
+        "genitiv": "der Wasservögel",
+        "dativ": "den Wasservögeln",
+        "akkusativ": "die Wasservögel"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wasserfogel",
+    "Waservogel",
+    "Wasservogl",
+    "Wasserwogel"
+  ],
+  "klassenstufe": "3/4"
+}

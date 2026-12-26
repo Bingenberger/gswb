@@ -1,0 +1,70 @@
+{
+  "lemma": "Umlaut",
+  "wortart": "Nomen",
+  "silben": "Um-laut",
+  "begriffserklaerung": "Ein Umlaut ist ein Buchstabe mit zwei Punkten: ä, ö oder ü.",
+  "beispielsatz": "Im Wort „Bär“ steckt ein Umlaut.",
+  "rechtschreibstrategie": "Das Wort besteht aus „um“ und „Laut“. Sprich beide Teile deutlich: Um-laut.",
+  "rechtschreibkategorien": [
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "laut"
+  ],
+  "bild_datei": "Umlaut.webp",
+  "audio_datei": "Umlaut.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "umlaut"
+    },
+    {
+      "language_code": "fr",
+      "translation": "voyelle infléchie"
+    },
+    {
+      "language_code": "tr",
+      "translation": "noktalı ünlü harf"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حرف علة معدّل (أوملاوت)"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Laut"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Selbstlaut"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Umlaut",
+    "plural": "die Umlaute",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Umlaut",
+        "genitiv": "des Umlauts",
+        "dativ": "dem Umlaut",
+        "akkusativ": "den Umlaut"
+      },
+      "plural": {
+        "nominativ": "die Umlaute",
+        "genitiv": "der Umlaute",
+        "dativ": "den Umlauten",
+        "akkusativ": "die Umlaute"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Umlaud",
+    "Umlau",
+    "Ummlaut",
+    "Umlaur"
+  ],
+  "klassenstufe": "1/2"
+}

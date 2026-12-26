@@ -1,0 +1,76 @@
+{
+  "lemma": "Wasserschwein",
+  "wortart": "Nomen",
+  "silben": "Was-ser-schwein",
+  "begriffserklaerung": "Das Wasserschwein ist das größte Nagetier der Welt und schwimmt sehr gern.",
+  "beispielsatz": "Das Wasserschwein liegt gemütlich im flachen Wasser.",
+  "rechtschreibstrategie": "Das Wort besteht aus „Wasser“ und „Schwein“. „Wasser“ hat nach dem kurzen a zwei s.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "wasser",
+    "schwein"
+  ],
+  "bild_datei": "Wasserschwein.webp",
+  "audio_datei": "Wasserschwein.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "capybara"
+    },
+    {
+      "language_code": "fr",
+      "translation": "capybara"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kapibara"
+    },
+    {
+      "language_code": "ar",
+      "translation": "خنزير الماء"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wasser"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schwein"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Capybara"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Wasserschwein",
+    "plural": "die Wasserschweine",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Wasserschwein",
+        "genitiv": "des Wasserschweins",
+        "dativ": "dem Wasserschwein",
+        "akkusativ": "das Wasserschwein"
+      },
+      "plural": {
+        "nominativ": "die Wasserschweine",
+        "genitiv": "der Wasserschweine",
+        "dativ": "den Wasserschweinen",
+        "akkusativ": "die Wasserschweine"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Waserschwein",
+    "Wasserschwain",
+    "Wasserswein",
+    "Wassaschwein"
+  ],
+  "klassenstufe": "3/4"
+}

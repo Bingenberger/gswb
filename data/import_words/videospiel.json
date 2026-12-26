@@ -1,0 +1,86 @@
+{
+  "lemma": "Videospiel",
+  "wortart": "Nomen",
+  "silben": "Vi-de-o-spiel",
+  "begriffserklaerung": "Ein Videospiel ist ein Spiel, das man am Bildschirm mit einem Computer oder einer Konsole spielt.",
+  "beispielsatz": "Am Wochenende darf ich eine halbe Stunde mein Videospiel spielen.",
+  "rechtschreibstrategie": "„Video“ kommt aus einer anderen Sprache und wird mit V geschrieben, merke es dir. In „Spiel“ schreibst du das lange i als ie.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit V",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "video",
+    "spiel"
+  ],
+  "bild_datei": "Videospiel.webp",
+  "audio_datei": "Videospiel.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "video game"
+    },
+    {
+      "language_code": "fr",
+      "translation": "jeu vidéo"
+    },
+    {
+      "language_code": "tr",
+      "translation": "video oyunu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "لعبة فيديو"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Video"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Spiel"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "spielen"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Computerspiel"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Computerspiel"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Videospiel",
+    "plural": "die Videospiele",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Videospiel",
+        "genitiv": "des Videospiels",
+        "dativ": "dem Videospiel",
+        "akkusativ": "das Videospiel"
+      },
+      "plural": {
+        "nominativ": "die Videospiele",
+        "genitiv": "der Videospiele",
+        "dativ": "den Videospielen",
+        "akkusativ": "die Videospiele"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wideospiel",
+    "Videospil",
+    "Videoschpiel",
+    "Fideospiel",
+    "Vidiospiel"
+  ],
+  "klassenstufe": "1/2"
+}

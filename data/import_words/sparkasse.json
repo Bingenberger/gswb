@@ -1,0 +1,72 @@
+{
+  "lemma": "Sparkasse",
+  "wortart": "Nomen",
+  "silben": "Spar-kas-se",
+  "begriffserklaerung": "Die Sparkasse ist eine Bank. Dort kann man Geld aufbewahren, sparen und abheben.",
+  "beispielsatz": "Ich bringe das Geld aus meinem Sparschwein zur Sparkasse.",
+  "rechtschreibstrategie": "Das Wort besteht aus „spar“ und „Kasse“. In „Kasse“ schreibst du nach dem kurzen a zwei s.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "spar",
+    "kasse"
+  ],
+  "bild_datei": "Sparkasse.webp",
+  "audio_datei": "Sparkasse.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "savings bank"
+    },
+    {
+      "language_code": "fr",
+      "translation": "caisse d'épargne"
+    },
+    {
+      "language_code": "tr",
+      "translation": "tasarruf bankası"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مصرف الادخار"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "sparen"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kasse"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Sparkasse",
+    "plural": "die Sparkassen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Sparkasse",
+        "genitiv": "der Sparkasse",
+        "dativ": "der Sparkasse",
+        "akkusativ": "die Sparkasse"
+      },
+      "plural": {
+        "nominativ": "die Sparkassen",
+        "genitiv": "der Sparkassen",
+        "dativ": "den Sparkassen",
+        "akkusativ": "die Sparkassen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Sparkase",
+    "Schparkasse",
+    "Sparrkasse",
+    "Spakasse"
+  ],
+  "klassenstufe": "3/4"
+}

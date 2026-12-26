@@ -1,0 +1,71 @@
+{
+  "lemma": "Schmied",
+  "wortart": "Nomen",
+  "silben": "Schmied",
+  "begriffserklaerung": "Ein Handwerker, der heißes Eisen mit dem Hammer in Form schlägt.",
+  "beispielsatz": "Der Schmied macht ein Hufeisen für das Pferd.",
+  "rechtschreibstrategie": "Das lange i schreibst du ie. Verlängere das Wort: die Schmie-de, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Merkwort mit ie",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "schmied"
+  ],
+  "bild_datei": "Schmied.webp",
+  "audio_datei": "Schmied.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "blacksmith"
+    },
+    {
+      "language_code": "fr",
+      "translation": "forgeron"
+    },
+    {
+      "language_code": "tr",
+      "translation": "demirci"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حدّاد"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "schmieden"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schmiede"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schmied",
+    "plural": "die Schmiede",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schmied",
+        "genitiv": "des Schmieds",
+        "dativ": "dem Schmied",
+        "akkusativ": "den Schmied"
+      },
+      "plural": {
+        "nominativ": "die Schmiede",
+        "genitiv": "der Schmiede",
+        "dativ": "den Schmieden",
+        "akkusativ": "die Schmiede"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schmid",
+    "Schmiet",
+    "Schmit",
+    "Schmiht"
+  ],
+  "klassenstufe": "3/4"
+}

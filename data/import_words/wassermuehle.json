@@ -1,0 +1,77 @@
+{
+  "lemma": "Wassermühle",
+  "wortart": "Nomen",
+  "silben": "Was-ser-müh-le",
+  "begriffserklaerung": "Eine Wassermühle ist eine Mühle, die von fließendem Wasser angetrieben wird.",
+  "beispielsatz": "Das große Rad der Wassermühle dreht sich im Bach.",
+  "rechtschreibstrategie": "„Wasser“ hat zwei s. In „Mühle“ steht vor dem l ein stummes h.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Merkwort mit Dehnungs-h"
+  ],
+  "wortfamilie_basen": [
+    "wasser",
+    "mahl"
+  ],
+  "bild_datei": "Wassermühle.webp",
+  "audio_datei": "Wassermühle.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "watermill"
+    },
+    {
+      "language_code": "fr",
+      "translation": "moulin à eau"
+    },
+    {
+      "language_code": "tr",
+      "translation": "su değirmeni"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طاحونة مائية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wasser"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mühle"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "mahlen"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "die",
+    "singular": "die Wassermühle",
+    "plural": "die Wassermühlen",
+    "deklination": {
+      "singular": {
+        "nominativ": "die Wassermühle",
+        "genitiv": "der Wassermühle",
+        "dativ": "der Wassermühle",
+        "akkusativ": "die Wassermühle"
+      },
+      "plural": {
+        "nominativ": "die Wassermühlen",
+        "genitiv": "der Wassermühlen",
+        "dativ": "den Wassermühlen",
+        "akkusativ": "die Wassermühlen"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Wassermüle",
+    "Wasermühle",
+    "Wassermühlle",
+    "Wassermüler"
+  ],
+  "klassenstufe": "3/4"
+}

@@ -1,0 +1,82 @@
+{
+  "lemma": "Tierkind",
+  "wortart": "Nomen",
+  "silben": "Tier-kind",
+  "begriffserklaerung": "Ein Tierkind ist ein junges Tier, das noch nicht erwachsen ist, zum Beispiel ein Küken oder ein Fohlen.",
+  "beispielsatz": "Das Tierkind bleibt immer nah bei seiner Mutter.",
+  "rechtschreibstrategie": "Verlängere „Kind“ zu „Kinder“, dann hörst du das d. „Tier“ schreibst du mit ie.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "tier",
+    "kind"
+  ],
+  "bild_datei": "Tierkind.webp",
+  "audio_datei": "Tierkind.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "baby animal"
+    },
+    {
+      "language_code": "fr",
+      "translation": "petit d’un animal"
+    },
+    {
+      "language_code": "tr",
+      "translation": "yavru hayvan"
+    },
+    {
+      "language_code": "ar",
+      "translation": "صغير الحيوان"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tier"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Kind"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Jungtier"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Jungtier"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Tierkind",
+    "plural": "die Tierkinder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Tierkind",
+        "genitiv": "des Tierkindes",
+        "dativ": "dem Tierkind",
+        "akkusativ": "das Tierkind"
+      },
+      "plural": {
+        "nominativ": "die Tierkinder",
+        "genitiv": "der Tierkinder",
+        "dativ": "den Tierkindern",
+        "akkusativ": "die Tierkinder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Tirkind",
+    "Tierkint",
+    "Tierkin",
+    "Tierrkind",
+    "Tiekind"
+  ],
+  "klassenstufe": "1/2"
+}

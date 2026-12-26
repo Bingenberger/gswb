@@ -1,0 +1,73 @@
+{
+  "lemma": "Sandmann",
+  "wortart": "Nomen",
+  "silben": "Sand-mann",
+  "begriffserklaerung": "Der Sandmann ist eine Märchenfigur, die Kindern abends Sand in die Augen streut, damit sie gut schlafen.",
+  "beispielsatz": "Vor dem Schlafen schaue ich noch den Sandmann an.",
+  "rechtschreibstrategie": "„Sandmann“ besteht aus „Sand“ und „Mann“. Verlängere „Sand“ zu „sandig“ und schreibe „Mann“ mit nn.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "sand",
+    "mann"
+  ],
+  "bild_datei": "Sandmann.webp",
+  "audio_datei": "Sandmann.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "sandman"
+    },
+    {
+      "language_code": "fr",
+      "translation": "marchand de sable"
+    },
+    {
+      "language_code": "tr",
+      "translation": "uyku perisi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "رجل الرمل"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Sand"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mann"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Sandmann",
+    "plural": "die Sandmänner",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Sandmann",
+        "genitiv": "des Sandmanns",
+        "dativ": "dem Sandmann",
+        "akkusativ": "den Sandmann"
+      },
+      "plural": {
+        "nominativ": "die Sandmänner",
+        "genitiv": "der Sandmänner",
+        "dativ": "den Sandmännern",
+        "akkusativ": "die Sandmänner"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Santmann",
+    "Sandman",
+    "Sanman",
+    "Samdmann"
+  ],
+  "klassenstufe": "1/2"
+}

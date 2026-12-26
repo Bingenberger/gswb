@@ -1,0 +1,71 @@
+{
+  "lemma": "Seeigel",
+  "wortart": "Nomen",
+  "silben": "See-i-gel",
+  "begriffserklaerung": "Ein Seeigel ist ein rundes Meerestier mit vielen Stacheln.",
+  "beispielsatz": "Pass auf, dass du nicht auf einen Seeigel trittst!",
+  "rechtschreibstrategie": "Das Wort besteht aus „See“ und „Igel“. „See“ schreibst du mit zwei e.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Merkwort mit doppeltem Vokal"
+  ],
+  "wortfamilie_basen": [
+    "see",
+    "igel"
+  ],
+  "bild_datei": "Seeigel.webp",
+  "audio_datei": "Seeigel.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "sea urchin"
+    },
+    {
+      "language_code": "fr",
+      "translation": "oursin"
+    },
+    {
+      "language_code": "tr",
+      "translation": "deniz kestanesi"
+    },
+    {
+      "language_code": "ar",
+      "translation": "قنفذ البحر"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "See"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Igel"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Seeigel",
+    "plural": "die Seeigel",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Seeigel",
+        "genitiv": "des Seeigels",
+        "dativ": "dem Seeigel",
+        "akkusativ": "den Seeigel"
+      },
+      "plural": {
+        "nominativ": "die Seeigel",
+        "genitiv": "der Seeigel",
+        "dativ": "den Seeigeln",
+        "akkusativ": "die Seeigel"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Seigel",
+    "Seeigl",
+    "Seeiegel"
+  ],
+  "klassenstufe": "3/4"
+}

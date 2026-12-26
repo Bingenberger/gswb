@@ -1,0 +1,76 @@
+{
+  "lemma": "Weinberg",
+  "wortart": "Nomen",
+  "silben": "Wein-berg",
+  "begriffserklaerung": "Ein Weinberg ist ein Hang, auf dem Weinstöcke mit Trauben wachsen.",
+  "beispielsatz": "Im Herbst werden im Weinberg die Trauben geerntet.",
+  "rechtschreibstrategie": "„Weinberg“ besteht aus „Wein“ und „Berg“. Verlängere: die Weinberge. Dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "wein",
+    "berg"
+  ],
+  "bild_datei": "Weinberg.webp",
+  "audio_datei": "Weinberg.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "vineyard"
+    },
+    {
+      "language_code": "fr",
+      "translation": "vignoble"
+    },
+    {
+      "language_code": "tr",
+      "translation": "üzüm bağı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كَرْم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wein"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Berg"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Weintraube"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Weinberg",
+    "plural": "die Weinberge",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Weinberg",
+        "genitiv": "des Weinbergs",
+        "dativ": "dem Weinberg",
+        "akkusativ": "den Weinberg"
+      },
+      "plural": {
+        "nominativ": "die Weinberge",
+        "genitiv": "der Weinberge",
+        "dativ": "den Weinbergen",
+        "akkusativ": "die Weinberge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Weinberk",
+    "Weinberch",
+    "Wainberg",
+    "Weinbärg"
+  ],
+  "klassenstufe": "3/4"
+}

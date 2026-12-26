@@ -1,0 +1,73 @@
+{
+  "lemma": "Sternbild",
+  "wortart": "Nomen",
+  "silben": "Stern-bild",
+  "begriffserklaerung": "Ein Sternbild ist eine Gruppe von Sternen am Himmel, die zusammen wie eine Figur aussieht.",
+  "beispielsatz": "Der Große Wagen gehört zum Sternbild Großer Bär.",
+  "rechtschreibstrategie": "„Sternbild“ besteht aus „Stern“ und „Bild“. Verlängere „Bild“ zu „Bilder“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "stern",
+    "bild"
+  ],
+  "bild_datei": "Sternbild.webp",
+  "audio_datei": "Sternbild.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "constellation"
+    },
+    {
+      "language_code": "fr",
+      "translation": "constellation"
+    },
+    {
+      "language_code": "tr",
+      "translation": "takımyıldız"
+    },
+    {
+      "language_code": "ar",
+      "translation": "كوكبة نجوم"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Stern"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Bild"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Sternbild",
+    "plural": "die Sternbilder",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Sternbild",
+        "genitiv": "des Sternbildes",
+        "dativ": "dem Sternbild",
+        "akkusativ": "das Sternbild"
+      },
+      "plural": {
+        "nominativ": "die Sternbilder",
+        "genitiv": "der Sternbilder",
+        "dativ": "den Sternbildern",
+        "akkusativ": "die Sternbilder"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Sternbilt",
+    "Schternbild",
+    "Stenbild",
+    "Sternnbild",
+    "Sterbild"
+  ],
+  "klassenstufe": "3/4"
+}

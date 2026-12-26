@@ -1,0 +1,72 @@
+{
+  "lemma": "Schneeschuh",
+  "wortart": "Nomen",
+  "silben": "Schnee-schuh",
+  "begriffserklaerung": "Ein breites Gestell, das man unter den Schuh schnallt, damit man nicht tief im Schnee einsinkt.",
+  "beispielsatz": "Mit einem Schneeschuh an jedem Fuß stapfen wir durch den Winterwald.",
+  "rechtschreibstrategie": "Zerlege das Wort: Schnee + Schuh. Schnee hat ein doppeltes e, und bei „Schu-he“ hörst du das h.",
+  "rechtschreibkategorien": [
+    "Merkwort mit doppeltem Vokal",
+    "Bausteinwort"
+  ],
+  "wortfamilie_basen": [
+    "schnee",
+    "schuh"
+  ],
+  "bild_datei": "Schneeschuh.webp",
+  "audio_datei": "Schneeschuh.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "snowshoe"
+    },
+    {
+      "language_code": "fr",
+      "translation": "raquette à neige"
+    },
+    {
+      "language_code": "tr",
+      "translation": "kar ayakkabısı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "حذاء الثلج"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schnee"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Schuh"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Schneeschuh",
+    "plural": "die Schneeschuhe",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Schneeschuh",
+        "genitiv": "des Schneeschuhs",
+        "dativ": "dem Schneeschuh",
+        "akkusativ": "den Schneeschuh"
+      },
+      "plural": {
+        "nominativ": "die Schneeschuhe",
+        "genitiv": "der Schneeschuhe",
+        "dativ": "den Schneeschuhen",
+        "akkusativ": "die Schneeschuhe"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Schneschuh",
+    "Schneeschu",
+    "Schneschu",
+    "Schneechuh"
+  ],
+  "klassenstufe": "3/4"
+}

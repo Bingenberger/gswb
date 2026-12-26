@@ -1,0 +1,84 @@
+{
+  "lemma": "Strandtuch",
+  "wortart": "Nomen",
+  "silben": "Strand-tuch",
+  "begriffserklaerung": "Ein Strandtuch ist ein großes Handtuch, auf dem du am Strand liegen kannst.",
+  "beispielsatz": "Nach dem Baden wickle ich mich in mein Strandtuch.",
+  "rechtschreibstrategie": "„Strandtuch“ besteht aus „Strand“ und „Tuch“. Verlängere „Strand“ zu „Strände“, dann hörst du das d.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "strand",
+    "tuch"
+  ],
+  "bild_datei": "Strandtuch.webp",
+  "audio_datei": "Strandtuch.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "beach towel"
+    },
+    {
+      "language_code": "fr",
+      "translation": "serviette de plage"
+    },
+    {
+      "language_code": "tr",
+      "translation": "plaj havlusu"
+    },
+    {
+      "language_code": "ar",
+      "translation": "منشفة الشاطئ"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Strand"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Tuch"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Handtuch"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Badetuch"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Badetuch"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Strandtuch",
+    "plural": "die Strandtücher",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Strandtuch",
+        "genitiv": "des Strandtuchs",
+        "dativ": "dem Strandtuch",
+        "akkusativ": "das Strandtuch"
+      },
+      "plural": {
+        "nominativ": "die Strandtücher",
+        "genitiv": "der Strandtücher",
+        "dativ": "den Strandtüchern",
+        "akkusativ": "die Strandtücher"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Stranduch",
+    "Strantuch",
+    "Strandtuhch",
+    "Schtrandtuch"
+  ],
+  "klassenstufe": "1/2"
+}

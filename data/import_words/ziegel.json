@@ -1,0 +1,78 @@
+{
+  "lemma": "Ziegel",
+  "wortart": "Nomen",
+  "silben": "Zie-gel",
+  "begriffserklaerung": "Ein Ziegel ist ein Stein aus gebranntem Ton, mit dem man Häuser baut oder Dächer deckt.",
+  "beispielsatz": "Der Maurer legt einen Ziegel auf den anderen.",
+  "rechtschreibstrategie": "In „Ziegel“ hörst du ein langes i. Du schreibst es mit ie.",
+  "rechtschreibkategorien": [
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "ziegel"
+  ],
+  "bild_datei": "Ziegel.webp",
+  "audio_datei": "Ziegel.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "brick"
+    },
+    {
+      "language_code": "fr",
+      "translation": "brique"
+    },
+    {
+      "language_code": "tr",
+      "translation": "tuğla"
+    },
+    {
+      "language_code": "ar",
+      "translation": "طوب"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Dachziegel"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Backstein"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Backstein"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Ziegelstein"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Ziegel",
+    "plural": "die Ziegel",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Ziegel",
+        "genitiv": "des Ziegels",
+        "dativ": "dem Ziegel",
+        "akkusativ": "den Ziegel"
+      },
+      "plural": {
+        "nominativ": "die Ziegel",
+        "genitiv": "der Ziegel",
+        "dativ": "den Ziegeln",
+        "akkusativ": "die Ziegel"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zigel",
+    "Ziegl",
+    "Ziehgel",
+    "Zigl"
+  ],
+  "klassenstufe": "3/4"
+}

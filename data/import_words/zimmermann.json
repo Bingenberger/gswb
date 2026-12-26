@@ -1,0 +1,76 @@
+{
+  "lemma": "Zimmermann",
+  "wortart": "Nomen",
+  "silben": "Zim-mer-mann",
+  "begriffserklaerung": "Ein Zimmermann ist ein Handwerker, der aus Holz Häuser und Dächer baut.",
+  "beispielsatz": "Der Zimmermann sägt die Balken für das neue Dach.",
+  "rechtschreibstrategie": "„Zimmermann“ besteht aus „Zimmer“ und „Mann“. Nach dem kurzen i schreibst du mm, nach dem kurzen a schreibst du nn.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen"
+  ],
+  "wortfamilie_basen": [
+    "zimmer",
+    "mann"
+  ],
+  "bild_datei": "Zimmermann.webp",
+  "audio_datei": "Zimmermann.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "carpenter"
+    },
+    {
+      "language_code": "fr",
+      "translation": "charpentier"
+    },
+    {
+      "language_code": "tr",
+      "translation": "marangoz"
+    },
+    {
+      "language_code": "ar",
+      "translation": "نجار"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zimmer"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Mann"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Zimmerei"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "der",
+    "singular": "der Zimmermann",
+    "plural": "die Zimmerleute",
+    "deklination": {
+      "singular": {
+        "nominativ": "der Zimmermann",
+        "genitiv": "des Zimmermanns",
+        "dativ": "dem Zimmermann",
+        "akkusativ": "den Zimmermann"
+      },
+      "plural": {
+        "nominativ": "die Zimmerleute",
+        "genitiv": "der Zimmerleute",
+        "dativ": "den Zimmerleuten",
+        "akkusativ": "die Zimmerleute"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Zimermann",
+    "Zimmerman",
+    "Zimerman",
+    "Zimmamann"
+  ],
+  "klassenstufe": "3/4"
+}

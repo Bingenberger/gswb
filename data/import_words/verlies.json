@@ -1,0 +1,75 @@
+{
+  "lemma": "Verlies",
+  "wortart": "Nomen",
+  "silben": "Ver-lies",
+  "begriffserklaerung": "Ein Verlies ist ein dunkler Kerker tief unten in einer Burg. Früher wurden dort Gefangene eingesperrt.",
+  "beispielsatz": "Im Verlies der alten Burg ist es kalt und dunkel.",
+  "rechtschreibstrategie": "„Verlies“ beginnt wie die Vorsilbe „ver-“ mit V. Das lange i schreibst du ie. Am Ende steht ein einfaches s.",
+  "rechtschreibkategorien": [
+    "Merkwort mit V",
+    "Bausteinwort",
+    "Merkwort mit ie"
+  ],
+  "wortfamilie_basen": [
+    "verlies"
+  ],
+  "bild_datei": "Verlies.webp",
+  "audio_datei": "Verlies.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "dungeon"
+    },
+    {
+      "language_code": "fr",
+      "translation": "oubliette"
+    },
+    {
+      "language_code": "tr",
+      "translation": "zindan"
+    },
+    {
+      "language_code": "ar",
+      "translation": "زنزانة تحت الأرض"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Kerker"
+    },
+    {
+      "relation_type": "word_field",
+      "target_lemma": "Gefängnis"
+    },
+    {
+      "relation_type": "synonym",
+      "target_lemma": "Kerker"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Verlies",
+    "plural": "die Verliese",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Verlies",
+        "genitiv": "des Verlieses",
+        "dativ": "dem Verlies",
+        "akkusativ": "das Verlies"
+      },
+      "plural": {
+        "nominativ": "die Verliese",
+        "genitiv": "der Verliese",
+        "dativ": "den Verliesen",
+        "akkusativ": "die Verliese"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Ferlies",
+    "Verlis",
+    "Werlies"
+  ],
+  "klassenstufe": "3/4"
+}

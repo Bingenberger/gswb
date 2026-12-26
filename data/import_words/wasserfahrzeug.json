@@ -1,0 +1,79 @@
+{
+  "lemma": "Wasserfahrzeug",
+  "wortart": "Nomen",
+  "silben": "Was-ser-fahr-zeug",
+  "begriffserklaerung": "Ein Wasserfahrzeug ist ein Fahrzeug, das auf oder unter dem Wasser fährt, zum Beispiel ein Schiff oder ein Boot.",
+  "beispielsatz": "Ein Segelboot ist ein Wasserfahrzeug.",
+  "rechtschreibstrategie": "„Wasser“ hat zwei s, „fahr“ ein stummes h. Verlängere „Fahrzeug“ zu „Fahrzeuge“, dann hörst du das g.",
+  "rechtschreibkategorien": [
+    "Bausteinwort",
+    "Wort mit Kürzezeichen",
+    "Merkwort mit Dehnungs-h",
+    "Verlängerungswort"
+  ],
+  "wortfamilie_basen": [
+    "wasser",
+    "fahr",
+    "zeug"
+  ],
+  "bild_datei": "Wasserfahrzeug.webp",
+  "audio_datei": "Wasserfahrzeug.mp3",
+  "uebersetzungen": [
+    {
+      "language_code": "en",
+      "translation": "watercraft"
+    },
+    {
+      "language_code": "fr",
+      "translation": "embarcation"
+    },
+    {
+      "language_code": "tr",
+      "translation": "su aracı"
+    },
+    {
+      "language_code": "ar",
+      "translation": "مركبة مائية"
+    }
+  ],
+  "beziehungen": [
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Wasser"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "fahren"
+    },
+    {
+      "relation_type": "word_family",
+      "target_lemma": "Fahrzeug"
+    }
+  ],
+  "grammatische_formen": {
+    "artikel": "das",
+    "singular": "das Wasserfahrzeug",
+    "plural": "die Wasserfahrzeuge",
+    "deklination": {
+      "singular": {
+        "nominativ": "das Wasserfahrzeug",
+        "genitiv": "des Wasserfahrzeugs",
+        "dativ": "dem Wasserfahrzeug",
+        "akkusativ": "das Wasserfahrzeug"
+      },
+      "plural": {
+        "nominativ": "die Wasserfahrzeuge",
+        "genitiv": "der Wasserfahrzeuge",
+        "dativ": "den Wasserfahrzeugen",
+        "akkusativ": "die Wasserfahrzeuge"
+      }
+    }
+  },
+  "fehlschreibungen": [
+    "Waserfahrzeug",
+    "Wasserfarzeug",
+    "Wasserfahrzeuk",
+    "Wasserfahrzoig"
+  ],
+  "klassenstufe": "3/4"
+}
