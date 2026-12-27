@@ -22,8 +22,9 @@ def _letters(text):
 
 
 class WordListService:
-    def __init__(self, database_path, image_dir, audio_dir):
+    def __init__(self, database_path, image_dir, audio_dir, images=None):
         self.database_path = database_path
+        self.images = images
         self.image_dir = Path(image_dir)
         self.audio_dir = Path(audio_dir)
         self._media = None
@@ -81,7 +82,10 @@ class WordListService:
             lemma = row["lemma"]
             parts = [p.strip() for p in (row["syllables"] or lemma).split("-") if p.strip()]
             row_categories = row["categories"].split("|") if row["categories"] else []
-            image = row["image_filename"] if row["image_filename"] in images else None
+            if self.images is not None:
+                image = self.images.url(lemma, row["image_filename"])
+            else:
+                image = f"/static/images/{row['image_filename']}" if row["image_filename"] in images else None
             audio = row["audio_filename"] if row["audio_filename"] in audios else None
             if wanted_categories and not wanted_categories.intersection(row_categories):
                 continue
@@ -112,7 +116,7 @@ class WordListService:
                 "spelling_categories": row_categories,
                 "grade_level": row["grade_level"],
                 "basic_vocabulary": bool(row["basic_vocabulary"]),
-                "image": f"/static/images/{image}" if image else None,
+                "image": image,
                 "audio": f"/static/audio/{audio}" if audio else None,
             })
         total = len(matches)

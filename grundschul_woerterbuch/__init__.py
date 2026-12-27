@@ -18,6 +18,7 @@ def create_app(test_config=None):
 
     from .db import init_db
     from .repository import WordRepository
+    from .services.word_images import WordImages
     from .routes import bp
     from .services.handwriting_service import build_handwriting_service
     from .services.json_review_service import JsonReviewService
@@ -48,6 +49,9 @@ def create_app(test_config=None):
         AUTO_INIT_DB=False,
         MEDIA_IMAGE_DIR=str(base_dir / "static" / "images"),
         MEDIA_AUDIO_DIR=str(base_dir / "static" / "audio"),
+        # Bilder wie in der Offline-Fassung: Zuordnung Lemma -> SVG und die verkleinerten Zeichnungen
+        SYMBOLS_FILE=os.environ.get("SYMBOLS_FILE", str(base_dir / "data" / "offline" / "symbols.json")),
+        SYMBOL_DIR=os.environ.get("SYMBOL_DIR", str(base_dir / "data" / "offline" / "svg_min")),
         HANDWRITING_UPLOAD_DIR=str(base_dir / "static" / "uploads"),
         HANDWRITING_MODE=os.environ.get("HANDWRITING_MODE", "gemini"),
         HANDWRITING_GEMINI_MODEL=os.environ.get("HANDWRITING_GEMINI_MODEL", "gemini-2.5-flash"),
@@ -75,21 +79,24 @@ def create_app(test_config=None):
     if app.config["AUTO_INIT_DB"]:
         init_db(app.config["DATABASE"])
 
-    repository = WordRepository(app.config["DATABASE"])
+    word_images = WordImages(app.config["SYMBOLS_FILE"], app.config["SYMBOL_DIR"], app.config["MEDIA_IMAGE_DIR"])
+    repository = WordRepository(app.config["DATABASE"], images=word_images)
     search_service = SearchService(repository)
     handwriting_service = build_handwriting_service(app.config)
     json_review_service = JsonReviewService(app.config["IMPORT_DIR"])
 
     app.extensions["word_repository"] = repository
+    app.extensions["word_images"] = word_images
     app.extensions["search_service"] = search_service
     app.extensions["word_list_service"] = WordListService(
-        app.config["DATABASE"], app.config["MEDIA_IMAGE_DIR"], app.config["MEDIA_AUDIO_DIR"]
+        app.config["DATABASE"], app.config["MEDIA_IMAGE_DIR"], app.config["MEDIA_AUDIO_DIR"], images=word_images
     )
     app.extensions["word_list_store"] = WordListStore(app.config["DATABASE"])
     from .routes import SPELLING_CATEGORY_ICONS
     from .services.exercise_service import ExerciseService
     app.extensions["exercise_service"] = ExerciseService(
-        app.config["DATABASE"], app.config["MEDIA_IMAGE_DIR"], app.config["MEDIA_AUDIO_DIR"], icons=SPELLING_CATEGORY_ICONS
+        app.config["DATABASE"], app.config["MEDIA_IMAGE_DIR"], app.config["MEDIA_AUDIO_DIR"], icons=SPELLING_CATEGORY_ICONS,
+        images=word_images
     )
     from .services.essay_fields import EssayFieldService
     app.extensions["essay_fields"] = EssayFieldService(app.config["ESSAY_FIELDS_FILE"], repository)

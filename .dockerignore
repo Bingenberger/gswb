@@ -10,6 +10,9 @@
 !scripts/import_words.py
 !data/import_words/
 !data/import_words/**
+!data/offline/symbols.json
+!data/offline/svg_min/
+!data/offline/svg_min/**
 **/__pycache__
 static/images/**
 static/audio/**

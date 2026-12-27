@@ -116,7 +116,7 @@
             </div>
             {% if word_of_day.image_exists %}
             <div class="wotd-image">
-                <img src="{{ url_for('static', filename='images/' ~ word_of_day.image_filename) }}" alt="Bild zu {{ word_of_day.lemma }}">
+                <img src="{{ word_of_day.image_url }}" alt="Bild zu {{ word_of_day.lemma }}">
             </div>
             {% endif %}
         </div>

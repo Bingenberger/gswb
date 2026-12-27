@@ -6,8 +6,16 @@ from .db import get_connection
 
 
 class WordRepository:
-    def __init__(self, database_path):
+    def __init__(self, database_path, images=None):
         self.database_path = database_path
+        self.images = images
+
+    def _image_url(self, word):
+        if self.images is not None:
+            return self.images.url(word.get("lemma"), word.get("image_filename"))
+        if self._media_exists("static/images", word.get("image_filename")):
+            return "/static/images/" + word["image_filename"]
+        return None
 
     def _connect(self):
         return get_connection(self.database_path)
@@ -55,7 +63,8 @@ class WordRepository:
                 cards.append({"lemma": lemma, "missing": True})
                 continue
             card["missing"] = False
-            card["image_exists"] = self._media_exists("static/images", card.get("image_filename"))
+            card["image_url"] = self._image_url(card)
+            card["image_exists"] = card["image_url"] is not None
             card["audio_exists"] = self._media_exists("static/audio", card.get("audio_filename"))
             cards.append(card)
         return cards
@@ -147,7 +156,9 @@ class WordRepository:
         word["word_family_boxes"] = word_family_boxes
         word["word_field_boxes"] = word_field_boxes
         word["basic_vocabulary_forms"] = [f for f in (word.get("basic_vocabulary") or "").split("|") if f]
-        word["image_exists"] = self._media_exists("static/images", word.get("image_filename"))
+        word["image_url"] = self._image_url(word)
+        word["image_exists"] = word["image_url"] is not None
+        word["image_bildwort"] = bool(self.images and word["image_exists"] and self.images.is_bildwort(word.get("lemma")))
         word["audio_exists"] = self._media_exists("static/audio", word.get("audio_filename"))
         return word
 

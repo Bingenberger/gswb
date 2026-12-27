@@ -162,13 +162,14 @@ def build_gap(word, known=None, prefer=None):
 
 
 class ExerciseService:
-    def __init__(self, database_path, image_dir, audio_dir, icons=None):
+    def __init__(self, database_path, image_dir, audio_dir, icons=None, images=None):
         from pathlib import Path
 
         self.database_path = database_path
         self.image_dir = Path(image_dir)
         self.audio_dir = Path(audio_dir)
         self.icons = icons or {}
+        self.images = images
         self._known = None
 
     def known_words(self):
@@ -226,7 +227,12 @@ class ExerciseService:
             extension = _strip_article(row.get("plural_form")) or row.get("comparative_form")
             word = {"lemma": row["lemma"], "categories": categories, "extension": extension}
             syllables = [s.strip() for s in (row["syllables"] or row["lemma"]).split("-") if s.strip()]
-            image = row["image_filename"] if row["image_filename"] and (self.image_dir / row["image_filename"]).exists() else None
+            if self.images is not None:
+                image = self.images.url(row["lemma"], row["image_filename"])
+            elif row["image_filename"] and (self.image_dir / row["image_filename"]).exists():
+                image = f"/static/images/{row['image_filename']}"
+            else:
+                image = None
             audio = row["audio_filename"] if row["audio_filename"] and (self.audio_dir / row["audio_filename"]).exists() else None
             gap = build_gap(word, self.known_words(), prefer=prefer)
             items.append({
@@ -237,7 +243,7 @@ class ExerciseService:
                 "strategy": row["spelling_strategy"],
                 "sentence": row.get("example_sentence"),
                 "article": row.get("article") if row["part_of_speech"] == "Nomen" else None,
-                "image": f"/static/images/{image}" if image else None,
+                "image": image,
                 "audio": f"/static/audio/{audio}" if audio else None,
                 "gap": gap,
                 "icon": f"/static/{self.icons[gap['category']]}" if gap and gap["category"] in self.icons else None,

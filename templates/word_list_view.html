@@ -20,7 +20,7 @@
             <li>
                 <a class="word-list-card" href="{{ url_for('main.word_page', lemma=card.lemma) }}">
                     {% if card.image_exists %}
-                    <img src="{{ url_for('static', filename='images/' ~ card.image_filename) }}" alt="">
+                    <img src="{{ card.image_url }}" alt="">
                     {% endif %}
                     <span class="syllable-row">
                         {% for syllable in card.syllable_parts or [card.lemma] %}

@@ -11,6 +11,11 @@ COPY app.py ./
 # Wortdaten als Vorlage: ./install.sh gswb-rebuild bzw. scripts/import_words.py --rebuild
 COPY scripts/import_words.py ./scripts/import_words.py
 COPY data/import_words ./seed/import_words
+# Bilder wie in der Offline-Fassung (Dorfstil und BildWort-SVGs); nicht unter /app/data,
+# denn dort liegt ein Volume, das neue Zeichnungen aus dem Image verdecken würde
+COPY data/offline/symbols.json ./symbole/symbols.json
+COPY data/offline/svg_min ./symbole/svg_min
+ENV SYMBOLS_FILE=/app/symbole/symbols.json SYMBOL_DIR=/app/symbole/svg_min
 RUN mkdir -p /app/data/import_words /app/static/images /app/static/audio /app/static/uploads \
     && chown -R 10001:10001 /app/data /app/static/images /app/static/audio /app/static/uploads
 USER 10001:10001

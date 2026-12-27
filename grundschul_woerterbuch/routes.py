@@ -2,7 +2,7 @@ import base64
 import json
 from pathlib import Path
 
-from flask import Blueprint, current_app, flash, jsonify, redirect, render_template, request, url_for
+from flask import Blueprint, abort, current_app, flash, jsonify, redirect, render_template, request, send_from_directory, url_for
 
 from .editor_auth import check_csrf
 from .services.handwriting_service import enrich_handwriting_analysis
@@ -10,6 +10,18 @@ from .services.word_list_store import MAX_WORDS, split_word_input
 
 bp = Blueprint("main", __name__)
 
+
+
+@bp.get("/bild/<name>")
+def word_symbol(name):
+    """SVG-Zeichnung zu einem Wort (Dorfstil oder BildWort), wie in der Offline-Fassung."""
+    images = current_app.extensions["word_images"]
+    if not images.is_svg_file(name):
+        abort(404)
+    response = send_from_directory(images.svg_dir, name, mimetype="image/svg+xml", max_age=7 * 24 * 3600)
+    response.headers["Content-Security-Policy"] = "default-src 'none'; style-src 'unsafe-inline'"
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    return response
 
 @bp.after_request
 def add_api_cors_headers(response):
@@ -188,7 +200,7 @@ def api_word_list(public_id):
                 "lemma": c["lemma"],
                 "syllables": split_syllables(c.get("syllables")),
                 "part_of_speech": c["part_of_speech"],
-                "image": url_for("static", filename="images/" + c["image_filename"]) if c["image_exists"] else None,
+                "image": c["image_url"],
                 "audio": url_for("static", filename="audio/" + c["audio_filename"]) if c["audio_exists"] else None,
             }
             for c in cards if not c["missing"]

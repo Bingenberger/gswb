@@ -31,7 +31,7 @@ class WordListTest(unittest.TestCase):
         connection.close()
         app = create_app({
             "TESTING": True, "SECRET_KEY": "x" * 40, "DATABASE": str(self.db), "IMPORT_DIR": str(base / "import"),
-            "MEDIA_IMAGE_DIR": str(base / "images"), "MEDIA_AUDIO_DIR": str(base / "audio"),
+            "MEDIA_IMAGE_DIR": str(base / "images"), "SYMBOLS_FILE": str(Path(base) / "keine-symbole.json"), "MEDIA_AUDIO_DIR": str(base / "audio"),
             "HANDWRITING_UPLOAD_DIR": str(base / "uploads"), "HANDWRITING_MODE": "mock",
             "SESSION_COOKIE_SECURE": False,
         })

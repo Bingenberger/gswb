@@ -46,7 +46,7 @@ class ApiWordsTest(unittest.TestCase):
         connection.close()
         app = create_app({
             "TESTING": True, "SECRET_KEY": "x" * 40, "DATABASE": str(db), "IMPORT_DIR": str(base / "import"),
-            "MEDIA_IMAGE_DIR": str(images), "MEDIA_AUDIO_DIR": str(audio), "HANDWRITING_UPLOAD_DIR": str(base / "uploads"),
+            "MEDIA_IMAGE_DIR": str(images), "SYMBOLS_FILE": str(Path(images) / "keine-symbole.json"), "MEDIA_AUDIO_DIR": str(audio), "HANDWRITING_UPLOAD_DIR": str(base / "uploads"),
             "HANDWRITING_MODE": "mock",
         })
         self.client = app.test_client()

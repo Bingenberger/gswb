@@ -38,7 +38,7 @@
         <div class="word-hero-media">
             <div class="word-image-frame">
                 {% if word.image_exists %}
-                <img src="{{ url_for('static', filename='images/' ~ word.image_filename) }}" alt="Bild zu {{ word.lemma }}">
+                <img src="{{ word.image_url }}" alt="Bild zu {{ word.lemma }}">
                 {% else %}
                 <div class="image-placeholder">
                     <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="">
@@ -46,6 +46,9 @@
                 </div>
                 {% endif %}
             </div>
+            {% if word.image_bildwort %}
+            <p class="image-credit">Bild: <a href="https://symbole.urff.app" rel="noopener">symbole.urff.app</a>, Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="noopener">CC BY 4.0</a>, verkleinert</p>
+            {% endif %}
             <div class="audio-panel">
                 <div class="section-heading compact">
                     <img class="section-icon" src="{{ url_for('static', filename='vendor/phosphor/speaker-high.svg') }}" alt="">
