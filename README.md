@@ -433,3 +433,10 @@ Das Wörterbuch kennt 13 Rechtschreibkategorien, jede mit eigenem SVG-Symbol in 
 | Verlängerungswort | Symbol Verlängern.svg |
 | Merkwort mit ie / Dehnungs-h / V / ß / X (auch chs) / Qu / doppeltem Vokal / ä | Symbol Merkwort.svg |
 | Großschreibung | Symbol Großschreibung.svg |
+
+## Lizenz
+
+Der eigene Code, die Worteinträge und die eigenen Zeichnungen stehen unter [CC0 1.0](LICENSE): Du darfst sie ohne
+Nachfrage und ohne Namensnennung benutzen, verändern und weitergeben. Fremde Teile (Schriften, Bilder von
+symbole.urff.app, Bedien-Symbole) behalten ihre eigene Lizenz, siehe [`LIZENZHINWEISE.md`](LIZENZHINWEISE.md).
+Die Liste des Grundwortschatzes NRW ist eine amtliche Wortliste (QUA-LiS NRW).
