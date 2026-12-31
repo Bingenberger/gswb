@@ -95,3 +95,11 @@ Exercises: `services/exercise_service.py` builds gap tasks per spelling category
 Printable material: route `/liste/<public_id>/material/<kind>` (`MATERIAL_TYPES`: wortkarten, silben, luecken, sortieren, diktat), template `templates/material.html` (standalone page, own `static/css/material.css` with `@page A4`), items from `ExerciseService.build_items(..., limit=None)`.
 
 Error reports: table `word_reports` (lemma, kind, message, created_at, done); public form `/word/<lemma>/melden` (CSRF via `check_csrf`, honeypot field `website`, `MAX_REPORTS_PER_SESSION`), review list `/review/meldungen` behind the editor login (`?alle=1` shows closed ones).
+
+## Neuigkeiten für Lehrkräfte
+
+Wenn eine Änderung für Lehrkräfte oder Kinder sichtbar und nützlich ist, ergänze am Ende
+der Arbeit oben in `NEUIGKEITEN.md` einen Eintrag (Format: `## JJJJ-MM-TT – Titel`,
+dann 1–3 Sätze in Du-Form, danach optional `- Für:`, `- Link:`, `- Bild:`, `- Bildtext:`).
+Kein Eintrag für Umbauten am Code, Tests, Abhängigkeiten, Tippfehler und Dokumentation.
+Beschreibe nur, was wirklich veröffentlicht ist. Im Zweifel: frag nach.
