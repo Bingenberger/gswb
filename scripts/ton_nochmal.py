@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from ton_erzeugen import CHATTERBOX_PY, RS, ROOT, mp3_name, sprechtext, wav_name, zu_mp3  # noqa: E402
+from ton_erzeugen import CHATTERBOX_PY, RS, ROOT, aussprache, mp3_name, sprechtext, wav_name, zu_mp3  # noqa: E402
 
 TON = ROOT / "data/ton"
 
@@ -25,12 +25,6 @@ def neu_woerter(entscheidungen, words_dir):
     gesucht = {k for k, v in d.items() if v == "neu"}
     words = [json.loads(p.read_text(encoding="utf-8")) for p in Path(words_dir).glob("*.json")]
     return sorted((w for w in words if w["lemma"] in gesucht), key=lambda w: w["lemma"])
-
-
-def aussprache(tsv):
-    """Lautschrift-Liste (wort TAB sprechen als, mit Kopfzeile): {lemma: Text, den Chatterbox sprechen soll}."""
-    zeilen = Path(tsv).read_text(encoding="utf-8").splitlines()[1:]
-    return dict(z.split("\t", 1) for z in zeilen if "\t" in z)
 
 
 def auftraege(words, ziel, versatz, sprechen=None):

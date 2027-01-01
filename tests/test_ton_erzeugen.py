@@ -35,6 +35,25 @@ class AuftraegeTest(unittest.TestCase):
         self.assertEqual([(a["key"], a["text"], Path(a["wav"]).name) for a in auftraege],
                          [("w:Arm", "Arm", "Arm.wav"), ("w:arm", "arm", "arm-Adjektiv.wav")])
 
+    def test_pronunciation_list_changes_spoken_text(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            words, wav = base / "w", base / "wav"
+            words.mkdir()
+            wav.mkdir()
+            (words / "gps.json").write_text(json.dumps({"lemma": "GPS"}), encoding="utf-8")
+            (words / "hund.json").write_text(json.dumps({"lemma": "Hund"}), encoding="utf-8")
+            tsv = base / "aussprache.tsv"
+            tsv.write_text("wort\tsprechen als\nGPS\tGe, Pe, Es\n", encoding="utf-8")
+            auftraege = t.auftraege(words, wav, t.aussprache(tsv))
+            self.assertEqual(t.aussprache(base / "fehlt.tsv"), {})
+        self.assertEqual([(a["key"], a["text"], Path(a["wav"]).name) for a in auftraege],
+                         [("w:GPS", "Ge, Pe, Es", "GPS.wav"), ("w:Hund", "Hund", "Hund.wav")])
+
+    def test_repo_pronunciation_list_is_read(self):
+        liste = t.aussprache(t.AUSSPRACHE)
+        self.assertEqual(liste["Gnocchi"], "Njokki")
+        self.assertEqual(len(liste), 27)
 
     def test_slash_in_audio_name_does_not_create_folder(self):
         word = {"lemma": "Lehrerin / der Lehrer", "audio_datei": "Lehrerin / der Lehrer.mp3"}

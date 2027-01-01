@@ -12,6 +12,9 @@ Abbruch kostet also höchstens den Ton, der gerade läuft: einfach neu starten. 
     data/ton/ergebnis/teil-*.json  was Whisper gehört hat, Ähnlichkeit 0–1, Versuche
     data/ton/hoerpruefung.tsv      unsichere Töne (Ähnlichkeit unter 0,85) zum Nachhören
 
+Wörter in data/aussprache.tsv (wort TAB sprechen als) werden in der dort angegebenen Lautschrift gesprochen, z. B.
+„GPS“ als „Ge, Pe, Es“; die Schreibweise im Wörterbuch bleibt.
+
 Start (Notebook nicht in den Ruhezustand gehen lassen):
 
     systemd-inhibit --what=idle:sleep python3 scripts/ton_erzeugen.py
@@ -31,6 +34,7 @@ RS = ROOT.parent / "rechtschreibung"
 CHATTERBOX_PY = ROOT.parent / "lesen" / "werkzeuge" / ".cache" / "chatterbox" / "bin" / "python"
 SEKUNDEN_PRO_TON = 19
 GRENZE = 0.85
+AUSSPRACHE = ROOT / "data/aussprache.tsv"
 
 
 def sprechtext(word):
@@ -51,15 +55,25 @@ def wav_name(word):
     return mp3_name(word)[:-len(".mp3")] + ".wav"
 
 
-def auftraege(words_dir, wav_dir):
-    """Aufträge für alle Wörter ohne fertige WAV, sortiert nach Lemma."""
+def aussprache(tsv):
+    """Lautschrift-Liste (wort TAB sprechen als, mit Kopfzeile): {lemma: Text, den Chatterbox sprechen soll}.
+    Fehlt die Datei, gibt es keine Ersetzungen."""
+    if not Path(tsv).exists():
+        return {}
+    zeilen = Path(tsv).read_text(encoding="utf-8").splitlines()[1:]
+    return dict(z.split("\t", 1) for z in zeilen if "\t" in z)
+
+
+def auftraege(words_dir, wav_dir, sprechen=None):
+    """Aufträge für alle Wörter ohne fertige WAV, sortiert nach Lemma; sprechen: Lautschrift statt Lemma."""
+    sprechen = sprechen or {}
     words = [json.loads(p.read_text(encoding="utf-8")) for p in Path(words_dir).glob("*.json")]
     result = []
     for word in sorted(words, key=lambda w: w["lemma"]):
         target = Path(wav_dir) / wav_name(word)
         if target.exists():
             continue
-        result.append({"key": "w:" + word["lemma"], "text": sprechtext(word), "wav": str(target), "versatz": 0,
+        result.append({"key": "w:" + word["lemma"], "text": sprechen.get(word["lemma"], sprechtext(word)), "wav": str(target), "versatz": 0,
                        "mp3": mp3_name(word)})
     return result
 
@@ -86,13 +100,14 @@ def main():
     parser.add_argument("--out", default=str(ROOT / "data/ton"))
     parser.add_argument("--teil", type=int, default=200, help="Wörter je Lauf")
     parser.add_argument("--nur-liste", action="store_true")
+    parser.add_argument("--aussprache", default=str(AUSSPRACHE), help="Lautschrift-Liste (wort TAB sprechen als)")
     args = parser.parse_args()
 
     out = Path(args.out)
     wav_dir, mp3_dir, erg_dir = out / "wav", out / "mp3", out / "ergebnis"
     for folder in (wav_dir, mp3_dir, erg_dir):
         folder.mkdir(parents=True, exist_ok=True)
-    todo = auftraege(args.words, wav_dir)
+    todo = auftraege(args.words, wav_dir, aussprache(args.aussprache))
     stunden = len(todo) * SEKUNDEN_PRO_TON / 3600
     print(f"{len(todo)} Töne offen, geschätzt {stunden:.0f} Stunden", flush=True)
     if args.nur_liste or not todo:
