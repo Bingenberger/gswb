@@ -10,6 +10,7 @@ Tastatur: 1/2/3 = alt/A/B abspielen, q/w/e = alt/A/B nehmen, k = keine passt.
 
     python3 scripts/ton_pruefen.py
     python3 scripts/ton_pruefen.py --neu
+    python3 scripts/ton_pruefen.py --neu --ordner neu2 --aussprache data/ton/aussprache_vorschlag.tsv
 """
 import argparse
 import html
@@ -111,11 +112,11 @@ def _ergebnisse(ordner):
     return daten
 
 
-def auswahl_eintraege(ton, words_dir):
-    """Mit „neu“ markierte Wörter; fassungen: {alt|a|b: Pfad relativ zu ton} nur für vorhandene Dateien."""
+def auswahl_eintraege(ton, words_dir, ordner="neu", woerter=None):
+    """Mit „neu“ markierte Wörter (oder die angegebenen); fassungen: {alt|a|b: Pfad relativ zu ton}, nur vorhandene."""
     ton = Path(ton)
-    neu = {k for k, v in lade(ton / "entscheidungen.json").items() if v == "neu"}
-    ergebnis = {name: _ergebnisse(ton / "neu" / name) for name in ("a", "b")}
+    neu = woerter if woerter is not None else {k for k, v in lade(ton / "entscheidungen.json").items() if v == "neu"}
+    ergebnis = {name: _ergebnisse(ton / ordner / name) for name in ("a", "b")}
     rows = []
     for path in Path(words_dir).glob("*.json"):
         word = json.loads(path.read_text(encoding="utf-8"))
@@ -123,7 +124,7 @@ def auswahl_eintraege(ton, words_dir):
             continue
         name = mp3_name(word)
         fassungen, gehoert = {}, {}
-        for key, rel in (("alt", f"mp3/{name}"), ("a", f"neu/a/{name}"), ("b", f"neu/b/{name}")):
+        for key, rel in (("alt", f"mp3/{name}"), ("a", f"{ordner}/a/{name}"), ("b", f"{ordner}/b/{name}")):
             if (ton / rel).exists():
                 fassungen[key] = rel
             e = ergebnis.get(key, {}).get("w:" + word["lemma"])
@@ -237,11 +238,18 @@ def main():
     parser.add_argument("--words", default=str(ROOT / "data/import_words"))
     parser.add_argument("--port", type=int, default=5077)
     parser.add_argument("--neu", action="store_true", help="zwischen alter Fassung und A/B wählen")
+    parser.add_argument("--ordner", default="neu", help="mit --neu: Unterordner der Fassungen (neu, neu2 …)")
+    parser.add_argument("--aussprache", help="mit --neu: nur die Wörter dieser Lautschrift-Liste")
     args = parser.parse_args()
     ton = Path(args.ton)
     if args.neu:
-        rows = auswahl_eintraege(ton, args.words)
-        server = ThreadingHTTPServer(("127.0.0.1", args.port), auswahl_handler(rows, ton, ton / "auswahl.json"))
+        woerter = None
+        if args.aussprache:
+            zeilen = Path(args.aussprache).read_text(encoding="utf-8").splitlines()[1:]
+            woerter = {z.split("\t")[0] for z in zeilen if z.strip()}
+        rows = auswahl_eintraege(ton, args.words, args.ordner, woerter)
+        ablage = ton / ("auswahl.json" if args.ordner == "neu" else f"auswahl-{args.ordner}.json")
+        server = ThreadingHTTPServer(("127.0.0.1", args.port), auswahl_handler(rows, ton, ablage))
         print(f"{len(rows)} Wörter zur Auswahl: http://127.0.0.1:{args.port}  (Beenden mit Strg+C)", flush=True)
         server.serve_forever()
         return

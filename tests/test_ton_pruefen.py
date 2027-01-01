@@ -94,6 +94,13 @@ class AuswahlTest(unittest.TestCase):
         self.assertEqual(aal["gehoert"], {"a": "Aal. (1.00)", "b": "Al (0.80)"})
         self.assertNotIn("a", zeh["fassungen"])
 
+    def test_other_folder_and_explicit_words(self):
+        (self.ton / "neu2/b").mkdir(parents=True)
+        (self.ton / "neu2/b/Hund.mp3").write_bytes(b"ID3")
+        rows = ton_pruefen.auswahl_eintraege(self.ton, self.words, ordner="neu2", woerter={"Hund"})
+        self.assertEqual([r["wort"] for r in rows], ["Hund"])
+        self.assertEqual(rows[0]["fassungen"], {"b": "neu2/b/Hund.mp3"})
+
     def test_choice_values(self):
         ablage = self.tmp / "auswahl.json"
         for wahl in ("alt", "a", "b", "keine"):
