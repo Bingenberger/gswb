@@ -17,7 +17,7 @@ instance/
 # Datenbanken (auch im Root-Verzeichnis)
 *.sqlite3
 
-# Audio-Symlink (Zielordner audio/ ist ausgeschlossen)
+# Audio-Symlink auf ../audio (für den lokalen Start)
 static/audio
 
 # API-Schlüssel und Credentials
@@ -29,9 +29,10 @@ key3.json
 # Generierte Datenbank (wird per --rebuild neu aufgebaut)
 data/*.sqlite3
 
-# Mediendateien (zu groß für Git)
+# Mediendateien (zu groß für Git); die Aussprache-MP3s in audio/ sind im Repo, damit das Image sie mitbringt
 illustrationen/
-audio/
+/audio/*
+!/audio/*.mp3
 static/images/*.webp
 static/images/*.jpg
 static/images/*.png

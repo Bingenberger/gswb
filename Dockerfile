@@ -8,6 +8,8 @@ COPY grundschul_woerterbuch ./grundschul_woerterbuch
 COPY templates ./templates
 COPY static ./static
 COPY app.py ./
+# Aussprache der Wörter (audio/, im Repo); kein Volume darüber, die App schreibt dort nie
+COPY audio ./static/audio
 # Wortdaten als Vorlage: ./install.sh gswb-rebuild bzw. scripts/import_words.py --rebuild
 COPY scripts/import_words.py ./scripts/import_words.py
 COPY data/import_words ./seed/import_words
@@ -16,8 +18,11 @@ COPY data/import_words ./seed/import_words
 COPY data/offline/symbols.json ./symbole/symbols.json
 COPY data/offline/svg_min ./symbole/svg_min
 ENV SYMBOLS_FILE=/app/symbole/symbols.json SYMBOL_DIR=/app/symbole/svg_min
-RUN mkdir -p /app/data/import_words /app/static/images /app/static/audio /app/static/uploads \
-    && chown -R 10001:10001 /app/data /app/static/images /app/static/audio /app/static/uploads
+# Wortfelder für den Aufsatz: ebenfalls nicht unter /app/data (Volume)
+COPY data/wortfelder_aufsatz.json ./seed/wortfelder_aufsatz.json
+ENV ESSAY_FIELDS_FILE=/app/seed/wortfelder_aufsatz.json
+RUN mkdir -p /app/data/import_words /app/static/images /app/static/uploads \
+    && chown -R 10001:10001 /app/data /app/static/images /app/static/uploads
 USER 10001:10001
 EXPOSE 8000
 CMD ["gunicorn", "--bind", "0.0.0.0:8000", "--workers", "2", "--threads", "2", "--worker-tmp-dir", "/tmp", "app:app"]

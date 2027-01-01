@@ -45,7 +45,7 @@ def create_app(test_config=None):
         SESSION_COOKIE_SECURE=os.environ.get("SESSION_COOKIE_SECURE", "1") != "0",
         DATABASE=os.environ.get("DATABASE", str(base_dir / "data" / "grundschul_woerterbuch.sqlite3")),
         IMPORT_DIR=os.environ.get("IMPORT_DIR", str(base_dir / "data" / "import_words")),
-        ESSAY_FIELDS_FILE=str(base_dir / "data" / "wortfelder_aufsatz.json"),
+        ESSAY_FIELDS_FILE=os.environ.get("ESSAY_FIELDS_FILE", str(base_dir / "data" / "wortfelder_aufsatz.json")),
         AUTO_INIT_DB=False,
         MEDIA_IMAGE_DIR=str(base_dir / "static" / "images"),
         MEDIA_AUDIO_DIR=str(base_dir / "static" / "audio"),

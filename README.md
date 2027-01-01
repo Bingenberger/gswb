@@ -37,8 +37,8 @@ docker compose up -d
 ```
 
 Für die Redaktion `EDITOR_USERNAME` setzen und einen Werkzeug-Passworthash in die Hashdatei schreiben
-(Details in [PLATFORM.md](PLATFORM.md)). Wortdaten, Bilder und Audio sind nicht im Image enthalten
-(siehe „Datenbank aufbauen“ und „Medien-Dateien“).
+(Details in [PLATFORM.md](PLATFORM.md)). Das Image bringt die Aussprache-MP3s aus `audio/` mit; die Datenbank
+und die WebP-Bilder nicht (siehe „Datenbank aufbauen“ und „Medien-Dateien“).
 
 Statt selbst zu bauen, kann das veröffentlichte Image verwendet werden (dann `docker compose build` weglassen):
 
@@ -94,7 +94,7 @@ static/
   css/styles.css          # Alle Styles
   js/app.js               # Autocomplete, Schreibprobe, Review-Shortcuts
   images/                 # Wortbilder (*.webp, nicht im Repo)
-  audio/                  # Symlink → ../audio/ (nicht im Repo)
+  audio/                  # Symlink → ../audio/ (Symlink nicht im Repo)
   rs_icons/               # SVG-Symbole für Rechtschreibkategorien
   fonts/                  # Grundschrift, Fredoka (Lizenzen: LIZENZHINWEISE.md)
   vendor/phosphor/        # Phosphor-Icons
@@ -106,7 +106,7 @@ scripts/
   generate_words_with_claude.py   # Wortgenerierung via Anthropic API
   generate_words_with_gemini.py   # Wortgenerierung via Vertex AI / Gemini
   check_word_types_with_gemini.py # Wortarten-Prüfung bestehender JSONs
-audio/                    # MP3-Dateien (nicht im Repo)
+audio/                    # Aussprache-MP3s (im Repo, nur *.mp3)
 illustrationen/           # Quell-PNGs (nicht im Repo)
 ```
 
@@ -190,7 +190,7 @@ python3 scripts/check_word_types_with_gemini.py --credentials-file key.json --ap
 
 ## Medien-Dateien
 
-Die App erwartet Bilder und Audio unter diesen Pfaden (jeweils nicht im Repo):
+Die App erwartet Bilder und Audio unter diesen Pfaden (Bilder nicht im Repo, Audio im Repo):
 
 | Pfad | Inhalt |
 |---|---|
@@ -271,7 +271,8 @@ pip install -r requirements.txt
 
 ### 3. Mediendateien übertragen
 
-Bilder und Audio sind nicht im Repository und müssen separat auf den Server übertragen werden:
+Bilder sind nicht im Repository und müssen separat auf den Server übertragen werden
+(Audio kommt mit `git pull`; für die native Installation trotzdem so übertragbar):
 
 ```bash
 # Vom lokalen Rechner ausführen:

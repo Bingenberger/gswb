@@ -20,7 +20,6 @@ services:
     volumes:
       - dictionary:/app/data
       - images:/app/static/images
-      - audio:/app/static/audio
       - uploads:/app/static/uploads
     ports: ["127.0.0.1:${GSWB_PORT:-8005}:8000"]
     healthcheck:
@@ -39,5 +38,4 @@ secrets:
 volumes:
   dictionary:
   images:
-  audio:
   uploads:

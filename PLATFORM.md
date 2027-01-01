@@ -26,11 +26,12 @@ vorher `python -m grundschul_woerterbuch.migrate` ausführen. Tests dürfen ausd
 `AUTO_INIT_DB=True` setzen. `/health/live` prüft den Prozess, `/health/ready` die
 SQLite-Datenbank und Schema-Version 1, ohne KI oder SMTP anzusprechen.
 
-Das Image enthält keine Audios, Bilder oder Zugangsschlüssel. Die Wort-JSONs liegen als
+Das Image enthält die Aussprache-MP3s (`audio/` → `/app/static/audio`, kein Volume) und die
+Wortfelder für den Aufsatz (`/app/seed/wortfelder_aufsatz.json`), aber keine WebP-Bilder oder Zugangsschlüssel. Die Wort-JSONs liegen als
 Vorlage unter `/app/seed/import_words`; die Datenbank im Volume baut erst
 `scripts/import_words.py --rebuild` daraus (Plattform: `./install.sh gswb-rebuild`).
 Der Standard `HANDWRITING_MODE=mock` in Compose dient ausschließlich Tests und ist
-kein Ersatz für eine echte Handschrifterkennung. Daten, Bilder, Audio und Uploads
+kein Ersatz für eine echte Handschrifterkennung. Daten, Bilder und Uploads
 liegen in getrennten Volumes. Die App lauscht standalone nur auf Host-Loopback.
 
 Offen: Freigabe/SBOM, Registry-Digest, vollständiger Backup-/Restore einschließlich
