@@ -7,7 +7,7 @@ Ergebnis in data/ton/neu/{a,b}/ (WAV, MP3, ergebnis.json). Die bisherigen Töne 
 gilt, wird danach mit scripts/ton_pruefen.py --neu ausgewählt. Bereits erzeugte Fassungen werden übersprungen.
 
     systemd-inhibit --what=idle:sleep python3 scripts/ton_nochmal.py
-    python3 scripts/ton_nochmal.py --aussprache data/ton/aussprache.tsv --ordner neu2   # mit Lautschrift
+    python3 scripts/ton_nochmal.py --aussprache data/aussprache.tsv --ordner neu2   # mit Lautschrift
 """
 import json
 import subprocess

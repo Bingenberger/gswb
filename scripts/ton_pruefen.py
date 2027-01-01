@@ -10,7 +10,7 @@ Tastatur: 1/2/3 = alt/A/B abspielen, q/w/e = alt/A/B nehmen, k = keine passt.
 
     python3 scripts/ton_pruefen.py
     python3 scripts/ton_pruefen.py --neu
-    python3 scripts/ton_pruefen.py --neu --ordner neu2 --aussprache data/ton/aussprache_vorschlag.tsv
+    python3 scripts/ton_pruefen.py --neu --ordner neu2 --aussprache data/aussprache.tsv
 """
 import argparse
 import html
